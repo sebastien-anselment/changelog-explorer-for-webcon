@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.274",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "3.5",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    71
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0023-3_5",
+  "title": "Fixed a bug where the TEXT TO DECIMAL function used in the Form rule returned an error when no value was entered in the associated Choice field.",
+  "plainTextOriginal": "• Fixed a bug where the TEXT TO DECIMAL function used in the Form rule returned an error when no value was entered in the associated Choice field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "84135cffebd47f4ac70aa0e097abfd1cbae4bc0d1856a88736a052ef9d8f92ab",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

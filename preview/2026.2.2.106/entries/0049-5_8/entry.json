@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "5.8",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    70
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0049-5_8",
+  "title": "Fixed an issue that caused redundant entries to be saved in system logs in selected API endpoint error-handling scenarios.",
+  "plainTextOriginal": "• Fixed an issue that caused redundant entries to be saved in system logs in selected API endpoint error-handling scenarios.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b08559f8a4cb3b09f8cf29afe9b30d24c7c48630093498082a49091c86a34da9",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 23,
+  "pages": [
+    229
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0099-6_2",
+  "title": "Date columns in reports will now correctly take time zones into consideration.",
+  "plainTextOriginal": "• Date columns in reports will now correctly take time zones into consideration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c51d53d3be6b6f3e1c095e0d9351ee2f29a0718517f346445aa45d66cedf4c87",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

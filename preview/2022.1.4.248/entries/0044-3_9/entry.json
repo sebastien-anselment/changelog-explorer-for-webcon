@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "3.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    78
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.9",
+  "entryKey": "0044-3_9",
+  "title": "Improved checking of licenses in Cloud installations when the element is saved by the Service, e.g. in the case of actions triggered On timeout.",
+  "plainTextOriginal": "• Improved checking of licenses in Cloud installations when the element is saved by the Service, e.g. in the case of actions triggered On timeout.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "885f7b0b386026c6c310fa06ad740cd09d3cea64edd976c9fdef21d65b83835a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

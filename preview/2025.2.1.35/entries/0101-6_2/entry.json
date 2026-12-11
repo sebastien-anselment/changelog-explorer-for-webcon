@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 27,
+  "pages": [
+    203
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0101-6_2",
+  "title": "Fixed a bug that prevented filtering the values of a report based on SQL data source from being filtered by Business entity.",
+  "plainTextOriginal": "• Fixed a bug that prevented filtering the values of a report based on SQL data source from being filtered by Business entity.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "db7de766a494587d706bc5b382165969ba6512d2076523deded8b9b5a21b2a0a",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

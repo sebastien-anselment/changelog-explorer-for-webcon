@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 37,
+  "pages": [
+    101
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0184-6_2",
+  "title": "Fixed an issue affecting the Searching structures report based on the SOLR source after upgrading to version 2026 R1. After adding the [System] Last comment system column, the…",
+  "plainTextOriginal": "• Fixed an issue affecting the Searching structures report based on the SOLR source after upgrading to version 2026 R1. After adding the [System] Last comment system column, the report was not displayed correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "14a90fc3e6ff8d13c4cfce3e56bc4b51d4b1fcdc477caf039984004eb59659d7",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    31
+  ]
+}

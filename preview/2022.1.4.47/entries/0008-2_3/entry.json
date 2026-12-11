@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "2.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    152
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0008-2_3",
+  "title": "Unified the coloring of buttons in form field controls – they will correctly inherit Regular button settings in the Color themes configuration of Portal.",
+  "plainTextOriginal": "• Unified the coloring of buttons in form field controls – they will correctly inherit Regular button settings in the Color themes configuration of Portal.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "401421a573892959f6efac90bbfb3176b2b2673fc3f1dda5ade031aea53b1264",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.6",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    233
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0153-6_6",
+  "title": "Added support of errors that appear if the process database is empty (no elements in the process) during: - the configuration of the condition to execute the action (SQL query)…",
+  "plainTextOriginal": "• Added support of errors that appear if the process database is empty (no elements in the process) during: - the configuration of the condition to execute the action (SQL query) - the configuration of the action used to archive instances",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f9b516411f3b849fce5c2c2b88913d9da2771acc9476735d4cfa30889d54799d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

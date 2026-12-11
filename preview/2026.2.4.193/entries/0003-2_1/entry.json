@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.193",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "2.1",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    25
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "Fixed a bug that caused a timeout when executing an automation in which an instance of another workflow, e.g. a subworkflow, transitioned along a path. The error occurred if the…",
+  "plainTextOriginal": "• Fixed a bug that caused a timeout when executing an automation in which an instance of another workflow, e.g. a subworkflow, transitioned along a path. The error occurred if the same instance had previously been updated by another action on the same path.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d2fdc261cc7e9765d0c9af94e77a075159e6ed8bfc80429b34b74e22172f113d",
+  "releaseDate": "2026-10-01",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/469?q=040ce2a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

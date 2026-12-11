@@ -1,0 +1,38 @@
+{
+  "build": "2022.1.4.204",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Azure Microsoft Graph – GCCH support",
+  "section": "4.2",
+  "sectionTitle": "Azure Microsoft Graph – GCCH support",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    95,
+    96
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0008-4_2",
+  "title": "WEBCON BPS can now be integrated with the Government Community Cloud High (GCCH) environment of the Azure AD for US Government national cloud.",
+  "plainTextOriginal": "WEBCON BPS can now be integrated with the Government Community Cloud High (GCCH) environment of the Azure AD for US Government national cloud.\nThe Global parameters node in the System settings has therefore gained a new section that allows for selecting the supported Cloud type, and thus the associated Microsoft Graph API parameters of standard system functionalities that use connections to Azure Microsoft Graph.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 96,
+      "bbox": [
+        104.89999389648438,
+        76.75,
+        527.70947265625,
+        402.25
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "39fbbc91d51f6a43b06b55663efd1512029f1646276da845c61a7cc33520cf46",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

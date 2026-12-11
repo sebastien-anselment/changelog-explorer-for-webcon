@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.274",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "3.5",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    71
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0024-3_5",
+  "title": "Fixed a bug pertaining to multiplying, dividing and comparing numbers in form rules in the asynchronous mode and to executing the FOR EACH ROW and multiline rules in this mode.",
+  "plainTextOriginal": "• Fixed a bug pertaining to multiplying, dividing and comparing numbers in form rules in the asynchronous mode and to executing the FOR EACH ROW and multiline rules in this mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b48f2b5888d6015e45939f00131b54978a7d60ed1dab5fa2d1ec665de8899539",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

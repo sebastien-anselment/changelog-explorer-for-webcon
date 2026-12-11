@@ -1,0 +1,38 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    255,
+    256
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0038-3_3",
+  "title": "Data sources that are used by Picker fields and Item list choice fields must now fulfill two new conditions: - The data source must contain at least two columns that will be…",
+  "plainTextOriginal": "• Data sources that are used by Picker fields and Item list choice fields must now fulfill two new conditions: - The data source must contain at least two columns that will be assigned to the two required column types: ID and Name. - Source columns cannot repeat within the configuration of one choice field or column.\nAs for the second condition, to handle scenarios where the value from one source column needs to be copied to many form fields, the configuration of the Target column now allows for multiple fields to be selected.\nWhen updating WEBCON BPS, configurations of choice fields and columns that contain duplicated source columns will be converted into this new model so as to keep the source columns unique – but also to keep the original function of the form field.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 256,
+      "bbox": [
+        131.25,
+        138.78997802734375,
+        511.5,
+        452.28997802734375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5f74efabac64296c29d8de739a93f2b1c939a3bf8302d601528a5849faee4245",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

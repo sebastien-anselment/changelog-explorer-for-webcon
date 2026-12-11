@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.431",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "3.5",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    11
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0011-3_5",
+  "title": "Fixed a deserialization error that arose while synchronizing photos with AAD. Added logging for responses from Microsoft Graph pertaining to the download of photos and their…",
+  "plainTextOriginal": "• Fixed a deserialization error that arose while synchronizing photos with AAD. Added logging for responses from Microsoft Graph pertaining to the download of photos and their metadata during synchronization.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3e4a81c5cb4db931f92855ba2cb39e01ac8c431b6a681cb6be1baabe7af8b3b5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

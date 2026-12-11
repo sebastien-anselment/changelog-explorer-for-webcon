@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.4",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0055-5_4",
+  "title": "Fixed incorrect comment requiredness validation. The issue occurred in the form read-only mode and blocked the on-path transition.",
+  "plainTextOriginal": "• Fixed incorrect comment requiredness validation. The issue occurred in the form read-only mode and blocked the on-path transition.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "61d9f7d2342692945975e4b0ee46b1ff3f885dd611bf11030997356148118fda",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

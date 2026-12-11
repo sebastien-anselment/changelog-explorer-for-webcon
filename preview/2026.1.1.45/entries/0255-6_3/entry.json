@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 30,
+  "pages": [
+    251
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0255-6_3",
+  "title": "Expanded the time display format in tooltips for instance History. As a result, seconds are now shown in addition to hours and minutes.",
+  "plainTextOriginal": "• Expanded the time display format in tooltips for instance History. As a result, seconds are now shown in addition to hours and minutes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fb2e14c2f8c3de7ac98c766fd59c1512a96682d3f760fb27887d132daa84acca",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    54
+  ]
+}

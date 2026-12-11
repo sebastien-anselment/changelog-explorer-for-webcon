@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    216
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0247-6_9",
+  "title": "Optimized sending of PUSH notifications for task counter updates to iOS mobile devices.",
+  "plainTextOriginal": "• Optimized sending of PUSH notifications for task counter updates to iOS mobile devices.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "025fff3484cc09885d00542eb4f68d4fc04d024acc9d1979662981b3d55e070f",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.289",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    27
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0019-5_4",
+  "title": "Fixed a bug that caused the execution of a global automation, which set an output parameter, to obstruct the setting or transfer of subsequent variables or parameters in a…",
+  "plainTextOriginal": "• Fixed a bug that caused the execution of a global automation, which set an output parameter, to obstruct the setting or transfer of subsequent variables or parameters in a process automation where that global automation was used.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e1d72e74703badd425f7f48eb272b49ee0c790871dad2fb8d6993d331cc45ee9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0007-4_1",
+  "title": "Due to a change in nomenclature by Microsoft, any use of the Azure Active Directory (AAD) name in the system has been replaced with the current name: Microsoft Entra ID.",
+  "plainTextOriginal": "• Due to a change in nomenclature by Microsoft, any use of the Azure Active Directory (AAD) name in the system has been replaced with the current name: Microsoft Entra ID.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cee96a5376aeb376d5aff0660af3e8b7ca4039e9d1e4bd663fb8feedfb80b966",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

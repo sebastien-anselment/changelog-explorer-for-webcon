@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.13",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    265
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.13",
+  "entryKey": "0044-5_13",
+  "title": "Fixed date range logging for the processed indexing tasks. Instead of displaying the start and end date, the start date was displayed twice. • Improved handling of SOLR indexing…",
+  "plainTextOriginal": "• Fixed date range logging for the processed indexing tasks. Instead of displaying the start and end date, the start date was displayed twice. • Improved handling of SOLR indexing tasks with a set date range. Previously, the day specified in the “Range to” field was not included in the elements to be indexed (processed). • Improved handling of multi-threaded interruption or reloading of HotFolder and HotMailBox configurations. • Fixed an issue with the SOLR indexing mechanism - disabling attachment indexing would cause incomplete indexing of other fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4a32894603b131ea29ad9556d6ee04bcbb9459eebd25fff0c8d179af046e2535",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

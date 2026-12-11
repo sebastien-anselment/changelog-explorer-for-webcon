@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.174",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    104
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0012-4_2",
+  "title": "Fixed an issue with the Multiple lines of text form field - the Rich Mode would sometime not activate when moving between the My Tasks view and the fullscreen form.",
+  "plainTextOriginal": "• Fixed an issue with the Multiple lines of text form field - the Rich Mode would sometime not activate when moving between the My Tasks view and the fullscreen form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7489f335d9d4529ba47b62881d8ac1e931f80f6c8a5eed1a2e4bf74ac2c0034a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

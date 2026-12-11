@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.111",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    128
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0021-6_3",
+  "title": "Fixed a formatting issue in Data row form fields, numbers will be aligned to the right.",
+  "plainTextOriginal": "• Fixed a formatting issue in Data row form fields, numbers will be aligned to the right.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3edba571b8f8380a4f59a09218bcad98f7759bcccc137e397c74b6bfc6640c60",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

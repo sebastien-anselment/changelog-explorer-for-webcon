@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.377",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "4.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    31
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0025-4_6",
+  "title": "Fixed an issue with the execution order of Form rules that set the value of a field. The issue occurred when using a path button after invoking a rule that sets a…",
+  "plainTextOriginal": "• Fixed an issue with the execution order of Form rules that set the value of a field. The issue occurred when using a path button after invoking a rule that sets a value/recalculates default values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "10dd37d1663c32534b8b131bf1a59eaaf101b0c6fffcfb6bf678c8f23be0039d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

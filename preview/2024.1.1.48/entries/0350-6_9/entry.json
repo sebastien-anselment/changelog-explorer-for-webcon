@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.9",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    183
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0350-6_9",
+  "title": "Added missing Overwrite option in the attachment context menu on the mobile app.",
+  "plainTextOriginal": "• Added missing Overwrite option in the attachment context menu on the mobile app.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "629d20705f81c8b3178f94fafad08032f5a4ea415d1d7f33d0e271e7e709d2d2",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    70
+  ]
+}

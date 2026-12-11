@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    322
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0119-6_1",
+  "title": "Removed an outdated .NET migration script from the list of scripts. The script could cause problems in environments with a very large number of elements.",
+  "plainTextOriginal": "• Removed an outdated .NET migration script from the list of scripts. The script could cause problems in environments with a very large number of elements.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6e12deb52df65c092354e2ee110723d87fe8ec7426eb13586cdb53f61006a3bb",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

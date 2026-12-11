@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    261
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0358-6_6",
+  "title": "Fixed an issue with saving the data source MSSQL Database that used a global Business rule containing the SQL COMMAND function.",
+  "plainTextOriginal": "• Fixed an issue with saving the data source MSSQL Database that used a global Business rule containing the SQL COMMAND function.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c27700096f51cce9e71c07ea13798e17f215cf5c0bd41245b136178d55675f5f",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    64
+  ]
+}

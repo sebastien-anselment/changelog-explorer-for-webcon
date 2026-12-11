@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Substitutions on behalf – „Performed on my behalf” report",
+  "section": "4.6",
+  "sectionTitle": "Substitutions on behalf – „Performed on my behalf” report",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    252
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0013-4_6",
+  "title": "The new “Performed on my behalf” report has been added to the Substitutions on behalf functionality. A replaced user can see what activities and tasks (e.g. following the path…",
+  "plainTextOriginal": "The new “Performed on my behalf” report has been added to the Substitutions on behalf functionality. A replaced user can see what activities and tasks (e.g. following the path, approving a request) were performed on their behalf by the substitute/substitutes.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 252,
+      "bbox": [
+        104.9000015258789,
+        164.29998779296875,
+        519.5599975585938,
+        245.14996337890625
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4698837b3a02acfbccecc7b0c555391ac449b6a2ed20e22844b52dadb142d02e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

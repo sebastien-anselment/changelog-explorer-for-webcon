@@ -1,0 +1,47 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "The ability to embed Microsoft Graph Toolkit components in WEBCON BPS Portal",
+  "section": "3.17",
+  "sectionTitle": "The ability to embed Microsoft Graph Toolkit components in WEBCON BPS Portal",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    314
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.17",
+  "entryKey": "0031-3_17",
+  "title": "In WEBCON BPS the ability to load a library needed to connect with Graph Toolkit using a publicly available JavaScript function has been added. Components can be used in two…",
+  "plainTextOriginal": "In WEBCON BPS the ability to load a library needed to connect with Graph Toolkit using a publicly available JavaScript function has been added. Components can be used in two places:\nHTML form field on the form\nHTML code on the dashboard",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 314,
+      "bbox": [
+        109.4800033569336,
+        193.91998291015625,
+        531.0999755859375,
+        398.30999755859375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 314,
+      "bbox": [
+        185.32000732421875,
+        443.3559875488281,
+        455.2200012207031,
+        760.3159790039062
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cfc1dfd396c9018227bc0253cefaf1f56180387b0e6e788a28d06fb191ac8872",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

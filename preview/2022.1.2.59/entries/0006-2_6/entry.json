@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "REST API",
+  "section": "2.6",
+  "sectionTitle": "REST API",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    244
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.6",
+  "entryKey": "0006-2_6",
+  "title": "The endpoint: /api/data/beta/admin/users/{bpsId} now returns properties for external users only.",
+  "plainTextOriginal": "• The endpoint: /api/data/beta/admin/users/{bpsId} now returns properties for external users only.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "08247f964dd8d228d7442fe284d273fe004268845b2c7b6661cd1459e445f539",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

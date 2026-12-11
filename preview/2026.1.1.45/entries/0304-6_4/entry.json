@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 21,
+  "pages": [
+    256
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0304-6_4",
+  "title": "Improved user and BPS group creation handling. Previously, attempting to add a user or group with an existing BPSID failed. Now, the action succeeds, and the system indicates…",
+  "plainTextOriginal": "• Improved user and BPS group creation handling. Previously, attempting to add a user or group with an existing BPSID failed. Now, the action succeeds, and the system indicates that the provided BPSID is already in use. Furthermore, during synchronization, if an existing user from the data source had the same BPSID as a newly created group, the user from the source now takes precedence.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "12bed9f7d8d56594a9972e5eccfe96c679514b67dee452e3b49cb66060472ff0",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    59
+  ]
+}

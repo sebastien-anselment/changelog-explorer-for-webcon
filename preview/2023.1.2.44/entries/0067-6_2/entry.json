@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    220
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0067-6_2",
+  "title": "When configuring a standard filter on Reports from the Designer Studio level, it is now possible to leave the value field empty. The message stating that the value field is…",
+  "plainTextOriginal": "• When configuring a standard filter on Reports from the Designer Studio level, it is now possible to leave the value field empty. The message stating that the value field is mandatory has been removed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "695eb8f0d8aa4d86c4a2651ffb83ce9824cafb49920e5b6562aed337604037d1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

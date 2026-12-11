@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "3.2",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    6
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0010-3_2",
+  "title": "Added the option to skip user synchronization in actions that previously allowed users to choose between synchronous and asynchronous synchronization. Public API methods that…",
+  "plainTextOriginal": "• Added the option to skip user synchronization in actions that previously allowed users to choose between synchronous and asynchronous synchronization. Public API methods that modify users have also been extended with a parameter that allows synchronization to be skipped. When synchronization is skipped, the changes become visible after the scheduled user synchronization or after running the User list synchronization action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "617c1ab7989c5468f6a128acc8ac009838eb06c7c4b7aa4e1ad1139be65fe4ac",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=992644e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

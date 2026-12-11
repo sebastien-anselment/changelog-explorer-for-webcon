@@ -1,0 +1,29 @@
+{
+  "build": "2022.1.4.471",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    5
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0011-3_2",
+  "title": "Fixed the display of data in the Archive where one of the columns referred to a From field created by cloning a Global field.",
+  "plainTextOriginal": "• Fixed the display of data in the Archive where one of the columns referred to a From field created by cloning a Global field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b79d575c1b884a6988c47cddd3f65000f851c4ac0435e84c9b2f47137b19996d",
+  "releaseDate": "2024-08-02",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=f97a21a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

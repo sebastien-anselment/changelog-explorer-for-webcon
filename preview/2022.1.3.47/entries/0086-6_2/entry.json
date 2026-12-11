@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    228
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0086-6_2",
+  "title": "Optimized closing of the instance form. Removed unnecessary references to quit the form if the form has already been closed or the browser has been refreshed.",
+  "plainTextOriginal": "• Optimized closing of the instance form. Removed unnecessary references to quit the form if the form has already been closed or the browser has been refreshed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bcc487c3a76772621001b92a927cd40f7ee47303723703c99491741f8869b49f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

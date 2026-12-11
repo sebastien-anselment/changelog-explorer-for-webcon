@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    83
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0065-4_2",
+  "title": "Changed the way Oracle connections are opened in non-legacy mode — connections are now initiated with the KeepAlive flag enabled, improving the stability of connections…",
+  "plainTextOriginal": "• Changed the way Oracle connections are opened in non-legacy mode — connections are now initiated with the KeepAlive flag enabled, improving the stability of connections maintained through network infrastructure.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2dd05440e305f1964beffd8f79e38cb1f43305848fcf9fd790fffd3cf1c85651",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

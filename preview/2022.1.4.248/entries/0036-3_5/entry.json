@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "3.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    78
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0036-3_5",
+  "title": "Fixed the \"SqlException: Snapshot isolation transaction failed...\" exception that sometimes occurred when triggering cyclical actions.",
+  "plainTextOriginal": "• Fixed the \"SqlException: Snapshot isolation transaction failed...\" exception that sometimes occurred when triggering cyclical actions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f21f5d2234cb59bcf775519c7038068b1d2b793ba8a9e4427a0634e67cff8ddf",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

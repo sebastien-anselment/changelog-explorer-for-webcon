@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0063-5_5",
+  "title": "Fixed an issue with WebView2 component handling. If a user attempts to launch Designer Studio from two remote desktop sessions, they will receive a message about such a scenario…",
+  "plainTextOriginal": "• Fixed an issue with WebView2 component handling. If a user attempts to launch Designer Studio from two remote desktop sessions, they will receive a message about such a scenario not being possible.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "51c1c02f9c00b96339102ebf7c4ad91c6c4eda392af7ab2e3585fb6d13bcccba",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

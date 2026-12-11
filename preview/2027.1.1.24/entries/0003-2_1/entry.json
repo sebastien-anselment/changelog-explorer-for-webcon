@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Mobile app",
+  "section": "2.1",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    6
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "Enhanced security mechanisms related to handling links used to open WEBCON in the mobile app.",
+  "plainTextOriginal": "• Enhanced security mechanisms related to handling links used to open WEBCON in the mobile app.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "db992c12694b1f46b4c69a8d6b1c85cb6ad31da59dd80bb1b6048d5b793669be",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

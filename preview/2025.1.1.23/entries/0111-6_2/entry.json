@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    306
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0111-6_2",
+  "title": "Fixed a bug that prevented a report from being displayed and its configuration from being changed if incorrect grouping settings were entered in the Private view of that report.",
+  "plainTextOriginal": "• Fixed a bug that prevented a report from being displayed and its configuration from being changed if incorrect grouping settings were entered in the Private view of that report.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "579eb123c40c557e7e0c48d88ffb425ef44372dc9253e554e953c8617ac56a81",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

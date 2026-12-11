@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    163
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0141-6_4",
+  "title": "Fixed an error that occurred when trying to switch from the last to the first step of a workflow in the step preview (Next step button).",
+  "plainTextOriginal": "• Fixed an error that occurred when trying to switch from the last to the first step of a workflow in the step preview (Next step button).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a1d3ed8d3b6384274fe22f418ab86532e4e2be9b530c9368669c860030eeae20",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

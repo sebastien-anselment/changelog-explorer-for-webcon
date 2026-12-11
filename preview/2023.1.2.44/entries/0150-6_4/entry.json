@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    226
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0150-6_4",
+  "title": "Fixed a bug that occurred when substituting values provided by a variable in the JsonGrid control while invoking the Rest Web Service data source.",
+  "plainTextOriginal": "• Fixed a bug that occurred when substituting values provided by a variable in the JsonGrid control while invoking the Rest Web Service data source.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "207d920354b897f6e8fb1fbef01de0e8046d36f2646240d55d50326bd194d313",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.4",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    19
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0057-5_4",
+  "title": "Additionally, full-text indexing of Markdown attachments in SOLR has been introduced, and .css files can now be previewed as plain text without having to download them.",
+  "plainTextOriginal": "• Additionally, full-text indexing of Markdown attachments in SOLR has been introduced, and .css files can now be previewed as plain text without having to download them.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "63f09b6644afa6fccccb5f00587749a86ac2f994a2c4fba8267345c313fa709d",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    19
+  ]
+}

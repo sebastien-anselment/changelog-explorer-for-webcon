@@ -1,0 +1,31 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    120,
+    121
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0035-5_3",
+  "title": "Modified the focus behavior when deleting rows in the Item list form field. Now, deleting a row sets the focus to the Add button. If the Add button is not visible, the",
+  "plainTextOriginal": "• Modified the focus behavior when deleting rows in the Item list form field. Now, deleting a row sets the focus to the Add button. If the Add button is not visible, the\nfocus shifts to the last row in the Item list; if the list is empty, the focus is set to the entire list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9b21e1af0b319b4d722cc57a43a2cafc104ae6ebde9787aedafb67375ef7cfc1",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9,
+    10
+  ]
+}

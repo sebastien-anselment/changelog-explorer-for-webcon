@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "3.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    81
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0049-3_2",
+  "title": "Updated the .NET platform used in Portal from version 9 to .NET 10. Following the update, the WEBCON installer now verifies whether the newest version of the .NET runtime is…",
+  "plainTextOriginal": "• Updated the .NET platform used in Portal from version 9 to .NET 10. Following the update, the WEBCON installer now verifies whether the newest version of the .NET runtime is installed on the user's machine. If it is missing, the installation or update of the WEBCON platform will not be possible. The purpose of this change is to ensure continuous access to security patches and improve performance.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b061a2f3e8c51faab444a1f1d1c8b69b0ad1ed7c8c10f89844be28e351bf7410",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

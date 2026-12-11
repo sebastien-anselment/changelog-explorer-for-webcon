@@ -1,0 +1,27 @@
+{
+  "build": "2023.1.3.118",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    85,
+    86
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "The following components have been updated: - @fluentui/react to version 8.115.3 - @progress/kendo-licensing to version 1.3.5 - @xmldom/xmldom to version 0.8.10 - core-js to…",
+  "plainTextOriginal": "• The following components have been updated: - @fluentui/react to version 8.115.3 - @progress/kendo-licensing to version 1.3.5 - @xmldom/xmldom to version 0.8.10 - core-js to version 3.35.1 - office-addin-dev-certs to version 1.12.1 - react-hot-loader to version 4.13.1 - uuis to version 9.0.1 - json5 to version 1.0.2 - semver to version 5.7.2 - url to version 0.11.3 due to vulnerability patches: - CVE-2022-23540, CWE-287 https://security.snyk.io/vuln/SNYK-JS-JSONWEBTOKEN-3180022 CVE-2022- 23541 - CWE-1259 https://security.snyk.io/vuln/SNYK-JS-JSONWEBTOKEN-3180024 - CVE-2022-23539, CWE-327 https://security.snyk.io/vuln/SNYK-JS-JSONWEBTOKEN-3180026 - CVE-2022-37616, CWE-1321 https://security.snyk.io/vuln/SNYK-JS-XMLDOMXMLDOM-3042243 - CVE-2022-39353, CWE-20 https://security.snyk.io/vuln/SNYK-JS-XMLDOMXMLDOM-3092934 - CVE-2023-45133, CWE-184 https://security.snyk.io/vuln/SNYK-JS-BABELTRAVERSE-5962462 - CVE-2023-26159, CWE-20 – https://security.snyk.io/vuln/SNYK-JS- FOLLOWREDIRECTS-6141137 - CWE-772 https://security.snyk.io/vuln/SNYK-JS-INFLIGHT-6095116 - CVE-2022-46175 CWE-1321 https://security.snyk.io/vuln/SNYK-JS-JSON5-3182856 - CVE-2022-37599, CWE-1333 https://security.snyk.io/vuln/SNYK-JS-LOADERUTILS-3042992 - CVE-2022-37601, CWE-1321 https://security.snyk.io/vuln/SNYK-JS-LOADERUTILS-3043105 - CVE-2022-37603, CWE-1333 https://security.snyk.io/vuln/SNYK-JS-LOADERUTILS-3105943 - CVE-2022-3517, CWE-1333 https://security.snyk.io/vuln/SNYK-JS-MINIMATCH-3050818 - CVE-2023-44270 CWE-20 https://security.snyk.io/vuln/SNYK-JS-POSTCSS-5926692\n- CVE-2022-25883, CWE-1333 https://security.snyk.io/vuln/SNYK-JS-SEMVER-3247795 - CWE-79 – https://security.snyk.io/vuln/SNYK-JS-SERIALIZEJAVASCRIPT- 6147607 - CVE-2022-25858, CWE-1333 https://security.snyk.io/vuln/SNYK-JS-TERSER-2806366 - CVE-2023-26136, CWE-1321 https://security.snyk.io/vuln/SNYK-JS-TOUGHCOOKIE-5672873 - CVE-2023-28154, CWE-265 https://security.snyk.io/vuln/SNYK-JS-WEBPACK-3358798 - CVE-2023-26115, CWE-1333 https://security.snyk.io/vuln/SNYK-JS-WORDWRAP-3149973.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d4ec9d78726bc731ad4b7091dcf44db6e5e6b9e1e7a09bdd2e8031e10e50a51c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

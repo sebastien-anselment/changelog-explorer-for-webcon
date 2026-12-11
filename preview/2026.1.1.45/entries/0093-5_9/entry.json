@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Telemetry expansion",
+  "section": "5.9",
+  "sectionTitle": "Telemetry expansion",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    233
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0093-5_9",
+  "title": "The scope of traces collected from Portal and Service has been extended by including the database identifier tag \"db.id\". [This identifier corresponds to the database used in…",
+  "plainTextOriginal": "The scope of traces collected from Portal and Service has been extended by including the database identifier tag \"db.id\". [This identifier corresponds to the database used in routing (Portal) or in the task context (Service), which means that, for example, in the case of an SQL query, such an identifier may differ from the identifier of the database in which the query is executed.] This new functionality now allows filtering data by a specific database directly in a visualization tool report, e.g., Grafana.\nAdditionally, the HealthCheck mechanism has been expanded and now contains information about the connection status to the SOLR database, the WCFLicenceService, and the WCFService. Due to this expansion, the structure of the /health endpoint data has changed. The previous node name results has been renamed to entries.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a286d2c3336a61e617f6575c44470ffcbfe63b288257180a79cdd4e3827f09a1",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    36
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    265
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0390-6_10",
+  "title": "Improved SOLR report search via the main search panel. Previously, when the Show option search everywhere checkbox (the report configuration window → the Views tab) was…",
+  "plainTextOriginal": "• Improved SOLR report search via the main search panel. Previously, when the Show option search everywhere checkbox (the report configuration window → the Views tab) was unchecked, global search only worked after entering the expanded search panel.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "35209f0b72ddccf4d2333d329c28dd860c5b2be6f972a4565ee9ecf52f501e4d",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    68
+  ]
+}

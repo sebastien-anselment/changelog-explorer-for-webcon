@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 26,
+  "pages": [
+    100
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0173-6_2",
+  "title": "Fixed an issue with Text widget translation mapping on dashboards after configuration import between environments. When language identifiers differed between environments…",
+  "plainTextOriginal": "• Fixed an issue with Text widget translation mapping on dashboards after configuration import between environments. When language identifiers differed between environments, translations could be incorrectly displayed in the widget edit mode. The system now uses language codes to correctly map translations after import.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1333b7056a7d19bd2f2ce381b5364befbe709935fa2497d88a9dd955d64d008c",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    30
+  ]
+}

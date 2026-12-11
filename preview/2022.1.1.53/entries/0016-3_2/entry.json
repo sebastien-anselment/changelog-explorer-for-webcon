@@ -1,0 +1,89 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Adding a new report view - Calendar",
+  "section": "3.2",
+  "sectionTitle": "Adding a new report view - Calendar",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    289,
+    290,
+    291
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0016-3_2",
+  "title": "A new “Calendar” view has been added to report views. It enables displaying WEBCON BPS instances as calendar events in the perspective of a month, week, day, or agenda. The new…",
+  "plainTextOriginal": "A new “Calendar” view has been added to report views. It enables displaying WEBCON BPS instances as calendar events in the perspective of a month, week, day, or agenda. The new view is configurable both as a global and private view.\nThe calendar can be added from the main menu – the “Add new” option,\nor form the report configuration level – the “Views” tab\nEvent configuration\nThe view displays WEBCON BPS instances as calendar events. This is done by mapping form fields or calculated columns selected in the view configuration (configured in the “Columns” tab) to the event properties such as title, date from, date to, description, location, and people.\nIn the “Color” field, you can choose the color of an event displayed in the calendar. The available options are Main report color, Alternate report color, Application color, Custom color, and Dynamic.\nWhen configuring, the preview of a sample event will be displayed on the right.\nA sample calendar view:\nA user can switch between individual views – month, week, work week, day, agenda.\nClicking on the event tile will preview the instance in the side panel.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 289,
+      "bbox": [
+        184.52999877929688,
+        370.90997314453125,
+        456.1300048828125,
+        560.18994140625
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 289,
+      "bbox": [
+        223.25,
+        605.2789916992188,
+        417.3900146484375,
+        756.7989501953125
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 290,
+      "bbox": [
+        104.9000015258789,
+        310.3800048828125,
+        536.5,
+        622.77001953125
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 291,
+      "bbox": [
+        143.32000732421875,
+        96.25997924804688,
+        497.30999755859375,
+        283.40997314453125
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 291,
+      "bbox": [
+        116.31999969482422,
+        344.39996337890625,
+        523.6300048828125,
+        457.2599792480469
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 291,
+      "bbox": [
+        123.06999969482422,
+        502.323974609375,
+        517.4199829101562,
+        754.5039672851562
+      ]
+    }
+  ],
+  "imageCount": 6,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "89c1a0a9edc8c75d5ac6425382c8c32f78466af2104093d139155177efb0dac7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

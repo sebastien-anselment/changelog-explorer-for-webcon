@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 75,
+  "pages": [
+    332
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0262-6_3",
+  "title": "The Horizontal arrangement of form fields in group option will cause the names (labels) of form fields to be displayed in one static place – above the specific field. Other…",
+  "plainTextOriginal": "• The Horizontal arrangement of form fields in group option will cause the names (labels) of form fields to be displayed in one static place – above the specific field. Other options that modify the position of form field names will not overwrite this option.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "17ef93b9147ce76f5adc00f9c1710d58792656ca6b26b4cd6a6a2ba48330067c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

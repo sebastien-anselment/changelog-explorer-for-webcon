@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.9",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    342
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0393-6_9",
+  "title": "Fixed an error that would sometimes occur on the mobile form in Safari when attempting to save immediately after entering data into the Multiple lines of text field in rich mode.",
+  "plainTextOriginal": "• Fixed an error that would sometimes occur on the mobile form in Safari when attempting to save immediately after entering data into the Multiple lines of text field in rich mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4e3afb95fb0f0f2443488f63d25360b1d17e6d221acc001bb679597e13de5dd4",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

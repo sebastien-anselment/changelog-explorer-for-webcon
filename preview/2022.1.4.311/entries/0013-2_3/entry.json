@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.311",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "2.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    49
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0013-2_3",
+  "title": "Fixed a bug that caused instances imported with the Dictionary process to be assigned to the wrong business entity.",
+  "plainTextOriginal": "• Fixed a bug that caused instances imported with the Dictionary process to be assigned to the wrong business entity.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "64d5a3322271ba02f5a05f0c476761adeafc89020c98bd31f1b530a14ae48382",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

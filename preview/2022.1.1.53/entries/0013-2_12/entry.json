@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "REST API",
+  "section": "2.12",
+  "sectionTitle": "REST API",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    280
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.12",
+  "entryKey": "0013-2_12",
+  "title": "For all REST API methods, custom headers defined in WEBCON BPS Designer Studio will be added - in the System settings -> Global parameters -> Custom response headers. • The…",
+  "plainTextOriginal": "• For all REST API methods, custom headers defined in WEBCON BPS Designer Studio will be added - in the System settings -> Global parameters -> Custom response headers. • The useunsafeheaderparsing flag in the REST action has been removed. A detailed description of this function can be found at: https://docs.microsoft.com/en- us/dotnet/api/system.net.configuration.httpwebrequestelement.useunsafe headerparsing?view=netframework-4.8.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7822c732b319cce478f1741962539af13ab4c93ebe233d81689a65e96a805687",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

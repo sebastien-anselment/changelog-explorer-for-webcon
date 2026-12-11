@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Service",
+  "section": "3.7",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    82
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.7",
+  "entryKey": "0059-3_7",
+  "title": "After upgrading OpenTelemetry.Explorter.OpenTelemetryProtocol to version 1.15.3, the grpc is no longer supported as a telemetry export protocol. Any configuration entries using…",
+  "plainTextOriginal": "• After upgrading OpenTelemetry.Explorter.OpenTelemetryProtocol to version 1.15.3, the grpc is no longer supported as a telemetry export protocol. Any configuration entries using Protocol = \"grpc\" must be removed or updated to Protocol = \"http\". Leaving the old configuration in place may prevent the service from starting correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2e83d71841a32c0b8b9c4a03a43ecfc68891eb4229ea0f030c00412eb658a67b",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    223
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0118-6_3",
+  "title": "Fixed an issue where the Active Directory login window appeared when the instance was shared publicly via a link.",
+  "plainTextOriginal": "• Fixed an issue where the Active Directory login window appeared when the instance was shared publicly via a link.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c5417a7f134226a16ae3955df5458836db25b05b1819280fb625aaf858b5379f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

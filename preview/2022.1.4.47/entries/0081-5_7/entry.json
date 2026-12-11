@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.7",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0081-5_7",
+  "title": "Fixed missing Context constants in the editors of certain Business rules.",
+  "plainTextOriginal": "• Fixed missing Context constants in the editors of certain Business rules.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c701d81e7f816ac4ea059a21b89ce484d577399715a4b76daf407417a8d2ff22",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

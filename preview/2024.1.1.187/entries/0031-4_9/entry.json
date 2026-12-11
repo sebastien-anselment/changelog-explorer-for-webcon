@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.187",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "4.9",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    75
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.9",
+  "entryKey": "0031-4_9",
+  "title": "Fixed an issue with the API endpoint, /api/data/{ver}/admin/groups. It will no longer require additional permissions for the API account. Each of the required scopes will suffice…",
+  "plainTextOriginal": "• Fixed an issue with the API endpoint, /api/data/{ver}/admin/groups. It will no longer require additional permissions for the API account. Each of the required scopes will suffice to load all groups.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c7d6e84e5f6001952c30e6747461339d4c4fc59b15e7d48b21132e44c3bc8e57",
+  "releaseDate": "2025-01-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/312?q=37c1011",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

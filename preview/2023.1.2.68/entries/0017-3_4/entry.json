@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.68",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    192
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0017-3_4",
+  "title": "Fixed an error that occurred during application export when the process included a form field whose value was checked by a regular expression (regex) containing curly braces \"{ }\".",
+  "plainTextOriginal": "• Fixed an error that occurred during application export when the process included a form field whose value was checked by a regular expression (regex) containing curly braces \"{ }\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "14e204c2afbcda4c2b58c093a6f7537f772587099f587f4f303bc4f7bef9b9aa",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

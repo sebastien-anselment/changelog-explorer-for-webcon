@@ -1,0 +1,37 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Rules",
+  "section": "3.4",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    262
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0056-3_4",
+  "title": "Changed the order in which rules are executed when starting a workflow instance. After the change, the order is as follows: 1) restrictions, 2) default values, 3) other values…",
+  "plainTextOriginal": "• Changed the order in which rules are executed when starting a workflow instance. After the change, the order is as follows: 1) restrictions, 2) default values, 3) other values set by: users, actions that change the instance, URL parameters. The change has a particular effect on the actions Start a subworkflow and Start a subworkflow (SQL). Therefore, the configuration windows of these actions have a new option, Set form field data before defaults evaluation (compatibility mode), which enables maintaining the current system operation when using these actions.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 262,
+      "bbox": [
+        131.25,
+        288.3799743652344,
+        519.75,
+        439.8799743652344
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2083f269faa271e248d033334d6244a2e3b68fad3d4b4c75351fcfab102d08e2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

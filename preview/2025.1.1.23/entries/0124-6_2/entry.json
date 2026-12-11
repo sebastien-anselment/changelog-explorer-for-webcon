@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    307
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0124-6_2",
+  "title": "Fixed a bug that prevented the correct display of the Absence chart when its data applied to more than one person, such as when the default filter Me and my subordinates was…",
+  "plainTextOriginal": "• Fixed a bug that prevented the correct display of the Absence chart when its data applied to more than one person, such as when the default filter Me and my subordinates was selected.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "30e9e36d0f781609760c721ae3290185ba8fdb3cf89433b13b601ae608208cf9",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

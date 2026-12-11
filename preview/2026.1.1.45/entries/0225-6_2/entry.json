@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 88,
+  "pages": [
+    248
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0225-6_2",
+  "title": "Fixed incorrect display of values in multilingual Global fields of the choice field type on a SOLR report covering multiple processes. The issue was caused by inconsistent field…",
+  "plainTextOriginal": "• Fixed incorrect display of values in multilingual Global fields of the choice field type on a SOLR report covering multiple processes. The issue was caused by inconsistent field configuration, which prevented correct rendering of values in columns and grouping.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "89b29c7df5b65b9fe1749361269b9e9f95df0d17dd219be408e235d3867bb030",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    51
+  ]
+}

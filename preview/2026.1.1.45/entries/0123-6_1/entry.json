@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    239
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0123-6_1",
+  "title": "Fixed an issue on the user synchronization configuration screen in the WEBCON BPS installer. In environments without a connected database, the Save button is blocked, and after…",
+  "plainTextOriginal": "• Fixed an issue on the user synchronization configuration screen in the WEBCON BPS installer. In environments without a connected database, the Save button is blocked, and after providing a correct database configuration, it is enabled and the synchronization source view is refreshed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3bcddbee337a6a5941ad5676b85a89a044f03d2672465b3af4ac7994cbb37c90",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

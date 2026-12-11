@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 33,
+  "pages": [
+    338
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0350-6_5",
+  "title": "In the case of missing licenses, Menu button actions on the form will be inactive.",
+  "plainTextOriginal": "• In the case of missing licenses, Menu button actions on the form will be inactive.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "006715bdb10d01ca580122f087edfc5f691c92a0d68d787cc1e2be5a4a5d4d00",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

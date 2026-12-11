@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.84",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    138
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0024-5_5",
+  "title": "Fixed an error in the Update attachment action - changing the name of the attachment to include a dot '.' would add two instead.",
+  "plainTextOriginal": "• Fixed an error in the Update attachment action - changing the name of the attachment to include a dot '.' would add two instead.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b7fc27e3bc6c8b31f35797816a4a8b36c3a0905a3ebee3b6e510ca4e54237b8e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

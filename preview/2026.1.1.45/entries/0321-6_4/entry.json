@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 38,
+  "pages": [
+    258
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0321-6_4",
+  "title": "Fixed an issue that caused form fields to be omitted from the e-mail notification body. The problem occurred when configuring multiple e-mail sending actions to be executed…",
+  "plainTextOriginal": "• Fixed an issue that caused form fields to be omitted from the e-mail notification body. The problem occurred when configuring multiple e-mail sending actions to be executed concurrently across different paths (for instance, inbound and outbound paths to/from a workflow control step). Form field visibility in all notifications was incorrectly based on the settings of a single step, instead of the appropriate step settings that were the destination of the relevant paths.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7dd1903ad9c7326048b1d1e2c624ad817adaad5f32a3ba71a8a7fe374bd28ace",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    61
+  ]
+}

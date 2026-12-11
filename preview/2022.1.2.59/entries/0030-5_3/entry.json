@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Modern form",
+  "section": "5.3",
+  "sectionTitle": "Modern form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    260
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0030-5_3",
+  "title": "Fixed an automatic cursor positioning in the first form field when it is the Autocomplete type form field (mode - single answer). • Fixed an error with displaying privileges. If…",
+  "plainTextOriginal": "• Fixed an automatic cursor positioning in the first form field when it is the Autocomplete type form field (mode - single answer). • Fixed an error with displaying privileges. If privileges were granted on the workflow level, they were not visible in the Element privileges section on the Modern form. • Fixed an error that caused the message \"Could not find Form field\" to be displayed in the browser console. The error occurred after closing the window informing about the incorrect execution of the action after going through the path. • Added the ability to select a default WEBCON font (Segoe UI West European) in the “Multiple lines of text” form field displayed on the form. • Set UTF-8 encoding for previewing .txt files on the Modern form. • Fixed an error when trying to start a new instance from the Application description widget level. • Fixed an error where a user could not log out after logging in using the Microsoft identity platform using the OAuth2 form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a2870b8f641b0357208fe9959589b4c9b19a4b2162c956d7a0b18db956d7b056",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 39,
+  "pages": [
+    338
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0356-6_5",
+  "title": "Fixed an issue that occurred when the Generate an Excel file action was configured to create an .xlxs file From url. In that case, the user received a message that the indicated…",
+  "plainTextOriginal": "• Fixed an issue that occurred when the Generate an Excel file action was configured to create an .xlxs file From url. In that case, the user received a message that the indicated file does not exist. After the change, with that configuration, Excel files are generated correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5cd458c6c1a26f271ae4be772b7ca7f02a51599e0ce242a7cc5c2b915c6f77e3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

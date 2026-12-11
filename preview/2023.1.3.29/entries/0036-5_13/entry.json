@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.13",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    149
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.13",
+  "entryKey": "0036-5_13",
+  "title": "Communication with OneDrive has changed – it now uses the GraphServiceClient (Microsoft Graph) library. With this change, most HTTP codes are supported and appropriate error…",
+  "plainTextOriginal": "• Communication with OneDrive has changed – it now uses the GraphServiceClient (Microsoft Graph) library. With this change, most HTTP codes are supported and appropriate error messages are returned.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "85ce2b63b6d0adb00ede49fe723e9a2a20aa884297e2d9edd352559b2a1e8981",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

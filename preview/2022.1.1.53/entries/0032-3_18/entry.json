@@ -1,0 +1,47 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "User profile",
+  "section": "3.18",
+  "sectionTitle": "User profile",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    315
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.18",
+  "entryKey": "0032-3_18",
+  "title": "The ability to modify parameters related to a user profile has been added. In WEBCON BPS Portal, a new Profile settings option appears in the menu.",
+  "plainTextOriginal": "The ability to modify parameters related to a user profile has been added. In WEBCON BPS Portal, a new Profile settings option appears in the menu.\nThere are three tabs:\n• General settings – the ability to change a language and theme • Notifications – the ability to disable mass notifications • Security – a list of API applications that have access to the user’s account",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 315,
+      "bbox": [
+        252.82000732421875,
+        154.28997802734375,
+        388.1199951171875,
+        400.77996826171875
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 315,
+      "bbox": [
+        124.4000015258789,
+        504.8609924316406,
+        470.6499938964844,
+        747.760986328125
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "350d8169cc7913b0aeacd8da4c45c86340134ba7bac971e9c56a6ee0bb97631a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

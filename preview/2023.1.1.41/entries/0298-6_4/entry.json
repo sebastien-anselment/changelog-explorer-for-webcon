@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 36,
+  "pages": [
+    334
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0298-6_4",
+  "title": "In the configuration of e-mail notification templates, fixed the placement of the cursor and the way it moves when using the Tab button.",
+  "plainTextOriginal": "• In the configuration of e-mail notification templates, fixed the placement of the cursor and the way it moves when using the Tab button.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c4cc24d626c2c0507676a0acef0b27786e2572c553bad1279f83627e76f32d42",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

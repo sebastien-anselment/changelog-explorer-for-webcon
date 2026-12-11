@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    311
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0183-6_5",
+  "title": "Fixed a bug that caused the execution of a global automation, which set an output parameter, to obstruct the setting or transfer of subsequent variables or parameters in a…",
+  "plainTextOriginal": "• Fixed a bug that caused the execution of a global automation, which set an output parameter, to obstruct the setting or transfer of subsequent variables or parameters in a process automation where that global automation was used.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e1d72e74703badd425f7f48eb272b49ee0c790871dad2fb8d6993d331cc45ee9",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.160",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "2.1",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    46
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "Fixed an issue with value substitution in SQL queries for Start Workflow (SQL) and Move Workflow (SQL) actions. Previously, the `##column_name##` tag within queries would use the…",
+  "plainTextOriginal": "• Fixed an issue with value substitution in SQL queries for Start Workflow (SQL) and Move Workflow (SQL) actions. Previously, the `##column_name##` tag within queries would use the value from the first row of the data source in every subsequent row. The system now accurately substitutes the value for every row.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6eb294265902dc18868a319b7daa25a4ae330b4df55d701b821b18458b8f8422",
+  "releaseDate": "2026-08-26",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/459?q=5da3bad",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

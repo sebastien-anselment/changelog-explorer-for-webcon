@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.123",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    177
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0019-4_4",
+  "title": "Improved communication between WEBCON BPS Portal and WEBCON BPS Designer Studio by including the PortalRunningAddress parameter in HTTP methods.",
+  "plainTextOriginal": "• Improved communication between WEBCON BPS Portal and WEBCON BPS Designer Studio by including the PortalRunningAddress parameter in HTTP methods.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5ed737ec8d16f303a4d4cbce33551b8e1ecfa206e0b34aaf6d1d02734705ff34",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

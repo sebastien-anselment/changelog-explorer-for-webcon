@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "4.7",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    14
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0048-4_7",
+  "title": "Extended the classic .bpe package Export-import mechanism in Legacy Designer Studio and Public API to support applications configured in both Legacy Designer Studio and the new…",
+  "plainTextOriginal": "• Extended the classic .bpe package Export-import mechanism in Legacy Designer Studio and Public API to support applications configured in both Legacy Designer Studio and the new Designer Studio (web interface). This allows configurations to be transferred between environments and previous application configurations to be restored after migration to the new Designer Studio. Importing applications between different interfaces requires including all their processes. Exporting applications configured in the new interface as templates is not supported.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5cfbb98e2df07d0c79fe94586c167593125e05f7bb714e03ca7891f8f309604b",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

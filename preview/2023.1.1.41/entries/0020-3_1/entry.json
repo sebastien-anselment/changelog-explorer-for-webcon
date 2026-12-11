@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    252
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0020-3_1",
+  "title": "Adjusted the behavior in cases where the time zone on the server is changed. - Service – logs a warning about changing the time zone and shuts down. If the \"Restart the service\"…",
+  "plainTextOriginal": "• Adjusted the behavior in cases where the time zone on the server is changed. - Service – logs a warning about changing the time zone and shuts down. If the \"Restart the service\" option is set in the Recovery configuration (default setting after system installation), then the service will be restarted. - Portal – logs a warning about changing the time zone and shuts down. Restarts itself in IIS manager. - Designer Studio – logs a warning about changing the time zone and warns the user. Restarts itself without saving unsaved changes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f656646e35860253e078cbe7f651ba24d2f45311ab450ed0f16185c5512da45f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API",
+  "section": "6.13",
+  "sectionTitle": "API",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    236
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.13",
+  "entryKey": "0190-6_13",
+  "title": "Fixed an error that occurred when creating attachments with categories not available in the data source defined in attachment categories. The attachment categories should be…",
+  "plainTextOriginal": "• Fixed an error that occurred when creating attachments with categories not available in the data source defined in attachment categories. The attachment categories should be passed as a valid id or id#displayName.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "69a71fa7c61eadf14117e7f9bb67e3a3ba50edb95370a8876cbed5f939988084",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

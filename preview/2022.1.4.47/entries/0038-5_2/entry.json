@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    165
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0038-5_2",
+  "title": "Added various improvements to how buttons on Portal behave, adjusted their size, and fixed issues with how they are highlighted.",
+  "plainTextOriginal": "• Added various improvements to how buttons on Portal behave, adjusted their size, and fixed issues with how they are highlighted.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "26edda6ddf663d8412b8e1ec3d7dfbf24fb64da5738157e44bfe91d95bd08ff8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

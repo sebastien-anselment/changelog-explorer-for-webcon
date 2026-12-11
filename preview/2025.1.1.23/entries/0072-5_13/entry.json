@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "The Add attachment to another workflow element action",
+  "section": "5.13",
+  "sectionTitle": "The Add attachment to another workflow element action",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    295
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.13",
+  "entryKey": "0072-5_13",
+  "title": "The Add attachment to another workflow element action has been added to the Attachments group. This action allows users to transfer an attachment from the current instance to a…",
+  "plainTextOriginal": "The Add attachment to another workflow element action has been added to the Attachments group. This action allows users to transfer an attachment from the current instance to a different instance, including those belonging to other workflows or processes. The action configuration requires defining the target instance and specifying at least one attachment to be added to it. In the first scenario, when selecting the target instance, users can choose the Parent workflow instance (via the Selection mode field), use a variable associated with a form field that stores the instance ID (the Form field value option), or create an SQL query. On the other hand, selecting an attachment involves specifying the category from which it will be retrieved (the Category field), defining whether the attachment will be copied or transferred (the Source files field), and indicating the attachment's category in the target instance (the Output file settings section).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1cbd207670d2517a897615f252c90b8b57943b4a0e7f5293787ba872b63300dd",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    30
+  ]
+}

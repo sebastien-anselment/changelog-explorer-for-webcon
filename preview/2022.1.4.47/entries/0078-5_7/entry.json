@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.7",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0078-5_7",
+  "title": "Fixed an issue with the GET ATTACHMENTS function failing to save attachments to an attachments column of an Item list.",
+  "plainTextOriginal": "• Fixed an issue with the GET ATTACHMENTS function failing to save attachments to an attachments column of an Item list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ef05985688ee954260d9b425c24cb8386335fad3ddd492d3f9e270f41f9f8172",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

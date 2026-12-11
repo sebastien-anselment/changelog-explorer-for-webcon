@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.7",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    93
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0109-5_7",
+  "title": "Because AI tokens are now available in the Perpetual licensing model (for Core and Premium CALs with the Agentic AI Framework purchased), the AI Tokens settlement report is now…",
+  "plainTextOriginal": "• Because AI tokens are now available in the Perpetual licensing model (for Core and Premium CALs with the Agentic AI Framework purchased), the AI Tokens settlement report is now available in the Admin Panel.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bd94176a64deb31a3a70faa9c061c1ba0f93b9812c9f85b7dc687db77bb10555",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    23
+  ]
+}

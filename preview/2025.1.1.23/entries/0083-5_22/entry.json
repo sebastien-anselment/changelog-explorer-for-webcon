@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.22",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    300
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.22",
+  "entryKey": "0083-5_22",
+  "title": "The Dashboard configuration window now includes a new Full screen layout button. Unchecking the button (which is selected by default) will limit the Dashboard's presentation…",
+  "plainTextOriginal": "• The Dashboard configuration window now includes a new Full screen layout button. Unchecking the button (which is selected by default) will limit the Dashboard's presentation area. This solution allows users to easily enhance the legibility and overall aesthetics of the Dashboard, especially when it includes navigation widgets.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e1dec8c31b620cacf461f8b90aa7b40df6239ffb9b8d35428e6b12fe32f2ff30",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35
+  ]
+}

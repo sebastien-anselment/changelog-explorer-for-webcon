@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.89",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    236
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0018-4_2",
+  "title": "Fixed an issue with the instance history that occurred when license validation failed.",
+  "plainTextOriginal": "• Fixed an issue with the instance history that occurred when license validation failed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f62e18afa1e13369ba3695a9fdccac2a1b9bb7a38b709d861bd25fea55ca6e42",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/195?q=7a0fa7e",
+  "changelogUrlType": "original"
+}

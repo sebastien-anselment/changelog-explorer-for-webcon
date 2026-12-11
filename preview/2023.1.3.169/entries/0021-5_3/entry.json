@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    71
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0021-5_3",
+  "title": "Added a \"No matches found\" message when no values are returned for a Choice field configured based on a REST Web Service data source.",
+  "plainTextOriginal": "• Added a \"No matches found\" message when no values are returned for a Choice field configured based on a REST Web Service data source.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ab9155465cf63d84f1a078df45879212125c9055382d630dca72d9885cdbf05d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

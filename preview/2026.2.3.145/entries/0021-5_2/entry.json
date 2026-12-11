@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    54
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0021-5_2",
+  "title": "Fixed an issue with displaying the value of the Handwritten signature attribute in Portal themes. After switching the theme to Light, Dark, or WEBCON Contrast Black Yellow, the…",
+  "plainTextOriginal": "• Fixed an issue with displaying the value of the Handwritten signature attribute in Portal themes. After switching the theme to Light, Dark, or WEBCON Contrast Black Yellow, the signature could be invisible or displayed in an incorrect color. The signature is now displayed in a color matching the current theme in both view and edit mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1bfef21f31031371479fd1f0a3c8a6ada1183194c8816e90b88f50759dbeb6d3",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=ff8a2d0",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

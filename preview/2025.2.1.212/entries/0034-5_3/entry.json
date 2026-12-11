@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    120
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0034-5_3",
+  "title": "Fixed the bug where clicking the Sign out button, available in the OAuth2 Authentication form field, did not log the user out. This problem occurred with large (> 4096 bytes)…",
+  "plainTextOriginal": "• Fixed the bug where clicking the Sign out button, available in the OAuth2 Authentication form field, did not log the user out. This problem occurred with large (> 4096 bytes) cookie files containing the authentication token.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "eb821e5a799ad5ccfec342b8c04ca043a044f6b2fcb50c18b1395103a84aaae3",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

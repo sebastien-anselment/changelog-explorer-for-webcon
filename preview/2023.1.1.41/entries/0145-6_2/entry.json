@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    324
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0145-6_2",
+  "title": "Reports with enabled grouping that have been placed on dashboards will have the grouping panel expanded by default.",
+  "plainTextOriginal": "• Reports with enabled grouping that have been placed on dashboards will have the grouping panel expanded by default.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e2a010a3a00c07de5fed5575f52e690d230b75f99069d12dc7499ef716fcb6e9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

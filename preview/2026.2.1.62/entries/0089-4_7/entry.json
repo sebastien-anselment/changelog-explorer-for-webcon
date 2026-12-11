@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Data sources",
+  "section": "4.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    86
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0089-4_7",
+  "title": "Extended the permissions of the database user with limited privileges to include read access to the tables used by the AI agents functionality: AgentExecutions, Agents, and…",
+  "plainTextOriginal": "• Extended the permissions of the database user with limited privileges to include read access to the tables used by the AI agents functionality: AgentExecutions, Agents, and AgentJobs.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5d15396f4feaa239f3350825e17a605fb6c60f5814fb4bb700f8d30809fcb89d",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

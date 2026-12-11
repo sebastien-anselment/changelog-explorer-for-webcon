@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    258
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0027-5_2",
+  "title": "Fixed an issue with filtering on reports by global form fields in situations where a process was not selected in the report's configuration. • Fixed an issue with filtering in…",
+  "plainTextOriginal": "• Fixed an issue with filtering on reports by global form fields in situations where a process was not selected in the report's configuration. • Fixed an issue with filtering in chart-type views on reports. • Fixed an error with loading report views in WEBCON BPS Portal. When switching quickly between individual report views, in some cases a different view than one selected last was loaded. • Fixed an error with coloring cells in reports. In some cases, a colored square was displayed in the summary row in the column allowing you to add a new column (+). • Optimized the instance history view - improved loading speed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "39e498cea3fe667275e82abc481f12a8b3ad07a4394167bde494a3413172deab",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

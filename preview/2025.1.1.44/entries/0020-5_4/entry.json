@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Service",
+  "section": "5.4",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    260
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0020-5_4",
+  "title": "A WEBCON BPS Workflow Service telemetry metric, webcon-workflow-ocr- finereader-licence-remaining-pages, has been added to count pages that can be subjected to optical character…",
+  "plainTextOriginal": "• A WEBCON BPS Workflow Service telemetry metric, webcon-workflow-ocr- finereader-licence-remaining-pages, has been added to count pages that can be subjected to optical character recognition (OCR) under a valid ABBYY FineReader license.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "575d0817e1cea2a9c97764c25df7a20dac1ff86f7fddbff901fd7477512d2079",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

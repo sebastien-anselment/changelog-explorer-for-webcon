@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.152",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    225
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0012-4_2",
+  "title": "Previous behavior of reports based on the SearchIndex source has been restored. It is no longer possible to specify Archived applications as feeding the report source.",
+  "plainTextOriginal": "• Previous behavior of reports based on the SearchIndex source has been restored. It is no longer possible to specify Archived applications as feeding the report source.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f05f67f90e1351a1ddae1ccd19581b70dd59cfd070f368fd8b312010e0b8caef",
+  "releaseDate": "2025-04-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/325?q=0c60c5d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

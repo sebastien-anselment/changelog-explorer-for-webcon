@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.123",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    177
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0027-4_5",
+  "title": "Fixed a bug that caused the Invoke SOAP Web service action to set the form field value to \"0\" instead of the configured empty value.",
+  "plainTextOriginal": "• Fixed a bug that caused the Invoke SOAP Web service action to set the form field value to \"0\" instead of the configured empty value.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "28ad375be58c23b42d069b33cfe24792f79aa4b0232eb00296b9fc5f23367a84",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

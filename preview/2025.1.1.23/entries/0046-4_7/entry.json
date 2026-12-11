@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.7",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    280
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0046-4_7",
+  "title": "Changed the behavior of the Choice field when operating in Autocomplete mode. Now, after expanding the dropdown associated with the form field, the focus is automatically set to…",
+  "plainTextOriginal": "• Changed the behavior of the Choice field when operating in Autocomplete mode. Now, after expanding the dropdown associated with the form field, the focus is automatically set to the input.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "17234f5583b7d36470ae09cdf60a950168d3a1e7971be956d56d3b38f0ca5346",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.111",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    130
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0043-6_10",
+  "title": "Fixed an issue with licensing in Cloud installations - an erroneous message was displayed about the service account needing licenses.",
+  "plainTextOriginal": "• Fixed an issue with licensing in Cloud installations - an erroneous message was displayed about the service account needing licenses.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "304194fc5b2d9157255195fa6ed458dd558765149a6762f2a04d11da41752fbf",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.420",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "The following components have been updated: - Microsoft.AspNetCore.Authentication.Negotiate to version 10.0.13, - System.Security.Cryptography.Pkcs to version 10.0.13…",
+  "plainTextOriginal": "• The following components have been updated: - Microsoft.AspNetCore.Authentication.Negotiate to version 10.0.13, - System.Security.Cryptography.Pkcs to version 10.0.13, - System.Security.Cryptography.Xml to version 10.0.13, due to the vulnerability patches: - CVE-2026-70179, CWE-290 - https://snyk.io/vuln/SNYK-DOTNET- MICROSOFTASPNETCOREAUTHENTICATIONNEGOTIATE-20936571, - CVE-2026-70162, CWE-405 - https://snyk.io/vuln/SNYK-DOTNET- SYSTEMSECURITYCRYPTOGRAPHYPKCS-20935725, - CVE-2026-84008, CWE-407 - https://snyk.io/vuln/SNYK-DOTNET- SYSTEMSECURITYCRYPTOGRAPHYPKCS-20935726, - CVE-2026-96958, CWE-407 - https://snyk.io/vuln/SNYK-DOTNET- SYSTEMSECURITYCRYPTOGRAPHYXML-20930961, - CVE-2026-96960, CWE-405 - https://snyk.io/vuln/SNYK-DOTNET- SYSTEMSECURITYCRYPTOGRAPHYXML-20930963, - CVE-2026-96959, CWE-770 - https://snyk.io/vuln/SNYK-DOTNET- SYSTEMSECURITYCRYPTOGRAPHYXML-20930964.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d2eb7ba784297d9a2541934d59c638102417c98dd9f162784107bdab6e43f892",
+  "releaseDate": "2026-10-29",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/476?q=00a8214",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

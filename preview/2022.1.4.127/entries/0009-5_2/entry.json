@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.127",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0009-5_2",
+  "title": "Fixed an issue that caused the headers of Item list columns to overlap with the values. This occurred when the background of the list was colored with Form rules.",
+  "plainTextOriginal": "• Fixed an issue that caused the headers of Item list columns to overlap with the values. This occurred when the background of the list was colored with Form rules.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "391793a4289d767cf1bcd1a500320037b78e24fef5a48b205ae4c9fbc05465d8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

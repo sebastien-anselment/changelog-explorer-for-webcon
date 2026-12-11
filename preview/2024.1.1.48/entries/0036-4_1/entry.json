@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Important information",
+  "section": "4.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    126
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0036-4_1",
+  "title": "Changed the logic of license utilization when transitioning through a path from the Wait for sub-workflows step. Currently, the licenses for a parent process (that utilizes the…",
+  "plainTextOriginal": "• Changed the logic of license utilization when transitioning through a path from the Wait for sub-workflows step. Currently, the licenses for a parent process (that utilizes the Wait for sub-workflows step) and a subordinate process (initiated through the subworkflow) are checked independently. The modification aimed at addressing the situation in which the aforementioned processes are licensed under different terms (user license vs. process license). Previously, the license for the parent process (that initiated subworkflow) was always checked when running the subordinate process (workflow).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6e4188d8daaad96d55a56b77aceabf94c4cd5b52a79c019b8b5d70f3212e5d24",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    314
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0215-6_10",
+  "title": "Improved handling of the attachment indexing queue in SOLR. Items will now be removed from the queue if they are no longer available at the time of processing.",
+  "plainTextOriginal": "• Improved handling of the attachment indexing queue in SOLR. Items will now be removed from the queue if they are no longer available at the time of processing.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8b5e72cbb31c9ac3d221bbcf1ddee71cc31b62390822ee51dacb97b595b511da",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

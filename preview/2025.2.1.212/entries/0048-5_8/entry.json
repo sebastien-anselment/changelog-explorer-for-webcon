@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    122
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0048-5_8",
+  "title": "Licensing functionality in the cloud installation (WEBCONAPPS-SaaS) has been improved. If the number of assigned Power User (Designer Studio) licenses exceeds the number…",
+  "plainTextOriginal": "• Licensing functionality in the cloud installation (WEBCONAPPS-SaaS) has been improved. If the number of assigned Power User (Designer Studio) licenses exceeds the number available, users can still access the Portal, but Designer Studio access requires removal of the surplus assigned licenses via the Admin panel.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "89e177aca4414b7c58f62a6c0576c1ac4c58816f70c5cc2966e0cdfd738cc077",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

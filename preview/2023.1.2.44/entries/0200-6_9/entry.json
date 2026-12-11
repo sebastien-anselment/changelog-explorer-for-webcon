@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.9",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    229
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0200-6_9",
+  "title": "On Reports displayed on mobile devices, the icon for the options menu was changed in order to differentiate it from the views menu.",
+  "plainTextOriginal": "• On Reports displayed on mobile devices, the icon for the options menu was changed in order to differentiate it from the views menu.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1dfbdf84049c1482e1f82c1a976164eed4d52ee7458b2e19a66e25799626e881",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

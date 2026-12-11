@@ -1,0 +1,42 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    106,
+    107
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0012-4_4",
+  "title": "In the AI Analysis Report configuration, the meaning of an empty value in the",
+  "plainTextOriginal": "• In the AI Analysis Report configuration, the meaning of an empty value in the\nRange start parameter was changed.\nUntil now, an empty Range start was treated as the current date minus one year. After this change, an empty Range start will be treated as the creation date of the\nprocess. An empty Range end will still be treated as the current date.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 107,
+      "bbox": [
+        131.25,
+        76.75,
+        424.5,
+        259.0
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d37c20baba7e2d7d27a21e1c6426d02b7a2156214d0a17c0aa49112b5c77a011",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6,
+    7
+  ]
+}

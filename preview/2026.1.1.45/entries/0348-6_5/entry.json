@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 25,
+  "pages": [
+    260
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0348-6_5",
+  "title": "Restored the missing dependency for the library responsible for detecting signatures in PDF files, ensuring that the Skip PDF files with signature option in the Add a text layer…",
+  "plainTextOriginal": "• Restored the missing dependency for the library responsible for detecting signatures in PDF files, ensuring that the Skip PDF files with signature option in the Add a text layer action works correctly and signed files are properly skipped.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6b8466c53ba7efbd50997221059e70df799bafb0c900e1373c10a6358aee8570",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    63
+  ]
+}

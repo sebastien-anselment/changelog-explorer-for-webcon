@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.76",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    102
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0021-4_2",
+  "title": "Fixed a bug where searching the SOLR report with the value of the technical choice field did not return any results.",
+  "plainTextOriginal": "• Fixed a bug where searching the SOLR report with the value of the technical choice field did not return any results.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ab002fff34b22cedfe6567e12e161690e8cd2e159d46835b3cd18dd847593648",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

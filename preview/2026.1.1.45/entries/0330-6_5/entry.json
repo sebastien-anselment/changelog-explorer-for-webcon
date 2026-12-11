@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    258
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0330-6_5",
+  "title": "Fixed a bug where a parameter-setting action returned a parameter with an incorrect empty value. This occurred if any internal automation was inserted before the aforementioned…",
+  "plainTextOriginal": "• Fixed a bug where a parameter-setting action returned a parameter with an incorrect empty value. This occurred if any internal automation was inserted before the aforementioned action within an automation embedded on a transition path.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e597f7392540ae6b96a8f682aeb0777237d3f85ccb1b3bb4219163a13a278991",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    61
+  ]
+}

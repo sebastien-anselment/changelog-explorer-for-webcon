@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 39,
+  "pages": [
+    329
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0226-6_3",
+  "title": "Fixed an issue where text typed into the Multiple lines of text form field in Append mode would not wrap properly and would extend outside the field. The problem was solved by…",
+  "plainTextOriginal": "• Fixed an issue where text typed into the Multiple lines of text form field in Append mode would not wrap properly and would extend outside the field. The problem was solved by adding a dedicated scroll bar.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9f92049271a27dfc6894c47e157d6d4ad1b4e224826bd4a2e3af33d6e1b92de2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

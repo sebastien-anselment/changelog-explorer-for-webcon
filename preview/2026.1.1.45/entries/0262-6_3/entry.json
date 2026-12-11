@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 37,
+  "pages": [
+    252
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0262-6_3",
+  "title": "Fixed the filtering bug in the Report displayed on the form via the Report form field. The bug prevented the Report filtering by the [System] Step column from narrowing down…",
+  "plainTextOriginal": "• Fixed the filtering bug in the Report displayed on the form via the Report form field. The bug prevented the Report filtering by the [System] Step column from narrowing down displayed items, even when a specific step was selected. This occurred if the All option was selected in the Process field (Source tab) of the data source configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0a133228352ba5e902364758ec0bba1c9598ba889836cc2e0ec3f03733c3ec2b",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.152",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "4.6",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    228
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0057-4_6",
+  "title": "Fixed an error occurring in the Connections node. Improved the authentication type and cleared erroneous data that would be inserted when switching the Connection type. Updating…",
+  "plainTextOriginal": "• Fixed an error occurring in the Connections node. Improved the authentication type and cleared erroneous data that would be inserted when switching the Connection type. Updating the version will fix the erroneously saved data in the database.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "62fb55217ae39d03f1596e15db6f3e77158fa7d127bc39f159f4fcd553ef00a9",
+  "releaseDate": "2025-04-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/325?q=0c60c5d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

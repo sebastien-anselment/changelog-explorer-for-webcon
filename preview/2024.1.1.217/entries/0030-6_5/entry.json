@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.217",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    67
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0030-6_5",
+  "title": "Fixed a bug that occurred when executing the Generate/Update a Word file action. The issue arose if the Download after file generation checkbox was selected in the action…",
+  "plainTextOriginal": "• Fixed a bug that occurred when executing the Generate/Update a Word file action. The issue arose if the Download after file generation checkbox was selected in the action configuration window, and the action was initiated through the Menu button.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7c14476ff7fc4c8e9648969f31414b0f731b49811d5e4acee67169e570cadd2b",
+  "releaseDate": "2025-02-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/323?q=54ddb54",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

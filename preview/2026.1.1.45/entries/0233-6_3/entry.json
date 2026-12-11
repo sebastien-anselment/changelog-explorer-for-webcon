@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    249
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0233-6_3",
+  "title": "Fixed link behavior in form field description tooltips. Previously, the target=\"_blank\" HTML form field was automatically removed, preventing links from opening in a new tab. It…",
+  "plainTextOriginal": "• Fixed link behavior in form field description tooltips. Previously, the target=\"_blank\" HTML form field was automatically removed, preventing links from opening in a new tab. It is now allowed in tooltips for form field descriptions, ensuring consistent behavior.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "593a237f50c0b76efdfad9d80bd0d8a13fa8f065255ee95b1a6eec159670c826",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    52
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    170
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0189-6_3",
+  "title": "Fixed a bug that caused the action button text to be copied along with the instance number text when the latter was copied using the Google Chrome browser.",
+  "plainTextOriginal": "• Fixed a bug that caused the action button text to be copied along with the instance number text when the latter was copied using the Google Chrome browser.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4f77b0856e68c32e2e9cdc927d1a17f4815d4c8b6dcf3450f76017241808a6be",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    57
+  ]
+}

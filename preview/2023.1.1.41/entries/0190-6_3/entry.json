@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    327
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0190-6_3",
+  "title": "Fixed a bug occurring when expanding the Item list. The bug was removed by adopting a new method for creating model names for item list.",
+  "plainTextOriginal": "• Fixed a bug occurring when expanding the Item list. The bug was removed by adopting a new method for creating model names for item list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2b189b76cb68c80e083a3938223c0b04a3318c63bbb65dda9630c8d02ecf8b0d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

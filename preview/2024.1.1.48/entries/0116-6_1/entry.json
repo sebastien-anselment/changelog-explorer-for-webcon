@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    164
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0116-6_1",
+  "title": "Added a red asterisk to the Change requests registration form URL option in the Change requests configuration in the Admin Panel to visually indicate that this field is required.…",
+  "plainTextOriginal": "• Added a red asterisk to the Change requests registration form URL option in the Change requests configuration in the Admin Panel to visually indicate that this field is required. In Designer Studio, the validation of Change requests configuration has been improved to be consistent with that in Portal – Form field values mapping is optional. The ability to save configurations in standard handling mode with URL-based registration of requests has also been introduced. In addition, fixed a bug in Designer Studio where after a validation failure of the Change requests configuration, the configuration was reset to the state before it was saved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "166e8f2876eec3231ed36454eff50e02120e6a54aaab4c8bc8bd38b0b93cee0c",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    51
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.7",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    234
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0166-6_7",
+  "title": "Fixed an error where when a user wanted to change a rule created in form mode to a rule created in JavaScript mode during form rule configuration - both rules were retained when…",
+  "plainTextOriginal": "• Fixed an error where when a user wanted to change a rule created in form mode to a rule created in JavaScript mode during form rule configuration - both rules were retained when saving. After the fix, the form rule from the currently selected mode will be saved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "69b8d17b2d33cd453dd59be8eabac08b7db291fc348a83687a01cb760aa81210",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

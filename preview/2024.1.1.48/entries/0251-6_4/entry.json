@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    175
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0251-6_4",
+  "title": "Fixed a bug due to which the rule editor sidebar contained all the Item list form fields available in a given process despite opening the editor within the context of a specific…",
+  "plainTextOriginal": "• Fixed a bug due to which the rule editor sidebar contained all the Item list form fields available in a given process despite opening the editor within the context of a specific Item list. The problem occurred in the rule editor opened in the configuration window of the particular Item list from the level of the form view configuration at a given step.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "466feb1a89e5b70ff2634d462552fc634b67880cc74ec1f10f14842b287ce6af",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    62
+  ]
+}

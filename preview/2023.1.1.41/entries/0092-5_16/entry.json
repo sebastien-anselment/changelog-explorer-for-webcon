@@ -1,0 +1,37 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New authentication provider – Admin Access",
+  "section": "5.16",
+  "sectionTitle": "New authentication provider – Admin Access",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    309
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.16",
+  "entryKey": "0092-5_16",
+  "title": "WEBCON BPS has a new authentication provider, Admin Access, that enables logging in to an account with global BPS administrator privileges right after the system installation in…",
+  "plainTextOriginal": "WEBCON BPS has a new authentication provider, Admin Access, that enables logging in to an account with global BPS administrator privileges right after the system installation in order to complete the configuration of the environment. The global administrator can then configure system settings, but does not have privileges to modify applications and processes.\nThe provider credentials are defined during system installation. Once a new environment is installed, Admin Access running in the BpsAdmin scheme is the default authentication provider. Logging in based on such credentials is also recommended in case of emergencies and unexpected system errors.\nThe configuration parameters of the Admin Access provider can be changed in WEBCON BPS Designer Studio under System settings → Authentication providers → Admin access.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 309,
+      "bbox": [
+        104.9000015258789,
+        320.3800048828125,
+        529.4000244140625,
+        645.1300048828125
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a1e106182bd7388a58542f2401db296529536deb6e1fd5bd7cf09c868be03fd5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

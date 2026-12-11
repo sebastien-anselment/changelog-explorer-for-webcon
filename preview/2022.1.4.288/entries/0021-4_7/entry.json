@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.288",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "4.7",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    65
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0021-4_7",
+  "title": "Fixed an issue related to insufficient privilege levels that prevented data from being loaded via TemporaryEntitiesManager.",
+  "plainTextOriginal": "• Fixed an issue related to insufficient privilege levels that prevented data from being loaded via TemporaryEntitiesManager.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5f1481406873ffa157e73cfaef8e027fe2576b2c170a129cf35bd417e5c743f0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

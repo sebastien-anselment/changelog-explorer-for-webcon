@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 29,
+  "pages": [
+    307
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0135-6_2",
+  "title": "Fixed a bug that prevented a Portal page from refreshing in Firefox. The bug occurred when the page was inactive, meaning the user was operating within a different application at…",
+  "plainTextOriginal": "• Fixed a bug that prevented a Portal page from refreshing in Firefox. The bug occurred when the page was inactive, meaning the user was operating within a different application at the time.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2c28688716c7900b774c7b249f30ab3eae0f8906ac7c90f1ad3426c43eeea039",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

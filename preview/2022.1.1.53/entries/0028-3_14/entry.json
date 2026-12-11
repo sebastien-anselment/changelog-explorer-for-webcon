@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Changing the choice fields appearance",
+  "section": "3.14",
+  "sectionTitle": "Changing the choice fields appearance",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    311
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.14",
+  "entryKey": "0028-3_14",
+  "title": "The appearance of the “Choice list” and “Yes/No” form field has been changed. The color of checkboxes depends on the defined application color.",
+  "plainTextOriginal": "The appearance of the “Choice list” and “Yes/No” form field has been changed. The color of checkboxes depends on the defined application color.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 311,
+      "bbox": [
+        133.39999389648438,
+        154.28997802734375,
+        462.1000061035156,
+        422.239990234375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ca39f0ef772c554a02afb50634ee8e2ab8a7d429144b47203ff4a70ecea5e12b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

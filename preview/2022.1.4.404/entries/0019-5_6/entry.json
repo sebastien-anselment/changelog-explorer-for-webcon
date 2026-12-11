@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.404",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.6",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    24
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0019-5_6",
+  "title": "Changed the scope of information included in AAD synchronization logs. After the change, warnings about devices present in groups are no longer displayed.",
+  "plainTextOriginal": "• Changed the scope of information included in AAD synchronization logs. After the change, warnings about devices present in groups are no longer displayed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ef1030cdb85733fe5620d97664625fe1ffa682919d0a851698d8528f6280b737",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

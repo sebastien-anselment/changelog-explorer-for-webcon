@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 27,
+  "pages": [
+    325
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0161-6_2",
+  "title": "Fixed an issue on Reports that caused columns to disappear from the search panel when selecting the view that was already active a second time.",
+  "plainTextOriginal": "• Fixed an issue on Reports that caused columns to disappear from the search panel when selecting the view that was already active a second time.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d0f00e53f6de30bc4fbd943fb7101997cd24b1fe5f195ad7d6c5b23a9c68b8f3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

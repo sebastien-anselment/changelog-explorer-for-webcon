@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    272
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0022-3_1",
+  "title": "Improved the data retrieval mechanism for reports. Now, SQL queries are limited to columns visible to the user in the report view, as well as system columns essential for proper…",
+  "plainTextOriginal": "• Improved the data retrieval mechanism for reports. Now, SQL queries are limited to columns visible to the user in the report view, as well as system columns essential for proper functionality, instead of fetching all columns defined in the report's data source. Note: Reports with coloring configurations are the exception — in these cases, all columns will still be retrieved to enable accurate coloring based on complete data.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c05030696bf519f5da6b544cb62418ff37f19a43caa60136125168238befd575",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

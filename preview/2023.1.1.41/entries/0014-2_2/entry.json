@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Form",
+  "section": "2.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0014-2_2",
+  "title": "Improved the operation of the Handwritten signature special form field (also on mobile devices) so that the quality of signatures is higher.",
+  "plainTextOriginal": "• Improved the operation of the Handwritten signature special form field (also on mobile devices) so that the quality of signatures is higher.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6be77be1117358b64608fdbe722aac859c914c10a3be33980041c5813ee5f672",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

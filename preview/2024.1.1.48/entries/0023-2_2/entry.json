@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    122
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0023-2_2",
+  "title": "The TinyMCE library has been updated from version v5 to v6. This library is responsible for the behavior of the Multiple lines of text form field in Rich mode. Additionally, how…",
+  "plainTextOriginal": "• The TinyMCE library has been updated from version v5 to v6. This library is responsible for the behavior of the Multiple lines of text form field in Rich mode. Additionally, how the form field is displayed in dark mode has been improved, and it is now possible to view keyboard shortcuts that are available in Rich mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6d96e64e1aa3a9be27e28e9cdb5fb6c56daf5153e4dfcf3be4e6eea2778496af",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Mobile app",
+  "section": "5.15",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    237
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.15",
+  "entryKey": "0116-5_15",
+  "title": "Updated mobile interface appearance, reflecting modern mobile app capabilities. Replaced the top menu with a sliding bottom sheet menu and gestures. Scrolling upward refreshes…",
+  "plainTextOriginal": "• Updated mobile interface appearance, reflecting modern mobile app capabilities. Replaced the top menu with a sliding bottom sheet menu and gestures. Scrolling upward refreshes the app, replacing refresh button functionality; similarly, returning to the previous screen can be activated via a left-to-right swipe, replacing the Back button. The Connections menu has been relocated into the user menu; most expanding menus are now displayed via upwards-sliding bottom sheet.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2fb9bd7a9e48a7d276e772ac5a7321d0684bdf5a68d77b5fe290a5cbecd0fdde",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

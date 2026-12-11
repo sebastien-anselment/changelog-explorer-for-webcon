@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 64,
+  "pages": [
+    246
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0201-6_2",
+  "title": "Restored the ability to switch to private views in Reports embedded in Dashboards via the HTML code widget. To enable view switching for users, the option Allow changing view…",
+  "plainTextOriginal": "• Restored the ability to switch to private views in Reports embedded in Dashboards via the HTML code widget. To enable view switching for users, the option Allow changing view must be selected (Settings → Embed).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "eec87febea1c05c29f086f6078a821a00a3f049b0b929640b4d2312e96606103",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

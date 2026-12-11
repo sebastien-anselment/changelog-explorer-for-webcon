@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.76",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    104
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0043-4_5",
+  "title": "Increased the scope of logs stored in the AdminWFEventLogs system report to facilitate diagnostic operations in case of any errors when printing barcode labels in the…",
+  "plainTextOriginal": "• Increased the scope of logs stored in the AdminWFEventLogs system report to facilitate diagnostic operations in case of any errors when printing barcode labels in the WEBCONAPPS-SaaS environment.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b06bb19c0244263b95fd8b7278285d4d7223cf49f5964cdafe46c939d0ee87c7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

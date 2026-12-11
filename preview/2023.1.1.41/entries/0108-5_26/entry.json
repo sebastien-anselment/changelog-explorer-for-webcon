@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.26",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    320
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.26",
+  "entryKey": "0108-5_26",
+  "title": "BaseField expanded with FieldType property: FormFieldTypes. BaseColumn expanded with ColumnType property: FormColumnTypes.",
+  "plainTextOriginal": "• BaseField expanded with FieldType property: FormFieldTypes. BaseColumn expanded with ColumnType property: FormColumnTypes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "aa381e2e1e3839c6272edc44c750395225bfae03a609f859b58a93f77d8b57ea",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,40 @@
+{
+  "build": "2026.1.3.107",
+  "categoryOriginal": "New features",
+  "componentOriginal": "LDAP synchronization",
+  "section": "5.2",
+  "sectionTitle": "LDAP synchronization",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    178
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0012-5_2",
+  "title": "Basic support for single-user synchronization has been added for the LDAP source. The additional search filter defined for LDAP is now consistently applied to all data retrieval…",
+  "plainTextOriginal": "Basic support for single-user synchronization has been added for the LDAP source. The additional search filter defined for LDAP is now consistently applied to all data retrieval operations, both during full and single-user synchronization. The LDAP synchronization configuration has been extended with support for the managerMappedTo property, which allows specifying the LDAP user attribute that should be used to match the value of the manager attribute when building manager– subordinate relationships. Support for the memberOfMappedTo property has also been added, enabling mapping of user group memberships based on the memberOf attribute in LDAP. Additionally, the ability to configure prefixes in LDAP mappings has been removed from Designer Studio.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 178,
+      "bbox": [
+        104.89999389648438,
+        265.4580078125,
+        474.4189758300781,
+        549.97265625
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ea523a397a8e08999474abe5f4093fdace8a89ffd9185fb237ea334ac69f6d39",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/393?q=34eba1e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

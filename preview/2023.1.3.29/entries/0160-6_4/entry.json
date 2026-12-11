@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 34,
+  "pages": [
+    164
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0160-6_4",
+  "title": "Resolved an issue with exporting applications when the number of defined BPS groups is significant (more than 32 thousand).",
+  "plainTextOriginal": "• Resolved an issue with exporting applications when the number of defined BPS groups is significant (more than 32 thousand).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d3c2eca3f9afd0eea1536ccf47ea18a1d27336af49b188d8a220ae7e5c4041cd",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

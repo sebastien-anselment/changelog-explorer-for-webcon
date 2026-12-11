@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "General",
+  "section": "1.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.2",
+  "entryKey": "0010-1_2",
+  "title": "The RemoveDiactrics database function has been removed.",
+  "plainTextOriginal": "• The RemoveDiactrics database function has been removed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "71b2d33a7573357811b2cbb5e8696cc81190d57ee6c386b23523e4a87d3e83cd",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

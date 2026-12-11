@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.311",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "2.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    49
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0006-2_1",
+  "title": "Fixed errors caused by date formatting after setting Portal to Danish language.",
+  "plainTextOriginal": "• Fixed errors caused by date formatting after setting Portal to Danish language.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4a00aba64fd550cd968fbd87d62d2e727347dd6e0dcc0f89decf48a4a423a96a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

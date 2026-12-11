@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    310
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0169-6_4",
+  "title": "Fixed a bug that allowed saving a synchronization configuration with Entra ID (Azure Active Directory) without defining the Client secret parameter or after changing the other…",
+  "plainTextOriginal": "• Fixed a bug that allowed saving a synchronization configuration with Entra ID (Azure Active Directory) without defining the Client secret parameter or after changing the other parameters (Tenant ID and Client ID) to incorrect values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "134da6b09e95beaca950776d2a010463f9946a874bbe2d7cf7d950a6e1cc70da",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    45
+  ]
+}

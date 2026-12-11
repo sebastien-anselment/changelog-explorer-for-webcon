@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "6.8",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    341
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0387-6_8",
+  "title": "Improved the validation of URL addresses provided in the \"returnUrl\" parameter when \"Trusted domains\" were defined in the system. Previously, the validation returned an error…",
+  "plainTextOriginal": "• Improved the validation of URL addresses provided in the \"returnUrl\" parameter when \"Trusted domains\" were defined in the system. Previously, the validation returned an error that prevented logging in to Word and Outlook Classic Add-ins.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f0c271bb45876ac4fd54a929268397b933e8c47d6f8b9d468742e5157aee985a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

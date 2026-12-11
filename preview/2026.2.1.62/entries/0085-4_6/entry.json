@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "4.6",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    85
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0085-4_6",
+  "title": "Changed the execution mode of the Update privileges for a OneDrive file action to Pending in transaction. The action is now moved to the end of the transaction and is executed…",
+  "plainTextOriginal": "• Changed the execution mode of the Update privileges for a OneDrive file action to Pending in transaction. The action is now moved to the end of the transaction and is executed after all actions configured within the same automation have been completed. As a result, permissions granted within the same automation are now correctly taken into account, including those resulting from task creation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0f647004294f8b556c8f92133e0bed6b9aeabe667c370e3dea65317e5c9ccddb",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15
+  ]
+}

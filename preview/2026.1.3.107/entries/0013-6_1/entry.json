@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.3.107",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    179
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0013-6_1",
+  "title": "Fixed an issue where a Windows Authentication window appeared when opening shared forms (Public Link) in the absence of authentication cookies, triggered by the logging of errors…",
+  "plainTextOriginal": "• Fixed an issue where a Windows Authentication window appeared when opening shared forms (Public Link) in the absence of authentication cookies, triggered by the logging of errors or warnings.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7a3ca6168b9d5d63dcdc117bb90e4c3757cfb0e9f2c36cbbf858f4b10cabad16",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/393?q=34eba1e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

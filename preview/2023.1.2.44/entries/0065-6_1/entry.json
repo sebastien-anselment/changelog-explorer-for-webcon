@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    219
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0065-6_1",
+  "title": "Fixed an issue that would prevent version 2021 R5 from being updated to version 2022 R4 and newer. This issue was caused by SDK actions configured to be triggered cyclically in a…",
+  "plainTextOriginal": "• Fixed an issue that would prevent version 2021 R5 from being updated to version 2022 R4 and newer. This issue was caused by SDK actions configured to be triggered cyclically in a transaction.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0d06d4aee1ae572aaef646bea17c58b5c7824eee14ebb1343464f0682bed5b3b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

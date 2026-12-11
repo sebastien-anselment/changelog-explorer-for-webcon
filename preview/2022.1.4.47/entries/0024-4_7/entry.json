@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "4.7",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    162
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0024-4_7",
+  "title": "Added 4 new fields to the BaseContext property available in SDK addons: - Environment (can return one of the following parameters: web (Portal), service, or unspecified)…",
+  "plainTextOriginal": "• Added 4 new fields to the BaseContext property available in SDK addons: - Environment (can return one of the following parameters: web (Portal), service, or unspecified), - BPSPortalUrl (Portal address), - CurrentDbId (data base ID), - CurrentUser (user running SDK).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d0553e6fcbd5a312db4458d8d1490cebfdd7e4a641a728a5bfd75e6a5f654c43",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

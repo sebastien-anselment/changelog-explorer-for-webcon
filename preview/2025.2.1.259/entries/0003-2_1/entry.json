@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.259",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    100
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "The component expr-eval has been replaced with the expr-eval-fork component due to the vulnerability patch: CVE-2025-12735, CWE-1321, CWE-94…",
+  "plainTextOriginal": "• The component expr-eval has been replaced with the expr-eval-fork component due to the vulnerability patch: CVE-2025-12735, CWE-1321, CWE-94 - https://security.snyk.io/vuln/SNYK-JS- EXPREVAL-13833679.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5a1cfb750144d76aeb540cffe9513bcac2f77e974e0deb4805c8ea22ec5c3fa3",
+  "releaseDate": "2025-11-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/352?q=6120957",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

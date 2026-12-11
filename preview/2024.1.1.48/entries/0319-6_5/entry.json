@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 34,
+  "pages": [
+    181
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0319-6_5",
+  "title": "Disabled the warning about manually entered path ID in the configuration window of the Move workflow (SQL) action when attempting to save. The warning would appear even though…",
+  "plainTextOriginal": "• Disabled the warning about manually entered path ID in the configuration window of the Move workflow (SQL) action when attempting to save. The warning would appear even though the Default path was set.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7bddcc28d81521b593c3fe7f05c6226908085553e94635b4916224ff8cfdf406",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    68
+  ]
+}

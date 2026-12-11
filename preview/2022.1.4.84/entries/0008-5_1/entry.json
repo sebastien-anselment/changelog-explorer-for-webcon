@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.84",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    137
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0008-5_1",
+  "title": "Fixed an issue that prevented connection to Microsoft Dynamics 365 used by selected sources and actions in the system.",
+  "plainTextOriginal": "• Fixed an issue that prevented connection to Microsoft Dynamics 365 used by selected sources and actions in the system.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3323b60b64f71a8ec21fb10465b713accda1d8acdb2cb251962ca8c82306066a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

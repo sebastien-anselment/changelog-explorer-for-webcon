@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 29,
+  "pages": [
+    164
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0155-6_4",
+  "title": "Fixed an error in the execution of the Generate an Excel file action in the Update of existing attachment mode, which resulted in processing attachments of a different category…",
+  "plainTextOriginal": "• Fixed an error in the execution of the Generate an Excel file action in the Update of existing attachment mode, which resulted in processing attachments of a different category than the one defined, or in no processing at all.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7bbbcd097f88c42caea51296ace6393181d8bae4db1a11686d2dd91a71e6446d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

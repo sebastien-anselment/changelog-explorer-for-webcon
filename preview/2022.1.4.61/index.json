@@ -1,0 +1,593 @@
+{
+  "build": "2022.1.4.61",
+  "source": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 29,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To avoid unnecessary interruptions in the system operation, make sure that WEBCON BPS licenses are up to date. To do this, verify the availability of the WEBCON BPS Server 2022…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Before upgrading WEBCON BPS",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        143
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Before upgrading WEBCON BPS",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        143
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "During the update, a migration script will delete empty translations. These could have accumulated in previous versions of the system.",
+      "category": "Information",
+      "component": "General",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        144
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0004-3_1",
+      "title": "Form field Groups can no longer be renamed or deleted in LITE mode.",
+      "category": "Changes to existing features",
+      "component": "Designer Studio",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        145
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-3_1/content.html",
+      "json": "entries/0004-3_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0005-3_2",
+      "title": "The Manage BPS user licenses action (which was previously only available in Cloud installations) can now also be used in on-prem installations that use the subscription licensing…",
+      "category": "Changes to existing features",
+      "component": "Actions",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        145
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-3_2/content.html",
+      "json": "entries/0005-3_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0006-4_1",
+      "title": "Fixed the SQL query used to load the user list in the Admin Panel. The issue was caused by a reference to a SQL function unavailable in SQL Server 2014.",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        146
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-4_1/content.html",
+      "json": "entries/0006-4_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0007-4_2",
+      "title": "In the Removed users view in the Admin panel, the name of the mass action button was changed to Remove licenses instead of Add/Remove licenses.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        146
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-4_2/content.html",
+      "json": "entries/0007-4_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0008-4_2",
+      "title": "Fixed an issue preventing adding KPI Report tiles to a Dashboard.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        146
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-4_2/content.html",
+      "json": "entries/0008-4_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0009-4_2",
+      "title": "Improved the efficiency of SQL queries in Reports containing the Assigned to system column.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        146
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-4_2/content.html",
+      "json": "entries/0009-4_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0010-4_2",
+      "title": "Fixed a problem causing no response after clicking the NO button in the modal window of a notification shown upon completion of a menu button action. Currently, the notification…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        146
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-4_2/content.html",
+      "json": "entries/0010-4_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0011-4_2",
+      "title": "Fixed the effect of global privileges on Reports using Solr Searchindex as their source of data.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        146
+      ],
+      "imageCount": 0,
+      "html": "entries/0011-4_2/content.html",
+      "json": "entries/0011-4_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0012-4_3",
+      "title": "Fixed incorrect placement of form fields above each other on a form despite enabling the Horizontal arrangement of form fields in group. The problem occurred after entering…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "4.3",
+      "categoryNumber": "4",
+      "sectionNumber": "4.3",
+      "categoryOrder": 4,
+      "pages": [
+        146
+      ],
+      "imageCount": 0,
+      "html": "entries/0012-4_3/content.html",
+      "json": "entries/0012-4_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0013-4_3",
+      "title": "Fixed incorrect operation of the change detection mechanism. If a form included global form fields, changes in the process configuration always required refreshing of the form.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "4.3",
+      "categoryNumber": "4",
+      "sectionNumber": "4.3",
+      "categoryOrder": 4,
+      "pages": [
+        146
+      ],
+      "imageCount": 0,
+      "html": "entries/0013-4_3/content.html",
+      "json": "entries/0013-4_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0014-4_3",
+      "title": "Unified rounding of column summaries of Item lists and the form fields to which its value is copied. Rounding will behave everywhere like in Excel - rounding up from (and…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "4.3",
+      "categoryNumber": "4",
+      "sectionNumber": "4.3",
+      "categoryOrder": 4,
+      "pages": [
+        146
+      ],
+      "imageCount": 0,
+      "html": "entries/0014-4_3/content.html",
+      "json": "entries/0014-4_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0015-4_3",
+      "title": "Improved the way in which the focus is set when switching the form into edit mode. Data Table and Data row form fields will not be focused first when switching into edit mode.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "4.3",
+      "categoryNumber": "4",
+      "sectionNumber": "4.3",
+      "categoryOrder": 4,
+      "pages": [
+        146
+      ],
+      "imageCount": 0,
+      "html": "entries/0015-4_3/content.html",
+      "json": "entries/0015-4_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0016-4_3",
+      "title": "Form validation will be disabled in Read-Only mode and when viewing archived instances - there is no point in showing the user errors concerning data they cannot change anyway.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "4.3",
+      "categoryNumber": "4",
+      "sectionNumber": "4.3",
+      "categoryOrder": 4,
+      "pages": [
+        146
+      ],
+      "imageCount": 0,
+      "html": "entries/0016-4_3/content.html",
+      "json": "entries/0016-4_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0017-4_4",
+      "title": "Fixed an issue that precluded entering superior for an already added external user. As a result, the field Superior was visible only when adding a new external user.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        147
+      ],
+      "imageCount": 0,
+      "html": "entries/0017-4_4/content.html",
+      "json": "entries/0017-4_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0018-4_4",
+      "title": "Fixed an issue that blocked certain areas of Designer Studio (e.g. REST API) when the number of other available licenses was exceeded (even if the user using Designer Studio had…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        147
+      ],
+      "imageCount": 0,
+      "html": "entries/0018-4_4/content.html",
+      "json": "entries/0018-4_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0019-4_4",
+      "title": "Fixed incorrect formatting of date and time returned by the business rule SELECT VALUES. The problem consisted in returning the date with an offset in relation to the time zone.…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        147
+      ],
+      "imageCount": 0,
+      "html": "entries/0019-4_4/content.html",
+      "json": "entries/0019-4_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0020-4_5",
+      "title": "When using an Action template, the documentation was not copied into the place where the template is used - this has been fixed.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "4.5",
+      "categoryNumber": "4",
+      "sectionNumber": "4.5",
+      "categoryOrder": 4,
+      "pages": [
+        147
+      ],
+      "imageCount": 0,
+      "html": "entries/0020-4_5/content.html",
+      "json": "entries/0020-4_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0021-4_5",
+      "title": "In the case of missing licenses, Menu button actions on the form will be inactive.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "4.5",
+      "categoryNumber": "4",
+      "sectionNumber": "4.5",
+      "categoryOrder": 4,
+      "pages": [
+        147
+      ],
+      "imageCount": 0,
+      "html": "entries/0021-4_5/content.html",
+      "json": "entries/0021-4_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0022-4_5",
+      "title": "Fixed an issue with the Generate/Update a Word file action - the issue occurred when the template used in the action was edited at the form level, this led to some fields used in…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "4.5",
+      "categoryNumber": "4",
+      "sectionNumber": "4.5",
+      "categoryOrder": 4,
+      "pages": [
+        147
+      ],
+      "imageCount": 0,
+      "html": "entries/0022-4_5/content.html",
+      "json": "entries/0022-4_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0023-4_6",
+      "title": "Fixed the context menu in Rules that is accessed via the Ctrl + Space shortcut. The values in the menu will be displayed in the correct order.",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "4.6",
+      "categoryNumber": "4",
+      "sectionNumber": "4.6",
+      "categoryOrder": 4,
+      "pages": [
+        147
+      ],
+      "imageCount": 0,
+      "html": "entries/0023-4_6/content.html",
+      "json": "entries/0023-4_6/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0024-4_7",
+      "title": "Fixed an issue in WEBCON APPS that resulted in displaying a false message informing that a file is edited by a different user, which precluded its edition. The problem was caused…",
+      "category": "Bug fixes",
+      "component": "Mobile app",
+      "section": "4.7",
+      "categoryNumber": "4",
+      "sectionNumber": "4.7",
+      "categoryOrder": 4,
+      "pages": [
+        147
+      ],
+      "imageCount": 0,
+      "html": "entries/0024-4_7/content.html",
+      "json": "entries/0024-4_7/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0025-4_8",
+      "title": "Fixed an issue that caused user synchronization and mass notifications to be triggered immediately after restarting the service. This problem occurred when an activation time was…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "4.8",
+      "categoryNumber": "4",
+      "sectionNumber": "4.8",
+      "categoryOrder": 4,
+      "pages": [
+        147
+      ],
+      "imageCount": 0,
+      "html": "entries/0025-4_8/content.html",
+      "json": "entries/0025-4_8/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0026-4_8",
+      "title": "Added validation for the Active Directory properties column. It may not contain special characters or spaces.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "4.8",
+      "categoryNumber": "4",
+      "sectionNumber": "4.8",
+      "categoryOrder": 4,
+      "pages": [
+        147
+      ],
+      "imageCount": 0,
+      "html": "entries/0026-4_8/content.html",
+      "json": "entries/0026-4_8/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0027-4_8",
+      "title": "Improved the efficiency of Solr indexing by disabling the indexing of content from unused index columns: ModifiedByHistory_ID, ModifiedByHistory_Name.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "4.8",
+      "categoryNumber": "4",
+      "sectionNumber": "4.8",
+      "categoryOrder": 4,
+      "pages": [
+        147
+      ],
+      "imageCount": 0,
+      "html": "entries/0027-4_8/content.html",
+      "json": "entries/0027-4_8/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0028-4_8",
+      "title": "Fixed an issue with the attachment processing history logs of HotFolders. The problem involved there being too many logs in the Designer Studio reports. Excessive logs will now…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "4.8",
+      "categoryNumber": "4",
+      "sectionNumber": "4.8",
+      "categoryOrder": 4,
+      "pages": [
+        148
+      ],
+      "imageCount": 0,
+      "html": "entries/0028-4_8/content.html",
+      "json": "entries/0028-4_8/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0029-4_8",
+      "title": "Fixed incorrect attachment processing during full Solr indexing. The problem derived from an external component running in the same process as the service, which resulted in the…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "4.8",
+      "categoryNumber": "4",
+      "sectionNumber": "4.8",
+      "categoryOrder": 4,
+      "pages": [
+        148
+      ],
+      "imageCount": 0,
+      "html": "entries/0029-4_8/content.html",
+      "json": "entries/0029-4_8/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

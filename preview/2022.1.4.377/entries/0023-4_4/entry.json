@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.377",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    31
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0023-4_4",
+  "title": "Fixed a bug in the configuration of Global cyclical actions that prevented the cycle from being executed again after it was correctly executed several times and deactivated.",
+  "plainTextOriginal": "• Fixed a bug in the configuration of Global cyclical actions that prevented the cycle from being executed again after it was correctly executed several times and deactivated.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c1950117bf0f9c45fab472c714c5e4980b8c3793a6497c0b9f7b849fc9268473",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

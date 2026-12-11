@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.118",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    92
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0030-6_3",
+  "title": "Fixed an error that occurred when checking whether the process configuration had been changed if the Item list contained a Hyperlink column.",
+  "plainTextOriginal": "• Fixed an error that occurred when checking whether the process configuration had been changed if the Item list contained a Hyperlink column.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7c9134719e4ddc333cb5833d9fdfe47951af3656f5f622c8b5828b3d17e2bc37",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

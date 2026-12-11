@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 22,
+  "pages": [
+    221
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0087-6_2",
+  "title": "Added support for an error that occurred when expanding the subordinates filter on the Vacation Schedule report when the leave type was not previously set. If an error occurs, an…",
+  "plainTextOriginal": "• Added support for an error that occurred when expanding the subordinates filter on the Vacation Schedule report when the leave type was not previously set. If an error occurs, an appropriate warning message will be displayed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2c67a36660001ca957903ec103d1b9471da2c3d989904953a1789232b6a2a6cc",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

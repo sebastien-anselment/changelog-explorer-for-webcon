@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    261
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0029-6_2",
+  "title": "Improved mouse scrolling on the Absence chart page. Scrolling speed is now the same across the entire page.",
+  "plainTextOriginal": "• Improved mouse scrolling on the Absence chart page. Scrolling speed is now the same across the entire page.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fc85c1697bf66f9465298b96150e52628fb1e85e85fe73ab47649f756b9c3c92",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

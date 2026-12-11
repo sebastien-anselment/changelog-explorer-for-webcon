@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "API & SDK",
+  "section": "3.9",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.9",
+  "entryKey": "0067-3_9",
+  "title": "The 200-character limit has been removed for places in Designer Studio where URLs could be configured (e.g. in REST and SOAP connections and data sources).",
+  "plainTextOriginal": "• The 200-character limit has been removed for places in Designer Studio where URLs could be configured (e.g. in REST and SOAP connections and data sources).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "55beecdb1c02453a2083c72d43d20fbb1c70b71b21642997104b25ad4b4b3056",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

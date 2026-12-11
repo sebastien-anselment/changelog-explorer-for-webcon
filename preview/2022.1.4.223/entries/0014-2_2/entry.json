@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.223",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "2.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    82
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0014-2_2",
+  "title": "Fixed an error that occurred when importing Item list columns from MS Excel, if a Default value was set for this form field.",
+  "plainTextOriginal": "• Fixed an error that occurred when importing Item list columns from MS Excel, if a Default value was set for this form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "58f549f602b183b8a269b6a46406de7ee5ed7f7ebae8eebcbfde12f99482158b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

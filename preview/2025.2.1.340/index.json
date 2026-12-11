@@ -1,0 +1,433 @@
+{
+  "build": "2025.2.1.340",
+  "source": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 21,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To upgrade to 2025 R2, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+      "category": "Before upgrading WEBCON",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        60
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        60
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "The following component in the MS Word add-in has been updated: node-forge: 1.4.0, due to the vulnerability patches: – [High…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-2_1",
+      "title": "The yaml component has been updated to version 1.10.3 due to the vulnerability patch: CVE-2026-33532, CWE-674 - https://security.snyk.io/vuln/SNYK-JS-YAML- 15765520.",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-2_1/content.html",
+      "json": "entries/0004-2_1/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-2_1",
+      "title": "The lodash component has been updated to version 4.18.1 due to the vulnerability patches: CVE-2026-2950, CWE-1321 - https://security.snyk.io/vuln/SNYK-JS-LODASH- 15869619…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-2_1/content.html",
+      "json": "entries/0005-2_1/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0006-2_1",
+      "title": "The lodash-es component has been updated to version 4.18.1 due to the vulnerability patches: CVE-2026-2950, CWE-1321 - https://security.snyk.io/vuln/SNYK-JS-LODASHES- 15869621…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-2_1/content.html",
+      "json": "entries/0006-2_1/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0007-3_1",
+      "title": "Changed the execution mode for the Update privileges for a OneDrive file action to Pending in transaction. Consequently, the action is deferred to the end of the transaction and…",
+      "category": "Changes to existing features",
+      "component": "Actions",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        62
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-3_1/content.html",
+      "json": "entries/0007-3_1/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0008-4_1",
+      "title": "Fixed an issue with updating the system V_PROCESS view where, after saving a change to a form field type in the process definition, it did not always reflect the current state of…",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        63
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-4_1/content.html",
+      "json": "entries/0008-4_1/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0009-4_2",
+      "title": "Fixed a bug in handling standard e-mail Notifications sent on path transition, which could cause Portal to display a false message indicating that an instance had been created.…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        63
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-4_2/content.html",
+      "json": "entries/0009-4_2/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0010-4_2",
+      "title": "Fixed the display of values in the Date calculated column on reports based on an SQL source. After selecting the Date and time option (Views › Display options), the column shows…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        63
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-4_2/content.html",
+      "json": "entries/0010-4_2/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0011-4_2",
+      "title": "Fixed a bug in the Search everywhere field in SOLR-based reports. Entering a query with a wildcard character, such as \"*\" or \"?\", caused the query to be transformed incorrectly…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        63
+      ],
+      "imageCount": 0,
+      "html": "entries/0011-4_2/content.html",
+      "json": "entries/0011-4_2/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0012-4_3",
+      "title": "Fixed an issue where, after deleting a row from an Item list, a validation message about exceeding the maximum number of characters in a Single line of text column could still be…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "4.3",
+      "categoryNumber": "4",
+      "sectionNumber": "4.3",
+      "categoryOrder": 4,
+      "pages": [
+        63
+      ],
+      "imageCount": 0,
+      "html": "entries/0012-4_3/content.html",
+      "json": "entries/0012-4_3/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0013-4_3",
+      "title": "Fixed a bug that caused Date and time form field values to shift by several hours, and by one day for fields without a time component. The issue affected historical dates from…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "4.3",
+      "categoryNumber": "4",
+      "sectionNumber": "4.3",
+      "categoryOrder": 4,
+      "pages": [
+        63
+      ],
+      "imageCount": 0,
+      "html": "entries/0013-4_3/content.html",
+      "json": "entries/0013-4_3/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0014-4_4",
+      "title": "Fixed the display of the attachment modification date in the Document templates report for environments using the UTC format in the database. Due to this issue, the date could be…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        63
+      ],
+      "imageCount": 0,
+      "html": "entries/0014-4_4/content.html",
+      "json": "entries/0014-4_4/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0015-4_4",
+      "title": "Fixed process documentation generation for workflows that did not contain any transition paths. Due to this issue, documentation generation could not be completed.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        63
+      ],
+      "imageCount": 0,
+      "html": "entries/0015-4_4/content.html",
+      "json": "entries/0015-4_4/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0016-4_4",
+      "title": "Fixed an issue that occurred when changing the order of form fields in the Global form template tab. The problem appeared when, in the database, the order value of one form field…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        64
+      ],
+      "imageCount": 0,
+      "html": "entries/0016-4_4/content.html",
+      "json": "entries/0016-4_4/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0017-4_5",
+      "title": "Fixed the behavior of the Invoke SOAP Web service action. For one-way operations triggered from a form, the issue occurred when the Service returned an invalid response with the…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "4.5",
+      "categoryNumber": "4",
+      "sectionNumber": "4.5",
+      "categoryOrder": 4,
+      "pages": [
+        64
+      ],
+      "imageCount": 0,
+      "html": "entries/0017-4_5/content.html",
+      "json": "entries/0017-4_5/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0018-4_5",
+      "title": "Fixed a bug that caused cyclic actions without a defined execution limit to be disabled when an error occurred while retrieving their configuration.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "4.5",
+      "categoryNumber": "4",
+      "sectionNumber": "4.5",
+      "categoryOrder": 4,
+      "pages": [
+        64
+      ],
+      "imageCount": 0,
+      "html": "entries/0018-4_5/content.html",
+      "json": "entries/0018-4_5/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0019-4_5",
+      "title": "Fixed an issue related to incorrect encoding of special characters in attachment names downloaded from SharePoint lists by the Download an attachment from a list. As a result…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "4.5",
+      "categoryNumber": "4",
+      "sectionNumber": "4.5",
+      "categoryOrder": 4,
+      "pages": [
+        64
+      ],
+      "imageCount": 0,
+      "html": "entries/0019-4_5/content.html",
+      "json": "entries/0019-4_5/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0020-4_6",
+      "title": "Fixed an issue that prevented generating process documentation for business rules using the TEXT function with large inputs. The issue was caused by the mechanism used to scan…",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "4.6",
+      "categoryNumber": "4",
+      "sectionNumber": "4.6",
+      "categoryOrder": 4,
+      "pages": [
+        64
+      ],
+      "imageCount": 0,
+      "html": "entries/0020-4_6/content.html",
+      "json": "entries/0020-4_6/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0021-4_7",
+      "title": "Fixed the import and saving of large OCR AI projects in the cloud environment by introducing package uploads in chunks (chunk upload).",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "4.7",
+      "categoryNumber": "4",
+      "sectionNumber": "4.7",
+      "categoryOrder": 4,
+      "pages": [
+        64
+      ],
+      "imageCount": 0,
+      "html": "entries/0021-4_7/content.html",
+      "json": "entries/0021-4_7/entry.json",
+      "releaseDate": "2026-04-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+  "changelogUrlType": "original"
+}

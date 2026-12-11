@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Mobile app",
+  "section": "3.6",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.6",
+  "entryKey": "0061-3_6",
+  "title": "The mobile app for Android will now be available in the Google Play store for devices without cameras.",
+  "plainTextOriginal": "• The mobile app for Android will now be available in the Google Play store for devices without cameras.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d1c7b391bc52be20f479300f0198f2227d8cbf3d0c19abc9e70ea8193906e2d8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

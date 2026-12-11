@@ -1,0 +1,142 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New charts in the application reports",
+  "section": "5.3",
+  "sectionTitle": "New charts in the application reports",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    199,
+    200,
+    201,
+    202,
+    203,
+    204
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0039-5_3",
+  "title": "The latest version of WEBCON BPS introduces many new features regarding the chart view in application reports.",
+  "plainTextOriginal": "The latest version of WEBCON BPS introduces many new features regarding the chart view in application reports.\nData series\nThe ability to define multiple data series presented in a single report view has been introduced. Data displayed in series can be dynamically shown or hidden by clicking on the series name presented as a chart legend.\nThe Chart type can be independently defined for each series, and bar and line charts can be combined in one view.\nEach series can have an independently defined appearance. Depending on the chart type selected for the data series, custom configuration allows to define: color (including the ability to specify lightening/darkening), line thickness, border style, border width for bar and pie charts, and fill color.\nUsers now have the ability to specify grouping for a single series. With this feature, data can be presented in series whose number will increase with the increasing amount of data recorded in the application. For example, defining grouping by year for a series that shows the total amount of orders placed in a month will cause the chart to automatically draw a series for each year. Entering order data in the next year will automatically draw data series for the next year, without the need to change chart configuration.\nNew chart types\nStacked bar chart displays data in the form of bars where data series are combined.\nStacked percentage bar chart displays data in the form of bars whose height is 100%. Depending on its value, each data series takes up a certain percentage of the bar.\nFloating bar chart. In the case of this chart, the minimum and maximum values of the group are calculated. The pair of numbers calculated in this way is presented in the form of a bar. Using aggregation other than min/max is not possible here.\nHorizontal bar chart displays data in the form of horizontal bars.\nAdditional options for configuring the appearance of charts\nThe newest version introduces the ability to independently define the value displayed as the chart’s X axis label. With this configuration, it is possible to present alternative text corresponding to the X axis values (e.g. textual display of the name of the month corresponding to the date on the X axis, which, after additional configuration of the report's calculable column, returns the text value in the form of the name of the month).\nBy default, the label text is the value for the X axis.\nIn each chart view, it is possible to configure the sorting of data by the selected series or the X axis value. The exceptions are series containing configured grouping. In that case, data are always sorted in ascending order by the X axis value.\nThe chart view also allows to specify whether the legend will be shown or not as well as its position.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 200,
+      "bbox": [
+        107.3499984741211,
+        76.79998779296875,
+        533.2999877929688,
+        363.17999267578125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 200,
+      "bbox": [
+        173.0,
+        443.30999755859375,
+        467.6499938964844,
+        636.0799560546875
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 201,
+      "bbox": [
+        104.9000015258789,
+        76.79998779296875,
+        532.3300170898438,
+        303.75
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 201,
+      "bbox": [
+        104.9000015258789,
+        480.9599609375,
+        528.5599975585938,
+        587.1199951171875
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 202,
+      "bbox": [
+        151.82000732421875,
+        139.27996826171875,
+        483.95001220703125,
+        355.6299743652344
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 202,
+      "bbox": [
+        155.14999389648438,
+        431.760009765625,
+        480.489990234375,
+        636.239990234375
+      ]
+    },
+    {
+      "file": "images/image-007.png",
+      "page": 203,
+      "bbox": [
+        159.64999389648438,
+        76.79998779296875,
+        475.3999938964844,
+        275.03997802734375
+      ]
+    },
+    {
+      "file": "images/image-008.png",
+      "page": 203,
+      "bbox": [
+        154.39999389648438,
+        320.15997314453125,
+        480.8399963378906,
+        528.5899658203125
+      ]
+    },
+    {
+      "file": "images/image-009.png",
+      "page": 204,
+      "bbox": [
+        100.05000305175781,
+        76.79998779296875,
+        530.7100219726562,
+        115.04998779296875
+      ]
+    },
+    {
+      "file": "images/image-010.png",
+      "page": 204,
+      "bbox": [
+        187.14999389648438,
+        207.3580322265625,
+        448.5,
+        241.57000732421875
+      ]
+    },
+    {
+      "file": "images/image-011.png",
+      "page": 204,
+      "bbox": [
+        187.82000732421875,
+        302.39599609375,
+        447.8800048828125,
+        352.719970703125
+      ]
+    }
+  ],
+  "imageCount": 11,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cdef869d164734d1a8dbee915788e7b25f7724d3c310940f2e6461d652a43087",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

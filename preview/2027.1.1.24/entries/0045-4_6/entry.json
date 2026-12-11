@@ -1,0 +1,31 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "API & SDK",
+  "section": "4.6",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    13,
+    14
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0045-4_6",
+  "title": "Starting with WEBCON 2027, the SDK versioning policy has been changed to ensure add-on compatibility across subsequent platform versions. Existing SDK methods will no longer be…",
+  "plainTextOriginal": "• Starting with WEBCON 2027, the SDK versioning policy has been changed to ensure add-on compatibility across subsequent platform versions. Existing SDK methods will no longer be modified, and new functionality will be introduced by adding new methods or overloads. Superseded methods will be marked as obsolete, with guidance on recommended replacements, and removed only after an appropriate transition period. The distribution of Visual Studio project templates and the NuGet package has also been changed. Instead of creating separate templates and packages for each major WEBCON version, they will be continuously updated.\nNOTE: The new compatibility policy applies starting with version 2027. Add-ons developed for version 2026 and earlier still require adaptation to version 2027 due to breaking changes introduced in this release.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0e308af1fdee85baa75f60ef9d62f2bece86d438897dce99ca46cc0d5e72431c",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13,
+    14
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "4.3",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    159
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0017-4_3",
+  "title": "Removed browser suggestions displayed in autocomplete form fields and person selection form fields that obscured the list containing data source values.",
+  "plainTextOriginal": "• Removed browser suggestions displayed in autocomplete form fields and person selection form fields that obscured the list containing data source values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a3cc4edd75f04149ede902f5a86d6ac1176239a6b872ee1c02a3ec03964944e1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

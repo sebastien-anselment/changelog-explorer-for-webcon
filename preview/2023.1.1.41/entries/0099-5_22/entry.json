@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Actions",
+  "section": "5.22",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    318
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.22",
+  "entryKey": "0099-5_22",
+  "title": "Added the ability to send attachments exceeding 3 MB in e-mails sent via MS Graph.",
+  "plainTextOriginal": "• Added the ability to send attachments exceeding 3 MB in e-mails sent via MS Graph.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "91efe2dddd2ecefc6680fdf604d9ba39ea8e5282b749c3d639e0958db7c393ba",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

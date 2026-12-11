@@ -1,0 +1,29 @@
+{
+  "build": "2022.1.4.471",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "3.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    6
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0020-3_4",
+  "title": "Improved the performance of the Add a substitution action configured Based on SQL query. Now, when using the CompanyID parameter, both the business entity name and its ID are…",
+  "plainTextOriginal": "• Improved the performance of the Add a substitution action configured Based on SQL query. Now, when using the CompanyID parameter, both the business entity name and its ID are retrieved correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d06221dc8e0f49d9b8db9aa160a9fdfb0ae288ac8341eb6b7f897509446a4c59",
+  "releaseDate": "2024-08-02",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=f97a21a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

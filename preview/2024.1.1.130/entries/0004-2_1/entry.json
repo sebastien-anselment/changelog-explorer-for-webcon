@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.130",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    88
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "The System.Text.Json component has been updated to version 8.0.5 due to the vulnerability patches: - CVE-2024-43485, CWE-407…",
+  "plainTextOriginal": "• The System.Text.Json component has been updated to version 8.0.5 due to the vulnerability patches: - CVE-2024-43485, CWE-407 https://security.snyk.io/vuln/SNYK-DOTNET-SYSTEMTEXTJSON-8168848.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e362d3947fa22e7a22e45f7342a42fa4b5ff2422b647815c1e66bb08d64340ab",
+  "releaseDate": "2024-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/291?q=d59a353",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

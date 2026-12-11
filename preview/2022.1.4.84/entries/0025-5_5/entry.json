@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.84",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    138
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0025-5_5",
+  "title": "When using Business rules in the configuration of Invoke REST Web service actions, the action will now correctly save the type of data returned by the rule.",
+  "plainTextOriginal": "• When using Business rules in the configuration of Invoke REST Web service actions, the action will now correctly save the type of data returned by the rule.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1debfd965bf8967ee5a07f2d887ba156a94def82337d58e23960c4805a511720",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

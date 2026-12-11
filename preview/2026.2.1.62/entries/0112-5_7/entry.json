@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.7",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    93
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0112-5_7",
+  "title": "The Get my tasks tool in the MCP server will also return results from the compact view.",
+  "plainTextOriginal": "• The Get my tasks tool in the MCP server will also return results from the compact view.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "644380f03b3ac74243cd3d2d5c28fbb37357ff14d905d712e74b03345a102fff",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    23
+  ]
+}

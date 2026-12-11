@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    20
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0016-5_2",
+  "title": "Removed unnecessary warning entries generated in the Portal logs when using the Public access feature.",
+  "plainTextOriginal": "• Removed unnecessary warning entries generated in the Portal logs when using the Public access feature.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "95121240ac98ff1347050088216cedea55c2ef887abfa47bb9feb3a2bc11e1ed",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=8ba438b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

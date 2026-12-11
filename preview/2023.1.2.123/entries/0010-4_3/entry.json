@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.123",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    176
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0010-4_3",
+  "title": "Fixed an error that occurred when the value of the Multiple lines of text form field in Rich Text formatting mode was checked by a regular expression (regex).",
+  "plainTextOriginal": "• Fixed an error that occurred when the value of the Multiple lines of text form field in Rich Text formatting mode was checked by a regular expression (regex).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5d6ea49b06d6324c8b1f22892c636ff00df56ed0e1f75246529d9add77f2c771",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

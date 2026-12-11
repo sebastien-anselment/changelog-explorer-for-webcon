@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.6",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    233
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0151-6_6",
+  "title": "Extended the information about error logs for the Printout a barcode label action.",
+  "plainTextOriginal": "• Extended the information about error logs for the Printout a barcode label action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6cc65cfe277e4f482abb914df4bd2861c1ac6bee71e42f37ee08a39c1313abca",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

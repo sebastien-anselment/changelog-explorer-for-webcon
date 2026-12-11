@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Additional configuration on a path in WEBCON BPS Designer Desk",
+  "section": "3.28",
+  "sectionTitle": "Additional configuration on a path in WEBCON BPS Designer Desk",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    325
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.28",
+  "entryKey": "0042-3_28",
+  "title": "The configuration of assigning tasks when following the path in WEBCON BPS Designer Desk has been extended.",
+  "plainTextOriginal": "The configuration of assigning tasks when following the path in WEBCON BPS Designer Desk has been extended.\nA user has the following options:\n• Assign to users who obtained tasks in previous step • Assign to users who completed tasks in previous step • Assign to superior • Assign to the author • Assign to the current user • Assign to currently assigned users • Assign to currently assigned and delegated users • Any person • Business rule",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 325,
+      "bbox": [
+        104.9000015258789,
+        432.9599914550781,
+        409.1999816894531,
+        608.25
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "997b8413e9a1d6d144dc4f55e385a6471c1ce435fe073fd409eae218e1e9627e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

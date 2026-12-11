@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.289",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Service",
+  "section": "4.1",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    26
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0012-4_1",
+  "title": "An optional global parameter named DisableLogAndDataCleanerOnServiceStart has been added to the configuration database. After activating this parameter (setting its value to \"1\")…",
+  "plainTextOriginal": "• An optional global parameter named DisableLogAndDataCleanerOnServiceStart has been added to the configuration database. After activating this parameter (setting its value to \"1\") the LogAndDataCleaner module is not initiated at the start of the service.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c23b8a26280ae32c2d56965cb27bbd19aa24614395af00515f2f55322f94a986",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

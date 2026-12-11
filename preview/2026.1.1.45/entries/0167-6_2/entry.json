@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 30,
+  "pages": [
+    243
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0167-6_2",
+  "title": "Fixed the Portal telemetry malfunction, which was incorrectly logging individual request processing stages. Improved tracking mechanism now provides a complete and consistent…",
+  "plainTextOriginal": "• Fixed the Portal telemetry malfunction, which was incorrectly logging individual request processing stages. Improved tracking mechanism now provides a complete and consistent record of the process, enabling better problem diagnosis.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "24dd55fa2a9abc22a2c6d91da943dbc1697004e6b7c2fda06a9d4d38b1691da8",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

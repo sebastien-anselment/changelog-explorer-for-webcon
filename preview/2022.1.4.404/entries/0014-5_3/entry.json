@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.404",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    23
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0014-5_3",
+  "title": "Fixed a bug where calling the JSAPI DeleteSubelementRows method caused deleted Item list rows to be restored after saving the instance.",
+  "plainTextOriginal": "• Fixed a bug where calling the JSAPI DeleteSubelementRows method caused deleted Item list rows to be restored after saving the instance.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "58f99c588ada5eee0bce1120571acca805294f077f9403d489e5d3e99cfcf7f9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

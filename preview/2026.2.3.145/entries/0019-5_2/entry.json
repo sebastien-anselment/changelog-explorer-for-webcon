@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    54
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0019-5_2",
+  "title": "Fixed an issue where Performance indicators displayed “No data” instead of the current value when the Expected value was set to 0 or left undefined. The current value is now…",
+  "plainTextOriginal": "• Fixed an issue where Performance indicators displayed “No data” instead of the current value when the Expected value was set to 0 or left undefined. The current value is now displayed regardless of the Expected value configuration, and if no expected value is specified, the indicator scale is adjusted automatically.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "da892ad6838a1129709934e7f983956ec874936a7b71d1a52ca0a8c81cb3450d",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=ff8a2d0",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

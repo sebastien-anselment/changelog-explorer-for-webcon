@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.404",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    23
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0011-5_2",
+  "title": "Changed system behavior when the Generate/Update a Word file action fails. If the action is executed based on a Template that contains a reference to a misconfigured form field…",
+  "plainTextOriginal": "• Changed system behavior when the Generate/Update a Word file action fails. If the action is executed based on a Template that contains a reference to a misconfigured form field, a corresponding error message is displayed and the Instance history does not log information about the action execution.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9b9bf3161c094d3511e467001f6175a39d274a5288411005a4c6340a1f59600a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

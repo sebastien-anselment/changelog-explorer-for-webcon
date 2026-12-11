@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0058-6_5",
+  "title": "Fixed a bug in the Invoke SOAP Web service action that returned the phrase \"System.Byte[]\" instead of Base64 format values when mapping values returned by the Web service to Item…",
+  "plainTextOriginal": "• Fixed a bug in the Invoke SOAP Web service action that returned the phrase \"System.Byte[]\" instead of Base64 format values when mapping values returned by the Web service to Item list columns. The values mapped from the form fields to the byte[] request field as a result of the action are now also in Base64 format.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "06859f4f25e7d6a4b023638aefddbe090fef07cd6894d81d0a0f2b6d17ea208b",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

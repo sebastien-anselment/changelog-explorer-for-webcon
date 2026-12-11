@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.223",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "2.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    82
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0007-2_1",
+  "title": "Fixed an issue with the Portal themes editor caused by the color code input field.",
+  "plainTextOriginal": "• Fixed an issue with the Portal themes editor caused by the color code input field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9d4668d7db8eb4390b1a93fc382b35a9baf346ce2dc9516dd41ad55a099116a6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

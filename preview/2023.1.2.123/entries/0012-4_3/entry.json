@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.123",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    176
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0012-4_3",
+  "title": "Increased the maximum value of a workflow instance version when assigning a task to users.",
+  "plainTextOriginal": "• Increased the maximum value of a workflow instance version when assigning a task to users.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1ff4191c03d94823926c62c5b66f9567e49bb748dffd7a7d1c695f26db426e87",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

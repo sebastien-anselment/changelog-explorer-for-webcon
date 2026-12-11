@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    142
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0025-5_2",
+  "title": "Fixed an issue where the focus was automatically put on the Attach existing button in Local attachments column of the Item list form field after the column editability changed.…",
+  "plainTextOriginal": "• Fixed an issue where the focus was automatically put on the Attach existing button in Local attachments column of the Item list form field after the column editability changed. This caused the form to scroll unexpectedly to that column.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4d6e2d534265047849904b5665e1dcd3c1baf489c1d0af5c0675f9d3113fec3c",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=530b013",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

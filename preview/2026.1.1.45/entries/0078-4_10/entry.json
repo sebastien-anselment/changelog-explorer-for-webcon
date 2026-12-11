@@ -1,0 +1,42 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Mobile app",
+  "section": "4.10",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    214,
+    215
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.10",
+  "entryKey": "0078-4_10",
+  "title": "Moved the user menu to the expandable “Bottom sheet”.",
+  "plainTextOriginal": "• Moved the user menu to the expandable “Bottom sheet”.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 215,
+      "bbox": [
+        240.39999389648438,
+        76.79998779296875,
+        426.8999938964844,
+        370.2499694824219
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "458157fcf2ef59d71bc133edf6e29e3c7590db205553ce8751bd94bb40cbb831",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    17,
+    18
+  ]
+}

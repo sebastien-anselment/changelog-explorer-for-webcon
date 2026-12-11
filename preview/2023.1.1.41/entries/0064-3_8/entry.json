@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Desk",
+  "section": "3.8",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.8",
+  "entryKey": "0064-3_8",
+  "title": "The Unlimited Solutions Access license is no longer required when working in Designer Desk.",
+  "plainTextOriginal": "• The Unlimited Solutions Access license is no longer required when working in Designer Desk.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "926a6148284f4b01913193d18f6a034a44a5aa6e33c339a0b97fa2dc193043b1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

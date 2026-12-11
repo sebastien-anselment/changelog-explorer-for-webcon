@@ -1,0 +1,48 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "User photo synchronization from Azure Active Directory",
+  "section": "3.26",
+  "sectionTitle": "User photo synchronization from Azure Active Directory",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    323,
+    324
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.26",
+  "entryKey": "0040-3_26",
+  "title": "The functionality of synchronizing users from Azure Active Directory has been extended with the possibility of downloading user photos. After correct synchronization, AAD users'…",
+  "plainTextOriginal": "The functionality of synchronizing users from Azure Active Directory has been extended with the possibility of downloading user photos. After correct synchronization, AAD users' profile photos will be available both in WEBCON BPS Portal and in the form elements where the user's image is used (e.g. comments).\nUser photos are downloaded from AAD irrespective of the main data synchronization, therefore, they can be also displayed in WEBCON BPS with some delay compared to the user data.\nConfiguration of users' profile photos synchronization is available in WEBCON BPS Studio, in the BPS users list synchronization configuration.\nConfiguration allows for selecting the photo synchronization mode:\n• No synchronization – user’s profile photos will not be downloaded • After single user synchronization – the respective user's profile photo will be downloaded after single user synchronization is triggered. This is the default option. • Schedule – photo synchronization of all AAD users whose data has changed launched according to the defined schedule\nIn the synchronization configuration, it is also possible to force immediate synchronization of profile photos and to start such synchronization in the DEBUG mode. Additional diagnostic information will be collected during DEBUG synchronization.\nDuring the synchronization, photos will be converted to the size of 96x96 pixels and placed in the database in this form.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 323,
+      "bbox": [
+        104.9000015258789,
+        288.96002197265625,
+        537.6799926757812,
+        620.77001953125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 324,
+      "bbox": [
+        104.9000015258789,
+        96.260009765625,
+        327.6499938964844,
+        169.760009765625
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0c99cd3c1043d7b2528b889e6f689e49d2825c9fe479f6f2c8548c96a797a4c9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

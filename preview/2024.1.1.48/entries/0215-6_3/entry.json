@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 29,
+  "pages": [
+    172
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0215-6_3",
+  "title": "Restored the ability to use the \"Enter\" key to expand the list of values for a Choice field in Autocomplete mode when the number of characters entered in the field is less than…",
+  "plainTextOriginal": "• Restored the ability to use the \"Enter\" key to expand the list of values for a Choice field in Autocomplete mode when the number of characters entered in the field is less than the number defined in its configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c98ac16e9209c0e00009efe56b0e77453dab3fba209e03110d39f2b542921927",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    59
+  ]
+}

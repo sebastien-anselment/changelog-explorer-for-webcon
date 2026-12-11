@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    142
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0024-5_2",
+  "title": "Improved the display of views in the Report form field. Previously, the displayed views could originate from another report in the application. These changes ensure that the list…",
+  "plainTextOriginal": "• Improved the display of views in the Report form field. Previously, the displayed views could originate from another report in the application. These changes ensure that the list of views is now correctly retrieved according to the configuration of the given attribute.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d4fb478a81870a4b5a177265ace680f080df262bf62576f34c1745ccf24c7000",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=530b013",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

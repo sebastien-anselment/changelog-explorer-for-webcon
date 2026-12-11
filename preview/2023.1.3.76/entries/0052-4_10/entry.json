@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.76",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "4.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    105
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.10",
+  "entryKey": "0052-4_10",
+  "title": "Fixed a bug where after synchronizing individual users from an external Azure Active Directory source, the user's relationships to their parent AAD groups were removed. This…",
+  "plainTextOriginal": "• Fixed a bug where after synchronizing individual users from an external Azure Active Directory source, the user's relationships to their parent AAD groups were removed. This resulted in the user having no permissions to instances that could only be accessed by members of the parent group.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c984fb08c700316c09fb8762315f2bfccce626ee577a2b069afaa433a9e78ccd",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

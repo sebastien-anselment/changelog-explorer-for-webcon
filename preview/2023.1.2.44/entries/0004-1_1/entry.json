@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    197
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0004-1_1",
+  "title": "Changes introduced in this version will break the compatibility of the Export- Import mechanism. Exported process packages created in versions 2023 R1 and older cannot be…",
+  "plainTextOriginal": "• Changes introduced in this version will break the compatibility of the Export- Import mechanism. Exported process packages created in versions 2023 R1 and older cannot be imported to the newest system version. In order for an import to be possible, update the environment to the newest version and export the processes again.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dc3517981e8180fb06fb6d37e8aba7071f57cef903183959b8f5995e44a47381",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

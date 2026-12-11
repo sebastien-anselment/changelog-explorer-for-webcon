@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.3",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    18
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0051-5_3",
+  "title": "Extended the AI Proxy Self-hosted configuration to allow custom \"clientId\" and \"clientSecret\" values to be defined. Previously, authentication between the WEBCON platform and the…",
+  "plainTextOriginal": "• Extended the AI Proxy Self-hosted configuration to allow custom \"clientId\" and \"clientSecret\" values to be defined. Previously, authentication between the WEBCON platform and the AI Proxy Self-hosted service relied on default settings, which limited connection flexibility. Users can now specify these parameters directly in the configuration, enabling a more secure and better tailored integration with their own service instance.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2393cff7e6351d8ecdf82d0016efb23a7d248c3d0c704639fb8e54a44c549d99",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    18
+  ]
+}

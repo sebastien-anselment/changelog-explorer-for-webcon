@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    72
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0046-5_6",
+  "title": "The GetMode function has been returned to the editor in JavaScript mode.",
+  "plainTextOriginal": "• The GetMode function has been returned to the editor in JavaScript mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a5efd6fe7699b7a66ff15999ba16be907193d03d950d046b24242578afcddee2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,31 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    207,
+    208
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0151-6_3",
+  "title": "Fixed a bug in recognizing empty values in the choice field for which the Allow selecting values no longer available in the data source option has been",
+  "plainTextOriginal": "• Fixed a bug in recognizing empty values in the choice field for which the Allow selecting values no longer available in the data source option has been\nenabled. White-space characters are no longer treated as an entered value. After the fix, when switching between an empty value from the data source and an empty value from outside the data source in the choice field, the script for changing the value will not be executed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d7c766ae07ec7b9772b8fedd530d1c595e7bf77469c9b5a196d07d69c83e79c4",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    44,
+    45
+  ]
+}

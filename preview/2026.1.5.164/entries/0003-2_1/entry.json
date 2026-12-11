@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.5.164",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    145
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "The following components have been updated: - fast-xml-parser to version 5.3.4, and - qs to version 6.14.2 due to vulnerability patches…",
+  "plainTextOriginal": "• The following components have been updated: - fast-xml-parser to version 5.3.4, and - qs to version 6.14.2 due to vulnerability patches: - [https://security.snyk.io/vuln/SNYK-JS-FASTXMLPARSER-3329887] in fast-xml- parser@<5.3.4, - [https://security.snyk.io/vuln/SNYK-JS-QS-3153490] in qs@<6.14.2.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0d457328f513ba919d69ffd149235f7d1d1c488f5f1605eb1e95145a22d31745",
+  "releaseDate": "2026-03-12",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/415?q=14023d0",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

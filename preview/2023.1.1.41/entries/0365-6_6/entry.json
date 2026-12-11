@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    339
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0365-6_6",
+  "title": "Fixed incorrect recognition of value types in Form rules used in actions configured with the For each operator. Previously, an error message was displayed when a rule was to…",
+  "plainTextOriginal": "• Fixed incorrect recognition of value types in Form rules used in actions configured with the For each operator. Previously, an error message was displayed when a rule was to perform arithmetic operations like multiplication, addition, etc.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "db4b182e7841b502d2e84f13996d212820f231d5bf7fe6d99f9a34ef8f70cf82",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

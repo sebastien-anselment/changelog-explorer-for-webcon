@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "5.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    73
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0049-5_7",
+  "title": "Support for MSSQL Base data source columns has been extended to the bigint type. An automatic migration is not possible. It is recommended to re-save data sources with such…",
+  "plainTextOriginal": "• Support for MSSQL Base data source columns has been extended to the bigint type. An automatic migration is not possible. It is recommended to re-save data sources with such columns in WEBCON Designer Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "942d2d91d1e7f4cb80bb118a2e2e5aca0add047efb7f9f267e502057a0c864d1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

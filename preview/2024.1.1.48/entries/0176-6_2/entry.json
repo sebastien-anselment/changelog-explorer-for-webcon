@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 59,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0176-6_2",
+  "title": "Fixed an issue with searching in text fields in Reports that use the SearchIndex as a data source.",
+  "plainTextOriginal": "• Fixed an issue with searching in text fields in Reports that use the SearchIndex as a data source.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d3f2fe5ce396124d205fab5f060270af3583eef9fabc41f16d7e1ceed0443d10",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    56
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 42,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0159-6_2",
+  "title": "Improved the behavior of the task counter on the Portal home page. After the change, the Overdue tasks counter displays the correct value after setting filters in the My tasks…",
+  "plainTextOriginal": "• Improved the behavior of the task counter on the Portal home page. After the change, the Overdue tasks counter displays the correct value after setting filters in the My tasks list and returning to the home page.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "77c272d9a2555f1fd9dae4af5ee92089cb8b610f109913ebc3dc96cacc9de7bf",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    54
+  ]
+}

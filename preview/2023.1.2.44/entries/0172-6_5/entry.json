@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    227
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0172-6_5",
+  "title": "Fixed an issue in the Change value of single field action that prevented it from changing the values of E-mail and Image type form fields.",
+  "plainTextOriginal": "• Fixed an issue in the Change value of single field action that prevented it from changing the values of E-mail and Image type form fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f0708cf16c5ba00658b31477dbce12e8b5824ebee50bf1541bba6edcd7645eb7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.204",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "API & SDK",
+  "section": "3.2",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    93
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0006-3_2",
+  "title": "An API application must have an assigned license to carry out requests associated with e.g. starting a workflow instance.",
+  "plainTextOriginal": "• An API application must have an assigned license to carry out requests associated with e.g. starting a workflow instance.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1165b4c34021d8cc1c3d0a3bb3368c07e9a8246b3581933af23266ddca3fcf72",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

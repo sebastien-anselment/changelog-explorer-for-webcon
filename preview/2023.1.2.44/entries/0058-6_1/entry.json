@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    219
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0058-6_1",
+  "title": "Fixed a bug that caused too long instances removal from the Solr database. Currently, choosing the Remove from content database archiving level results in updating an instance to…",
+  "plainTextOriginal": "• Fixed a bug that caused too long instances removal from the Solr database. Currently, choosing the Remove from content database archiving level results in updating an instance to an empty one and its actual removal after the removal of unused indexes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5cfa3bd475ab7211c4323169c465a4904d9b2937d54afafc130f5b61d5c6fa28",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

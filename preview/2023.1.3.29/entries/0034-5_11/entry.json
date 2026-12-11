@@ -1,0 +1,57 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "New features",
+  "componentOriginal": "SWITCH Operator",
+  "section": "5.11",
+  "sectionTitle": "SWITCH Operator",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    147
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.11",
+  "entryKey": "0034-5_11",
+  "title": "A new operator named SWITCH was added for use in Automations.",
+  "plainTextOriginal": "A new operator named SWITCH was added for use in Automations.\nThe operator allows more outcomes and conditions to be handled when compared to the existing Condition operator.\nThe condition within the SWITCH operator is a business rule whose result will point to the case that will be used. The case can be designated in two ways:\nVariable referencing the case\nAs with the Workflow control step, the result of the rule can be a variable that references one of the available cases. If the rule does not identify any case, the ELSE case will be used.\nValue assigned to case\nEach case may be associated with a value. The result of the condition will be compared with these values (from left to right). If a match is found, the matching case will be used. If the result does not match any case, the ELSE case will be used.\nConfiguration\nAny number of cases may be created, and their names and order may be changed. The ELSE case is always at the end.\nThe operator must have at least 2 cases (including the ELSE case).\nThe SWITCH operator may be changed to the Vertical layout from the context menu.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 147,
+      "bbox": [
+        104.89999389648438,
+        149.08999633789062,
+        516.64990234375,
+        240.50204467773438
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 147,
+      "bbox": [
+        104.89999389648438,
+        322.125,
+        442.3999938964844,
+        422.49658203125
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 147,
+      "bbox": [
+        104.89999389648438,
+        518.7059326171875,
+        439.39984130859375,
+        565.6292724609375
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d161d88606d9574257aff77fb58160635fe5108dc229a1e6a63f1e31b3e0ecb5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

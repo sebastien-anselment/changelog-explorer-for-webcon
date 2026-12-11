@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    249
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0232-6_3",
+  "title": "Fixed a bug affecting the Choice list field when the Show field to type answer option was enabled and the field was set as required in Field matrix. This allowed end-users to…",
+  "plainTextOriginal": "• Fixed a bug affecting the Choice list field when the Show field to type answer option was enabled and the field was set as required in Field matrix. This allowed end-users to select a custom answer option and move along a transition path without providing the required answer.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6e0a06130c1f26d0978718f0b3109544125c4413ad7bd6b6820e7b591285fad5",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    52
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    242
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0156-6_2",
+  "title": "Fixed report visibility on dashboards. Reports created from existing reports or migrated could be invisible on dashboards when their source report had custom permissions. Reports…",
+  "plainTextOriginal": "• Fixed report visibility on dashboards. Reports created from existing reports or migrated could be invisible on dashboards when their source report had custom permissions. Reports embedded in dashboards now inherit visibility from the application, so they are visible to any user with access to that dashboard. Permissions for instances remain unchanged.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "02777582717f343bb3818a3a6cdd75db75105a44eb05eada53c44cc2e51a8477",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    45
+  ]
+}

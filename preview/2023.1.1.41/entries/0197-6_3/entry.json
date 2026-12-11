@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    327
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0197-6_3",
+  "title": "Fixed a bug that caused the IDs of the Item list columns of the Local attachment type to duplicate in the data base when overwriting these columns.",
+  "plainTextOriginal": "• Fixed a bug that caused the IDs of the Item list columns of the Local attachment type to duplicate in the data base when overwriting these columns.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9de19415d00f8012db2a549ed775160d26f33e6e79c63ae63c2d902cbce5386d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

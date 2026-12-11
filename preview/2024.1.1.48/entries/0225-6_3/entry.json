@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 39,
+  "pages": [
+    173
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0225-6_3",
+  "title": "Added validation of email addresses when performing the Share workflow instance action. If an attempt is made to share an instance to email addresses with an invalid format, the…",
+  "plainTextOriginal": "• Added validation of email addresses when performing the Share workflow instance action. If an attempt is made to share an instance to email addresses with an invalid format, the action fails with an error and a message is displayed explaining the problem and listing the invalid email addresses.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5d76e70484bd1c1921afb72b92ff8cf205dd6580c91ab123f55a8aaad34b66c8",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    60
+  ]
+}

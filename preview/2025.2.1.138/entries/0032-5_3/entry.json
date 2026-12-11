@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    142
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0032-5_3",
+  "title": "Fixed a bug encountered during the import of a package containing a process utilizing a Global field with a populated Default value field. The bug occurred if the target…",
+  "plainTextOriginal": "• Fixed a bug encountered during the import of a package containing a process utilizing a Global field with a populated Default value field. The bug occurred if the target environment already contained the said process with the aforementioned form field, but this field lacked a defined Default value.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7139a1fe4fe241547614d23fdd19dc1eb795806251cf1c487fca1052a414cd1f",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=530b013",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

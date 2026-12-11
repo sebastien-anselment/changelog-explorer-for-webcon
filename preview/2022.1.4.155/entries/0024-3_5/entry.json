@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.155",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "3.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0024-3_5",
+  "title": "Fixed an issue that prevented the Generate a PDF file action from working properly after WEBCON BPS migration. Modifying the way the action configuration is retrieved during…",
+  "plainTextOriginal": "• Fixed an issue that prevented the Generate a PDF file action from working properly after WEBCON BPS migration. Modifying the way the action configuration is retrieved during triggering allowed to resolve the issue.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "392ca0fc6041018e0e3b3ee43c0e9c28f571269d53972abe58fec29f7adb9750",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

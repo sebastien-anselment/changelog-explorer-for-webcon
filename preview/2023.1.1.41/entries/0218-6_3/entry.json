@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 31,
+  "pages": [
+    329
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0218-6_3",
+  "title": "Letter case should have no impact on searching in fields that return people (i.e. they should be case insensitive).",
+  "plainTextOriginal": "• Letter case should have no impact on searching in fields that return people (i.e. they should be case insensitive).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0b2bf7740024f3db0066ed98febf3d34690ca734dde0a298f3ed8d8734a1ab06",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

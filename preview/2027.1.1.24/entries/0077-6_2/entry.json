@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    22
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0077-6_2",
+  "title": "Fixed an issue that occurred when attempting to forward a request to an AI model from Portal. As part of the fix, loading AI model configuration in AI Proxy has been improved.…",
+  "plainTextOriginal": "• Fixed an issue that occurred when attempting to forward a request to an AI model from Portal. As part of the fix, loading AI model configuration in AI Proxy has been improved. Additionally, connection error logging for AI Proxy has been added on the Portal side.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5c16bcdb9a7b373b1301ab731210c337f8b16c045c647dc3dd2bcc03853f357e",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    22
+  ]
+}

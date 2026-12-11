@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.202",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    61
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0022-5_5",
+  "title": "Fixed a bug that prevented the Run an SDK action configuration window from opening within Global automation if a reference to a Choice field, Data source or Connection was used…",
+  "plainTextOriginal": "• Fixed a bug that prevented the Run an SDK action configuration window from opening within Global automation if a reference to a Choice field, Data source or Connection was used in its configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d15f469da979c28e52f0a7ea04c443b27a732395f08587f65c9f128116403712",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

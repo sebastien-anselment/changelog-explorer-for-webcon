@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    133
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0038-5_8",
+  "title": "Improved SOLR report search via the main search panel. Previously, when the Show option search everywhere checkbox (Report configuration, Views) was unchecked, global search only…",
+  "plainTextOriginal": "• Improved SOLR report search via the main search panel. Previously, when the Show option search everywhere checkbox (Report configuration, Views) was unchecked, global search only worked after entering the expanded search panel.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "86b78c69e8658c59405252109914f167663536842247de9ec1f1e449ffd0408e",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=3d7cea9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

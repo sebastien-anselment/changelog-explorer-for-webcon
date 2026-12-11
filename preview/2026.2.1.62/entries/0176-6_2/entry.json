@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 29,
+  "pages": [
+    100
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0176-6_2",
+  "title": "Fixed an issue where a folder expanded in the collapsed navigation menu could remain open after switching windows, even after clicking outside the menu in the Portal.",
+  "plainTextOriginal": "• Fixed an issue where a folder expanded in the collapsed navigation menu could remain open after switching windows, even after clicking outside the menu in the Portal.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "965a69980a3d5fea8875521ae20aad5fcffdc07afb4ab5480e4449fc0a17472d",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    30
+  ]
+}

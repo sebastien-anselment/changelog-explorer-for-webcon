@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.202",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    60
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0009-5_2",
+  "title": "Fixed a bug that caused duplicate entries in the instance history regarding the status of sending e-mails.",
+  "plainTextOriginal": "• Fixed a bug that caused duplicate entries in the instance history regarding the status of sending e-mails.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0dc18b9492383f79045bc321a85d6ed71ad5b1d5cb6211f9207361014f0120ce",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

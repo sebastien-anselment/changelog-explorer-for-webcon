@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    77
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0027-3_3",
+  "title": "Added the ability to search for the values of Choice field (Popup search window) configured on the BPS internal view data source by translations of step, process, workflow, and…",
+  "plainTextOriginal": "• Added the ability to search for the values of Choice field (Popup search window) configured on the BPS internal view data source by translations of step, process, workflow, and form type names.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b260a598972c481435ddb7897d72acba1124163969bf94337983eee4f77a3d1f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

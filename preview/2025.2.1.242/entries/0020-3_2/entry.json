@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.242",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "3.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    109
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0020-3_2",
+  "title": "Fixed missing information about privileges to an instance when assigning substitutions. The \"SEC_UpdatedBy\", \"SEC_CreatedBy\", and \"TSK_UpdatedBy\" columns will now be filled…",
+  "plainTextOriginal": "• Fixed missing information about privileges to an instance when assigning substitutions. The \"SEC_UpdatedBy\", \"SEC_CreatedBy\", and \"TSK_UpdatedBy\" columns will now be filled correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9b83b79af3ac56e74f142401f2ad35325299d4c9eb50825099e4921a11a140af",
+  "releaseDate": "2025-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/348?q=0d6789f",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

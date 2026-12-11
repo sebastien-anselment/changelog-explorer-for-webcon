@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.4",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0054-5_4",
+  "title": "Fixed incorrect placement of form fields above each other on a form despite enabling the Horizontal arrangement of form fields in group. The problem occurred after entering…",
+  "plainTextOriginal": "• Fixed incorrect placement of form fields above each other on a form despite enabling the Horizontal arrangement of form fields in group. The problem occurred after entering display: none setting in the Field name style field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fe11e78136edc0c50fe000dd14ac663083da6df0200e05c66e00cc02f169c91b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

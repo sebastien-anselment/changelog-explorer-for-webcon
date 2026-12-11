@@ -1,0 +1,40 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.12",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    234
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0100-5_12",
+  "title": "On small screens, activating the Search everywhere search bar will display it anchored to the very top of the browser window, with the Cancel button right next to it. Moreover…",
+  "plainTextOriginal": "• On small screens, activating the Search everywhere search bar will display it anchored to the very top of the browser window, with the Cancel button right next to it. Moreover, on mobile devices, the ability to scan and search values from a QR code has been added.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 234,
+      "bbox": [
+        131.25,
+        304.91998291015625,
+        504.0,
+        490.1199951171875
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "703f34fd08b49f3203634a0652e51aeb68b2f4b881efb3b463a6f0ea30b3205a",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    37
+  ]
+}

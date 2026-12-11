@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    128
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0050-4_5",
+  "title": "The way of configuring Application Dashboards from Designer Studio has been changed. Currently, the configuration of this element of the application will be performed by the user…",
+  "plainTextOriginal": "• The way of configuring Application Dashboards from Designer Studio has been changed. Currently, the configuration of this element of the application will be performed by the user in the browser window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b9e0ce12292d89393fbcff21930810e74050844ae7f6f065468272c1986a3975",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15
+  ]
+}

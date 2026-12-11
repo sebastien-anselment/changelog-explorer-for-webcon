@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.425",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    4
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "The following components has been updated in three platform versions:",
+  "plainTextOriginal": "• The following components has been updated in three platform versions:\n• version 2027 R1 - Microsoft.AspNetCore.WebUtilities 2.3.0 to version 2.3.14, - Serilog.Enrichers.ClientInfo 2.9.0 to version 3.0.0,\n• version 2026 R2 - Microsoft.AspNetCore.WebUtilities 2.3.0 / 2.1.1 to version 2.3.14,\n• version 25 R2 - Microsoft.AspNetCore.WebUtilities 2.3.0 to version 2.3.14, - Microsoft.Net.Http.Headers 2.3.0 to version 2.3.13,",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c50de7f3a19b872e0b168c05a53aa56161d541bc19dba49121846018eb41a1c0",
+  "releaseDate": "2026-12-07",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/508?q=c1dd195",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

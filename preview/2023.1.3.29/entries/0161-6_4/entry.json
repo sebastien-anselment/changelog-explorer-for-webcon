@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 35,
+  "pages": [
+    164
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0161-6_4",
+  "title": "Fixed a bug where the context of the Variable editor remained the same after leaving the configuration of automations based on the For each operator.",
+  "plainTextOriginal": "• Fixed a bug where the context of the Variable editor remained the same after leaving the configuration of automations based on the For each operator.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "07697e3d1807915c3e9dbc5f2bbe886cb5b2d290fcf9cc904f50146f7223f14d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

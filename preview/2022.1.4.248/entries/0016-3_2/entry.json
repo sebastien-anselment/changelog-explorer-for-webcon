@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    76
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0016-3_2",
+  "title": "Improved the clarity of applying filters by the end-user on Reports. After applying the filter and reopening the filter menu, active filters should always be pinned at the top of…",
+  "plainTextOriginal": "• Improved the clarity of applying filters by the end-user on Reports. After applying the filter and reopening the filter menu, active filters should always be pinned at the top of the list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "aa063159867f8d3ed4ad467b29a81cd9d42c588bd6ffd7d0a67dd03f7f813712",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

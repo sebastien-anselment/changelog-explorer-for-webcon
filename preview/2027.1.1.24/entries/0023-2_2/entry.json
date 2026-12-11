@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    10
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0023-2_2",
+  "title": "The following components have been updated: - brace-expansion do wersji 5.0.12, - @grpc/grpc-js do wersji 1.14.5, - shell-quote do wersji 1.11.0, due to the vulnerability…",
+  "plainTextOriginal": "• The following components have been updated: - brace-expansion do wersji 5.0.12, - @grpc/grpc-js do wersji 1.14.5, - shell-quote do wersji 1.11.0, due to the vulnerability patches: - CVE-2026-102278, CWE-674 - https://security.snyk.io/vuln/SNYK-JS- BRACEEXPANSION-20244948, - CVE-2026-102277, CWE-1333 - https://security.snyk.io/vuln/SNYK-JS- BRACEEXPANSION-20244950, - CVE-2026-102276, CWE-674 - https://security.snyk.io/vuln/SNYK-JS- BRACEEXPANSION-20244952, - CVE-2026-101915, CWE-550 - https://security.snyk.io/vuln/SNYK-JS- GRPCGRPCJS-20251007, - CVE-2026-101916, CWE-295 - https://security.snyk.io/vuln/SNYK-JS- GRPCGRPCJS-20251010, - CVE-2026-97724, CWE-1321 - https://security.snyk.io/vuln/SNYK-JS- REACTNATIVEWORKLETS-20158615, - CVE-2026-102422, CWE-78 - https://security.snyk.io/vuln/SNYK-JS- SHELLQUOTE-20250993.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0be1ad471f99de3cf9af7ce6278427f239848065f8646aa3308a1d90a6b2e2a6",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    229
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0105-6_3",
+  "title": "In the configuration of the Autocomplete column of an Item list, the Show link to selected workflow instance option has been fixed.",
+  "plainTextOriginal": "• In the configuration of the Autocomplete column of an Item list, the Show link to selected workflow instance option has been fixed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c17ac77d9c5fc82647e201d358b5afa643073480a0a16829ef0cc4f8d979660e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

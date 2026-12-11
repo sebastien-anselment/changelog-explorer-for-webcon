@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.223",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "2.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    83
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0017-2_3",
+  "title": "Fixed the lack of confirmation e-mails in scenarios where the Use custom outbox settings option is used in MailApproval configuration.",
+  "plainTextOriginal": "• Fixed the lack of confirmation e-mails in scenarios where the Use custom outbox settings option is used in MailApproval configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a703b0ad9c21a4c2f2032d68ee1ff40602b4f1c01df8c70d4339f75a8ae0143d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

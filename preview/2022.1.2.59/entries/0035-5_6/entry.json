@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Processes",
+  "section": "5.6",
+  "sectionTitle": "Processes",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    262
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0035-5_6",
+  "title": "Fixed an error when trying to change the step description in a process that has a generated and saved diagram. • Fixed an error when exporting a process. The error was related to…",
+  "plainTextOriginal": "• Fixed an error when trying to change the step description in a process that has a generated and saved diagram. • Fixed an error when exporting a process. The error was related to the incorrect removal of translations.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0ca4992f0ff738e24e98343e6b9463ec8a9aa4d865b216d24d44d536240eec5c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    230
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0120-6_4",
+  "title": "Fixed an issue when the edit button was available in the configuration of the Choice list form field despite the lack of data. After the upgrade, the edit field will only be…",
+  "plainTextOriginal": "• Fixed an issue when the edit button was available in the configuration of the Choice list form field despite the lack of data. After the upgrade, the edit field will only be available if at least one answer is added.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e2dbe678dae23d997a0d9cf4790f311acb41266e174170ed55c310c5a41b3f86",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

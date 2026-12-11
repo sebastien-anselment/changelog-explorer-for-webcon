@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.242",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    108
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0005-3_1",
+  "title": "Fixed the behavior of the filter based on the system column Created date (Dashboard > Filter panel). When filtering the Dashboard by a date scope, the results now also include…",
+  "plainTextOriginal": "• Fixed the behavior of the filter based on the system column Created date (Dashboard > Filter panel). When filtering the Dashboard by a date scope, the results now also include the last day of the selected interval.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ef6c0d137738bf3508b38a3cfa514706ad3f676f3d6377dbc6ec610d990efe6f",
+  "releaseDate": "2025-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/348?q=0d6789f",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

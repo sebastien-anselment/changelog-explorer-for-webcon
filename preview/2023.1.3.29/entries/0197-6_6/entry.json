@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0197-6_6",
+  "title": "Fixed an error that caused the SELECT VALUES function defined in the rule to retrieve values from the last row of the Item list instead of the specified row. The error occurred…",
+  "plainTextOriginal": "• Fixed an error that caused the SELECT VALUES function defined in the rule to retrieve values from the last row of the Item list instead of the specified row. The error occurred when the above rule was used in the configuration of the Change value of single field action, followed by the For each operator in the automation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9bf95485f7280c3d89d2ed8b20fe4e48786cb37fcab7b8e432a02a5dfb7725b7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

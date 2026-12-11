@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.288",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Important information",
+  "section": "2.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    62
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "Fixed an issue that caused instances indexed in the SearchIndex database to have their dates converted to UTC – which could cause incongruencies when searching and filtering data…",
+  "plainTextOriginal": "• Fixed an issue that caused instances indexed in the SearchIndex database to have their dates converted to UTC – which could cause incongruencies when searching and filtering data on Reports that use a SearchIndex source. The error occurred from version 2022.1.4.174 to 2022.1.4.274, and in all published versions of 2023 R1. In order to fix existing date indexes, add Reindex all databases (or a specific database) to the SOLR indexer queue.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e289cbb1e116541de84518e762054d72dcf9a1bf0c0b80b15073ed5a5e61a0c8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

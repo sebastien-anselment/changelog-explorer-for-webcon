@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    231
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0132-6_4",
+  "title": "Fixed an error where a workflow could not be cloned in the process. The error appeared if the process contained translated elements that were not related to the cloned workflow…",
+  "plainTextOriginal": "• Fixed an error where a workflow could not be cloned in the process. The error appeared if the process contained translated elements that were not related to the cloned workflow (e.g. form fields).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "69e80a75a1b9a2821a31192882c8d064a6c77910aca554738e413a7455b255cf",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

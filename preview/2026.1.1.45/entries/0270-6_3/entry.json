@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 45,
+  "pages": [
+    253
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0270-6_3",
+  "title": "Improved loading performance for the Item list form field. Previously, enabling the Single row editing mode and importing a large number of rows (> 500) resulted in slow form…",
+  "plainTextOriginal": "• Improved loading performance for the Item list form field. Previously, enabling the Single row editing mode and importing a large number of rows (> 500) resulted in slow form field loading.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b9fcb786d717a9deed34179049d2b9c9557aaef6be04514dc9c2c360ab6866b6",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    56
+  ]
+}

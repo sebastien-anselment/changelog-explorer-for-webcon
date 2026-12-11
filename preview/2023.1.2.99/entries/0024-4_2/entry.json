@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.99",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    185
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0024-4_2",
+  "title": "Fixed an error that occurred when changing the order of Form fields on the form. This fix will clear up duplicate field ordinal numbers, therefore the order of existing fields…",
+  "plainTextOriginal": "• Fixed an error that occurred when changing the order of Form fields on the form. This fix will clear up duplicate field ordinal numbers, therefore the order of existing fields may change.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e90db2805e7d09526ca79123dfdc11a67d040a259be38374be0cb1a334b88ea6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/215?q=4a8ab29",
+  "changelogUrlType": "original"
+}

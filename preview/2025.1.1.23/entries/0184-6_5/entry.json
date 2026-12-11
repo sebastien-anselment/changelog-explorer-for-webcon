@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    311
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0184-6_5",
+  "title": "Fixed a bug that occurred during the configuration of the Generate an Excel file action. The issue arose when the GUID identifier of the document template started with the \"def\"…",
+  "plainTextOriginal": "• Fixed a bug that occurred during the configuration of the Generate an Excel file action. The issue arose when the GUID identifier of the document template started with the \"def\" prefix and the template was dynamically calculated.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "834befea2df74fecac1661d7f6bec81ff43b1ae37df0075b5616969ddf31eaab",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

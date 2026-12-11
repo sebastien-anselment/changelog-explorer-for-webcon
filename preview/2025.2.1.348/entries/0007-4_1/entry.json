@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.348",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.1",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    57
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0007-4_1",
+  "title": "Added the ability to configure a SharePoint Online connection in the SharePoint Site Collection settings window using OAuth 2.0 authentication (the Credentials field).…",
+  "plainTextOriginal": "• Added the ability to configure a SharePoint Online connection in the SharePoint Site Collection settings window using OAuth 2.0 authentication (the Credentials field). Configuring this authentication method requires specifying the tenant identifier (the Tenant ID field) and client identifier (the Client ID field), uploading a certificate from disk (the Certificate field), and then providing its password (the Certificate password field). NOTE: adding the new authentication method makes it possible to preserve connectivity with the SharePoint platform after Microsoft retires legacy client authentication for SharePoint Online on May 1, 2026.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "38302bb18cd95fc672883f243f225330804d0bb8bac7aa6d22184b6df16806d6",
+  "releaseDate": "2026-04-27",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/428?q=be3c31d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

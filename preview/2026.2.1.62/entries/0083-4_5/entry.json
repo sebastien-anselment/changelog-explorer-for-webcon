@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    85
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0083-4_5",
+  "title": "The behavior of the {CURRENT_PATH} and {N:CURRENT_PATH} variables has been changed. These variables now return the current workflow path name with its translation applied.",
+  "plainTextOriginal": "• The behavior of the {CURRENT_PATH} and {N:CURRENT_PATH} variables has been changed. These variables now return the current workflow path name with its translation applied.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e2bb7477ef95d0ee96513368440ade117ae2991032b90e7474d63294a771b8d1",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15
+  ]
+}

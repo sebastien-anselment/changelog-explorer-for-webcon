@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    328
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0204-6_3",
+  "title": "Fixed incorrect filtering of Item list columns with calculated value including Polish diacritics. The issue resulted in removing Polish diacritics in the filter values returned…",
+  "plainTextOriginal": "• Fixed incorrect filtering of Item list columns with calculated value including Polish diacritics. The issue resulted in removing Polish diacritics in the filter values returned by the query to the internal API. After choosing the filter with such values, the system was unable to find the respective value. The problem occurred only for the database with en-US language.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c49a716c1b812a3bc1acf01513ebb87bd5f9a2c99eb56be16b1d3fcca71e36e6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

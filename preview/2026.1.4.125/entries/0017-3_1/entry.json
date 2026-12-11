@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.4.125",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    162
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0017-3_1",
+  "title": "A detailed description of the possible scenarios and the required administrative actions is available in the article: https://community.webcon.com/posts/post/licenses-2026/598/3",
+  "plainTextOriginal": "• A detailed description of the possible scenarios and the required administrative actions is available in the article: https://community.webcon.com/posts/post/licenses-2026/598/3",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a5cf60426125077ec82ae20e29ef52ad8cec17033ca97bcf6c97309bdc31d653",
+  "releaseDate": "2026-02-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/403?q=cd665ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

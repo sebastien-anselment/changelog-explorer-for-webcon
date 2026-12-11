@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    12
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0036-4_2",
+  "title": "Updated the terminology in the Vacation schedule, replacing Employee with Person. The change has been applied to all language versions.",
+  "plainTextOriginal": "• Updated the terminology in the Vacation schedule, replacing Employee with Person. The change has been applied to all language versions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7f81737fc76bd4ee85e117b41fe996b1d54882061142f0c7e3871d08f65b3fb4",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

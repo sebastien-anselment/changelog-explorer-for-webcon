@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    339
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0358-6_6",
+  "title": "Fixed the context menu in Rules that is accessed via the Ctrl + Space shortcut. The values in the menu will be displayed in the correct order. Certain sub-nodes were displayed as…",
+  "plainTextOriginal": "• Fixed the context menu in Rules that is accessed via the Ctrl + Space shortcut. The values in the menu will be displayed in the correct order. Certain sub-nodes were displayed as main nodes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "aace9f28bbc90d22d5c4dce5da7ee51fe94c3e917f2d55ae2d50fdfd5d33f01b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

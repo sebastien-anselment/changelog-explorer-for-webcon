@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.155",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0020-3_4",
+  "title": "Fixed an issue with the MailApproval test button.",
+  "plainTextOriginal": "• Fixed an issue with the MailApproval test button.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dfa27881ad7ed113ee100c22cf493ad26cb4f9d143aac21061ca95a37690340c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

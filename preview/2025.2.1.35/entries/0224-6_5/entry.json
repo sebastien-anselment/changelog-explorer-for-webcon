@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    214
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0224-6_5",
+  "title": "Fixed a bug that prevented the Add attachment to another workflow instance action from being configured within Global automation.",
+  "plainTextOriginal": "• Fixed a bug that prevented the Add attachment to another workflow instance action from being configured within Global automation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7ccdf35d0b30553884ddcca1d9f2e2312ab63b3590663783f08b8d141752a6d3",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    51
+  ]
+}

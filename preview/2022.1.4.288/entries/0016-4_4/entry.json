@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.288",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    65
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0016-4_4",
+  "title": "Fixed an issue that occurred during process import and prevented the transfer of the Chart report configuration, namely its Label description and Grouping settings, to the target…",
+  "plainTextOriginal": "• Fixed an issue that occurred during process import and prevented the transfer of the Chart report configuration, namely its Label description and Grouping settings, to the target environment.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "381393d8700fe7a5c634b8f0635790f71b8511b2e232e64814161722d4e040ea",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

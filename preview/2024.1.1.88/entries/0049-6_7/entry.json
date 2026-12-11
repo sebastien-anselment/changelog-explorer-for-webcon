@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    112
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0049-6_7",
+  "title": "Fixed an issue with the mechanism for changing any SQL connection to SQL ADServicePrincipal through the public API. Due to this bug, the system used incorrect credentials (User…",
+  "plainTextOriginal": "• Fixed an issue with the mechanism for changing any SQL connection to SQL ADServicePrincipal through the public API. Due to this bug, the system used incorrect credentials (User and Password instead of Client Id and Client Secret) when changing the connection.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "291beae2f8aa7500ecb19c09cbeba557fcfd5b5662fb4c50e66a74a87f1a1e00",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

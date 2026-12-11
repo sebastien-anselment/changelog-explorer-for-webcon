@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.240",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.3",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    44
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0012-4_3",
+  "title": "Fixed a bug causing deletion of Item list rows that were hidden on the form in Acceptance mode.",
+  "plainTextOriginal": "• Fixed a bug causing deletion of Item list rows that were hidden on the form in Acceptance mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6e51e8c61d98efcb12697b03aeb878fae4c647ca89c1fcc8def15315c392a3c4",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

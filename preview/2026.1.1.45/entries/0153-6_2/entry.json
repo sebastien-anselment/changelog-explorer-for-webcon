@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 16,
+  "pages": [
+    242
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0153-6_2",
+  "title": "Fixed a bug that occurred when displaying a report of the Dictionaries or Document templates type. The issue appeared when a Row color had been configured for a hidden calculated…",
+  "plainTextOriginal": "• Fixed a bug that occurred when displaying a report of the Dictionaries or Document templates type. The issue appeared when a Row color had been configured for a hidden calculated column.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "68cf27ffc738dff174de7de1db02341486f9f557de3ffd9a0b08ace82fcb09d8",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    45
+  ]
+}

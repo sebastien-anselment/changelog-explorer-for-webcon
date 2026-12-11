@@ -1,0 +1,31 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 44,
+  "pages": [
+    252,
+    253
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0269-6_3",
+  "title": "Enabled the option to add multiple attachments at once to the Local attachments column on the Item list by holding CTRL and selecting files. The",
+  "plainTextOriginal": "• Enabled the option to add multiple attachments at once to the Local attachments column on the Item list by holding CTRL and selecting files. The\noption is available when the Allow adding more than one attachment checkbox is selected in the Advanced configuration of Local attachments.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "31e6ba8f76e2fbdf1b82e3257959cbbc88df840a81ef8b609c387e006ecf7f71",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55,
+    56
+  ]
+}

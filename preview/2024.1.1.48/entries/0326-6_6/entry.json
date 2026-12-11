@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    181
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0326-6_6",
+  "title": "The Business rule in the Invoke REST Web service action can now return an empty value using the EMPTY parameter. Clearing the value of a Date and Time field with an empty value…",
+  "plainTextOriginal": "• The Business rule in the Invoke REST Web service action can now return an empty value using the EMPTY parameter. Clearing the value of a Date and Time field with an empty value returned from REST will work correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "318308785f446974f80029fdc89450d69f5cc92d0ca57198c2c57c7e5177d484",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    68
+  ]
+}

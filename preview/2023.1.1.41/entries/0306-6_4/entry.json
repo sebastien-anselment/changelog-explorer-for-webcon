@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 44,
+  "pages": [
+    335
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0306-6_4",
+  "title": "Fixed a bug that could cause the message \"The internal array cannot expand to greater than Int32.MaxValue elements\" to be displayed for very large environments. The fix was to…",
+  "plainTextOriginal": "• Fixed a bug that could cause the message \"The internal array cannot expand to greater than Int32.MaxValue elements\" to be displayed for very large environments. The fix was to optimize the performance of the application import/export mechanism.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7a7a1d4870f7efd775ba1eeac7b96f7d0111e05ebb4a3710f179c27588e50090",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

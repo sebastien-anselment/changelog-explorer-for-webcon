@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "5.9",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0091-5_9",
+  "title": "Fixed the definition of the manifest file for the Outlook Modern add-In.",
+  "plainTextOriginal": "• Fixed the definition of the manifest file for the Outlook Modern add-In.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "88efde8749170ea72cd3c45592b83cf5beba490506b6e5fb32d8145b39eef017",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

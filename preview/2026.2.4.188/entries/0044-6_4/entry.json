@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    36
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0044-6_4",
+  "title": "Fixed an issue with setting fields dependent on Choice fields when starting or updating workflow instances using automatic mechanisms, including HotMailBox, HotFolder, API/SDK…",
+  "plainTextOriginal": "• Fixed an issue with setting fields dependent on Choice fields when starting or updating workflow instances using automatic mechanisms, including HotMailBox, HotFolder, API/SDK, cyclic actions, and AI Agents. A text value passed to a Choice field is now searched for in all data source columns with the Searching option enabled, and the target fields are automatically populated after a matching value is found.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fb76fb8ffee4af2a0bfe0fc082296e24de88b515b9c3e1e9156a04f8da13ee87",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=e4e4eeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

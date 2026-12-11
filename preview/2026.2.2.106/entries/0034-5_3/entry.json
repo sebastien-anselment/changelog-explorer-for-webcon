@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    68
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0034-5_3",
+  "title": "Fixed an issue where values set by form rules in the Item List form field might not be saved when the user saved the form or followed a process path immediately after changing…",
+  "plainTextOriginal": "• Fixed an issue where values set by form rules in the Item List form field might not be saved when the user saved the form or followed a process path immediately after changing data. The system now waits until item list cell updates are complete before saving the form or moving to the next process step.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5208c7cee1044084eeb1a81b5d28438265bbf8fe30146db32d93191270a9cc02",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

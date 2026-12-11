@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.7",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    234
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0167-6_7",
+  "title": "The error log information has been extended when the default value business rule for a form field returns EMPTY.",
+  "plainTextOriginal": "• The error log information has been extended when the default value business rule for a form field returns EMPTY.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3957bea542eb048ca6617a1cd156fd764af1fc0e319963bc224f774561dc7107",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

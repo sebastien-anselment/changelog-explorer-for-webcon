@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    67
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0019-5_2",
+  "title": "Fixed an issue with the initialization of hidden form fields. Due to the issue, fields that should remain hidden according to the configuration could be displayed and available…",
+  "plainTextOriginal": "• Fixed an issue with the initialization of hidden form fields. Due to the issue, fields that should remain hidden according to the configuration could be displayed and available for editing, e.g. when previewing an instance or opening it from a report.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f385549527ce0ac876c3c9ae9650afb6f4bc71c062e8b7e4cdbc53bad5c0450e",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

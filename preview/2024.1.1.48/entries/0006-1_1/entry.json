@@ -1,0 +1,42 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    117,
+    118
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0006-1_1",
+  "title": "It is now mandatory to encrypt communication between SQL server and Portal and WorkFlow Service. The SQL Server certificate will be verified when",
+  "plainTextOriginal": "• It is now mandatory to encrypt communication between SQL server and Portal and WorkFlow Service. The SQL Server certificate will be verified when\nestablishing the connection. This change was implemented to ensure the highest level of installation security. Therefore, it is recommended to use trusted certificates installed on the SQL server. In the event that a trusted certificate is not installed on the SQL server or if the certificate is of the \"self-signed\" type, users will be prompted to confirm whether they wish to trust the server certificate when components and Portal are upgraded to the latest version of the system.\nSelecting \"Enable Trust server certificate\" will establish a connection to SQL server with the \"self-signed\" certificate installed and add the TrustServerCertificate=true flag in the connection string section of the appsettings configuration file of Portal and Workflow Service components, so that any subsequent connection to the SQL server will also trust the server certificate. Selecting \"Close\" will reject the connection to SQL Server. In this case, establishing a connection to Portal will require additional SQL Server configuration and the installation of a trusted certificate.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 118,
+      "bbox": [
+        131.25,
+        185.32000732421875,
+        507.0,
+        348.0699768066406
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3c553188223a7ab7a27b663a29ee48a782d747933e226b9b7f44f03c19bcb6f3",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4,
+    5
+  ]
+}

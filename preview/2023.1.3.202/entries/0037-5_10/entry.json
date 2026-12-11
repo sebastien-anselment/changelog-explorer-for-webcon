@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.202",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    62
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.10",
+  "entryKey": "0037-5_10",
+  "title": "Corrected an error message returned by WEBCON BPS Workflow Service when an editability condition is configured for a form field with the {CurrentPath} tag. The updated message…",
+  "plainTextOriginal": "• Corrected an error message returned by WEBCON BPS Workflow Service when an editability condition is configured for a form field with the {CurrentPath} tag. The updated message is: \"in the current execution context, the value of the {CurrentPath} variable is unavailable\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "96fd637b897b0785fd3ae507af67dfb5cd6a1a00559a253dcfc0a1770a4addd9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

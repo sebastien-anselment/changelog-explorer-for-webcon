@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "5.9",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0039-5_9",
+  "title": "For the BPS data sources, columns in the ID, Name, and ID#Name format (BPS format) will be automatically added if the \"Choice field\" type item list column was selected in the…",
+  "plainTextOriginal": "• For the BPS data sources, columns in the ID, Name, and ID#Name format (BPS format) will be automatically added if the \"Choice field\" type item list column was selected in the source configuration. In previous system versions, in such a configuration only the value in the Name format was returned.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d698101d1c963b800bf3b127a3167111d189e1da753bb54a8ab016992444b1b1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

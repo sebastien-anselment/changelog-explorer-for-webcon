@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 35,
+  "pages": [
+    252
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0260-6_3",
+  "title": "Fixed an issue that caused incorrect behavior of the tooltip defined for a Widget type form field. Due to the error, the tooltip was not displayed when hovering over the (i) icon…",
+  "plainTextOriginal": "• Fixed an issue that caused incorrect behavior of the tooltip defined for a Widget type form field. Due to the error, the tooltip was not displayed when hovering over the (i) icon next to the form field, but instead appeared when hovering over the area to its right.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1b525c65c21b8764a2ac7aa8078dd82bff01eb3edcb9806886faed70ac8a6a95",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

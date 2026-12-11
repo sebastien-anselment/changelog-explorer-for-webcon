@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.12",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    235
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0108-5_12",
+  "title": "Improved the visual design of the Analytics node's user interface, aligning it with the system's general design. This encompassed, e.g., changes to the header section in three…",
+  "plainTextOriginal": "• Improved the visual design of the Analytics node's user interface, aligning it with the system's general design. This encompassed, e.g., changes to the header section in three reports (Overview, Heatmap, and Performance Indicator), updated appearance of the Per process and In time tabs (within the Overview report), and modification of individual components' appearance. Furthermore, a refreshed look was applied to the Performance indicators widget, available in the Performance Indicators report (the Analytics node), as well as from the Info panel or Dashboard.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "13402982b2533a2a05d2d2e9a07941ec00b13a04dce37eef68c6c83b1902b7fd",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

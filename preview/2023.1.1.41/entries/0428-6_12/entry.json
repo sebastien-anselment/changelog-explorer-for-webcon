@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    344
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.12",
+  "entryKey": "0428-6_12",
+  "title": "Blocked the ability to use API to clear a choice field in dropdown mode, if such an operation is impossible from the form.",
+  "plainTextOriginal": "• Blocked the ability to use API to clear a choice field in dropdown mode, if such an operation is impossible from the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "74862a38cae48d047c98e6b353d53f7e10b4da07680b8bccd4930e99dbd00573",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

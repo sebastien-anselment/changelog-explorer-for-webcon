@@ -1,0 +1,31 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Form",
+  "section": "5.13",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    235,
+    236
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.13",
+  "entryKey": "0109-5_13",
+  "title": "New JavaScript API methods have been added to WEBCON BPS forms, enabling full attachment support for Form Field Extensions. Previously, it was only possible to check whether…",
+  "plainTextOriginal": "• New JavaScript API methods have been added to WEBCON BPS forms, enabling full attachment support for Form Field Extensions. Previously, it was only possible to check whether attachments existed. The API now also\nallows adding, modifying, overwriting, and deleting attachments, retrieving the full list of files, and dynamically showing or hiding the attachment section on the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8dabd12e973bb31f7e61cdffb2d6ab647372ee0e34230c1b995def740547d11d",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38,
+    39
+  ]
+}

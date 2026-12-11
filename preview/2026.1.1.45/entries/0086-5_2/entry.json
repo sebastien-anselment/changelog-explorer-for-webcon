@@ -1,0 +1,66 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "AI Concierge",
+  "section": "5.2",
+  "sectionTitle": "AI Concierge",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    219,
+    220,
+    221,
+    222
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0086-5_2",
+  "title": "Extended the Portal’s functionality with an AI Concierge assistant that can be launched on a form within the WEBCON BPS Portal to assist business users and automate selected…",
+  "plainTextOriginal": "Extended the Portal’s functionality with an AI Concierge assistant that can be launched on a form within the WEBCON BPS Portal to assist business users and automate selected operations.\nVia the chat interface, users can ask questions about workflow instances and receive suggestions for performing specific actions — such as filling in a form or modifying instances.\nThe following AI Concierge functions are available:\n• Filling in a form—The AI Concierge can suggest or automatically fill in form field values. The assistant may populate only form fields that are visible and editable and that can be modified using the form rules SET and SET ROW VALUE. It has no access to system or technical form fields. In the case of Item lists, it may add new rows, update existing rows, or replace them. Fields completed by the AI Concierge are marked with an icon, and by following the path, the user confirms the entered data.\n• Reading data from attachments—With the user’s consent, the AI Concierge may utilize data from attachments (both those attached to the form and those uploaded from disk) to provide responses or to fill in form fields. Some files may be hidden due to their format. AI Concierge supports the following file formats: PDF, DOCX, DOC, RTF, TXT, XML, BPMN2.0, MSG, HTML, CSV, MD, WEBP, JPG, PNG, BMP, TIFF, and SVG. • Modifying an instance—During the conversation, the AI Concierge may propose ready-made action buttons that allow execution of operations such as transitioning a path, invoking actions from a menu, or saving an instance.\nAll changes proposed by the AI Concierge require user approval and are recorded in the instance’s history as actions performed by the user. The AI Concierge communicates in the language in which the user submits their query. Its display name can be freely changed (after connecting Designer Studio to the default content database), and the feature can be completely disabled in System settings (Global parameters section). The AI Concierge is also available on mobile devices.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 220,
+      "bbox": [
+        105.81999969482422,
+        146.78997802734375,
+        534.3099975585938,
+        466.6399841308594
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 221,
+      "bbox": [
+        199.02000427246094,
+        92.25997924804688,
+        468.27001953125,
+        332.40997314453125
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 221,
+      "bbox": [
+        133.3000030517578,
+        349.9399719238281,
+        533.9199829101562,
+        580.7899780273438
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "77b805cb957935df051530875f65bbfcc65c048cc23802486b3ed8a69620f5c2",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    22,
+    23,
+    24,
+    25
+  ]
+}

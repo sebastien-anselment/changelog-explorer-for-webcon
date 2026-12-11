@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    142
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0027-5_2",
+  "title": "Fixed styling of tooltips in the Info panel that display HTML from the Description field in step configuration. Ensured consistent font size (14px) and proper line spacing…",
+  "plainTextOriginal": "• Fixed styling of tooltips in the Info panel that display HTML from the Description field in step configuration. Ensured consistent font size (14px) and proper line spacing, resolving the issue of overlapping text when large font sizes were used.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "35656b1a0cc5342d7248d626ad8e1b0f96deaf4c45a288a375e9fc758ec6eae3",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=530b013",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

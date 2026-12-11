@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "3.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    51
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0008-3_3",
+  "title": "Optimized the license verification mechanism by reducing the number of database queries performed when opening Designer Studio and Portal, moving an instance through a path, and…",
+  "plainTextOriginal": "• Optimized the license verification mechanism by reducing the number of database queries performed when opening Designer Studio and Portal, moving an instance through a path, and opening the Administration panel.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "494a6f78ff34f5c396846f5fcdd0b7cdcb9a0a49dad7dfbed913da9b3e536814",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=ff8a2d0",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

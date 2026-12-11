@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "6.11",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    26
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0110-6_11",
+  "title": "Fixed an issue in the Filter panel (System settings › License allocation) that prevented resetting the active filter in the License type field. The All option has been added to…",
+  "plainTextOriginal": "• Fixed an issue in the Filter panel (System settings › License allocation) that prevented resetting the active filter in the License type field. The All option has been added to the list of filter values and is selected by default when opening the user report. Additionally, fixed refreshing the user list after changing the License type filter. The list is now updated immediately after selecting a value from the list, without requiring manual navigation between report pages.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "738ae6652a24f2f14753dbe75e0297072b38f3819450e57169c1c0ee4c559732",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    26
+  ]
+}

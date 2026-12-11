@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    56
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0023-4_4",
+  "title": "Fixed a bug that caused currently active absences to be missing from the Vacations schedule. The issue occurred when the Absence process included a Holiday history configured for…",
+  "plainTextOriginal": "• Fixed a bug that caused currently active absences to be missing from the Vacations schedule. The issue occurred when the Absence process included a Holiday history configured for absences starting before and ending after the current date.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c795386665e48abe1e54fa188d7a3caf525f7079bbe83436da8f8f657ab7272b",
+  "releaseDate": "2025-04-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/327?q=c31dc82",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

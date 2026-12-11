@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.14",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    237
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.14",
+  "entryKey": "0113-5_14",
+  "title": "A new API definitions node has been added to the System settings tab. This new node provides System administrators with a view of all registered UDA endpoints.",
+  "plainTextOriginal": "• A new API definitions node has been added to the System settings tab. This new node provides System administrators with a view of all registered UDA endpoints.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b3e6bb129f64abd55c6be926a051109dbb659af6d8fc784059ed5994d13b6ec8",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

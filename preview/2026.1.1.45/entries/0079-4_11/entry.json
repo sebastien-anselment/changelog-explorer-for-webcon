@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "4.11",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    215
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.11",
+  "entryKey": "0079-4_11",
+  "title": "Removed the mechanism that logged all Timer events when the next execution was scheduled in less than 55 seconds. The behavior of the Log all events option was also changed; from…",
+  "plainTextOriginal": "• Removed the mechanism that logged all Timer events when the next execution was scheduled in less than 55 seconds. The behavior of the Log all events option was also changed; from now on, Timer warnings and errors are always logged regardless of this setting, while enabling the option only affects logging of successful Timer executions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "84ad3c0935cfc35f7341e0bc9dadbc26b10bcafa3f4749096b782af0e1e709ac",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    18
+  ]
+}

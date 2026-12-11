@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.431",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "3.4",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    11
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0009-3_4",
+  "title": "Fixed an issue related to migration script 6264. The script is now guarded from invalid configurations. The issue was caused by deleted form fields still existing in the…",
+  "plainTextOriginal": "• Fixed an issue related to migration script 6264. The script is now guarded from invalid configurations. The issue was caused by deleted form fields still existing in the configuration of BPS Internal View data sources.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5f480031020b3292fb748db3706ef67b6572e66887f228a62acc1bc2db582889",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.130",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    90
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0013-4_4",
+  "title": "Fixed an issue that occurred during application import. The error occurred while saving the import history.",
+  "plainTextOriginal": "• Fixed an issue that occurred during application import. The error occurred while saving the import history.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "47589ab5848d6f98799885be858a9457369cbdbe25fcb41de7b463c7e54cd518",
+  "releaseDate": "2024-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/291?q=d59a353",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2022.1.4.471",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    5
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0007-3_2",
+  "title": "Fixed a bug that occurred when trying to save a report in which a color condition was set for a hidden column. After the change, a message will be displayed indicating that the…",
+  "plainTextOriginal": "• Fixed a bug that occurred when trying to save a report in which a color condition was set for a hidden column. After the change, a message will be displayed indicating that the report view is misconfigured.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a587e280832874ca19c08241549bcd4376b0e13b9118307576a410befcba0dcf",
+  "releaseDate": "2024-08-02",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=f97a21a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

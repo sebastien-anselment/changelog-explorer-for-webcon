@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    261
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0351-6_6",
+  "title": "Fixed a bug that caused the system to return different results for the ALL TRUE and ANY TRUE operators depending on the order in which a parameter with the NOT operator was…",
+  "plainTextOriginal": "• Fixed a bug that caused the system to return different results for the ALL TRUE and ANY TRUE operators depending on the order in which a parameter with the NOT operator was entered in them. The sequence of parameters with the NOT operator no longer affects the rule results.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e922831e46ec55d23688207f9d493fb5fabc98b941e8256b5e7412e7a124f514",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    64
+  ]
+}

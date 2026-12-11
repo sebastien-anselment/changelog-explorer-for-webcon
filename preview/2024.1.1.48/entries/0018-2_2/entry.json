@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    122
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0018-2_2",
+  "title": "The tar component has been updated to version 6.2.1 due to the vulnerability patches: CVE-2024-28863, CWE-400 – https://security.snyk.io/vuln/SNYK-JS-TAR- 6476909.",
+  "plainTextOriginal": "• The tar component has been updated to version 6.2.1 due to the vulnerability patches: CVE-2024-28863, CWE-400 – https://security.snyk.io/vuln/SNYK-JS-TAR- 6476909.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "07a50668454e7208cb0dfcd911b6b304fb2532a5afb7158f85ef9f8929542ab4",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

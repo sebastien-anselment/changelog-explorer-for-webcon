@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "2.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0013-2_1",
+  "title": "Updated DTK Barcode Reader component to version 5.0.28.",
+  "plainTextOriginal": "• Updated DTK Barcode Reader component to version 5.0.28.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fdc365440d3c12ed2f8c7926594dee264982c8957a3141a3301800d1fc9cbd93",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

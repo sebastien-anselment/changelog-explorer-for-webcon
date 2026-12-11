@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.11",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    235
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0185-6_11",
+  "title": "When viewing archived instances, the display of the creation/modification time for such instances has been improved.",
+  "plainTextOriginal": "• When viewing archived instances, the display of the creation/modification time for such instances has been improved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "257696c9bcb897ad54261bb66737b86855b0e4d91f0a526b7fea405587ff0db8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

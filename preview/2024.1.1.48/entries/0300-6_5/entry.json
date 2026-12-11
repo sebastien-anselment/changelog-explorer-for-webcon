@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    179
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0300-6_5",
+  "title": "Fixed a bug in the execution of the Update item list values action when Acceptance was configured for the Item list with an option to hide rows with values that were to be…",
+  "plainTextOriginal": "• Fixed a bug in the execution of the Update item list values action when Acceptance was configured for the Item list with an option to hide rows with values that were to be updated by the action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f7491323d4d6971f66d8156daaa2d25773681db4f2a92b314c77b262eeeca0b7",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    66
+  ]
+}

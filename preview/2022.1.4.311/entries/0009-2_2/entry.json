@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.311",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "2.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    49
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0009-2_2",
+  "title": "Fixed an issue that prevented attachments from being deleted if their name contained an ampersand (&). This was caused by & being a special character in XML. The fix changes all…",
+  "plainTextOriginal": "• Fixed an issue that prevented attachments from being deleted if their name contained an ampersand (&). This was caused by & being a special character in XML. The fix changes all & characters into their XML counterpart, &amp;",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "de733b56b2c1f011ad68e6749a97d816954b5b1343136c5ec7146b2f5bd5249b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

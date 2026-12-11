@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0019-4_4",
+  "title": "Fixed an issue with batch import via Public API v7 where import and overwrite settings for Document template processes could affect Dictionary processes, and vice versa. This…",
+  "plainTextOriginal": "• Fixed an issue with batch import via Public API v7 where import and overwrite settings for Document template processes could affect Dictionary processes, and vice versa. This could cause dictionary instances to be skipped during import despite the corresponding option being enabled, or to be overwritten unintentionally.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a8382c83c05ae66bedc3dd13ac36401c55d3a49ab08f2ff4dea0ecd9bba384d2",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=992644e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

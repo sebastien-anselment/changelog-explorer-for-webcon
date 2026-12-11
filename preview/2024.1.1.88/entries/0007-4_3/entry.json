@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    106
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0007-4_3",
+  "title": "Changed the naming convention for image files when pasting them into the Attachments section. If a file that already exists in the system is pasted within this section, its…",
+  "plainTextOriginal": "• Changed the naming convention for image files when pasting them into the Attachments section. If a file that already exists in the system is pasted within this section, its system name is preserved. However, when a user pastes a screenshot, the file name is defined by the currently opened internet browser. Additionally, if a user attaches a file with a name that has already been added to the section, a sequence number in parentheses is added to its name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "20d2dbc0be69dc0f33353388ba729cc1ec607cc476c78425233402e04bc9b364",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

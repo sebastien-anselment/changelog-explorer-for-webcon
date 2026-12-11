@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.327",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "3.7",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    12
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.7",
+  "entryKey": "0021-3_7",
+  "title": "Optimized the number of entries added to the SOLR indexing queue for a workflow instance when executing the Add privileges and Remove privileges actions.",
+  "plainTextOriginal": "• Optimized the number of entries added to the SOLR indexing queue for a workflow instance when executing the Add privileges and Remove privileges actions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "32a0f0a5c88e3bf114b4c0a7af17a1a5e618cf2891370e13a623693b3d132aa0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.127",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0018-5_4",
+  "title": "Fixed an issue that caused the instance history to omit certain actions.",
+  "plainTextOriginal": "• Fixed an issue that caused the instance history to omit certain actions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d0e1b5e2a2e153f115e6e40b19e303352489eaa36269dd3c078c306d116b57a7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

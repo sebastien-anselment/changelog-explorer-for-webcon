@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.111",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Data sources",
+  "section": "5.1",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    127
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0007-5_1",
+  "title": "Toggling this checkbox will add the ValidateConnection=true parameter to the Oracle connection string. Thanks to this, connections from the connection pool will be validated…",
+  "plainTextOriginal": "• Toggling this checkbox will add the ValidateConnection=true parameter to the Oracle connection string. Thanks to this, connections from the connection pool will be validated before being used. In cases where the connection is lost (e.g. through proxy) it will not cause an error, but a new connection will be opened instead.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "27bfd2e4e14781e6c8b27abbea893f8dde84f108f8a3e90363571912d2f89798",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

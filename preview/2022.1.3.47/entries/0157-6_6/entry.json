@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.6",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    233
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0157-6_6",
+  "title": "Fixed a typo in the action Verify attachment's signature.",
+  "plainTextOriginal": "• Fixed a typo in the action Verify attachment's signature.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1335308cecb405ae835bb90c7f76356f6cf50a3f0ab8170f21100c9a0bb618ac",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

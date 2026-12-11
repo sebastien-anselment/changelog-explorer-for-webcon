@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "6.9",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    235
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0178-6_9",
+  "title": "Fixed an issue with the Outlook Add-In that occurred when remotely connecting to a machine w Windows Server 2016.",
+  "plainTextOriginal": "• Fixed an issue with the Outlook Add-In that occurred when remotely connecting to a machine w Windows Server 2016.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8df7753d1c1063b23d08fe44e431b4c6bcf461270e80207d8e983f4f93ffb890",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

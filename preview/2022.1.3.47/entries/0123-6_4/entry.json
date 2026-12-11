@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    231
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0123-6_4",
+  "title": "Fixed an error where an archive database was defined in the process but did not exist in the environment. In the Settings tab of a process, in the Archive section, the Archive…",
+  "plainTextOriginal": "• Fixed an error where an archive database was defined in the process but did not exist in the environment. In the Settings tab of a process, in the Archive section, the Archive database setting would reset itself to <None> without indicating to the user that changes were made to the process (i.e. no asterisk next to the process node).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1ad96fe209eb048cce9f87460ac52bc9c6868b784d4354d0466c48dad9e8be6c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

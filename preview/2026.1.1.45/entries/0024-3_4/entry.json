@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Mobile app",
+  "section": "3.4",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    204
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0024-3_4",
+  "title": "The older version of the mobile app – WEBCON BPS 2022 – will be removed from the store. It will be available for downloading only until the end of 2025.",
+  "plainTextOriginal": "• The older version of the mobile app – WEBCON BPS 2022 – will be removed from the store. It will be available for downloading only until the end of 2025.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d0f53f07e70d7a7cb60c2b49e1f40a862a411ddfe1798b518c8d1867c564e2d9",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

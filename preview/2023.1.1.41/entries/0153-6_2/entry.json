@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    324
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0153-6_2",
+  "title": "Added message „Element was modified on another workstation. Refresh browser window.” displayed when trying to save an instance modified on a different workstation. The message is…",
+  "plainTextOriginal": "• Added message „Element was modified on another workstation. Refresh browser window.” displayed when trying to save an instance modified on a different workstation. The message is displayed in a modal window that requires pressing the OK button.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "449ee4ba1b971ddc61f9c0d7d91d5772b00be971b2c68ac536b7ebfb5f172b39",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

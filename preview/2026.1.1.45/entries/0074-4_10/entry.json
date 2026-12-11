@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Mobile app",
+  "section": "4.10",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    214
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.10",
+  "entryKey": "0074-4_10",
+  "title": "Changed the minimum required screen width for mobile devices from 425 px to 768 px, at which point the preview of certain elements (such as Reports and search results) will be…",
+  "plainTextOriginal": "• Changed the minimum required screen width for mobile devices from 425 px to 768 px, at which point the preview of certain elements (such as Reports and search results) will be displayed in the sidebar. For narrower screens, users will be redirected to a new window instead.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3a35617e2c302970a9c8aca8cdaafd96fab3b34e35a30458eb1eee9ec8941b88",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    17
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Workflow preview from the Information panel",
+  "section": "5.14",
+  "sectionTitle": "Workflow preview from the Information panel",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    306,
+    307
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.14",
+  "entryKey": "0090-5_14",
+  "title": "Introduced the ability to preview the workflow diagram from the Information panel. By clicking on the name of a selected step, user working with a form can now check the layout…",
+  "plainTextOriginal": "Introduced the ability to preview the workflow diagram from the Information panel. By clicking on the name of a selected step, user working with a form can now check the layout of workflow steps and paths.\nA window is then displayed with a preview of the workflow which can be scaled and moved as desired using the available buttons.\nThe current step of the workflow is additionally highlighted on the preview.\nThe functionality is available in Portal after checking the appropriate boxes of the new option Workflow diagram preview in the Standard areas tab of the Field matrix in WEBCON BPS Designer Studio.\nIf the form is in a step for which the availability of a workflow preview has not been selected on the Field matrix, this preview will not be available for any of the steps in that workflow.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 306,
+      "bbox": [
+        260.70001220703125,
+        156.78997802734375,
+        379.94000244140625,
+        517.5399780273438
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 307,
+      "bbox": [
+        125.31999969482422,
+        76.79998779296875,
+        515.260009765625,
+        303.89996337890625
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 307,
+      "bbox": [
+        131.6999969482422,
+        403.9599914550781,
+        508.92999267578125,
+        676.3099975585938
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6fb217f8d3d8077083bcf8a7b56d8257f1053e4d3ffa3afe274750e05cb5d9ea",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

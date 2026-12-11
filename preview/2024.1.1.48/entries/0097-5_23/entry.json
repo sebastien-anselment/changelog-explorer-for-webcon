@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Mobile app",
+  "section": "5.23",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    161
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.23",
+  "entryKey": "0097-5_23",
+  "title": "Improved gesture support for the application on iOS mobile devices. After the change, swiping toward the right edge of the screen will return the user to the previous application…",
+  "plainTextOriginal": "• Improved gesture support for the application on iOS mobile devices. After the change, swiping toward the right edge of the screen will return the user to the previous application page instead of the login page.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "90d101a6cc313ffc2f6995fc0d1897fef343466bd8566748e0a6ea9a91ca720b",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "2.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0007-2_1",
+  "title": "The location where several static WEBCON BPS files available publicly are hosted has been changed. This includes the IT Hit Edit Document Opener plugin installer which is used to…",
+  "plainTextOriginal": "• The location where several static WEBCON BPS files available publicly are hosted has been changed. This includes the IT Hit Edit Document Opener plugin installer which is used to edit attachments directly from the form. This plugin can now be found at: https://files.webcon.com/bps/webdavclient/plugins/. The plugin is installed for users when they first attempt to edit an attachment. In order for it to work correctly, please make sure that this address is not blocked on client computers.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c86342c665e3ffa1366c13b8c1c5e5ed5ead612a4b024ba6714448df5766b79c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

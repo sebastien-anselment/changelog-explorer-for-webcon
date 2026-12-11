@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    248
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0004-1_1",
+  "title": "Data sources that are used by Picker fields and Choice columns must contain at least two unique columns, one for each of the required column types: ID and Name. After updating…",
+  "plainTextOriginal": "• Data sources that are used by Picker fields and Choice columns must contain at least two unique columns, one for each of the required column types: ID and Name. After updating WEBCON BPS, it will not be possible to use data sources that contain only one column in the configuration of picker fields. If such a configuration exists, it will not be possible to update WEBCON BPS. Before updating, it is necessary to change the configuration of data sources and choice fields so that the data source contains at least two columns, and so that no column in used more than once in the configuration of form fields. The installer will verify the configuration of form fields. If issues are found, it will be necessary to manually change the configuration of the form fields shown.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "62725c8b3bfac0a83bdf5542db2254173081d55db3c11b7c2818a16c5af5399f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

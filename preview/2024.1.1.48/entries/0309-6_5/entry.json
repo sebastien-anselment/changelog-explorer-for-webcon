@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 24,
+  "pages": [
+    180
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0309-6_5",
+  "title": "Resolved an issue that resulted in the loss of saved translations for the Validate form action based on which the Action template was created.",
+  "plainTextOriginal": "• Resolved an issue that resulted in the loss of saved translations for the Validate form action based on which the Action template was created.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5add699621a9659c979bb1718cfee25042aae95b28a7ef618e8a00d7ad566292",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    67
+  ]
+}

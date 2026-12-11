@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    312
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0192-6_5",
+  "title": "Fixed an issue with setting values in Choice fields in Dropdown mode and Choice trees via the Change value of single field action. The action would not work if the form field was…",
+  "plainTextOriginal": "• Fixed an issue with setting values in Choice fields in Dropdown mode and Choice trees via the Change value of single field action. The action would not work if the form field was in read-only mode. The values of these form fields will be loaded regardless of their editability, as long as the form is in edit mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4703ae7b923ab5fa7bc8fbe139a1d387ed64b3f1e88f36bd96a7051e79bd9fa6",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    47
+  ]
+}

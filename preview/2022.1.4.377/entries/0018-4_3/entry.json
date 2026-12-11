@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.377",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    30
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0018-4_3",
+  "title": "Improved operation of Item list with column-based grouping enabled when editing a single row in OCR verification mode.",
+  "plainTextOriginal": "• Improved operation of Item list with column-based grouping enabled when editing a single row in OCR verification mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bf83f0febc723b491bb9812259c05185d41bad6a0f133f7b87adee3aff5216d3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

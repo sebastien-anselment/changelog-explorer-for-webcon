@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    24
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0090-6_5",
+  "title": "Fixed an issue that could occur when operations were performed concurrently on the same workflow instance, e.g. when a Timer was processing an instance while a user opened its…",
+  "plainTextOriginal": "• Fixed an issue that could occur when operations were performed concurrently on the same workflow instance, e.g. when a Timer was processing an instance while a user opened its form at the same time. In such cases, the technical message “The database operation was expected to affect 1 row(s)…” could be displayed during a path transition or recorded in the instance History. Such conflicts are now handled correctly. If the conflict occurs again, users are shown a message informing them that the instance is being checked out for editing as part of another operation and that they should try again later.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "33cffe229c9e51e18a8847ea4e627bae51887b63aebfde6605fca619e69f1bcb",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    24
+  ]
+}

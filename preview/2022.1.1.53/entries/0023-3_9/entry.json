@@ -1,0 +1,58 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Adding new colors to the theme configuration",
+  "section": "3.9",
+  "sectionTitle": "Adding new colors to the theme configuration",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    305,
+    306
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.9",
+  "entryKey": "0023-3_9",
+  "title": "Two new colors have been added to the themes configuration in WEBCON BPS Portal – Main report color and Alternate report color.",
+  "plainTextOriginal": "Two new colors have been added to the themes configuration in WEBCON BPS Portal – Main report color and Alternate report color.\nColors will be used in graphic reports (data area) and in the calendar view (events).\nCalendar configuration – main report color:\nConfigured view:",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 305,
+      "bbox": [
+        104.9000015258789,
+        666.0039672851562,
+        537.489990234375,
+        722.8800048828125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 306,
+      "bbox": [
+        146.32000732421875,
+        150.78997802734375,
+        493.82000732421875,
+        441.9399719238281
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 306,
+      "bbox": [
+        95.05000305175781,
+        486.9800109863281,
+        535.7000122070312,
+        652.8800048828125
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "03de9d751900a7e24f1de692bcee1e2237ed959d3ecd45f25a62640260681b44",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

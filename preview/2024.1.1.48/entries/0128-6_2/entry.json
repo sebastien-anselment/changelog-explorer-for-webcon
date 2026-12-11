@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    165
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0128-6_2",
+  "title": "Increased the visibility of focus in WEBCON Dark theme that is available when selecting application from a drop-down menu available after clicking the Choose application button.",
+  "plainTextOriginal": "• Increased the visibility of focus in WEBCON Dark theme that is available when selecting application from a drop-down menu available after clicking the Choose application button.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "187c6245c7f48fdee08e278d8cb5389cd1619c837ad354ddca74c92e71948d1d",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    52
+  ]
+}

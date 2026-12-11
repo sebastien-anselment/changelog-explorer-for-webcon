@@ -1,0 +1,52 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New Designer Studio",
+  "section": "5.1",
+  "sectionTitle": "New Designer Studio",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    15,
+    16
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0049-5_1",
+  "title": "The new Designer Studio is now available – a business application design tool that runs entirely in a web browser, with no need to install or update software on the designer’s…",
+  "plainTextOriginal": "The new Designer Studio is now available – a business application design tool that runs entirely in a web browser, with no need to install or update software on the designer’s computer. The existing desktop application remains available under the new name Legacy Designer Studio.\nThe new Designer Studio can be launched by selecting Designer Studio from the Portal user menu. Access to the tool requires an appropriate Designer Studio license, as well as both System Administrator and Application Administrator permissions. Applications created in Legacy Designer Studio can be migrated to the new tool using the Move to Designer Studio (web interface) option available in Legacy Designer Studio, provided they do not use features that are not yet supported in the new Designer Studio.\nDetails of the new Designer Studio are available in its context-sensitive help.\nDesigner Studio Academy\nThe Designer Studio home page provides access to the Designer Studio Academy module (Tutorials and training), which offers interactive training on the basics of using the tool and building business applications. The tutorials guide users step by step through creating, configuring, and publishing the “Company Purchases” application, displaying tips directly in the Designer Studio interface and automatically verifying that each step has been completed correctly. Training progress is saved on the server, allowing users to continue in another browser or on another computer. New training modules will be added over time.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 15,
+      "bbox": [
+        85.07499694824219,
+        215.74697875976562,
+        510.2718505859375,
+        375.19580078125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 16,
+      "bbox": [
+        85.07499694824219,
+        76.75,
+        510.2718505859375,
+        236.90118408203125
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "27ff2bae03d26a3210a317a90c89935810eca37d671d9212ceb2651a12f8ce95",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15,
+    16
+  ]
+}

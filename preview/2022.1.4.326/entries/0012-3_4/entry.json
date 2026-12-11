@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.326",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    45
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0012-3_4",
+  "title": "The user login in the HotMailBox connection settings can now contain 200 characters (increased from 50).",
+  "plainTextOriginal": "• The user login in the HotMailBox connection settings can now contain 200 characters (increased from 50).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "00b96fd4f82a6bf17f8a584c4308c5d2626e3b3176647a83281ae0bde6296881",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

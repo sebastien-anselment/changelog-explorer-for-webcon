@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Before upgrading WEBCON BPS",
+  "section": "1.1",
+  "sectionTitle": "Before upgrading WEBCON BPS",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    186
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0004-1_1",
+  "title": "The version of the ASP.NET Core 2.1 component used by WEBCON BPS Portal has been changed to ASP.NET Core 6.0. The ASP.NET Core 6.0 Runtime - Windows Hosting Bundle component must…",
+  "plainTextOriginal": "• The version of the ASP.NET Core 2.1 component used by WEBCON BPS Portal has been changed to ASP.NET Core 6.0. The ASP.NET Core 6.0 Runtime - Windows Hosting Bundle component must be installed before the upgrade. The installer will validate the component version during the upgrade.\nNOTE: Changing libraries for the WEBCON BPS Portal component to ASP.NET Core 6.0 resulted in switching to the .NET Core CLR runtime environment. The .Net Core CLR environment does not support MS SQL server aliases. Consequently, it is necessary to use the MS SQL server's direct name in the WEBCON BPS Portal configuration files and in the definition of MSSQL database connections configured in WEBCON BPS Designer Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d2b9519cea98b591f9a6cb3d8de177fa307cc4c4d3f269af0a640de7bd43688c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

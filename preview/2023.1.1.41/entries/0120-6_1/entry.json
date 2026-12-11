@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    322
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0120-6_1",
+  "title": "Fixed an issue where it was possible to add attachments despite defining restrictions. Renaming of temporary files added by the WebDEV protocol is now blocked.",
+  "plainTextOriginal": "• Fixed an issue where it was possible to add attachments despite defining restrictions. Renaming of temporary files added by the WebDEV protocol is now blocked.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "486de21b5ae12b490285eedbfc5a0b5f14b0a2c147b405899d6dc852a08e0723",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 28,
+  "pages": [
+    251
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0253-6_3",
+  "title": "Fixed a bug causing images to display incorrectly in the History. An error occurred when adding an image to a Multiple lines of text form field running in Rich mode. Currently…",
+  "plainTextOriginal": "• Fixed a bug causing images to display incorrectly in the History. An error occurred when adding an image to a Multiple lines of text form field running in Rich mode. Currently, images added to this field are scaled to the column width in the Instance history.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c8592a0ae4832f5b14ea9d46534f8a236fd589ee1dd7bd6aa6d56dc9b90c64f8",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    54
+  ]
+}

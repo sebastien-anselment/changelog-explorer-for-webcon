@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.297",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    54
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0007-3_3",
+  "title": "Fixed an issue that prevented Mass notifications from being sent if they had Use custom send rules for user notifications enabled. The error occurred when using \"Date of task…",
+  "plainTextOriginal": "• Fixed an issue that prevented Mass notifications from being sent if they had Use custom send rules for user notifications enabled. The error occurred when using \"Date of task creation\" and \"Date of task modification\" properties.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4a87ed02cd02ab98983227aff747a4bbbf544786ff6626c609e8dcef8af79340",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,38 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "The “Remove a substitution” action",
+  "section": "2.6",
+  "sectionTitle": "The “Remove a substitution” action",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    275,
+    276
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.6",
+  "entryKey": "0005-2_6",
+  "title": "The operation of the “Remove a substitution” action has been changed. Currently, to remove a substitution you have to create a business rule that returns the ID of the instance…",
+  "plainTextOriginal": "The operation of the “Remove a substitution” action has been changed. Currently, to remove a substitution you have to create a business rule that returns the ID of the instance in which the substitution you want to remove has been created.\nThe action of removing a substitution allows to delete only those substitutions that were created with the \"Add a substitution\" action.\nPreviously configured actions will stop working and will have to be corrected manually.\nDuring the update, a prerequisite will appear that checks if there are any configured actions of removing a substitution. If so, the user will see a message informing that these actions need to be manually reconfigured to work properly.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 276,
+      "bbox": [
+        104.9000015258789,
+        111.8399658203125,
+        531.25,
+        374.3199768066406
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4b00684f8be8a6e3339350f831667be3a360834ce95f11c13a0e1b9a02556181",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

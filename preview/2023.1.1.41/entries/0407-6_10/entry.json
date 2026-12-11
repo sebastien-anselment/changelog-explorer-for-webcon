@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    343
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0407-6_10",
+  "title": "Fixed an issue that caused user synchronization and mass notifications to be triggered immediately after restarting the service. This problem occurred when an activation time was…",
+  "plainTextOriginal": "• Fixed an issue that caused user synchronization and mass notifications to be triggered immediately after restarting the service. This problem occurred when an activation time was defined in the schedule, and the service was restarted after this activation time (on the same day).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ccfcc9ad2ae94918a00a4222dcfd8689eb99d27afaf94a35be5772926ee8c0dc",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.76",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "3.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    101
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0010-3_4",
+  "title": "When editing a PDF file from the attachment context menu, the default application associated with PDF files will always be used. The window that asks the user to \"Select an app…",
+  "plainTextOriginal": "• When editing a PDF file from the attachment context menu, the default application associated with PDF files will always be used. The window that asks the user to \"Select an app to open this .pdf file\" will be skipped.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "48c6ad91ceda8fe3d3f4059448177c84a254217d292cad4e4828aa0fc52560c9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,31 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    63,
+    64
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0008-2_1",
+  "title": "The immutable component has been updated to version 4.3.9 due to the vulnerability patches: - CVE-2026-59880, CWE-407 - https://security.snyk.io/vuln/SNYK-JS-",
+  "plainTextOriginal": "• The immutable component has been updated to version 4.3.9 due to the vulnerability patches: - CVE-2026-59880, CWE-407 - https://security.snyk.io/vuln/SNYK-JS-\nIMMUTABLE-17900558 - CVE-2026-59879, CWE-190 - https://security.snyk.io/vuln/SNYK-JS- IMMUTABLE-17900573",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "643c439c9c7d821bcdc00141a2c0851c396275a15e458ae94dee87241c7ee724",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4,
+    5
+  ]
+}

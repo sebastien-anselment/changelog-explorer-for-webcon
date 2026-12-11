@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.7",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    70
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0048-5_7",
+  "title": "Fixed an issue that caused increased CPU usage during data import. Also fixed how logs are retrieved from the service when cloning a workflow in Studio, and increased the value…",
+  "plainTextOriginal": "• Fixed an issue that caused increased CPU usage during data import. Also fixed how logs are retrieved from the service when cloning a workflow in Studio, and increased the value range of the LastLogId parameter.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "decd8849541ed3acf26d9bca2651be46955b89cc1f89da114a57704ff9fc9790",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    70
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0011-5_2",
+  "title": "Improved the behavior of the task counter on the Portal home page. After the change, the Overdue tasks counter displays the correct value after setting filters in the My tasks…",
+  "plainTextOriginal": "• Improved the behavior of the task counter on the Portal home page. After the change, the Overdue tasks counter displays the correct value after setting filters in the My tasks list and returning to the home page.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "77c272d9a2555f1fd9dae4af5ee92089cb8b610f109913ebc3dc96cacc9de7bf",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

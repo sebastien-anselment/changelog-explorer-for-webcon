@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    259
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0333-6_5",
+  "title": "Improved the Clear Item list action import. Previously, the functionality failed to operate correctly after transfer to a different environment, due to a missing Item list mapping.",
+  "plainTextOriginal": "• Improved the Clear Item list action import. Previously, the functionality failed to operate correctly after transfer to a different environment, due to a missing Item list mapping.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "77ebc77f6af88f53f56982b80ab4299d05ce5bd525e617de63b1da5f0b8b3af5",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    62
+  ]
+}

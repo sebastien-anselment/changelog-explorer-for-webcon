@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.99",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    186
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0031-4_4",
+  "title": "If the Overwrite value box is checked in the configuration of the Update related workflow instance action, executing the action results in removing form fields with empty values…",
+  "plainTextOriginal": "• If the Overwrite value box is checked in the configuration of the Update related workflow instance action, executing the action results in removing form fields with empty values from the related workflow instance.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "09767f47e746bdfe16eedb579c2aa163a32556cbe83baa7c84cc34d0583321d0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/215?q=4a8ab29",
+  "changelogUrlType": "original"
+}

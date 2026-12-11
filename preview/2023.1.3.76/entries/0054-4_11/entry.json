@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.76",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "4.11",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    105
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.11",
+  "entryKey": "0054-4_11",
+  "title": "Instances started with REST API would enter dates into form fields in the wrong format. Fixed an issue with the format of dates entered into text fields via REST API.",
+  "plainTextOriginal": "• Instances started with REST API would enter dates into form fields in the wrong format. Fixed an issue with the format of dates entered into text fields via REST API.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f2ae0df0b879067fe9eacf41532b0a0d26ead347bca45899115bf66f043048ba",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

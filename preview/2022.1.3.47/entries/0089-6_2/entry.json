@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    228
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0089-6_2",
+  "title": "The user will now receive a clearer notification if their check-out of an instance is removed (checked in) by an admin.",
+  "plainTextOriginal": "• The user will now receive a clearer notification if their check-out of an instance is removed (checked in) by an admin.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c3ed4c1b9eeccb770c0d82d6c9d77dac88d5dc482113fe974dddc83ab7b2daa5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

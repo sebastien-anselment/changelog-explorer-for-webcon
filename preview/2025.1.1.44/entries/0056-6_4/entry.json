@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0056-6_4",
+  "title": "Fixed a bug where a Business rule created in the configuration of the Waiting for sub-workflows step in the Parent workflow replaced tag values from the context of the current…",
+  "plainTextOriginal": "• Fixed a bug where a Business rule created in the configuration of the Waiting for sub-workflows step in the Parent workflow replaced tag values from the context of the current Subworkflow instance.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "47f0c16c6704f358b7d1d80a3293c830a364e33c87724e5fab24716ce5411ac0",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

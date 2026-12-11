@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 32,
+  "pages": [
+    157
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0088-6_2",
+  "title": "Fixed a bug in the display of Multiple lines of text report columns in Append mode when the column view was limited to the First 100 characters. The bug caused key data, such as…",
+  "plainTextOriginal": "• Fixed a bug in the display of Multiple lines of text report columns in Append mode when the column view was limited to the First 100 characters. The bug caused key data, such as the date and author of the comment, to be hidden. After the fix, this type of data is not included in the 100-character limit.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "85b0037a4616ac6f70b82552acc16d71f7f53d5816981c1fb149a6cfef885954",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

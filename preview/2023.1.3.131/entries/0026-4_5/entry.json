@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.131",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    80
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0026-4_5",
+  "title": "Removed redundant line spacing in the formatted Item list column of the Multiple line of text type.",
+  "plainTextOriginal": "• Removed redundant line spacing in the formatted Item list column of the Multiple line of text type.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "37ec77d44c791b74e43bdae1c4a9ee0cc24dc8909af08fc444b1dcaeb4129c18",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

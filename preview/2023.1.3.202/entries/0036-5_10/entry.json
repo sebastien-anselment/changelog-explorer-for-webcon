@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.202",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    62
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.10",
+  "entryKey": "0036-5_10",
+  "title": "Fixed an issue with the Number of seconds allotted per operation when connecting to SOLR server parameter in the service configuration. The timeout was not being correctly…",
+  "plainTextOriginal": "• Fixed an issue with the Number of seconds allotted per operation when connecting to SOLR server parameter in the service configuration. The timeout was not being correctly increased above the default 300-second limit.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dc8d546be9c368bbb4917b61bc8f744ddd481b3e3c43296a2aad9fb46f6c1de9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

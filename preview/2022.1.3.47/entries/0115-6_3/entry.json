@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    230
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0115-6_3",
+  "title": "Fixed an issue with attachment validation on workflow instances. Previously, in the case of the Item list form field for which the Local attachments column required in the start…",
+  "plainTextOriginal": "• Fixed an issue with attachment validation on workflow instances. Previously, in the case of the Item list form field for which the Local attachments column required in the start step was added, after going to the next workflow step, the message Attachment not found appeared despite adding an attachment.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b735770f499c46e1d8f362161f09d58192958ee93297046bf6fddf400cb1a672",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

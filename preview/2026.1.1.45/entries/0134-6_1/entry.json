@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    240
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0134-6_1",
+  "title": "Improved portal certificate generation for Portal-Service communication. Previously, a problem existed where, despite full certificate creation in memory, it might not have been…",
+  "plainTextOriginal": "• Improved portal certificate generation for Portal-Service communication. Previously, a problem existed where, despite full certificate creation in memory, it might not have been correctly utilized.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1b66e950bf24c203d9c9d0a69ca2d9d33f051ce9a39c6e330d0a0f2168b1caa2",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43
+  ]
+}

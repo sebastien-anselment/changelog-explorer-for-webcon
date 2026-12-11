@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    55
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0026-5_4",
+  "title": "Fixed a bug in the process import mechanism that caused associated authentication configurations to be imported even when overwriting the connection configuration was disabled.",
+  "plainTextOriginal": "• Fixed a bug in the process import mechanism that caused associated authentication configurations to be imported even when overwriting the connection configuration was disabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "30c2e38228c94edb8ea1bdb1bf7aded6a2a1cf1859bb1b691ae3b5f754e9b750",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=ff8a2d0",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.105",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "3.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    235
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0014-3_5",
+  "title": "Improved Global automations to save defaults for actions that do not require user configuration (e.g. Send standard email, Finish editing a file using OneDrive).",
+  "plainTextOriginal": "• Improved Global automations to save defaults for actions that do not require user configuration (e.g. Send standard email, Finish editing a file using OneDrive).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "af8cb633411cad93118d36f301a4067a81a597545214e9cfdcbc1454269d80bb",
+  "releaseDate": "2025-02-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

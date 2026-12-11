@@ -1,0 +1,74 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "AI Agents – digital workers in BPS processes",
+  "section": "5.1",
+  "sectionTitle": "AI Agents – digital workers in BPS processes",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    217,
+    218,
+    219
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0085-5_1",
+  "title": "Introduced a new capability in WEBCON BPS: AI Agents. These are intelligent digital workers whose purpose is to execute instructions described in natural language at the workflow…",
+  "plainTextOriginal": "Introduced a new capability in WEBCON BPS: AI Agents. These are intelligent digital workers whose purpose is to execute instructions described in natural language at the workflow step to which they are assigned.\nAI Agents can be added to a start, intermediate, system, or finish step. For every instance that enters that step, a new job will be added to the Jobs Queue. Jobs are then processed by the WEBCON Workflow Service.\nThe AI Agent understands the context of the form and the process it operates within. It can use both process metadata and attachments (however, it only works with values stored in the database, ignoring dynamic fields). Based on this information, it autonomously makes decisions and performs various actions, such as saving an instance, editing form field values, working with attachments, or following workflow paths. At the same time, the Agent respects the settings defined in the field matrix and may leave a required field empty if it is uncertain how to fill it in.\nIn Designer Studio, AI Agents are configured at the step level in the workflow editor. They can also be added and configured directly from the Workflow Designer. Simply click the AI Agent icon located in the bottom-left corner of the step to open the configuration with the AI Agent tab active. If an AI Agent has already been added, the icon will be colored.\nIn the current release, AI Agents support:\n• reading and writing form fields (including Item list), • saving workflow instances, • transitioning workflow paths, • reading attachments, • using knowledge from the internet (Grounding), An agent continuously monitors the job queue, analyzes jobs, and executes them according to the instruction in the language in which the job was defined. To do this, it selects appropriate tools (e.g., for editing form fields or working with attachments). If the instance is currently being edited by a user, the job is deferred. If the workflow has already left the step to which the job was assigned, the AI Agent removes the job from the queue. If an error occurs while saving the instance or following a path, it will be logged, and the AI Agent will not retry executing the job.\nA report called AI Agent Jobs Queue has been added, showing both completed jobs and those waiting in the queue (available under Reports → Basic reports). Changes made by an agent are recorded in the instance History as actions performed by the Service account.\nStatistics are also collected regarding the number of configured agents and successfully completed jobs. Agents are exported with the process package, included in the documentation, and can be deactivated at any time.\n• Designer Desk Agents can also be added in Designer Desk already at the prototyping stage (in this case, their configuration must be completed in Designer Studio after the prototype is published). Clicking the agent icon lets you create a new agent or—if one already exists—opens a side panel for editing.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 217,
+      "bbox": [
+        105.81999969482422,
+        488.1600036621094,
+        534.27001953125,
+        653.0599975585938
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 218,
+      "bbox": [
+        107.31999969482422,
+        76.79998779296875,
+        532.8200073242188,
+        388.22998046875
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 219,
+      "bbox": [
+        155.32000732421875,
+        78.25,
+        485.32000732421875,
+        226.75
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 219,
+      "bbox": [
+        133.14999389648438,
+        416.8800048828125,
+        534.0700073242188,
+        628.8299560546875
+      ]
+    }
+  ],
+  "imageCount": 4,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "97ff597d28f52a8e83591833a4ba7b2d687321086af059ea3ac10ec13309cf1b",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    20,
+    21,
+    22
+  ]
+}

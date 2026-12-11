@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 29,
+  "pages": [
+    180
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0314-6_5",
+  "title": "Improved creation of a URL in the Invoke REST Web Service action when the request suffix consists only of parameters.",
+  "plainTextOriginal": "• Improved creation of a URL in the Invoke REST Web Service action when the request suffix consists only of parameters.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a70ad094e3e70da6a32be7e227c2eba52165f578ccb1364b0ef6835e4bddd9d5",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    67
+  ]
+}

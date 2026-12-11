@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0061-5_5",
+  "title": "Fixed an issue that prevented copying and pasting form fields within a process.",
+  "plainTextOriginal": "• Fixed an issue that prevented copying and pasting form fields within a process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2787566b92e307a5a663e8dae9359530f85157aa0f5d2477d49deea1dea4ca2e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

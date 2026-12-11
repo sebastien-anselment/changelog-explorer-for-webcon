@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    230
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0207-6_10",
+  "title": "Fixed the logging of the HotMailBox module in the Service by enhancing the handling of errors related to retrieving attachments to e-mails sent from the HotMailBox module.",
+  "plainTextOriginal": "• Fixed the logging of the HotMailBox module in the Service by enhancing the handling of errors related to retrieving attachments to e-mails sent from the HotMailBox module.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9223efd0c072d1119d26bcd939388c344c79f91b4fce2c5624696dfc9c01e2bf",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

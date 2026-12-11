@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 50,
+  "pages": [
+    335
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0312-6_4",
+  "title": "Fixed a bug in downloading the profile pictures of users when synchronizing them with Azure Active Directory.",
+  "plainTextOriginal": "• Fixed a bug in downloading the profile pictures of users when synchronizing them with Azure Active Directory.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "20833d19076f7d989d273f0e356a17c222b89d1da6d10d7c86fb73aae3192205",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

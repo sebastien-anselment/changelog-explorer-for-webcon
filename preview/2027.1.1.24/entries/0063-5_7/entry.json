@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Mobile app",
+  "section": "5.7",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    20
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0063-5_7",
+  "title": "As a result of these changes, the application logging system now records, among other things, key events related to signing in to the application, authorization via push…",
+  "plainTextOriginal": "• As a result of these changes, the application logging system now records, among other things, key events related to signing in to the application, authorization via push notifications, communication with Portal, and the handling of notifications and deep links. Event log entries can be viewed in the application, exported to a JSON file, or deleted.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b00f3fef6993d4aef00847bb0fa00b5d9cf1b09fde487868e5b013e1343b94fc",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    20
+  ]
+}

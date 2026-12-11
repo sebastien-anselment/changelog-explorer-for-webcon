@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.289",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    27
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0020-5_4",
+  "title": "Fixed a bug that occurred after cloning a workflow that contained an automation with the FOR EACH operator. The bug appeared when attempting to open the configuration window of…",
+  "plainTextOriginal": "• Fixed a bug that occurred after cloning a workflow that contained an automation with the FOR EACH operator. The bug appeared when attempting to open the configuration window of the cloned automation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f3a945222ad98356ea5b30ced479c022271e1c478800b13e94fe89110a39b576",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

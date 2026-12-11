@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.84",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "5.8",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    138
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0030-5_8",
+  "title": "Fixed an error that appeared when creating a new profile in the mobile app. The error was related to WEBCON BPS license checking.",
+  "plainTextOriginal": "• Fixed an error that appeared when creating a new profile in the mobile app. The error was related to WEBCON BPS license checking.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e678d04c2fcffe577526b257a8e5616dbd5bbd0335599eb03fcada1c3b080d80",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

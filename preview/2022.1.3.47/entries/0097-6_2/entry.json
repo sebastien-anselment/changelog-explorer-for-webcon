@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 21,
+  "pages": [
+    229
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0097-6_2",
+  "title": "Fixed an issue that caused incorrect filtering of search results in WEBCON BPS Portal after pressing Back in the browser window. After going to a workflow instance, the results…",
+  "plainTextOriginal": "• Fixed an issue that caused incorrect filtering of search results in WEBCON BPS Portal after pressing Back in the browser window. After going to a workflow instance, the results were limited to the context of the application from which the opened instance originated.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3c27a685e3e5f282dcf1cd5adfc47d774de49307366200e2cc9e3156bbd0326e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

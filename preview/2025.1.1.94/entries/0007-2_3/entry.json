@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.94",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "2.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    239
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0007-2_3",
+  "title": "Fixed an issue that caused deleted Microsoft Teams groups to be synchronized to the group list in the system.",
+  "plainTextOriginal": "• Fixed an issue that caused deleted Microsoft Teams groups to be synchronized to the group list in the system.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f1bfd998854eb8bc2223c4085fac5907f705b0188eb96fe74d5c943a9ef06d24",
+  "releaseDate": "2025-02-13",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/319?q=79d11b1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

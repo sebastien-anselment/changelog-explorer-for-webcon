@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.288",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "4.6",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    65
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0020-4_6",
+  "title": "Fixed a bug that caused multiplication of the request value on the Swagger endpoint list after invoking the Rest Web Service data source.",
+  "plainTextOriginal": "• Fixed a bug that caused multiplication of the request value on the Swagger endpoint list after invoking the Rest Web Service data source.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a0807d951bf17772dda0d7b1a56f998e06461ccc6ae008fdec5f9edbc199207e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

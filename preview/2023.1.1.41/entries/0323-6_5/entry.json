@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    336
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0323-6_5",
+  "title": "Fixed a bug that prevented Send a custom email action from working properly when Exchange Online – Microsoft Graph was specified as Server type in Configuration of sending…",
+  "plainTextOriginal": "• Fixed a bug that prevented Send a custom email action from working properly when Exchange Online – Microsoft Graph was specified as Server type in Configuration of sending emails. After the update, users will receive Delivery notification and Read notification as configured for the action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2f0a558ec8ed1394ba5ed761cbbffc56c0a13a74113efcb033ed8a75aa84fd44",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

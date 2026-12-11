@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.269",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.1",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    34
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0009-4_1",
+  "title": "In the case of the Entra ID (AAD) service, added the possibility of synchronizing Member-type users whose UPN identifier includes the phrase \"#EXT#\". In such cases, the user's…",
+  "plainTextOriginal": "• In the case of the Entra ID (AAD) service, added the possibility of synchronizing Member-type users whose UPN identifier includes the phrase \"#EXT#\". In such cases, the user's main e-mail address is utilized as the BPS ID. Additionally, for all synchronization types, the system now skips users whose BPS ID contains the \"#\" character.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "451ab4ff7c01275e1d710bd5c5a4a5375addf1d9d85f2a8527ab85280fa7333e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

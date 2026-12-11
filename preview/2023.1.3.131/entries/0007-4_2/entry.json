@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.131",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    79
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0007-4_2",
+  "title": "Restored the ability to save changes to the Table report, even if there are errors in the configuration of its column coloring based on a condition.",
+  "plainTextOriginal": "• Restored the ability to save changes to the Table report, even if there are errors in the configuration of its column coloring based on a condition.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1aca251b2799e79379d68944a2720efad995a6200210b588fde67229671bccf7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

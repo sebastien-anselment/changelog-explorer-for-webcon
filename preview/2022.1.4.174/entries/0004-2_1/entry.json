@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.174",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "2.1",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    102
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "While the instance signature contained diacritical marks, such as \"ą\", searching for it in a Choice field configured in Autocomplete mode was possible only after replacing such a…",
+  "plainTextOriginal": "• While the instance signature contained diacritical marks, such as \"ą\", searching for it in a Choice field configured in Autocomplete mode was possible only after replacing such a character with a letter from the Latin alphabet (e.g. \"ą\" with \"a\"). The feature is no longer available, and now signatures can be searched by their original wording.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "23c2a03635700132eb437ccb459cd6ec56d064618aa611d802f1c30191198597",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

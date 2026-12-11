@@ -1,0 +1,74 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Access authorization on the form",
+  "section": "5.5",
+  "sectionTitle": "Access authorization on the form",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    287,
+    288,
+    289
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0064-5_5",
+  "title": "It is now possible to authorize access to form fields analogously to authorizing path transition. This aims to add an additional layer of security for sensitive/confidential…",
+  "plainTextOriginal": "It is now possible to authorize access to form fields analogously to authorizing path transition. This aims to add an additional layer of security for sensitive/confidential information on the form. The option is found in the Visibility tab of form field, group, and tab configuration.\nJust like in path authorization, the authorization methods are defined by the administrator under System settings → Global parameters → Security.\nThese methods are SMS, Email, and Mobile app.\nThe authorization session for form fields is shared with the path authorization session.\nThe form field access authorization behaves in two general ways, depending on the mode in which the form is being displayed – Edit or View.\nForm in edit mode\nOpening the form in edit mode will require the user to authorize access through one of the available methods. This is to ensure that form and business rules work correctly.\nOn the form that is saved (i.e. not in the start step), form fields, groups, and tabs will be hidden under the authorization button:\nClicking this button reveals the form field, as long as the access authorization sessions is still valid. If the Periodically require option is chosen, the access authorization is valid for a defined period (5 minutes by default). When the session is valid, the user may reveal any number of form fields with the Periodically require option.\nIf the Always require option is chosen, each form field with this configuration needs to be authorized separately to be viewed. This will also refresh the session for Periodically require fields.\nForm in View mode (read-only)\nIn read-only mode, the preliminary access authorization when opening the form is not required. Access authorization to fields with the Periodically require option will\nauthorize access to any number of fields with this access authorization method – within the allowed timeframe.\nThe Always require option will require each form field with this configuration to be authorized separately, but it will additionally refresh all fields using the Periodically require option, if they are also used on the form.\nConfiguration\nThere are certain limitations for form fields with access authorization enabled. Form fields used in Reports, Dashboards, or as distinguishers cannot have access authorization enabled on them.\nBecause groups and tabs can also have access authorization, placing a field that is being used in one of the restricted areas will not be possible.\nAdditionally, access authorization cannot be configured on fields that use custom controls (SDK).\nAccess authorization does not work on shared instances – the authorization button is grayed out and displays info that authorization is not possible.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 287,
+      "bbox": [
+        109.94999694824219,
+        436.2569580078125,
+        530.699951171875,
+        653.1923828125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 288,
+      "bbox": [
+        106.94999694824219,
+        76.75000762939453,
+        533.7000122070312,
+        139.80502319335938
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 288,
+      "bbox": [
+        159.8249969482422,
+        272.9730224609375,
+        480.27496337890625,
+        461.27899169921875
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 288,
+      "bbox": [
+        107.77499389648438,
+        508.96197509765625,
+        532.90673828125,
+        558.6028442382812
+      ]
+    }
+  ],
+  "imageCount": 4,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0c30b0583fb33649c14da77146574c0a5595517844a7611fb0cd757bbd6bfc45",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    22,
+    23,
+    24
+  ]
+}

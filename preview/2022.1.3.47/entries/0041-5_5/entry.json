@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Default user avatars",
+  "section": "5.5",
+  "sectionTitle": "Default user avatars",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    205
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0041-5_5",
+  "title": "Added display of default avatars for users who do not have their own profile picture. The avatar will contain the user’s initials and will appear if the display name is at least…",
+  "plainTextOriginal": "Added display of default avatars for users who do not have their own profile picture. The avatar will contain the user’s initials and will appear if the display name is at least two letters long.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 205,
+      "bbox": [
+        210.77999877929688,
+        380.9100036621094,
+        429.8699951171875,
+        470.30999755859375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e9a9f179f9cbb31e39f9a6aadec1baa21d82037eb7662d98daaa1eb47f85b59a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

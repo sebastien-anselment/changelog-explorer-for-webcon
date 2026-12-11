@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0303-6_9",
+  "title": "Fixed an issue in the [AdminServiceLogs] service logs where the [SL_Role] column was populated exclusively with NULL values. The column now contains the correct values.",
+  "plainTextOriginal": "• Fixed an issue in the [AdminServiceLogs] service logs where the [SL_Role] column was populated exclusively with NULL values. The column now contains the correct values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ca1c46a0cc078ee96c2e6a0a24a7486a0b36cc1f82693fcb022f650b934aed47",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

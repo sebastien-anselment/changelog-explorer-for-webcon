@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    162
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0140-6_4",
+  "title": "Fixed a process export error that occurred as a result of deselecting an application checkbox in the list of exported elements, going to the Plugin packages selection step, and…",
+  "plainTextOriginal": "• Fixed a process export error that occurred as a result of deselecting an application checkbox in the list of exported elements, going to the Plugin packages selection step, and then returning to the Related element step in the wizard.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a0dc8f23481aafaf012991c856fadaed2e96423c61858e296675f60f031d3362",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

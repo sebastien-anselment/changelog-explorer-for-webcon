@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    168
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0202-6_7",
+  "title": "After choosing the address/location of a WSDL, if there is an error when processing the WSDL, any errors will be displayed in a pop-up window.",
+  "plainTextOriginal": "• After choosing the address/location of a WSDL, if there is an error when processing the WSDL, any errors will be displayed in a pop-up window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fb3e742a59e05607dbc71c11a0ca563cdd00a944508a385c078e458eaf679800",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

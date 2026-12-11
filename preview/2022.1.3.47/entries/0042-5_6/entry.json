@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Improved Chart form field",
+  "section": "5.6",
+  "sectionTitle": "Improved Chart form field",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    206
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0042-5_6",
+  "title": "After the system upgrade, users will be able to set the same color scheme for both the Chart type form field and the chart type view on reports. The appearance of the Chart form…",
+  "plainTextOriginal": "After the system upgrade, users will be able to set the same color scheme for both the Chart type form field and the chart type view on reports. The appearance of the Chart form field control on the form has been changed. The configuration of the form field remains unchanged.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 206,
+      "bbox": [
+        104.9000015258789,
+        189.8399658203125,
+        535.02001953125,
+        505.5099792480469
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4adda6dcb73f9a1c0d115d99cd7406abfdd0cd86214ccd1f3cb41dc779b832ec",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

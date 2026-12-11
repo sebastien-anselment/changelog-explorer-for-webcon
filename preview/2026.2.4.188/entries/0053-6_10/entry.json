@@ -1,0 +1,31 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.10",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    37,
+    38
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0053-6_10",
+  "title": "Fixed issues in the OpenAPI specification of the WEBCON public API related to enum definitions and authentication configuration. The specification has also been",
+  "plainTextOriginal": "• Fixed issues in the OpenAPI specification of the WEBCON public API related to enum definitions and authentication configuration. The specification has also been\noptimized to include only models referenced by endpoints. As a result, the document is smaller, complies with the OpenAPI standard, and can be correctly validated and imported into external tools.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "683e2bed15ef00eea5e8695791923e4ed1abdca2727fc29931722771c80399ae",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=e4e4eeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12,
+    13
+  ]
+}

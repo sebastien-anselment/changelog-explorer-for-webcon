@@ -1,0 +1,64 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "AI Process builder in Designer Desk",
+  "section": "5.1",
+  "sectionTitle": "AI Process builder in Designer Desk",
+  "kind": "narrative",
+  "ordinal": 2,
+  "pages": [
+    174,
+    175,
+    176
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0042-5_1",
+  "title": "It is now possible to use artificial intelligence to automatically create application prototypes in WEBCON BPS Designer Desk.",
+  "plainTextOriginal": "It is now possible to use artificial intelligence to automatically create application prototypes in WEBCON BPS Designer Desk.\nNote: the functionality requires an additional dedicated license. For more information, see the \"Rules for using AI functionalities\" section.\nHome page\nWEBCON BPS Designer Desk has undergone significant visual and functional changes. A new Start with AI button has been added to the home page. After pressing the button, a text box appears where the user can interact with the AI assistant by entering information about the application prototype they would like the assistant to help them create. The message cannot exceed 5,000 words. (Once pressed, the button is no longer active.)\nAfter clicking Generate, AI creates a prototype of the given business application, designing a process, workflow, form, etc. for it.\nPrototype development\nAfter the application prototype is automatically generated, a page with the design of its workflow opens. In addition, the AI Assistant window is displayed on the right side, which allows the user to continue the conversation with the AI assistant and give it further commands to modify the created application prototype.\nThe application prototype created in this way can be edited both manually and with the help of artificial intelligence. The AI Assistant window can also be opened by clicking the stars icon in the top menu or by selecting the dedicated button on the prototype home page.\nThis option is also available for existing prototypes and can be used to automatically modify or reconfigure them.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 175,
+      "bbox": [
+        126.6500015258789,
+        76.75,
+        513.304443359375,
+        254.49856567382812
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 175,
+      "bbox": [
+        122.1500015258789,
+        410.34100341796875,
+        517.5137939453125,
+        601.5910034179688
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 176,
+      "bbox": [
+        135.65000915527344,
+        76.75,
+        504.17401123046875,
+        341.7593688964844
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e8d77a7ecba81f87ba5bf6c42c525890333402f9e61285b748a80c128395edc9",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11,
+    12,
+    13
+  ]
+}

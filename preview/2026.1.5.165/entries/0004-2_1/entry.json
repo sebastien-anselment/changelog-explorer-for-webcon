@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.5.165",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    141
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "The dompurify component has been updated to version 3.3.3 due to the vulnerability patches: CVE-2026-0540, CWE-79 - https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY- 15371376…",
+  "plainTextOriginal": "• The dompurify component has been updated to version 3.3.3 due to the vulnerability patches: CVE-2026-0540, CWE-79 - https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY- 15371376 CVE-2025-15599, CWE-79 - https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY-15371386.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c6a262c255d8084cf7d68cc3eaa63c59cfe80f9ad8c0c89b3b88067eb10784fd",
+  "releaseDate": "2026-03-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/418?q=712f56f",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

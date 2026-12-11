@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "5.12",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0042-5_12",
+  "title": "Fixed an error in mobile applications (iOS and Android) that prevented logging in by a user other than the previously logged in user. The error also occurred when logging in…",
+  "plainTextOriginal": "• Fixed an error in mobile applications (iOS and Android) that prevented logging in by a user other than the previously logged in user. The error also occurred when logging in using a different authentication provider than the one previously selected. • Fixed an error that prevented the use of the Android mobile application when a user did not agree to grant access to multimedia and location. • Improved the display of report views on mobile devices. • Improved handling connection error to WEBCON BPS in a local network when an application user does not give consent to access local network resources. Added a message informing a user about the need to check the application privileges. • Fixed an attachment preview error appearing in mobile applications (iOS and Android). After selecting the option to preview the attachment and then closing it - there was no option to scroll the form. • Fixed an error where it was not possible to create a profile remotely in the mobile application (Android). Fixed logging into a profile created automatically in the mobile application (Android).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "744aca6705dfbb0acffceac1681018c3c7cc5f0614c220db75d905e67b701d68",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

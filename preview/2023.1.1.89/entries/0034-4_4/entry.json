@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.89",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    237
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0034-4_4",
+  "title": "Fixed the \"SqlException: Snapshot isolation transaction failed...\" exception that sometimes occurred when triggering cyclical actions.",
+  "plainTextOriginal": "• Fixed the \"SqlException: Snapshot isolation transaction failed...\" exception that sometimes occurred when triggering cyclical actions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f21f5d2234cb59bcf775519c7038068b1d2b793ba8a9e4427a0634e67cff8ddf",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/195?q=7a0fa7e",
+  "changelogUrlType": "original"
+}

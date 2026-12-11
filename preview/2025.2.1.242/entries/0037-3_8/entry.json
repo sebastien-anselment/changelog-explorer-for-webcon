@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.242",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "3.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.8",
+  "entryKey": "0037-3_8",
+  "title": "Fixed an issue with exporting SearchIndex (SOLR) reports to Excel that occurred when the All option was selected in the Process field (Source section) of the report data source…",
+  "plainTextOriginal": "• Fixed an issue with exporting SearchIndex (SOLR) reports to Excel that occurred when the All option was selected in the Process field (Source section) of the report data source configuration window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3c2d0a3b6f92bfe2258d871644c320c5e05959fd954db368e550794122341f5f",
+  "releaseDate": "2025-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/348?q=0d6789f",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

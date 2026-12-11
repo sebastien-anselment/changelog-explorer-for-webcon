@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.152",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    225
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0014-4_2",
+  "title": "Fixed an issue that prevented the default Dashboard of an application from being refreshed. This error occurred when switching to an application in a different database, whose…",
+  "plainTextOriginal": "• Fixed an issue that prevented the default Dashboard of an application from being refreshed. This error occurred when switching to an application in a different database, whose default Dashboard had the same ID.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "28f38f0c967df704e6f8416af040468403c001614a6178183e91392fdca87ef5",
+  "releaseDate": "2025-04-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/325?q=0c60c5d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.231",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    48
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0005-2_1",
+  "title": "The following components have been been updated: - System.IdentityModel.Tokens.Jwt to version 6.35.0, - Microsoft.Identity.Client to version 4.61.3, due to vulnerability patches…",
+  "plainTextOriginal": "• The following components have been been updated: - System.IdentityModel.Tokens.Jwt to version 6.35.0, - Microsoft.Identity.Client to version 4.61.3, due to vulnerability patches: - CWE-362 https://security.snyk.io/vuln/SNYK-DOTNET-AZUREIDENTITY-7246762 https://security.snyk.io/vuln/SNYK-DOTNET-MICROSOFTIDENTITYCLIENT- 7246763.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9c6d8fd4ee42a9000971754af4d5196feea61286737bb4a6c08d93285d75b09a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.89",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    236
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0017-4_2",
+  "title": "Fixed a bug in importing values with ?10 decimal places from an MS Excel file into the Item list.",
+  "plainTextOriginal": "• Fixed a bug in importing values with ?10 decimal places from an MS Excel file into the Item list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "45275929fd6d904e126dad9103293d7bfb1c5c58197c33a0977072865a46b82c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/195?q=7a0fa7e",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 34,
+  "pages": [
+    107
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0255-6_4",
+  "title": "Fixed an issue that occurred when email messages were processed by the HotMailBox functionality. The issue occurred if, in the HotMailBox configuration window, in the Additional…",
+  "plainTextOriginal": "• Fixed an issue that occurred when email messages were processed by the HotMailBox functionality. The issue occurred if, in the HotMailBox configuration window, in the Additional fields settings field (Starting workflows settings tab), form fields associated with the selected form type were selected, but those fields belonged to a Group or Tab panel that was not associated with that form type or was marked as archived.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "229d172551635a5809f14f398236f5ec8b8338511f25d20aa3b07e3cc3fb3a99",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    37
+  ]
+}

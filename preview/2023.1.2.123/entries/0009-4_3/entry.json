@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.123",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    176
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0009-4_3",
+  "title": "Fixed an error that occurred when deleting an Item list row that was a Choice field (Popup search window). In case of an Item list with multiple rows of this type, an attempt to…",
+  "plainTextOriginal": "• Fixed an error that occurred when deleting an Item list row that was a Choice field (Popup search window). In case of an Item list with multiple rows of this type, an attempt to delete one of them resulted in unnecessary validation of other rows' values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3bb0b7dfaf59ee8dc908142641eb2b27088d514b99f2174dc6bdf782229bd889",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

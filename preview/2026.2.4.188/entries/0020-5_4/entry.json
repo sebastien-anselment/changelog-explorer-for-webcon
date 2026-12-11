@@ -1,0 +1,31 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Actions",
+  "section": "5.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    33,
+    34
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0020-5_4",
+  "title": "Added the Retry request after connection loss checkbox to the Invoke REST Web service action configuration. When selected, the request is automatically retried once. The retry is…",
+  "plainTextOriginal": "• Added the Retry request after connection loss checkbox to the Invoke REST Web service action configuration. When selected, the request is automatically retried once. The retry is performed only when an HttpIOException error\noccurs, for example, due to a connection being closed prematurely by a proxy server. The checkbox should only be selected when the external system can handle repeated requests without duplicating their effects.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "51acf15a8e4e277fbfac2e744368945e6f3e87a55c22a0bcb10e34b0b5737741",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=e4e4eeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8,
+    9
+  ]
+}

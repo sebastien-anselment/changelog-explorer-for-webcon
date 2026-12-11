@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.4",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    84
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0077-4_4",
+  "title": "Added support for values containing a semicolon in Choice fields (Popup search window and Autocomplete; the issue did not affect the Dropdown field) when configured for single…",
+  "plainTextOriginal": "• Added support for values containing a semicolon in Choice fields (Popup search window and Autocomplete; the issue did not affect the Dropdown field) when configured for single selection. In this mode, the semicolon is ignored, allowing the value to be entered correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ad3bf27d1ce37fec6ddb5c94d7af1fbd2ab58cbc7a3702ea8360e87be1a3c372",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

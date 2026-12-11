@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    256
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0303-6_4",
+  "title": "Fixed a bug related to adding privileges to Form types. Due to the bug, when privileges were added to a specific individual or group and privileges for another individual or…",
+  "plainTextOriginal": "• Fixed a bug related to adding privileges to Form types. Due to the bug, when privileges were added to a specific individual or group and privileges for another individual or group were removed, the added privileges were not saved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "15ce7ce8bd165d796ebc3e3fb8114de8aba4b9026ee51340253d98c50c4a0849",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    59
+  ]
+}

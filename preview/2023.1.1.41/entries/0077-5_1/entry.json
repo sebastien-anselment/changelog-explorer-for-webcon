@@ -1,0 +1,102 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "WEBCON BPS Analytics",
+  "section": "5.1",
+  "sectionTitle": "WEBCON BPS Analytics",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    265,
+    266,
+    267,
+    268,
+    269,
+    270
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0077-5_1",
+  "title": "WEBCON BPS has gained a new feature for displaying statistical information about an application / a process. In Portal, users now have a dedicated Analysis node with tabs that…",
+  "plainTextOriginal": "WEBCON BPS has gained a new feature for displaying statistical information about an application / a process. In Portal, users now have a dedicated Analysis node with tabs that compile key figures and time series in the context of available applications. Also introduced is the ability to track trends on working with the system, as well as display a Heatmap for a selected application.\nKey application indicators\nThe Analysis node is a highly developed version of the previously available Insights node. The change affected not only the node’s name, but also its contents – as before, users will find Suggested workflow instances here, but now they also have a new Analytics option, including the Overview subnode.\nIndicators per process\nAfter clicking on Overview, users will see Key application indicators, and more precisely, the Per process tab, whose content will vary depending on the applications used and privileges granted.\nThe data of individual applications in the report are grouped and displayed according to the current state, in alphabetical order, just like in WEBCON BPS Designer Studio. When you click on an application, a list of its processes is expanded, and when you click on a process, a list of related workflows is displayed. Each such data set contains the following information:\n• Number of instances • Active instances, i.e. instances outside the final step • Ended instances, i.e. instances in the final step, either positive or negative • Number of active tasks • People involved, i.e. users who completed at least one tasks on their own and whose tasks are not canceled • Average task duration (applies only to completed tasks).\nBy default, global business administrator will see in the report the data of all processes and applications.\nSimilarly, business administrator of a process will see the data of only those processes to which they have access.\nIf a user does not have business administrator privileges to any process, Key application indicators report will not be visible to them.\nIn the upper right corner of the screen, there is a filter to narrow down the report view to the data of a selected application, process, workflow, or even a step.\nIndicators in time\nThe Overview subnode also has another tab named In time. It is a report that provides a visual representation of the most important information about working with applications, processes, workflows, and workflow instances in WEBCON BPS, organized over time. Here, users can check the number of individual instances, operations, and tasks, as well as the time spent on their processing and execution.\nIf the user has applied a filter that narrows down the displayed information in the first tab, for example, to a selected workflow, the filtering settings will be automatically inherited on the other tab. And vice versa – after setting the filter for In time, the data on the first tab will also be narrowed down accordingly.\nThe tab consists of the following indicators:\n• Newly created • Average processing time • Ended positively • Total number of operations on instances • Total form filling time • Average form filling time • Average task time • Instances: Newly created vs Ended • All people involved • Finished task count\nBy default, data from the last 90 days are presented. The user can independently define the period for which statistics will be displayed or choose one of the predefined ranges expressed in days, months, quarters, or years. A dedicated filter in the upper right corner of the tab is used for this purpose.\nAdditionally, it is possible to compare data from the corresponding Previous range (e.g. year-on-year), thus obtaining information on Trends for all presented parameters, i.e. related to the tasks performed and the time spent on them or working with the form, etc.\nAfter indicating the preferred time period in the filter, the data presented in all sections on the tab will be changed accordingly.\nAll the above features are also available from within the application. The filtering on both tabs is then automatically limited to that specific application, and the indicators prepared only on the basis of related statistical data.\nHeatmap\nIf user would like to analyze the statistics of a specific application, they can use an additional option, the so-called Heatmap. When this node is selected, the related workflow is displayed, with “hot” and “cold” points marked on it. Steps and paths are highlighted according to the frequency of their selection by the form user and the time spent on tasks, as shown in the legend below. The arrangement of steps and paths of such a workflow is as configured in WEBCON BPS Designer Studio – it is possible to alter it, but the changes made cannot be saved.\nUsers can choose from the following report types:\n• Step entry • Step re-entry • Time spent in step (total/average) • Task waiting time • Form filling time (total/average) • Overdue tasks\nDepending on the selected report type, an integer or timestamp (to the nearest 1 hour, minute, or second) value is displayed in the upper left corner of the step and next to the path.\nThe report can be filtered by: users who had tasks assigned in the process (applies only to the last three report types in the list), workflow (the first workflow of the first application process is displayed by default), and by period.\nNote: if necessary due to country-specific legal restrictions, filtering by users can be disabled by setting “0” for the TopUsersEnabled global parameter in the configuration database (the default value is “1”).\nBy moving the slider on the legend, users can change the range of values presented on workflow steps and paths. Additionally, by properly setting the Show values button, it is possible to display the workflow according to individual preferences – with or without numerical data.\nPlease note that ONLY users with WEBCON Advanced Analytics Framework license have access to analytical reports and indicators as part of this new feature.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 265,
+      "bbox": [
+        111.81999969482422,
+        456.6200256347656,
+        528.2999877929688,
+        657.27001953125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 266,
+      "bbox": [
+        247.1999969482422,
+        380.41998291015625,
+        393.42999267578125,
+        588.1699829101562
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 267,
+      "bbox": [
+        110.30000305175781,
+        76.79998779296875,
+        530.3499755859375,
+        360.6899719238281
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 268,
+      "bbox": [
+        196.1999969482422,
+        76.79998779296875,
+        444.44000244140625,
+        324.0999755859375
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 269,
+      "bbox": [
+        104.9000015258789,
+        76.79998779296875,
+        526.2100219726562,
+        286.89996337890625
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 269,
+      "bbox": [
+        228.07000732421875,
+        440.9999694824219,
+        412.4200134277344,
+        741.6699829101562
+      ]
+    },
+    {
+      "file": "images/image-007.png",
+      "page": 270,
+      "bbox": [
+        104.9000015258789,
+        193.80999755859375,
+        525.6300048828125,
+        462.80999755859375
+      ]
+    }
+  ],
+  "imageCount": 7,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1a185ca6baa3785ed9c7071abea81bd51993030076e170b0873a9573de5e9642",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

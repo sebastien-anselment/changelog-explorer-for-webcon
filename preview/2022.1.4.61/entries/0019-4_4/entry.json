@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.61",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    147
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0019-4_4",
+  "title": "Fixed incorrect formatting of date and time returned by the business rule SELECT VALUES. The problem consisted in returning the date with an offset in relation to the time zone.…",
+  "plainTextOriginal": "• Fixed incorrect formatting of date and time returned by the business rule SELECT VALUES. The problem consisted in returning the date with an offset in relation to the time zone. Now, the rule returns dates in ISO format compatible with the system.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a53171ec8d9c18c4ae643e7f521c560d0df33808f91cba95ebb50a18ed85791c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

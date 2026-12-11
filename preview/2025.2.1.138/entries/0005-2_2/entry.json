@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Portal",
+  "section": "2.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    137
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0005-2_2",
+  "title": "A security measure has been implemented in the Search Everywhere search results by replacing HTML characters with safe equivalents in comment text. The exceptions are tags used…",
+  "plainTextOriginal": "• A security measure has been implemented in the Search Everywhere search results by replacing HTML characters with safe equivalents in comment text. The exceptions are tags used to format results, such as bolding and highlighting search terms. This change prevents the injection of unauthorized HTML code into the user interface.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2c9b07d6c174654b7c424c11a8db62c634bb91c584e3e86ea9991a3c14749f61",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=530b013",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

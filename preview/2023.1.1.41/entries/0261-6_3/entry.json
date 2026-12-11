@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 74,
+  "pages": [
+    332
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0261-6_3",
+  "title": "Fixed an issue that occurred when entering from an OCR project a value to a form field which is a number greater than or equal to 1,000,000.00 and whose thousands separator is a…",
+  "plainTextOriginal": "• Fixed an issue that occurred when entering from an OCR project a value to a form field which is a number greater than or equal to 1,000,000.00 and whose thousands separator is a period.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ede69118c559029006ff83571dd68506440074e4eb18b81c7a7dcbcd228d9cb4",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

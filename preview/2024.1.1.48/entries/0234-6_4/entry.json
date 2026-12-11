@@ -1,0 +1,31 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    173,
+    174
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0234-6_4",
+  "title": "Fixed a bug where the advanced configuration of the Person or group form field included an incorrect Name data source column and did not specify the available data range. The…",
+  "plainTextOriginal": "• Fixed a bug where the advanced configuration of the Person or group form field included an incorrect Name data source column and did not specify the available data range. The issue occurred at the application level after\nswitching the type of the global form field from the Choice field to the Person or group field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "489d96869af88765c086408930802c776e8365ee3a80ec1d2c04f3f5d0c4308c",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    60,
+    61
+  ]
+}

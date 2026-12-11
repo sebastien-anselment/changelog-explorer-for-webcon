@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    54
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0022-5_2",
+  "title": "Fixed a bug that occurred when adding user privileges in Portal’s administration mode. The problem could occur when Business rules referring to form field values were configured…",
+  "plainTextOriginal": "• Fixed a bug that occurred when adding user privileges in Portal’s administration mode. The problem could occur when Business rules referring to form field values were configured, for example rules restricting access to a transition path on a form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1dc1dba0d4bfb96b91f367f2eef1eeff994c147cced56f9ff8d4be3662141b49",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=ff8a2d0",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

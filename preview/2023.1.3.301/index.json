@@ -1,0 +1,353 @@
+{
+  "build": "2023.1.3.301",
+  "source": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 17,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To avoid interruptions in the system operation, make sure that WEBCON BPS licenses are up to date. To do this, verify the availability of the WEBCON BPS Server 2023 license in…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        16
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        16
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "The System.Text.Json component has been updated to version 8.0.5 due to the vulnerability patches: - CVE-2024-43485, CWE-407…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        17
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0004-3_1",
+      "title": "Fixed a bug that caused incorrect assignment of the SQL server type. This issue occurred when the loaded database configuration remained unchanged during the system update.",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        18
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-3_1/content.html",
+      "json": "entries/0004-3_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0005-3_2",
+      "title": "Restored the ability to take over tasks from people who are not direct reports of the user (e.g. subordinates of subordinates).",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        18
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-3_2/content.html",
+      "json": "entries/0005-3_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0006-3_2",
+      "title": "Improved filtering of column values for a report based on a SearchIndex source when the source contained similar values that differed only in case size.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        18
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-3_2/content.html",
+      "json": "entries/0006-3_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0007-3_2",
+      "title": "Fixed a bug that prevented a report from being displayed and its configuration from being changed if incorrect grouping settings were entered in the Private view of that report.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        18
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-3_2/content.html",
+      "json": "entries/0007-3_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0008-3_3",
+      "title": "Reworked how browsers suggest previously saved values into form fields, so the behavior is uniform across all browsers. This behavior was inconsistent for different browsers –…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        18
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-3_3/content.html",
+      "json": "entries/0008-3_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0009-3_4",
+      "title": "Improved validation of user data in webcon.pl\\svc.bps format in a non-domain environment, as well as connecting to and retrieving OUs and user data from such a domain when…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.4",
+      "categoryNumber": "3",
+      "sectionNumber": "3.4",
+      "categoryOrder": 3,
+      "pages": [
+        18
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-3_4/content.html",
+      "json": "entries/0009-3_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0010-3_4",
+      "title": "Fixed a bug that prevented correct connection between domains when user credentials were entered manually in the Active Directory synchronization configuration.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.4",
+      "categoryNumber": "3",
+      "sectionNumber": "3.4",
+      "categoryOrder": 3,
+      "pages": [
+        18
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-3_4/content.html",
+      "json": "entries/0010-3_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0011-3_4",
+      "title": "Fixed a bug that resulted in an unintended alteration to an SQL query after it was saved in the Expression editor. The error occurred if the tag used in the query contained a…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.4",
+      "categoryNumber": "3",
+      "sectionNumber": "3.4",
+      "categoryOrder": 3,
+      "pages": [
+        18
+      ],
+      "imageCount": 0,
+      "html": "entries/0011-3_4/content.html",
+      "json": "entries/0011-3_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0012-3_5",
+      "title": "Fixed a bug that caused the instance History logs to contain duplicate information about the processed attachments when executing the Generate/Update a Word file action. After…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "3.5",
+      "categoryNumber": "3",
+      "sectionNumber": "3.5",
+      "categoryOrder": 3,
+      "pages": [
+        18
+      ],
+      "imageCount": 0,
+      "html": "entries/0012-3_5/content.html",
+      "json": "entries/0012-3_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0013-3_5",
+      "title": "Fixed a bug where, after archiving an instance using the Archive workflow instances action, the instance still appeared in the Recent activities section of Portal. The bug was…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "3.5",
+      "categoryNumber": "3",
+      "sectionNumber": "3.5",
+      "categoryOrder": 3,
+      "pages": [
+        19
+      ],
+      "imageCount": 0,
+      "html": "entries/0013-3_5/content.html",
+      "json": "entries/0013-3_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0014-3_5",
+      "title": "Fixed a bug that resulted in doubling the execution of the SQL procedure in the course of the Change value of single field action. The implemented fix prevents queries utilizing…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "3.5",
+      "categoryNumber": "3",
+      "sectionNumber": "3.5",
+      "categoryOrder": 3,
+      "pages": [
+        19
+      ],
+      "imageCount": 0,
+      "html": "entries/0014-3_5/content.html",
+      "json": "entries/0014-3_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0015-3_6",
+      "title": "Improved the handling of queries in the SQL COMMAND rule. An error occurred when loading columns.",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "3.6",
+      "categoryNumber": "3",
+      "sectionNumber": "3.6",
+      "categoryOrder": 3,
+      "pages": [
+        19
+      ],
+      "imageCount": 0,
+      "html": "entries/0015-3_6/content.html",
+      "json": "entries/0015-3_6/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0016-3_6",
+      "title": "Fixed a bug where adding, removing, or cloning an Item list row did not refresh the configured rules for managing form field requiredness.",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "3.6",
+      "categoryNumber": "3",
+      "sectionNumber": "3.6",
+      "categoryOrder": 3,
+      "pages": [
+        19
+      ],
+      "imageCount": 0,
+      "html": "entries/0016-3_6/content.html",
+      "json": "entries/0016-3_6/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0017-3_7",
+      "title": "Improved performance of the database cleanup module for environments where full user synchronization has never been performed.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "3.7",
+      "categoryNumber": "3",
+      "sectionNumber": "3.7",
+      "categoryOrder": 3,
+      "pages": [
+        19
+      ],
+      "imageCount": 0,
+      "html": "entries/0017-3_7/content.html",
+      "json": "entries/0017-3_7/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

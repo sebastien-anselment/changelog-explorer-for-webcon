@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Rules",
+  "section": "4.7",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    129
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0058-4_7",
+  "title": "Changed the format in which business rules are saved in the database – from XML to JSON. Any existing configuration will be automatically converted to JSON.",
+  "plainTextOriginal": "• Changed the format in which business rules are saved in the database – from XML to JSON. Any existing configuration will be automatically converted to JSON.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8042a7b999d3abbda05bd604709bf92f730dacdca18cc5af0b48bdb9a4a8e2c1",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

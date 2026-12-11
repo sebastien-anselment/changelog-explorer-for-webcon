@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 28,
+  "pages": [
+    328
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0215-6_3",
+  "title": "Fixed an error that occurred when attempting to import Global field translations into a process form field and changing its type in the configuration.",
+  "plainTextOriginal": "• Fixed an error that occurred when attempting to import Global field translations into a process form field and changing its type in the configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "df0e494b003f5ab3e39bc7ab9b13c474f02917027d37f1f572aff0cc70816018",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "6.8",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0377-6_8",
+  "title": "Fixed missing translations in the Word Modern plugin installer.",
+  "plainTextOriginal": "• Fixed missing translations in the Word Modern plugin installer.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d3f9f9514f02f65346ef7529b1a3bff448dc8ac417922f90b07f9d9007762a6c",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    66
+  ]
+}

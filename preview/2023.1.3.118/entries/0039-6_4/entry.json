@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.118",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    93
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0039-6_4",
+  "title": "Fixed a bug that prevented users from entering values greater than \"1023\" in the Port field of the Configuration of sending e-mails when the selected server type was Exchange…",
+  "plainTextOriginal": "• Fixed a bug that prevented users from entering values greater than \"1023\" in the Port field of the Configuration of sending e-mails when the selected server type was Exchange on-premises/SMTP Server.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6f34790f0aaf12168687e6da1a976dce4d49dedfb972014737d8ac6972d37dc6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

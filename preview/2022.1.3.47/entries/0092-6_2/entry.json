@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 16,
+  "pages": [
+    228
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0092-6_2",
+  "title": "Fixed an issue with how the context variable Current user: Login was passed to reports that had the option to view the report from a subordinate's perspective enabled.",
+  "plainTextOriginal": "• Fixed an issue with how the context variable Current user: Login was passed to reports that had the option to view the report from a subordinate's perspective enabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4a76bd0ba4dd4c7c912b4bcb72ecbc80492cc694582c9086262f34672bd26c24",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

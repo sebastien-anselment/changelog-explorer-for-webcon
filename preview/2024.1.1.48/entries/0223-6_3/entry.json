@@ -1,0 +1,31 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 37,
+  "pages": [
+    172,
+    173
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0223-6_3",
+  "title": "Fixed a bug where the Choice field operating in Autocomplete mode automatically focused on the entered value. With this fix, not only is the mentioned bug resolved, but also…",
+  "plainTextOriginal": "• Fixed a bug where the Choice field operating in Autocomplete mode automatically focused on the entered value. With this fix, not only is the mentioned bug resolved, but also, after deleting the selected value in the\nChoice field, the focus is now redirected to the input field. Additionally, the focus color is now determined by the selected Portal theme.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d8df302249ee36b50042fc512cfab25bdad8d63bb806aa4d67bcdc3ee2768f40",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    59,
+    60
+  ]
+}

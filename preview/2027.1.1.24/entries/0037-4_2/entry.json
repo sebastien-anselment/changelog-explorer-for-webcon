@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    12
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0037-4_2",
+  "title": "Added a filter to the Lite CAL Settlements report in the Admin panel to display only users currently assigned a Lite CAL license. The filter is turned off by default.",
+  "plainTextOriginal": "• Added a filter to the Lite CAL Settlements report in the Admin panel to display only users currently assigned a Lite CAL license. The filter is turned off by default.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e7bef95be5663bc55b676f6c9368bbf871fd37e708b82258a6ab816dad8d0dc9",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

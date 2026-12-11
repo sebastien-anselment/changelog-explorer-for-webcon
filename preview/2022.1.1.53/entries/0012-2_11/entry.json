@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "WEBCON BPS Designer Desk",
+  "section": "2.11",
+  "sectionTitle": "WEBCON BPS Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    279
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.11",
+  "entryKey": "0012-2_11",
+  "title": "In order to prevent creating numerous separate workflows in the WEBCON BPS Designer Desk, the functionality of the \"start\" step tile has been changed. After dragging the start…",
+  "plainTextOriginal": "• In order to prevent creating numerous separate workflows in the WEBCON BPS Designer Desk, the functionality of the \"start\" step tile has been changed. After dragging the start step tile into the working area, it will disappear from the choice menu.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "47a6574a8250315271a1b7ca6a98a3c6f6d62717b37dcf4ec8dd4896fa93fa8f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

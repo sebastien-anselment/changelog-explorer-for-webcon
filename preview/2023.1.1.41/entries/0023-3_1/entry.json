@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    253
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0023-3_1",
+  "title": "The mechanism for activating license packages and downloading licenses online will now use only one single License activation Service: activation.webcon.com.",
+  "plainTextOriginal": "• The mechanism for activating license packages and downloading licenses online will now use only one single License activation Service: activation.webcon.com.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "548c04b4dd5adba1106360d58c0716f4fc454e1b135eda783052eda2a7836a5a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

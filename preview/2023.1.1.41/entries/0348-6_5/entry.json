@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 31,
+  "pages": [
+    338
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0348-6_5",
+  "title": "Fixed an issue with setting the end-time of all-day events set up using the Exchange events action – the action would not work correctly when using Microsoft Graph.",
+  "plainTextOriginal": "• Fixed an issue with setting the end-time of all-day events set up using the Exchange events action – the action would not work correctly when using Microsoft Graph.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "534082155a0e7c8127665bc4cd1160f892190d9c4eba19a29e2c70f584f1d1be",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

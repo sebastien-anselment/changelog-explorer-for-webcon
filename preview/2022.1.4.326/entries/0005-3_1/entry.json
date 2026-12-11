@@ -1,0 +1,38 @@
+{
+  "build": "2022.1.4.326",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Visibility of applications/processes when creating and editing substitutions",
+  "section": "3.1",
+  "sectionTitle": "Visibility of applications/processes when creating and editing substitutions",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    43,
+    44
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0005-3_1",
+  "title": "The rules for applications and processes that a user can specify when creating a substitution for themselves or another user have been changed. The update applies to both Task…",
+  "plainTextOriginal": "The rules for applications and processes that a user can specify when creating a substitution for themselves or another user have been changed. The update applies to both Task delegation substitutions and Working on behalf of substituted person with full access.\nThe list of applications and processes for which a substitution can be created varies for users with different privilege levels. The updated rules are as follows:\n If a user creates a substitution for themselves (using the New substitution for me option), they can select the processes where the substitution will be active based on the application privileges. This means that all processes within the application will be available for selection, provided that substitutions are enabled in the process configuration and the user has any application privileges. Process privileges for that user are not taken into account. The list of applications/processes is not limited by business entities.\n If a Superior creates a substitution for subordinates (following the subordinate structure configuration), then, as previously explained, they can select processes from all applications for which the subordinate, i.e., the replaced person, has any privileges. The list of applications/processes is not limited by business entities.\n If a System administrator or a user who is authorized to create substitutions for anyone creates a substitution for another person (using the Specified users for anyone option in the substitution configuration), they can select any processes with enabled substitutions among all applications. The administrator can also select any process with enabled substitutions when creating a substitution for themselves.\nThe same rules apply when editing an existing substitution.\nThe list of applications and processes available for creating or editing a substitution is updated each time the Replaced person is changed.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 44,
+      "bbox": [
+        130.8000030517578,
+        76.75,
+        509.52001953125,
+        452.5899963378906
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "42bd43b4f81f0c7fd7d5fe68f82ef05213eb3bfee38cb2f83d1262cd24715068",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

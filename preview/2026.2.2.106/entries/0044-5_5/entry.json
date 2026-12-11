@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    69
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0044-5_5",
+  "title": "Fixed an issue where telemetry for REST actions executed by the Service was incomplete. The actual REST calls are now also logged, not only token requests.",
+  "plainTextOriginal": "• Fixed an issue where telemetry for REST actions executed by the Service was incomplete. The actual REST calls are now also logged, not only token requests.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "386bb4a990879326f445aebcf534d10ca6070498d2f7275b1af6696829259f3d",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

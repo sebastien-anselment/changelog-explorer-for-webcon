@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.161",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    82
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0023-3_4",
+  "title": "Fixed a bug that prevented erroneous emails from being removed from the queue in the Email sending report in WEBCON BPS Designer Studio.",
+  "plainTextOriginal": "• Fixed a bug that prevented erroneous emails from being removed from the queue in the Email sending report in WEBCON BPS Designer Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d65a330d75cdd1417dc76163a4ca75812f28407cf46a6fdfa9b0c01999361373",
+  "releaseDate": "2024-12-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/305?q=c2722ab",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

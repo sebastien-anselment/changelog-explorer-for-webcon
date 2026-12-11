@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 40,
+  "pages": [
+    338
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0357-6_5",
+  "title": "Fixed issues and improved handling of barcode printouts realized via SignalR – which is used to connect cloud installations with local printers.",
+  "plainTextOriginal": "• Fixed issues and improved handling of barcode printouts realized via SignalR – which is used to connect cloud installations with local printers.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3db82e172993c1979479bb8fde44c407b5239821c2f8c67d511fb910172524ce",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

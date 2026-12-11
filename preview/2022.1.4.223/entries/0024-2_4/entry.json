@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.223",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "2.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    83
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.4",
+  "entryKey": "0024-2_4",
+  "title": "Fixed a bug occurring when attempting to process certain PDF files. The bug occurred in some cases when users checked the Skip PDF files with text layer and Skip PDF files with…",
+  "plainTextOriginal": "• Fixed a bug occurring when attempting to process certain PDF files. The bug occurred in some cases when users checked the Skip PDF files with text layer and Skip PDF files with signatures options in the configuration of the Add a text layer action. Improved logging into the OCRSpace service.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8f3c3bcf823e2f53de144e3199d6cc66c7bd6e72ec63ea597be1bcd1bc57e351",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    99
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0160-6_2",
+  "title": "Fixed value-range search on the Report in the Portal when triggered from the search panel using the Enter key. Previously, correct results were returned only when using the…",
+  "plainTextOriginal": "• Fixed value-range search on the Report in the Portal when triggered from the search panel using the Enter key. Previously, correct results were returned only when using the Search button.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "864482b6a763e6ef31b73c2c5f3d6050403fc7f141c76ea1cc6030c88ca18b83",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    29
+  ]
+}

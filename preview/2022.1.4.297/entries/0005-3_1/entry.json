@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.297",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    54
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0005-3_1",
+  "title": "Disabled user license checking from the Admin panel for Cloud installations.",
+  "plainTextOriginal": "• Disabled user license checking from the Admin panel for Cloud installations.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d6bac24d93399af0fe2f1d0cf668b88fa6fe1d1f889c7d04aacc81c7ab3afbae",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

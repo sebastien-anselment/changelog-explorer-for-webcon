@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    68
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0032-5_3",
+  "title": "Fixed an issue with text display in selection fields on the Item List, which caused text to be cut off for longer values in the Autocomplete and Choice field (picker) fields. The…",
+  "plainTextOriginal": "• Fixed an issue with text display in selection fields on the Item List, which caused text to be cut off for longer values in the Autocomplete and Choice field (picker) fields. The fields now correctly adjust their height to the content, ensuring data readability.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a9d95a8b2a70d8b2eb2876f23f88341b882305d0d47f1f9d194e96b928b0bfe1",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

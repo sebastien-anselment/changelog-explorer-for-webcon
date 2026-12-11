@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "3.7",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.7",
+  "entryKey": "0062-3_7",
+  "title": "Expanded the LogCleaner module functionalities with removing active tasks from the ActiveTasks table and changed its name to LogAndDataCleaner. Additionally, accepting a task…",
+  "plainTextOriginal": "• Expanded the LogCleaner module functionalities with removing active tasks from the ActiveTasks table and changed its name to LogAndDataCleaner. Additionally, accepting a task assigned to a group by any person belonging to the respective group by means of the MailApproval functionality results in changing its status to accepted.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0f50f7f0a39b3480dcd30956966ecd32ac56aa8ab9a60c7875460c5f90690dbe",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

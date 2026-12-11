@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    20
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0015-5_1",
+  "title": "Fixed an issue that could cause SOLR data reindexing to fail after an update when the index contained documents with the obsolete *_BPSFormat field. A migration was added to…",
+  "plainTextOriginal": "• Fixed an issue that could cause SOLR data reindexing to fail after an update when the index contained documents with the obsolete *_BPSFormat field. A migration was added to remove such documents from the index and queue them for reindexing.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "32050b34bbce6ea1f34577506fa89a33978a606ff15d965575b1c61a7f78a4e1",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=8ba438b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

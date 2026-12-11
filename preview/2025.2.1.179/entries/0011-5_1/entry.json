@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    130
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0011-5_1",
+  "title": "Improved installer service activation functionality. Previously, the installer prevented Single-Use Access license activation without an internet connection. Now, the installer…",
+  "plainTextOriginal": "• Improved installer service activation functionality. Previously, the installer prevented Single-Use Access license activation without an internet connection. Now, the installer correctly saves the necessary information, enabling offline license activation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "af1cf991003d36b45a336a41c22e4ebecf60fd8568000b55cbca1e06529137d9",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=3d7cea9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

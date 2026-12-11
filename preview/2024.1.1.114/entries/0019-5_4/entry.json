@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.114",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    98
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0019-5_4",
+  "title": "Fixed a bug that occurred during the import of an application. The bug appeared when the checkboxes Business entity named […] already exists on the target environment. Do you…",
+  "plainTextOriginal": "• Fixed a bug that occurred during the import of an application. The bug appeared when the checkboxes Business entity named […] already exists on the target environment. Do you want to overwrite its privilege settings? and Do you want to overwrite security settings? were selected.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c7070ae8c05ae93e31ff6365471a6a29c638b92ea977b6ee6be138b0f00913d9",
+  "releaseDate": "2024-09-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/287?q=05ebdeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

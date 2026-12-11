@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "4.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    202
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0034-4_2",
+  "title": "Updated components Swashbuckle.AspNetCore.SwaggerGen and Swashbuckle.AspNetCore.SwaggerU to version 6.5.0 due to CVE-2018- 25031, CVE-2021-46708, and CWE-918…",
+  "plainTextOriginal": "• Updated components Swashbuckle.AspNetCore.SwaggerGen and Swashbuckle.AspNetCore.SwaggerU to version 6.5.0 due to CVE-2018- 25031, CVE-2021-46708, and CWE-918: https://security.snyk.io/vuln/SNYK- DOTNET-SWASHBUCKLEASPNETCORESWAGGERUI-5426095.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "441528832aec8bee8b123507259b968c31ef48da0dd0290286f992b7cb5e2235",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

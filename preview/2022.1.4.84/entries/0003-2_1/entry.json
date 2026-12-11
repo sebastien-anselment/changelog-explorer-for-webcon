@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.4.84",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Actions",
+  "section": "2.1",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    134
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "Due to the support for Internet Explorer and the BPS ActiveX plugin being discontinued, the Signature performed by user option is being removed from the Sign an attachment action…",
+  "plainTextOriginal": "• Due to the support for Internet Explorer and the BPS ActiveX plugin being discontinued, the Signature performed by user option is being removed from the Sign an attachment action configuration. The configurations of actions that have been configured to work in this mode can only be viewed through the XML preview button:\nAttempts to execute actions configured in Signature performed by user mode will result in an error.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 134,
+      "bbox": [
+        131.25,
+        213.65301513671875,
+        149.25,
+        230.90301513671875
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b53f323f0d39fe92b565ad2d1255e0f29e31345c5a3d1f128e753abcdd934e90",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

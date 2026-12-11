@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    227
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0078-6_2",
+  "title": "Length of the @currentloginname parameter in the SQL query for reports in WEBCON BPS Portal has been changed from dynamic to fixed and set to 255 characters.",
+  "plainTextOriginal": "• Length of the @currentloginname parameter in the SQL query for reports in WEBCON BPS Portal has been changed from dynamic to fixed and set to 255 characters.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d5f72d1946fd723533cdabccb8bcebac9a0bfb4fc4a01604cd3f952b0e89963d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

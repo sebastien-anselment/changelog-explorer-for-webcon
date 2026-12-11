@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.204",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    97
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0020-5_2",
+  "title": "Fixed a bug allowing the initialization of an Item list that was in Read-only mode.",
+  "plainTextOriginal": "• Fixed a bug allowing the initialization of an Item list that was in Read-only mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "79a67b1101c61b279b7de2f4ee89eb0a9614b461aa8a8972a2984c37852be212",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

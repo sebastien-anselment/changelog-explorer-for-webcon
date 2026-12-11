@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.84",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    138
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0019-5_4",
+  "title": "Fixed incorrect deletion of space character at the beginning and the end of the text entered in the TEXT business rule.",
+  "plainTextOriginal": "• Fixed incorrect deletion of space character at the beginning and the end of the text entered in the TEXT business rule.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1d85a870ba009e46834f8bc0209ef4fc932db4f73514c06718c4c99317adfcd4",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

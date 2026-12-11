@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    12
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0038-4_2",
+  "title": "Improved the accessibility of information buttons (tooltips) marked with an “i” icon in Portal. Standardized the way contextual help is displayed and information dialogs and…",
+  "plainTextOriginal": "• Improved the accessibility of information buttons (tooltips) marked with an “i” icon in Portal. Standardized the way contextual help is displayed and information dialogs and panels are opened. Enhanced keyboard and screen reader support, including focus management and navigation within help popovers.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "edbe3e0572d96e30a76925d1ca9a22e32287714ad41c1488aa19e2062bb3d7c9",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

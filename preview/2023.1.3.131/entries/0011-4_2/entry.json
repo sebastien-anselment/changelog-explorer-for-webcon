@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.131",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    79
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0011-4_2",
+  "title": "Optimized the loading of data from CacheOrganizationStructure when the login of a user that does not exist in COS is indicated as the application maintainer.",
+  "plainTextOriginal": "• Optimized the loading of data from CacheOrganizationStructure when the login of a user that does not exist in COS is indicated as the application maintainer.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a312f9341b5b096a0179a304283d5c84e19120c30542ac73aa80e16c289dc2e3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

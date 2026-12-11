@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.2",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    129
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0010-4_2",
+  "title": "Improved the API Definition functionality with a new Actions on a workflow instance mode. A new Actions to workflow instances tab has been added to the API Definition…",
+  "plainTextOriginal": "• Improved the API Definition functionality with a new Actions on a workflow instance mode. A new Actions to workflow instances tab has been added to the API Definition configuration window. This tab now allows configuring both retrieval (subtab Instance data) and sending (Request data) of data and attachments. Furthermore, support for the new field type [System] Comment has been added.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "31db1c766ace47567b0d90da375ef9669dafd592502eaa39d704af40c9282db2",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=3d7cea9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

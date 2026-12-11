@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.6",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    233
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0154-6_6",
+  "title": "Fixed an error when executing the Verify attachment's signature action for attachments in PDF format.",
+  "plainTextOriginal": "• Fixed an error when executing the Verify attachment's signature action for attachments in PDF format.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "175b779c1550f348d5021f670f3c17703500f9c55d12357d46712c47fd8b001b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

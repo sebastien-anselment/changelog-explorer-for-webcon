@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.76",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "4.11",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    106
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.11",
+  "entryKey": "0055-4_11",
+  "title": "Corrected the error message that appears when trying to move a workflow instance through a path via the REST API to prompt the user to have the appropriate license assigned.",
+  "plainTextOriginal": "• Corrected the error message that appears when trying to move a workflow instance through a path via the REST API to prompt the user to have the appropriate license assigned.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a1525f04f761ba3629634107351255adb456953fbe038cae9298e0c5fb798f60",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

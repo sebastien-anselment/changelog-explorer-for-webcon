@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    165
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0129-6_2",
+  "title": "Fixed a bug found in the report widget window added to the dashboard. As a result of the bug, the Apply button remained active even in the absence of any configured reports.",
+  "plainTextOriginal": "• Fixed a bug found in the report widget window added to the dashboard. As a result of the bug, the Apply button remained active even in the absence of any configured reports.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3ea45a6a0550fed9d376f0c87df7fe7c018cdb6f11c16f3d93a58ad71c2fe746",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    52
+  ]
+}

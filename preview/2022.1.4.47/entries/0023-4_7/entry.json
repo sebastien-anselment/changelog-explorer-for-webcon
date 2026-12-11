@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "4.7",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    162
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0023-4_7",
+  "title": "Added filter to the SDK configuration attribute ConfigEditableItemListColumnID showing item list columns that restricts the selection of column types by users.",
+  "plainTextOriginal": "• Added filter to the SDK configuration attribute ConfigEditableItemListColumnID showing item list columns that restricts the selection of column types by users.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "313ded6fa069739aedfd61ed56c36fba8675424179da9583dbc13e0d8a426e7e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

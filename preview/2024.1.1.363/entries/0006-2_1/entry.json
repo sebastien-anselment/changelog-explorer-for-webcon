@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.363",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    4
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0006-2_1",
+  "title": "The System.Security.Cryptography.Pkcs package has been updated to version 8.0.1 due to the vulnerability patch: CVE-2024-38095, CWE-20…",
+  "plainTextOriginal": "• The System.Security.Cryptography.Pkcs package has been updated to version 8.0.1 due to the vulnerability patch: CVE-2024-38095, CWE-20 - https://security.snyk.io/vuln/SNYK-DOTNET-SYSTEMFORMATSASN1-7443633.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "63d2c8fad6f83d52dd7c7fe50c4e1249bd5a7c36282cd798ae1fe79122b6d57d",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/439?q=ce13058",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

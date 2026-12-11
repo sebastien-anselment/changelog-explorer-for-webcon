@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.76",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    104
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0041-4_4",
+  "title": "Fixed a bug that caused incorrect behavior of the Change Requests node in Designer Studio. As a result, after saving changes in the change requests configuration in Portal (Admin…",
+  "plainTextOriginal": "• Fixed a bug that caused incorrect behavior of the Change Requests node in Designer Studio. As a result, after saving changes in the change requests configuration in Portal (Admin panel › Change requests), the user could not save changes in the corresponding node in Designer Studio using the Save button, whereas clicking the Save all button generated an exception if the DS configuration has not been refreshed beforehand. What is more, after setting the Active - standard handling option in Portal and refreshing the DS configuration, the asterisk sign was constantly displayed on the DS selection tree next to the Change Requests node.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ff19afc3f8b0fb53b899bb23186da478dbbfa5c9df8d61435f2fa0ed6ce49ca9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.377",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    30
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0015-4_2",
+  "title": "Improved filtering of data by form field value on a report for which the data source is a Fixed value list.",
+  "plainTextOriginal": "• Improved filtering of data by form field value on a report for which the data source is a Fixed value list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "19402c5dbaea2080c7a44db9553b8617535c2a6fb3a2c3418b61d22f2202ab93",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

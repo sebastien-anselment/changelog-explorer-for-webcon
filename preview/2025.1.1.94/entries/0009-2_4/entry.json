@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.94",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "2.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    239
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.4",
+  "entryKey": "0009-2_4",
+  "title": "The bug with counting the number of pages remaining under the ABBYY FineReader license when performing the Add a text layer action has been fixed so that it does not interrupt…",
+  "plainTextOriginal": "• The bug with counting the number of pages remaining under the ABBYY FineReader license when performing the Add a text layer action has been fixed so that it does not interrupt document processing.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "da40b8b33e2f57403158a427ae39852fb4015c582a7b41974637684b1a289dd4",
+  "releaseDate": "2025-02-13",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/319?q=79d11b1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

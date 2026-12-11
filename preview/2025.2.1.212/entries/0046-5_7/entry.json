@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "5.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    122
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0046-5_7",
+  "title": "Fixed an issue with updating data source columns in the WFDataSourceColumns table. After saving changes to a data source using the Save all button, entries in the table are now…",
+  "plainTextOriginal": "• Fixed an issue with updating data source columns in the WFDataSourceColumns table. After saving changes to a data source using the Save all button, entries in the table are now generated and refreshed immediately, ensuring that columns are displayed correctly in Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9a181f1c95559d76fd4a0d2cd4b66fb14a40c26425717b303b2c6827d6424cab",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

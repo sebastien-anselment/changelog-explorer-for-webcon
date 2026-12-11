@@ -1,0 +1,58 @@
+{
+  "build": "2022.1.4.204",
+  "categoryOriginal": "New features",
+  "componentOriginal": "“Send As” for Microsoft Graph",
+  "section": "4.1",
+  "sectionTitle": "“Send As” for Microsoft Graph",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    94,
+    95
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0007-4_1",
+  "title": "It is now possible in WEBCON BPS to use the “Send As” option when sending e-mails via Exchange Online - Microsoft Graph.",
+  "plainTextOriginal": "It is now possible in WEBCON BPS to use the “Send As” option when sending e-mails via Exchange Online - Microsoft Graph.\nThe Configuration of sending e-mails window, available under System settings → Global parameters → E-mail notifications, has been updated to include the checkbox Allow “Send As”. When this box is checked, the system verifies whether the Sender parameter is entered for all e-mail actions and templates.\nIn addition, after pressing Show usages, the system displays a preview of places where a custom sender address has been entered.\nIf the box Allow “Send As” is unchecked, then e-mails will be sent from the Default sender account according to the global system configuration.\nAdministrative notifications\nChanges also affected the organization of the Administrative notifications configuration window. The Sender address parameter has been moved to the Use standard outbox settings group, and its availability depends on the state of the checkbox next to the group name – if the box is unchecked, it will not be possible to provide an additional sender address.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 94,
+      "bbox": [
+        125.9000015258789,
+        239.4580078125,
+        513.835693359375,
+        522.2080078125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 94,
+      "bbox": [
+        173.70001220703125,
+        587.7430419921875,
+        466.6247253417969,
+        725.7429809570312
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 95,
+      "bbox": [
+        125.1500015258789,
+        237.66400146484375,
+        514.6700439453125,
+        521.343994140625
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f0dd054396bfac7e0f8b4b332d4841bcc742d77033b3e1fe1642fc2d0436822b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

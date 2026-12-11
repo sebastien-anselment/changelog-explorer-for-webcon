@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.4",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    210
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0047-4_4",
+  "title": "Improved the application HealthCheck mechanism – it now reports the actual status of the application itself, rather than related processes. In the Portal, checks for connections…",
+  "plainTextOriginal": "• Improved the application HealthCheck mechanism – it now reports the actual status of the application itself, rather than related processes. In the Portal, checks for connections to SOLR and the Service were removed, as they do not affect the Portal’s health. New HealthChecks were added, and the Service HealthCheck was enhanced to monitor the status of running modules.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "32db52b4eeb76ca1a53692ca320ec755476aaa61c8e69b1a207e997235abfb78",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

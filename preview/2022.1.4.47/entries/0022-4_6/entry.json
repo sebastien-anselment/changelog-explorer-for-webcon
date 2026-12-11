@@ -1,0 +1,47 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Desk",
+  "section": "4.6",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    162
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0022-4_6",
+  "title": "In the Form designer of the Designer Desk, it is now possible to add action buttons to the menu.",
+  "plainTextOriginal": "• In the Form designer of the Designer Desk, it is now possible to add action buttons to the menu.\nIndividual menu buttons or menu groups may be added.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 162,
+      "bbox": [
+        131.25,
+        131.28500366210938,
+        500.25,
+        254.28500366210938
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 162,
+      "bbox": [
+        131.25,
+        285.27398681640625,
+        501.0,
+        466.02398681640625
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fe5b21fed97f8fd17bc5b2822399f8d61ff2d273b435b838767785bfca63cc35",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

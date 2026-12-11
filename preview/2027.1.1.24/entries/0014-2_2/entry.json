@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0014-2_2",
+  "title": "The following component has been updated: - protobufjs do wersji 7.6.5, due to the vulnerability patch: - CVE-2026-59877 - CVE-2026-59877 - Github Advisory Database.",
+  "plainTextOriginal": "• The following component has been updated: - protobufjs do wersji 7.6.5, due to the vulnerability patch: - CVE-2026-59877 - CVE-2026-59877 - Github Advisory Database.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a3738af7e0ba781b2f392ae4361644317df41ff3122a0aebe9a751fc5a18e0bf",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

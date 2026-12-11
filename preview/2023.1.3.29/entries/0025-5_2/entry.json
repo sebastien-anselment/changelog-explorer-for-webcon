@@ -1,0 +1,134 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "New features",
+  "componentOriginal": "WEBCON BPS mobile application",
+  "section": "5.2",
+  "sectionTitle": "WEBCON BPS mobile application",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0025-5_2",
+  "title": "A new WEBCON BPS mobile application has been made available for mobile devices with Android 10.0 or newer and iOS 16.0 or newer.",
+  "plainTextOriginal": "A new WEBCON BPS mobile application has been made available for mobile devices with Android 10.0 or newer and iOS 16.0 or newer.\nThe mobile application now features a new interface and includes a number of enhancements. It also offers multiple useful functionalities, including scanning QR codes, capturing photos and recording voice memos within the form, authorizing operations with PUSH notifications, and saving the user’s geographical location.\nThe application, WEBCON BPS, is available for downloading from the Google Store for Android or the App Store for iOS, depending on the mobile device's operating system.\nNew interface\nThe mobile application received a new, clearer interface. The changes included, among other things, new icons, logos, splash screens, lists, and a new design for fields and buttons. Furthermore, the application offers two themes (light and dark) that align with the currently set device system theme.\nPIN and biometrics\nThe application provides a secure login option, allowing users to use a PIN or biometric protection. You can configure the functionality in the Connection edit window by clicking the PIN security option. After setting up the PIN code, you can enable biometric protection (fingerprint or facial recognition) by selecting the Biometric security button (ensure that biometric functions are enabled on the device).\nAdding a trusted device\nYou can register the device where the mobile application is installed as trusted in your User profile. This will allow you to authorize path transition with your mobile application. You can do this immediately after logging into the application for the first time on the new device or at any later point while using the application on that device.\nAuthorizing operations with the mobile application\nA new mechanism has been introduced to authorize user operations through the mobile application. When following a properly configured path, a user receives a PUSH notification in the mobile application, prompting them to authorize the operation.\nThe functionality that enables you to authorize operations through the mobile application is part of a broader mechanism for authorizing path transitions (see “Path transition authorization”).\nQR codes scanning\nThe application allows you to scan QR, bar, and DataMatrix codes.\n• Code scanner in the mobile application The mobile application comes with a code scanner accessible by clicking the QR code icon in the upper right corner of the window. The scanner embedded in the application enables reading QR, bar, and DataMatrix codes.\n• Starting a new instance with a QR code Through the mobile application, administrators can generate and share QR codes to start new workflow instances. The code can be generated in Portal using the Click to generate starting QR code button located in the bottom-left corner of the window for configuring the start tile or the Generate QR code button in the window for starting a new instance.\n• Redirecting to an instance with a QR code You can now generate a QR code that redirects to a specific workflow instance. To generate the code, click the Generate QR code button in bottom part of the infopanel in Portal. To configure the button availability, go to the Standard areas (Main form → Field matrix).\n• Searching with a QR code With the mobile application you can search for information using the value stored in a QR or bar code. To facilitate this, the search box on the search subpage now features\na QR code icon. (You can access the search box by clicking the magnifying glass icon in the upper bar of the mobile app, located next to the QR code icon, or by navigating to the search subpage in Portal.)\nThe system starts searching immediately after reading the value stored in the code.\n• Entering the QR code value into the form field The mobile application enables you to input the values stored in QR codes into form fields. The new functionality is available for devices equipped with a camera after selecting the Enable QR scan button (the Style and behavior tab → the Behavior section) in the configuration of the relevant form field or column. You can enable the functionality for most basic form fields (excluding the Picture field) and for the Choice field operating in the Popup search window and Autocomplete mode. In the case of the Item list columns, the QR code scanning is available for the Single line of text, Multiple lines of text, Floating-point number, E-mail, and Choice field (picker) and Autocomplete columns. After selecting the aforementioned checkbox, a QR code icon appears in the field control in the form.\nClicking the icon opens a window that allows you to scan the QR code and input its value into the form field.\n• New business rules Three new rules are now available for inputting values into form fields and columns using QR codes.\nThe SCAN QR rule allows you to insert into the rule’s block a relevant form field or column for which a QR code scanner is to be initiated. The rule can be executed when loading the form or when changing the value of a form field.\nThe SHOW QR and HIDE QR rules show or hide the QR code icon in the field or column control. (For the Item list columns, it is possible to constrain the rule operation by means of the FOR EACH ROW operator). Similar to the first rule mentioned above, the target form field is specified in the block of the rule.\nRecording voice memos\nThe mobile application supports adding voice memos as attachments within the form. You can record a voice memo by clicking the microphone icon ( ) in the attachments panel. Please note that to see the icon, your mobile device must have a microphone, and the functionality of adding and removing attachments must be enabled. The icon opens a multimedia player, allowing you to record a voice memo and subsequently add it to the attachments list while specifying its name and category.\nCapturing and cropping photos\nA user of the mobile application can capture and crop photos, and then add them as attachments to the form. To access this functionality, click the camera icon ( ) in the attachments panel (make sure that the functionality of adding and removing attachments has been enabled in the form configuration).\nClicking the icon opens a new camera window where you can either capture a photo (Take photo) or add one from your hard drive (Add from library). Once the photo is loaded into the camera window, it can be cropped.\nThe saved photo is added to the attachments list.\nGeographical location registration and new context variables\nNow, you have the ability to retrieve and save the geographical location of an individual transiting a path. The information is saved in the instance history. It can be accessed only by individuals authorized to display the instance history in the admin mode (the gear icon).\nTo activate the functionality in the Designer Studio, select the Location required button available in the Parameters tab of the path configuration window.\nFurthermore, the expression editor has been expanded to incorporate a new Location node which introduces four additional context variables: CURRENT_LOCATION, CURRENT_LOCALIZATION:LONGITUDE, CURRENT_LOCALIZATION:LATITUDE, and CURRENT_LOCALIZATION:ISNATIVEAPP. The variables allow for the determination of the user's location.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 123,
+      "bbox": [
+        152.14999389648438,
+        322.5499572753906,
+        487.4428405761719,
+        657.3499755859375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 124,
+      "bbox": [
+        237.65000915527344,
+        312.3939514160156,
+        402.58819580078125,
+        647.1939697265625
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 125,
+      "bbox": [
+        156.64999389648438,
+        260.7839660644531,
+        491.9428405761719,
+        595.583984375
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 126,
+      "bbox": [
+        242.15000915527344,
+        124.38800048828125,
+        407.08819580078125,
+        459.1880187988281
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 127,
+      "bbox": [
+        242.15000915527344,
+        76.75,
+        407.08819580078125,
+        411.5500183105469
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 128,
+      "bbox": [
+        413.3060302734375,
+        117.84199523925781,
+        421.5560302734375,
+        129.0919952392578
+      ]
+    },
+    {
+      "file": "images/image-007.png",
+      "page": 128,
+      "bbox": [
+        237.65000915527344,
+        195.50399780273438,
+        402.58819580078125,
+        530.3040161132812
+      ]
+    },
+    {
+      "file": "images/image-008.png",
+      "page": 129,
+      "bbox": [
+        473.20001220703125,
+        119.91000366210938,
+        484.45001220703125,
+        128.16000366210938
+      ]
+    },
+    {
+      "file": "images/image-009.png",
+      "page": 129,
+      "bbox": [
+        237.65000915527344,
+        213.11801147460938,
+        402.58819580078125,
+        547.9180297851562
+      ]
+    },
+    {
+      "file": "images/image-010.png",
+      "page": 130,
+      "bbox": [
+        237.65000915527344,
+        165.48001098632812,
+        402.58819580078125,
+        500.280029296875
+      ]
+    }
+  ],
+  "imageCount": 10,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f0abc6e6feb7b43d4288ef93db32b1b7d33cd6fd630bcc9ecebba850bbd8bdf3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

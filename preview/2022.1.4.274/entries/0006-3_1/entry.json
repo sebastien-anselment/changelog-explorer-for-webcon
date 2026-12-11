@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.274",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    70
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0006-3_1",
+  "title": "Fixed an error where the hint window displayed after clicking on the search bar in WEBCON BPS Portal was missing translations of suggested values according to the user's language.",
+  "plainTextOriginal": "• Fixed an error where the hint window displayed after clicking on the search bar in WEBCON BPS Portal was missing translations of suggested values according to the user's language.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "da0bbdeaa8e332d7453392baf6dab55d37ec8628b07786f6b5df7ed1d89514c8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

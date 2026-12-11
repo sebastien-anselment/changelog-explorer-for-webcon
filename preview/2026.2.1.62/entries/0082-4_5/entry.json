@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    85
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0082-4_5",
+  "title": "Separated the required scopes for General MCP Servers and Application- specific MCP Servers:",
+  "plainTextOriginal": "• Separated the required scopes for General MCP Servers and Application- specific MCP Servers:\n• General: Mcp.Tools, openid, profile, email, User.Elements.Read.All\n• Application-specific: Mcp.Tools, openid, profile, email, User.UserDefAPI.ReadWrite.All",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d2d9f22cf636b4976002dbd315f270335d3f3e3790547be6d8eede03d0c4d053",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15
+  ]
+}

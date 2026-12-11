@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.346",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    38
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0008-4_3",
+  "title": "Fixed a bug that caused an unintentional change to the Date and time form field value when saving the form.",
+  "plainTextOriginal": "• Fixed a bug that caused an unintentional change to the Date and time form field value when saving the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e18e129617d1e46c1eddecb05b811c4d8a7d86c203855411dc283d6dadd62c00",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    249
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0042-6_4",
+  "title": "Fixed a bug that prevented editing the Business entity in the previously saved configuration of the Start button. In addition, editing this button now results in an asterisk icon…",
+  "plainTextOriginal": "• Fixed a bug that prevented editing the Business entity in the previously saved configuration of the Start button. In addition, editing this button now results in an asterisk icon next to its name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "93f0381039eefdf5bb56db0b28a9ff7ce6f3030f6a39915a73ceaee85d0935bb",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=b4b4adb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

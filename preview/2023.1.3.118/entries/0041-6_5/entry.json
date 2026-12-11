@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.118",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    93
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0041-6_5",
+  "title": "Disabled logging to the Event Viewer of errors related to actions performed when saving a form.",
+  "plainTextOriginal": "• Disabled logging to the Event Viewer of errors related to actions performed when saving a form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b22dd12660da4904451721c76079821764198b34acc5b899b5c914c26cd88549",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

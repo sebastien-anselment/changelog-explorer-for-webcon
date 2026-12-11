@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.231",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.7",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    53
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0044-5_7",
+  "title": "Fixed a bug that prevented an instance from being archived via the Archive workflow instances action after it had gone to the final step of the workflow.",
+  "plainTextOriginal": "• Fixed a bug that prevented an instance from being archived via the Archive workflow instances action after it had gone to the final step of the workflow.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "479ce978f195f113e86b168ceefaea4bb434c387857086d846974b34e0e73106",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.377",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    31
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0022-4_4",
+  "title": "Fixed a bug that occurred when executing the Change value of a single field action with the Allow empty value option enabled. The issue arose when this action was performed on an…",
+  "plainTextOriginal": "• Fixed a bug that occurred when executing the Change value of a single field action with the Allow empty value option enabled. The issue arose when this action was performed on an empty Multiple lines of text form field operating in Append mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b95064f4f26685edf77da1894948cb01b2ff7116718aa79b439a75c30e5e8809",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

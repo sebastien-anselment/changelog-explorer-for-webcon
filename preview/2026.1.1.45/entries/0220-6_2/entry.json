@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 83,
+  "pages": [
+    248
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0220-6_2",
+  "title": "Improved dashboard configuration support. This fix allows the dashboard to display correctly even when some configuration fields are empty. Previously, if the data saved in the…",
+  "plainTextOriginal": "• Improved dashboard configuration support. This fix allows the dashboard to display correctly even when some configuration fields are empty. Previously, if the data saved in the configuration was incomplete, the dashboard might not display the content correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "19fa46376a6ac571f75735629117b7b97d96a237beb3c1e2c68c803ba975d713",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    51
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.61",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "4.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    147
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.8",
+  "entryKey": "0027-4_8",
+  "title": "Improved the efficiency of Solr indexing by disabling the indexing of content from unused index columns: ModifiedByHistory_ID, ModifiedByHistory_Name.",
+  "plainTextOriginal": "• Improved the efficiency of Solr indexing by disabling the indexing of content from unused index columns: ModifiedByHistory_ID, ModifiedByHistory_Name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d5afb60d02791091061ecc0eceee2d04dc266de7c327c7ff0b961b21d2e22057",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

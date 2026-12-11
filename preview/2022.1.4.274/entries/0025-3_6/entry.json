@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.274",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "3.6",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    71
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.6",
+  "entryKey": "0025-3_6",
+  "title": "Information on the REST connection authentication types has been included in the contect-sensitive help.",
+  "plainTextOriginal": "• Information on the REST connection authentication types has been included in the contect-sensitive help.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f389a2b1b5ac40d4294b4cd0fba5b727343c2735851e962b4e52901e9fddd309",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

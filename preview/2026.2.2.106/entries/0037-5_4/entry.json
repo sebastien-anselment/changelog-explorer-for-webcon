@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    69
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0037-5_4",
+  "title": "Corrected a bug preventing process documentation generation. The problem occurred when a process included the Invoke REST Web service action utilizing a REST Web Service…",
+  "plainTextOriginal": "• Corrected a bug preventing process documentation generation. The problem occurred when a process included the Invoke REST Web service action utilizing a REST Web Service connection with the authentication type set to SDK.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "10c8152adb0d461b70389e7931ed0fe3eaae0130ec889430048e868ab75e317e",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

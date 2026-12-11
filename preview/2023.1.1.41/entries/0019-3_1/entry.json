@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    252
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0019-3_1",
+  "title": "Changed the type of the WEL_Details column that contains error logs from varchar to nvarchar. Old logs will be available in the WEL_Details_Deprecated column, which will be…",
+  "plainTextOriginal": "• Changed the type of the WEL_Details column that contains error logs from varchar to nvarchar. Old logs will be available in the WEL_Details_Deprecated column, which will be deleted automatically once it doesn't contain any logs with data.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7b0d4b8c306de7aa08685799b6f9ebb1f31763a35ff92dd4f5e395fac3dee1ec",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

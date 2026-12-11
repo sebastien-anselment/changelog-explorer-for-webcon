@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    230
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0112-6_3",
+  "title": "Fixed an issue with viewing additional details on the instance history - in some cases the history would cause JavaScript errors.",
+  "plainTextOriginal": "• Fixed an issue with viewing additional details on the instance history - in some cases the history would cause JavaScript errors.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b8693ba9d789565110d90559639e10fb8efe54360552652794f86f8d6479c234",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

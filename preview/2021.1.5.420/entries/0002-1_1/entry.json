@@ -1,0 +1,29 @@
+{
+  "build": "2021.1.5.420",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    3
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0002-1_1",
+  "title": "To avoid interruptions in the system operation, make sure that WEBCON BPS licenses are up to date. To do this, verify the availability of the WEBCON BPS Server 2021 license in…",
+  "plainTextOriginal": "• To avoid interruptions in the system operation, make sure that WEBCON BPS licenses are up to date. To do this, verify the availability of the WEBCON BPS Server 2021 license in the license report. This report is available from WEBCON BPS Designer Studio -> system menu in the upper left corner -> Licenses. Current licenses must be downloaded if necessary.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2021.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "763ad148eed8fc0789f00c370c56ac27bf77c78fcd75923f488b662b5116daff",
+  "releaseDate": "2023-08-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2021-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/203?q=1e18238",
+  "changelogUrlType": "original",
+  "originalPages": [
+    3
+  ]
+}

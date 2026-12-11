@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.76",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    102
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0020-4_2",
+  "title": "Fixed a bug which caused that after removing an attachment, the instance History stored information about a person who was not in fact responsible for deleting that attachment.",
+  "plainTextOriginal": "• Fixed a bug which caused that after removing an attachment, the instance History stored information about a person who was not in fact responsible for deleting that attachment.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "74b620d6888ab068d2bdd5ed6a500f185a1f6825a0ee0c1c3c81bc50a4ecdfc2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

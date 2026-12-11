@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    130
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0034-6_2",
+  "title": "Fixed the display of values in the Date calculated column on reports based on an SQL source. After selecting the Date and time option (Views › Display options), the column shows…",
+  "plainTextOriginal": "• Fixed the display of values in the Date calculated column on reports based on an SQL source. After selecting the Date and time option (Views › Display options), the column shows the full value instead of only the date.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2467f907924cfd246f5c70cd2a428d5676a697b5052faad2e3fa254e48601932",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=6501d3e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 32,
+  "pages": [
+    329
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0219-6_3",
+  "title": "Fixed a bug that prevented going through a path when a Custom instance number with an exceeded allowed number of characters was defined in a workflow.",
+  "plainTextOriginal": "• Fixed a bug that prevented going through a path when a Custom instance number with an exceeded allowed number of characters was defined in a workflow.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "efe427bdbebd596260cc64e3c31c904433c52969bedd7332453e7df5b4763199",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

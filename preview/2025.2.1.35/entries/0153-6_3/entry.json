@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    208
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0153-6_3",
+  "title": "Fixed a bug where floating-point numbers stored as text in an Excel file were incorrectly represented in an Item list after importing the file.",
+  "plainTextOriginal": "• Fixed a bug where floating-point numbers stored as text in an Excel file were incorrectly represented in an Item list after importing the file.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d03dd5e310c1510dcb71c46af277d1fd1c4b28f9942ec8a40f78705e59efecdf",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    45
+  ]
+}

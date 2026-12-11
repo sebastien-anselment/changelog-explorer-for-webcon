@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 25,
+  "pages": [
+    243
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0162-6_2",
+  "title": "Fixed a display issue with Report tiles on dashboards. Zooming the view beyond 150% resulted in incorrect dashboard layout, even after resetting the zoom to its original setting…",
+  "plainTextOriginal": "• Fixed a display issue with Report tiles on dashboards. Zooming the view beyond 150% resulted in incorrect dashboard layout, even after resetting the zoom to its original setting (100%).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4d43a6f633383b52a5f9562e740bd4c05a08c9b3fedb5971f1095f2183ce9518",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 35,
+  "pages": [
+    329
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0222-6_3",
+  "title": "Fixed a bug that appeared when invoking the JS API SubelementInitialization rule with the wrong form field ID. Added a condition that checks if an form field with the specified…",
+  "plainTextOriginal": "• Fixed a bug that appeared when invoking the JS API SubelementInitialization rule with the wrong form field ID. Added a condition that checks if an form field with the specified ID exists and if it is of subelement type. Failing to meet the condition results in displaying a warning and ceasing to process the request further.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "de0b1b770d1d63579876d90610383c829540ee56567c2ff38ece52d69cb3b30d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    269
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0005-1_1",
+  "title": "Starting with version 2024 R1, the required component to be installed on the server running SOLR is Java 11 or later (the recommended distribution is OpenJDK). This component…",
+  "plainTextOriginal": "• Starting with version 2024 R1, the required component to be installed on the server running SOLR is Java 11 or later (the recommended distribution is OpenJDK). This component will be installed as part of a standard system update in the C:\\Program Files\\Java\\jdk-22.0.1 folder. It is permissible to install the Java component independently, outside the standard WEBCON BPS installation. In this case, it is necessary to set the environment variable JAVA_HOME with the path to the directory where the Java component is installed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "405346f2d285836b6cf70753429ae41dd6cc832ed9f4ae7bd2a06883fb5a81ca",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

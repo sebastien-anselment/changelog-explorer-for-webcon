@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 48,
+  "pages": [
+    245
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0185-6_2",
+  "title": "Improved the loading performance of the My tasks tab after applying the New filter on the BPS Portal.",
+  "plainTextOriginal": "• Improved the loading performance of the My tasks tab after applying the New filter on the BPS Portal.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6aa64cc157a6babdba49745c224dc46020e067b0e2dc2afb3327c70ba73c90ac",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

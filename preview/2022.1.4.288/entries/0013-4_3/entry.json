@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.288",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    64
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0013-4_3",
+  "title": "Fixed an issue with importing data from Excel to an Item list. If the source sheet contains accounting formatting, only the number itself will be imported.",
+  "plainTextOriginal": "• Fixed an issue with importing data from Excel to an Item list. If the source sheet contains accounting formatting, only the number itself will be imported.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5e02e00c8ab289d265b32066e41474110dc855f0d549225a3cfa0c22088f0a39",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

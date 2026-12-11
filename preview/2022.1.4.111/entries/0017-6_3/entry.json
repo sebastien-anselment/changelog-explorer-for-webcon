@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.111",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    128
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0017-6_3",
+  "title": "Fixed an issue that prevented Form rules from being used on Data table type fields.",
+  "plainTextOriginal": "• Fixed an issue that prevented Form rules from being used on Data table type fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "682c34b157a2c11e8b96f32c2a265cb1554a5c89dcbf0c5919ae588af8fcfb90",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

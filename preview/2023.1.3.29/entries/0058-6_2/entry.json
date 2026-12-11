@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    155
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0058-6_2",
+  "title": "Fixed a bug that occurred after adding a JFIF file to the theme and setting that theme as a default one. The bug prevented changing and editing themes.",
+  "plainTextOriginal": "• Fixed a bug that occurred after adding a JFIF file to the theme and setting that theme as a default one. The bug prevented changing and editing themes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fe5fea2d88bece3c86d6591fd18bf802e073193665763f5d733e153eb981fcd5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

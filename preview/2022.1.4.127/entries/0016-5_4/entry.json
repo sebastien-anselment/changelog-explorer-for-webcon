@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.127",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0016-5_4",
+  "title": "Fixed an issue with the Invoke SOAP Web service action that occurred when importing a process from a package exported as a template.",
+  "plainTextOriginal": "• Fixed an issue with the Invoke SOAP Web service action that occurred when importing a process from a package exported as a template.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e80e127a04a0ee3fcdcf51b53f2e4ce42037f590ad297e559f0b6ad5235cb36d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

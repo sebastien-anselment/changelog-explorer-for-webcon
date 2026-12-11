@@ -1,0 +1,48 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Setting business entities inactive",
+  "section": "5.10",
+  "sectionTitle": "Setting business entities inactive",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    299,
+    300
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.10",
+  "entryKey": "0086-5_10",
+  "title": "The WEBCON BPS 2023 version introduces deactivation of business entities with registered instances in the system. Following deactivation of an entity in the Designer Studio or…",
+  "plainTextOriginal": "The WEBCON BPS 2023 version introduces deactivation of business entities with registered instances in the system. Following deactivation of an entity in the Designer Studio or Portal configuration, the entity is no longer shown in suggestions, including in the expression editor. This means that e.g. it is not possible to start a new workflow for such an entity.\nYou can deactivate an entity in Designer Studio by unchecking the “Active” checkbox (the System settings section → the Business entities item in the selection tree → business entity name → the Active checkbox). This also entails changing the icon of the business entity in the selection tree.\nA table grouping information on entities is added to the “Business entities” node (the System settings section → the Business entities item). The table also includes the Active column informing whether an entity is active or not.\nInformation on deactivation is transmitted via the import-export mechanism.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 299,
+      "bbox": [
+        104.9000015258789,
+        308.39996337890625,
+        536.75,
+        599.6599731445312
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 300,
+      "bbox": [
+        104.9000015258789,
+        76.79998779296875,
+        516.5800170898438,
+        169.20001220703125
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "18febc264d4a14a441c2f7a166556702c637bccfefff235f2f73b6d9e8bdf0d1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

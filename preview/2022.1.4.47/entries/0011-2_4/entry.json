@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "2.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    153
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.4",
+  "entryKey": "0011-2_4",
+  "title": "Changed the moment in which the Action execution condition is evaluated. The condition is now checked right before the action execution – similarly to how it was checked in…",
+  "plainTextOriginal": "• Changed the moment in which the Action execution condition is evaluated. The condition is now checked right before the action execution – similarly to how it was checked in WEBCON BPS 2021. This change will affect mainly actions executed outside the transaction. Their execution condition will also be checked outside the transaction (i.e. right before action execution) instead of during the transaction (i.e. at the moment the action is queued).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d0a4a9d365000b69caaf5ccd936132b4f9f94847020a875cea18cf8566c7a58a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

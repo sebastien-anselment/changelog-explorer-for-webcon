@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    312
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0190-6_5",
+  "title": "Improved creation of a content database and Unicode attachments from the Installer to streamline the OCR AI recognition action. Consequently, the recognition of logos on invoices…",
+  "plainTextOriginal": "• Improved creation of a content database and Unicode attachments from the Installer to streamline the OCR AI recognition action. Consequently, the recognition of logos on invoices will no longer generate errors.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8f0a91e4477954f2cdc6dbab49f9203872cb446a044c458ed44c787cc1f35b07",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    47
+  ]
+}

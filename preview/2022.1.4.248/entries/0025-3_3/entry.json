@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    77
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0025-3_3",
+  "title": "Fixed a bug that caused the IDs of the Item list columns of the Local attachment type to duplicate in the data base when overwriting these columns.",
+  "plainTextOriginal": "• Fixed a bug that caused the IDs of the Item list columns of the Local attachment type to duplicate in the data base when overwriting these columns.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9de19415d00f8012db2a549ed775160d26f33e6e79c63ae63c2d902cbce5386d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

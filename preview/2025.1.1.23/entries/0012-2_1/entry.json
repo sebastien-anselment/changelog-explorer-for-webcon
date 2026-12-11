@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    270
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0012-2_1",
+  "title": "The MimeKit component has been updated to version 4.7.1 due to the vulnerability patches: - CVE-2024-29857 https://www.cve.org/CVERecord?id=CVE-2024-29857 - CWE-770…",
+  "plainTextOriginal": "• The MimeKit component has been updated to version 4.7.1 due to the vulnerability patches: - CVE-2024-29857 https://www.cve.org/CVERecord?id=CVE-2024-29857 - CWE-770 https://cwe.mitre.org/data/definitions/770.html.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0c7c01cc4fbcc737d0689b2a58e32283a2296665ee7c528871a21edc2ffe0c3a",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

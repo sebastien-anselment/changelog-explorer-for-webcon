@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Desk",
+  "section": "4.12",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    216
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.12",
+  "entryKey": "0083-4_12",
+  "title": "Removed the HTML template, Word template, and Word template printout options previously accessible after activating the administration mode (the Admin button) from the form.",
+  "plainTextOriginal": "• Removed the HTML template, Word template, and Word template printout options previously accessible after activating the administration mode (the Admin button) from the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c7581ef71848313711d4a3e3fb72447601ff2c78c6057f427e3f42856d653c5b",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    19
+  ]
+}

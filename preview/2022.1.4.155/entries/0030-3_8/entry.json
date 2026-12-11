@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.155",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "3.8",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    112
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.8",
+  "entryKey": "0030-3_8",
+  "title": "Improved the validation of Url addresses provided in the \"returnUrl\" parameter when \"Trusted domains\" were defined in the system. Previously, the validation returned an error…",
+  "plainTextOriginal": "• Improved the validation of Url addresses provided in the \"returnUrl\" parameter when \"Trusted domains\" were defined in the system. Previously, the validation returned an error that prevented logging in to Word and Outlook Classic Add-ins.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e4dfaaa541c05caa908dc315d265815f4213eeed531c39739fff6ce48040a5c8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

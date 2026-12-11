@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    103
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0211-6_3",
+  "title": "Fixed an issue on the Item list attribute where action buttons (e.g. delete, edit, clone) hidden by form rules would reappear during automatic list refresh. The state restoration…",
+  "plainTextOriginal": "• Fixed an issue on the Item list attribute where action buttons (e.g. delete, edit, clone) hidden by form rules would reappear during automatic list refresh. The state restoration mechanism has been corrected, ensuring the list maintains consistent settings (including button states) also after entering invalid data and triggering a refresh.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "53b1a33053abba467f17577cc8b08e5fa6df24d038dd7e5eee97aff65a76ed74",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    33
+  ]
+}

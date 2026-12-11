@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 24,
+  "pages": [
+    325
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0158-6_2",
+  "title": "Fixed an issue that occurred during process import and prevented the transfer of the chart report configuration, namely its Label description and Grouping settings, to the target…",
+  "plainTextOriginal": "• Fixed an issue that occurred during process import and prevented the transfer of the chart report configuration, namely its Label description and Grouping settings, to the target environment.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "beacaf806d6c935540b7b10281ff9a6fe6fc3b70cc2a92ff5b955e87bbb8803e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

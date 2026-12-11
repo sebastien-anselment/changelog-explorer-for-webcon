@@ -1,0 +1,27 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "2.8",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    276,
+    277
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.8",
+  "entryKey": "0007-2_8",
+  "title": "Changed the database in which information on substitutions in WEBCON BPS Portal was stored. Information about substitutions has been moved from the “WFCovers\" table in the…",
+  "plainTextOriginal": "• Changed the database in which information on substitutions in WEBCON BPS Portal was stored. Information about substitutions has been moved from the “WFCovers\" table in the content database to the \"Substitutions\" table in the configuration database. The WFCovers table has been dropped. If the\n“WFCovers” table was used in SQL queries, appropriate configuration changes should be made to include the “Substitutions” table in the query. • From the WEBCON BPS 2022 version, it is not possible to install and update the system running with the SQL Server version lower than 2014. • Changing the color theme and the language of the WEBCON BPS Portal interface will now be possible from the User profile level. • In the system installer, the waiting time for starting the installed SOLR service has been extended up to 180 seconds. • The SOLR engine was upgraded to version 8.11.1. • Winnovative component version responsible for generating PDF documents has been updated. The update may cause slight differences in the appearance of PDF files comparing to the appearance of files generated in previous versions of the system. • The user installing WEBCON BPS will now always be added to the BPS user list regardless of any user synchronization configuration. This will allow the administrator to access Designer Studio without having to wait for any scheduled user synchronization. • In the system installer, the verification of the availability of the Visual C ++ Redistributable Packages for Visual Studio 2013 component has been added. The component is required for correct operation of the barcode reading functionality and should be available on the server where WEBCON BPS Workflow Service has been installed. • In the new version of WEBCON BPS Designer Studio, the synchronization of SharePoint users has been disabled. • Settings in IIS during portal installation have been changed. A list of file types that can be HTTP compressed on the server has been added. • The order of displaying icons in the “Task” system column, e.g. when using the flag icon, has been changed. In this case, the “person” icon will always be displayed on the right side, and the flag icon – on the left. • The operation of additional filters in reports has been changed. Values will be compared based on the ID/login, not on the displayed names as before. The changes concern columns related to the picker fields and system columns “person” type.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d10a9e0861e6aab31af8e5c3ed7f31992c1c2ea7cbb543fe22f74aa4d3c152e0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

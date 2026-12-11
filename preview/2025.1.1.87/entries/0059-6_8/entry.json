@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    251
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0059-6_8",
+  "title": "Improved calculation of the next execution of the Timer action in case of a validation error on its previous execution.",
+  "plainTextOriginal": "• Improved calculation of the next execution of the Timer action in case of a validation error on its previous execution.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0df1fbb8e2ed3e61911a3f700ac5ab2d4d55c6dceca3a84025225a27ada352bc",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=b4b4adb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

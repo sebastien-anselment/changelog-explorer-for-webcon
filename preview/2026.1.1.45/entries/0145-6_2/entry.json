@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    241
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0145-6_2",
+  "title": "Fixed a bug where the screen informing about missing privileges for a given application did not display the data of the user attempting to log in. The issue occurred when the…",
+  "plainTextOriginal": "• Fixed a bug where the screen informing about missing privileges for a given application did not display the data of the user attempting to log in. The issue occurred when the user was not listed in the WEBCON BPS platform.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "434f2bf879823bb672c8c987c2f4fb6a3d72667f544a37c1e52c2e2ea29c84b1",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    44
+  ]
+}

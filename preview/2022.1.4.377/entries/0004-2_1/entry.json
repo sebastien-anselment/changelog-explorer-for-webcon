@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.377",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "2.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    28
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "Added the ability to increase the maximum size of attachments (added through the form or REST API) from the default 30 MB to 128 MB for installations hosted on Kestler web…",
+  "plainTextOriginal": "• Added the ability to increase the maximum size of attachments (added through the form or REST API) from the default 30 MB to 128 MB for installations hosted on Kestler web server. MaxRequestBodySize can be set in appsettings.user.json in the Kestler node.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ab2dddf572297f71ac3b1060cbc0eb9cd7e3444c50c9ce3d2e5944dfdff30dea",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

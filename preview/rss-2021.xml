@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Changelog Explorer for WEBCON - WEBCON 2021 builds</title>
+    <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/</link>
+    <description>Unofficial WEBCON 2021 English Standalone build notifications</description>
+    <language>en</language>
+    <item>
+      <title>WEBCON 2021.1.5.420 released</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/2021.1.5.420/</link>
+      <guid isPermaLink="false">webcon-standalone-2021.1.5.420</guid>
+      <pubDate>Fri, 25 Aug 2023 12:00:00 GMT</pubDate>
+      <description>English standalone WEBCON 2021.1.5.420. Release Date: 25.08.2023. Original Release PDF: https://community.webcon.com/download/changelog/203?q=a0b0a9e</description>
+    </item>
+  </channel>
+</rss>

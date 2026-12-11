@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.202",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    60
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0013-5_3",
+  "title": "Fixed a bug that hindered opening the attached PDF file for editing at the form level. The problem occurred after refreshing a form site where such a file had been previously…",
+  "plainTextOriginal": "• Fixed a bug that hindered opening the attached PDF file for editing at the form level. The problem occurred after refreshing a form site where such a file had been previously edited.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b43dfc7cfc998e2f95e93dc4686abba9ca911d2a2f6b67680b8ab9bdf164cf34",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

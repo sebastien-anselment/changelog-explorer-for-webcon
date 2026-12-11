@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.204",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    98
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0026-5_4",
+  "title": "Fixed an error that appeared when trying to execute the Manage users action configured on a menu button and with the Unlock/Lock options checked for account availability.",
+  "plainTextOriginal": "• Fixed an error that appeared when trying to execute the Manage users action configured on a menu button and with the Unlock/Lock options checked for account availability.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "80b39881eed34b6850be8bfefc5cef5e34db2b742721511b18b578cfbf6da889",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

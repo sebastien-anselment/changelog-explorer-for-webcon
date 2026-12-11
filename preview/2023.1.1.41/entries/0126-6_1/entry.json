@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    322
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0126-6_1",
+  "title": "During import, if the target environment does not contain an archive or attachment database specified in the import package, the default archive or attachment database will be…",
+  "plainTextOriginal": "• During import, if the target environment does not contain an archive or attachment database specified in the import package, the default archive or attachment database will be used instead (as long as they have been configured on the target environment).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a40cbfccd51c6b6025a84c760ecfac3f27a861fee2f2dc930b3498be0dab242c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

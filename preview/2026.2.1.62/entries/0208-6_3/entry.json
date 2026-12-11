@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    103
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0208-6_3",
+  "title": "Fixed an issue where form field styles were applied twice to Groups of form fields on forms. As a result, some CSS properties, such as background color or border, were…",
+  "plainTextOriginal": "• Fixed an issue where form field styles were applied twice to Groups of form fields on forms. As a result, some CSS properties, such as background color or border, were duplicated, which could cause the group header to be displayed incorrectly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8aec6504b516fbbc9eb8c65c1a03063071cc86ad88e66902a229942943e15941",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    33
+  ]
+}

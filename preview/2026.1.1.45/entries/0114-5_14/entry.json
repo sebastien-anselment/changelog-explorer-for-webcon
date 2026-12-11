@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.14",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    237
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.14",
+  "entryKey": "0114-5_14",
+  "title": "Added the ability to share a complete history of selected processes with designated users. A Full history access checkbox has been added to the process' Permissions tab. To view…",
+  "plainTextOriginal": "• Added the ability to share a complete history of selected processes with designated users. A Full history access checkbox has been added to the process' Permissions tab. To view the complete history, users granted such permissions must also possess administrative privileges or access to process instances.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "aef4d512eee4aa33f52dfb02b17f00a92cf5911a62b571b539caf355f79e597e",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.68",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    192
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0019-3_4",
+  "title": "Fixed mechanism responsible for resetting the counter of incorrect executions after activating the disabled cycle of cyclical actions in WEBCON BPS Studio.",
+  "plainTextOriginal": "• Fixed mechanism responsible for resetting the counter of incorrect executions after activating the disabled cycle of cyclical actions in WEBCON BPS Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6e5fd3b24ff59ff937534005bcf2334522a5c00f835976a839b7c674bfc27553",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

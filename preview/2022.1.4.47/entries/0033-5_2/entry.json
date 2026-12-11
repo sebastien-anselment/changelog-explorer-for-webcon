@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    165
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0033-5_2",
+  "title": "Fixed incorrect displaying of column names in the drop-down list in WEBCON BPS Portal. Data source column names are no longer displayed instead of the user- defined column names.…",
+  "plainTextOriginal": "• Fixed incorrect displaying of column names in the drop-down list in WEBCON BPS Portal. Data source column names are no longer displayed instead of the user- defined column names. The error occurred when a dictionary was defined as a data source in the Popup search window with Searching enabled and Show in dialog (PopUp) disabled in the Advanced configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d2f2334a27c8ab6b83fe2f4f28d805096ed5b0b418a56f01bef3c2743c795ca4",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.431",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "3.5",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    11
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0010-3_5",
+  "title": "Improved processing of .tiff files by WEBCON BPS Workflow Service.",
+  "plainTextOriginal": "• Improved processing of .tiff files by WEBCON BPS Workflow Service.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1981ae2667fb6ccb18c3f6fb11c0908b065ac50162543c8cf008fc1efba577bc",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

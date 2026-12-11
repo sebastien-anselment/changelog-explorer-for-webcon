@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    306
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0118-6_2",
+  "title": "Fixed a bug in the Vacation schedule where expanding the node of an individual at the 5th level of the company hierarchy also expanded the nodes of all individuals at higher…",
+  "plainTextOriginal": "• Fixed a bug in the Vacation schedule where expanding the node of an individual at the 5th level of the company hierarchy also expanded the nodes of all individuals at higher levels if their nodes had been previously collapsed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d3e9764876bfdf005522a9d7f90d4d41cbb2bf820ad7d61c6e70091115dc236b",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

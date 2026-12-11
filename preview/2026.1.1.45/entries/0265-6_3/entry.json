@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 40,
+  "pages": [
+    252
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0265-6_3",
+  "title": "Fixed a bug that caused text to be selected and deselected when resizing columns in the form fields: Item list and Data table within forms displayed in Safari.",
+  "plainTextOriginal": "• Fixed a bug that caused text to be selected and deselected when resizing columns in the form fields: Item list and Data table within forms displayed in Safari.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "81786b26a32124cd2e35cf031b7663c8fd496531980fc1f2eb6925eb81524fe0",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    126,
+    127
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0041-4_2",
+  "title": "Due to the update of the .NET 8.0 framework the way of reading configuration variables has changed.",
+  "plainTextOriginal": "• Due to the update of the .NET 8.0 framework the way of reading configuration variables has changed.\nThis update brings the following changes: - the sequence for reading the environment variable has changed. Now, the command-line arguments and DOTNET_-prefixed environment variables override ASPNET_-prefixed environment variables when reading WebApplicationBuilder's default host configuration, - the app.config configuration file currently cannot contain the section “<section name=\"system.diagnostics\" type=\"System.Diagnostics.SystemDiagnosticsSection, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\"/>”, - the mechanism to detect an empty request body during MVC model binding now uses IHttpRequestBodyDetectionFeature.CanHaveBody.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "979bb9c2e1842230c86b0603af122de46c968eec045c869fd71e1c3f14487f96",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13,
+    14
+  ]
+}

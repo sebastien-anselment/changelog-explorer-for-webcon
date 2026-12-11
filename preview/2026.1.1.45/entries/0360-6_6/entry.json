@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    262
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0360-6_6",
+  "title": "Fixed an issue with passing automation parameters after using the For each operator. Previously, automation variable values were not passed correctly after the For each loop…",
+  "plainTextOriginal": "• Fixed an issue with passing automation parameters after using the For each operator. Previously, automation variable values were not passed correctly after the For each loop ended, causing an attempt to read those variables to return empty values. The issue has been resolved so that parameter passing now works correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2da3ad9777f4811fa425472558b98752d3ae360236d6648f2015df48a0662c29",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    65
+  ]
+}

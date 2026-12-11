@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    67
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0021-5_2",
+  "title": "Fixed the display of the absence bar in the Vacation schedule widget operating in the Simplified presentation mode. The bar color is now taken from the active theme, ensuring…",
+  "plainTextOriginal": "• Fixed the display of the absence bar in the Vacation schedule widget operating in the Simplified presentation mode. The bar color is now taken from the active theme, ensuring that it remains readable in light, dark, and high contrast themes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "058844f87187ecbecd45f91808abae084dee56111d89f49b960297045e31dbee",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

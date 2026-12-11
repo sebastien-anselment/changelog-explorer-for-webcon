@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    71
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0032-5_4",
+  "title": "Fixed an error causing the user and password to be invisible in the configuration of SQL and Oracle connections.",
+  "plainTextOriginal": "• Fixed an error causing the user and password to be invisible in the configuration of SQL and Oracle connections.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1cf6c25dac3eb64f95104c2d735d0bf02e7d91443e7b39e8ed7d4543b7a58f2a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

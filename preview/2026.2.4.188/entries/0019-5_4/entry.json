@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Actions",
+  "section": "5.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    33
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0019-5_4",
+  "title": "Extended the Timer configuration with the ability to set a priority from 1 to 10. The priority determines the execution order of Timers that are due to run when more than one…",
+  "plainTextOriginal": "• Extended the Timer configuration with the ability to set a priority from 1 to 10. The priority determines the execution order of Timers that are due to run when more than one Timer is waiting to be executed at the same time. Timers with priority 1 are processed first, followed by those with higher priority values in ascending order. When the Only nighttime option is selected, the priority is automatically set to 11 and the Timer is processed only during the nighttime hours configured under Schedules in the Service configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "11b679acef61a4128951110541e048883197f58b471c9c5704171bd86489a65f",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=e4e4eeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

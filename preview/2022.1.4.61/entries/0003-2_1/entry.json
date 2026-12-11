@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.61",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "2.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    144
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "During the update, a migration script will delete empty translations. These could have accumulated in previous versions of the system.",
+  "plainTextOriginal": "• During the update, a migration script will delete empty translations. These could have accumulated in previous versions of the system.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1e798b01dab4ce248f8b6d4ecf124e684c00bacc14ce380247a772792e2c20f5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

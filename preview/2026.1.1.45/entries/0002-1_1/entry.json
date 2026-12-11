@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    201
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0002-1_1",
+  "title": "It is not possible to update to the newest version from a version older than 2019 R1 or any system that has been installed using the WEBCON BPS SharePoint Classic mode. Please…",
+  "plainTextOriginal": "• It is not possible to update to the newest version from a version older than 2019 R1 or any system that has been installed using the WEBCON BPS SharePoint Classic mode. Please contact our support team to discuss the optimal strategy for updating your environments to the newest version. Information about possible scenarios can be found on our community site at https://community.webcon.com.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "df3e126bff6f800e1a772e11114e72747e4551dcabae61ad77ddf5b937d19c31",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

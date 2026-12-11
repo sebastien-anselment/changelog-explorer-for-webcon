@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    108
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0265-6_5",
+  "title": "Fixed a bug that occurred when a date returned in ISO 8601 format from a REST Web Service data source column was mapped to a Date and time form field using the Start workflow…",
+  "plainTextOriginal": "• Fixed a bug that occurred when a date returned in ISO 8601 format from a REST Web Service data source column was mapped to a Date and time form field using the Start workflow action. The issue was caused by a mismatch between the date format supported by the Date and time form field and the format in which the value was saved by the Business rule (triggered by the Start workflow action for this purpose).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3c3ab3aa9e00633451231c048284baae928cefae32263dc10491e1f81897e4e5",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

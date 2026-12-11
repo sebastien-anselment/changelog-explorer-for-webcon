@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New filters in reports",
+  "section": "3.12",
+  "sectionTitle": "New filters in reports",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    309
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.12",
+  "entryKey": "0026-3_12",
+  "title": "Two filters have been added to reports:",
+  "plainTextOriginal": "Two filters have been added to reports:\n• Last week – data range from Monday to Sunday of the last week • Last month – data range from the first to the last day of the month",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 309,
+      "bbox": [
+        104.9000015258789,
+        184.32000732421875,
+        526.0499877929688,
+        498.0899963378906
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2d075729b566dd7ff7d2d0e2d537b3cf81438dfabd418fae7c23cc03722aedc4",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

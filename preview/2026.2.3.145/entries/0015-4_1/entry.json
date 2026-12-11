@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    53
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0015-4_1",
+  "title": "Added the ability to select a claim, that is, a value provided by the identity provider in SAML2, that identifies the WEBCON user (BPS_ID). This allows the user login to be…",
+  "plainTextOriginal": "• Added the ability to select a claim, that is, a value provided by the identity provider in SAML2, that identifies the WEBCON user (BPS_ID). This allows the user login to be mapped to a value other than the email address. Changing the claim requires restarting Portal.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "708512f8ac631f137863716922e1562ee9a3274ebfc56cc8724d69e98ea7b480",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=ff8a2d0",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

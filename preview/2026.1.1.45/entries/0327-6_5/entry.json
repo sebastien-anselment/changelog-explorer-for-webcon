@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    258
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0327-6_5",
+  "title": "Corrected the issue where ongoing cyclical actions were interrupted when the cycle configuration was changed. The fix ensures that saving changes no longer affects enqueued…",
+  "plainTextOriginal": "• Corrected the issue where ongoing cyclical actions were interrupted when the cycle configuration was changed. The fix ensures that saving changes no longer affects enqueued statuses in the database.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fa5ccf0f7a97eb97b490b02a3b03d0079d5eb7148715a695cad69a54d009f5e5",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    61
+  ]
+}

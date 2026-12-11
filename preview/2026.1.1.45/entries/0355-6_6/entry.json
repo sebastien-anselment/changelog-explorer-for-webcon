@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    261
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0355-6_6",
+  "title": "Fixed a bug in the migration script's algorithm for converting rule configurations from XML to JSON. The bug caused a timeout for the script when the database contained more than…",
+  "plainTextOriginal": "• Fixed a bug in the migration script's algorithm for converting rule configurations from XML to JSON. The bug caused a timeout for the script when the database contained more than 20,000 Business rule definitions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d8c8015e56f69273312d5efd2cdde960d28d95a674bcd97df7aa88c54bf304ed",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    64
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 46,
+  "pages": [
+    253
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0271-6_3",
+  "title": "Changed the behavior of the AddNewElementLink in Choice field columns in Item lists so that values from list columns are correctly mapped when opening the form for adding a new…",
+  "plainTextOriginal": "• Changed the behavior of the AddNewElementLink in Choice field columns in Item lists so that values from list columns are correctly mapped when opening the form for adding a new instance. Improved handling of variable tags ({{…}}) ensures that data passed to the form is now correctly resolved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9bf93a93fbf85e50d33d276443cb9b7ff633571ae1ff93a026a315bf5ea11c2a",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    56
+  ]
+}

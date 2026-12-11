@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 36,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0153-6_2",
+  "title": "The leave reports have been enhanced to prevent the Legend from obstructing the schedule when numerous leave types are defined.",
+  "plainTextOriginal": "• The leave reports have been enhanced to prevent the Legend from obstructing the schedule when numerous leave types are defined.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b846c06dce7cb9648698d2f65a58eeb88b975aa803ea7904956380529463a9cc",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    54
+  ]
+}

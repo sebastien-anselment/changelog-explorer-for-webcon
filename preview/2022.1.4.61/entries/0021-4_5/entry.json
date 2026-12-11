@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.61",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    147
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0021-4_5",
+  "title": "In the case of missing licenses, Menu button actions on the form will be inactive.",
+  "plainTextOriginal": "• In the case of missing licenses, Menu button actions on the form will be inactive.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "006715bdb10d01ca580122f087edfc5f691c92a0d68d787cc1e2be5a4a5d4d00",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

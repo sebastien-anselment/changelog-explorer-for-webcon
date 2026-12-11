@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    176
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0253-6_4",
+  "title": "Fixed a bug that caused the Parameters tab to be invisible in the expression editor sidebar for the GET ATTACHMENTS function embedded in a business rule.",
+  "plainTextOriginal": "• Fixed a bug that caused the Parameters tab to be invisible in the expression editor sidebar for the GET ATTACHMENTS function embedded in a business rule.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a44e531b54967ea5e6e5df5c3ece0bb1f7efae86369102f09b91869744a010b3",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    63
+  ]
+}

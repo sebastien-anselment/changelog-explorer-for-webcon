@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.231",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    53
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0038-5_4",
+  "title": "Fixed an issue in the Change value of a single field action defined within a For each operator that changed the value of an autocomplete column on an Item list. The error caused…",
+  "plainTextOriginal": "• Fixed an issue in the Change value of a single field action defined within a For each operator that changed the value of an autocomplete column on an Item list. The error caused the action to set only the ID within the target column – it will now enter the ID#Name (BPS format).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6c1e3387a02b3ea8934e3b03c1cf9f7d9032f648ff7b969be14b35f5eee4db1c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

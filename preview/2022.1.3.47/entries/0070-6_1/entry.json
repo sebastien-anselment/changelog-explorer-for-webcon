@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    226
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0070-6_1",
+  "title": "Fixed an error preventing export of dictionary process. The error was caused by the incorrect addition of attachments to the instances of the dictionary process. Introduced an…",
+  "plainTextOriginal": "• Fixed an error preventing export of dictionary process. The error was caused by the incorrect addition of attachments to the instances of the dictionary process. Introduced an option to check the possibility of adding attachments to the dictionary process and the document template process. Currently, if attachments are added to items from the dictionary process in the source environment, they will not be exported. As a result, no errors will occur when importing the process in the target environment. Additionally, the system will check that the document template process contains exactly one template.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7fdef8214cf68d2edfa64a3cc6049aebf174b78d3ae07131d1ffc94109159154",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.161",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "3.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    83
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0032-3_5",
+  "title": "Fixed a bug that prevented the OCR AI recognition action from executing correctly if a form field (e.g. Choice field) whose values were retrieved from the REST Web Service data…",
+  "plainTextOriginal": "• Fixed a bug that prevented the OCR AI recognition action from executing correctly if a form field (e.g. Choice field) whose values were retrieved from the REST Web Service data source was among the mapped fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b9f0ee88bd926cbdc14c3d6b1e4ed49a16853021cc0ea4d399f7561855e6ad3b",
+  "releaseDate": "2024-12-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/305?q=c2722ab",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

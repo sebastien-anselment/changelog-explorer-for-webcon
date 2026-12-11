@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.174",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    104
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0014-4_3",
+  "title": "Fixed an issue occurring during the transfer of privileges when importing an application.",
+  "plainTextOriginal": "• Fixed an issue occurring during the transfer of privileges when importing an application.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "70eda7313cf774e95a892cecd88685104e0cb529565205ff486055e2d4f72e3e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

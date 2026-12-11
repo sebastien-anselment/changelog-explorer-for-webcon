@@ -1,0 +1,150 @@
+# Changelog Explorer for WEBCON
+
+> Explore and search WEBCON platform changes across releases. Unofficial, searchable index of the official WEBCON changelog PDFs: 5552 entries from 127 builds since 2021. Not affiliated with WEBCON; for authoritative information use the official WEBCON documentation and release notes.
+
+An independent community project by Sébastien Anselment. Home page: https://sebastien-anselment.github.io/changelog-explorer-for-webcon/
+
+The search page needs JavaScript. Without it, use the build pages and data files below: each build page lists all its entries with full text, and every entry has its own page.
+
+## MCP server
+
+- https://changelog-explorer-for-webcon-mcp.sebastien-anselment.workers.dev/mcp: Model Context Protocol server (Streamable HTTP, no authentication) with the tools search_entries, get_entry, list_builds, get_build and changes_between. Preferable to downloading the data files.
+
+## Data
+
+- [changelog-index.json](changelog-index.json): all entries with full text and metadata (build, year, release date, category, component, section, PDF pages, source PDF and links). About 6 MB.
+- [catalog.json](catalog.json): the same entries without the full text.
+- data/text-<year>.json (e.g. [data/text-2026.json](data/text-2026.json)): full texts of one year, keyed by the entry id from catalog.json.
+- [rss.xml](rss.xml): new builds as RSS feed; rss-<year>.xml per year.
+- [sitemap.xml](sitemap.xml): every page of the site (overview, build pages, entry pages).
+- [source-data-issues.html](source-data-issues.html): errors found in the official source documents.
+
+## Builds
+
+- [WEBCON 2027.1.1.24](2027.1.1.24/): released 25.11.2026, 112 entries
+- [WEBCON 2026.2.6.22](2026.2.6.22/): released 10.11.2026, 34 entries
+- [WEBCON 2026.2.5.210](2026.2.5.210/): released 29.10.2026, 3 entries
+- [WEBCON 2026.2.5.209](2026.2.5.209/): released 19.10.2026, 31 entries
+- [WEBCON 2026.2.4.193](2026.2.4.193/): released 01.10.2026, 3 entries
+- [WEBCON 2026.2.4.188](2026.2.4.188/): released 22.09.2026, 53 entries
+- [WEBCON 2026.2.3.179](2026.2.3.179/): released 11.09.2026, 4 entries
+- [WEBCON 2026.2.3.160](2026.2.3.160/): released 26.08.2026, 6 entries
+- [WEBCON 2026.2.3.145](2026.2.3.145/): released 14.08.2026, 29 entries
+- [WEBCON 2026.2.2.121](2026.2.2.121/): released 29.07.2026, 5 entries
+- [WEBCON 2026.2.2.106](2026.2.2.106/): released 16.07.2026, 49 entries
+- [WEBCON 2026.2.1.62](2026.2.1.62/): released 17.06.2026, 319 entries
+- [WEBCON 2026.1.6.213](2026.1.6.213/): released 17.06.2026, 6 entries
+- [WEBCON 2026.1.6.209](2026.1.6.209/): released 07.05.2026, 10 entries
+- [WEBCON 2026.1.6.198](2026.1.6.198/): released 21.04.2026, 68 entries
+- [WEBCON 2026.1.5.176](2026.1.5.176/): released 13.04.2026, 3 entries
+- [WEBCON 2026.1.5.165](2026.1.5.165/): released 18.03.2026, 4 entries
+- [WEBCON 2026.1.5.164](2026.1.5.164/): released 12.03.2026, 38 entries
+- [WEBCON 2026.1.4.131](2026.1.4.131/): released 19.02.2026, 6 entries
+- [WEBCON 2026.1.4.125](2026.1.4.125/): released 09.02.2026, 44 entries
+- [WEBCON 2026.1.3.109](2026.1.3.109/): released 27.01.2026, 3 entries
+- [WEBCON 2026.1.3.107](2026.1.3.107/): released 21.01.2026, 29 entries
+- [WEBCON 2026.1.2.91](2026.1.2.91/): released 08.01.2026, 3 entries
+- [WEBCON 2026.1.2.88](2026.1.2.88/): released 18.12.2025, 33 entries
+- [WEBCON 2026.1.1.47](2026.1.1.47/): released 10.12.2025, 4 entries
+- [WEBCON 2026.1.1.45](2026.1.1.45/): released 24.11.2025, 414 entries
+- [WEBCON 2025.2.1.425](2025.2.1.425/): released 07.12.2026, 4 entries
+- [WEBCON 2025.2.1.420](2025.2.1.420/): released 29.10.2026, 4 entries
+- [WEBCON 2025.2.1.419](2025.2.1.419/): released 19.10.2026, 4 entries
+- [WEBCON 2025.2.1.406](2025.2.1.406/): released 22.09.2026, 3 entries
+- [WEBCON 2025.2.1.399](2025.2.1.399/): released 10.09.2026, 3 entries
+- [WEBCON 2025.2.1.397](2025.2.1.397/): released 08.09.2026, 4 entries
+- [WEBCON 2025.2.1.390](2025.2.1.390/): released 17.08.2026, 6 entries
+- [WEBCON 2025.2.1.383](2025.2.1.383/): released 30.07.2026, 4 entries
+- [WEBCON 2025.2.1.377](2025.2.1.377/): released 17.07.2026, 5 entries
+- [WEBCON 2025.2.1.373](2025.2.1.373/): released 17.06.2026, 4 entries
+- [WEBCON 2025.2.1.370](2025.2.1.370/): released 29.05.2026, 14 entries
+- [WEBCON 2025.2.1.359](2025.2.1.359/): released 08.05.2026, 8 entries
+- [WEBCON 2025.2.1.348](2025.2.1.348/): released 27.04.2026, 8 entries
+- [WEBCON 2025.2.1.340](2025.2.1.340/): released 21.04.2026, 21 entries
+- [WEBCON 2025.2.1.321](2025.2.1.321/): released 18.03.2026, 14 entries
+- [WEBCON 2025.2.1.304](2025.2.1.304/): released 19.02.2026, 9 entries
+- [WEBCON 2025.2.1.298](2025.2.1.298/): released 05.02.2026, 9 entries
+- [WEBCON 2025.2.1.293](2025.2.1.293/): released 26.01.2026, 5 entries
+- [WEBCON 2025.2.1.289](2025.2.1.289/): released 21.01.2026, 8 entries
+- [WEBCON 2025.2.1.274](2025.2.1.274/): released 10.12.2025, 15 entries
+- [WEBCON 2025.2.1.259](2025.2.1.259/): released 14.11.2025, 21 entries
+- [WEBCON 2025.2.1.242](2025.2.1.242/): released 22.10.2025, 39 entries
+- [WEBCON 2025.2.1.212](2025.2.1.212/): released 19.09.2025, 52 entries
+- [WEBCON 2025.2.1.179](2025.2.1.179/): released 21.08.2025, 39 entries
+- [WEBCON 2025.2.1.138](2025.2.1.138/): released 16.07.2025, 47 entries
+- [WEBCON 2025.2.1.91](2025.2.1.91/): released 10.06.2025, 82 entries
+- [WEBCON 2025.2.1.42](2025.2.1.42/): released 08.05.2025, 7 entries
+- [WEBCON 2025.2.1.35](2025.2.1.35/): released 05.05.2025, 277 entries
+- [WEBCON 2025.1.1.152](2025.1.1.152/): released 03.04.2025, 64 entries
+- [WEBCON 2025.1.1.105](2025.1.1.105/): released 21.02.2025, 18 entries
+- [WEBCON 2025.1.1.94](2025.1.1.94/): released 13.02.2025, 12 entries
+- [WEBCON 2025.1.1.87](2025.1.1.87/): released 06.02.2025, 60 entries
+- [WEBCON 2025.1.1.44](2025.1.1.44/): released 16.12.2024, 71 entries
+- [WEBCON 2025.1.1.23](2025.1.1.23/): released 08.11.2024, 233 entries
+- [WEBCON 2024.1.1.363](2024.1.1.363/): released 17.06.2026, 7 entries
+- [WEBCON 2024.1.1.357](2024.1.1.357/): released 11.05.2026, 11 entries
+- [WEBCON 2024.1.1.347](2024.1.1.347/): released 13.04.2026, 2 entries
+- [WEBCON 2024.1.1.340](2024.1.1.340/): released 18.03.2026, 5 entries
+- [WEBCON 2024.1.1.321](2024.1.1.321/): released 05.02.2026, 6 entries
+- [WEBCON 2024.1.1.319](2024.1.1.319/): released 27.01.2026, 2 entries
+- [WEBCON 2024.1.1.311](2024.1.1.311/): released 10.12.2025, 2 entries
+- [WEBCON 2024.1.1.309](2024.1.1.309/): released 13.11.2025, 5 entries
+- [WEBCON 2024.1.1.286](2024.1.1.286/): released 03.07.2025, 7 entries
+- [WEBCON 2024.1.1.274](2024.1.1.274/): released 03.06.2025, 27 entries
+- [WEBCON 2024.1.1.248](2024.1.1.248/): released 18.04.2025, 37 entries
+- [WEBCON 2024.1.1.217](2024.1.1.217/): released 25.02.2025, 35 entries
+- [WEBCON 2024.1.1.187](2024.1.1.187/): released 10.01.2025, 32 entries
+- [WEBCON 2024.1.1.161](2024.1.1.161/): released 03.12.2024, 42 entries
+- [WEBCON 2024.1.1.130](2024.1.1.130/): released 22.10.2024, 24 entries
+- [WEBCON 2024.1.1.114](2024.1.1.114/): released 25.09.2024, 35 entries
+- [WEBCON 2024.1.1.88](2024.1.1.88/): released 21.08.2024, 54 entries
+- [WEBCON 2024.1.1.48](2024.1.1.48/): released 09.07.2024, 379 entries
+- [WEBCON 2023.1.3.354](2023.1.3.354/): released 29.05.2025, 8 entries
+- [WEBCON 2023.1.3.327](2023.1.3.327/): released Not available, 23 entries
+- [WEBCON 2023.1.3.301](2023.1.3.301/): released Not available, 17 entries
+- [WEBCON 2023.1.3.289](2023.1.3.289/): released Not available, 25 entries
+- [WEBCON 2023.1.3.269](2023.1.3.269/): released Not available, 40 entries
+- [WEBCON 2023.1.3.240](2023.1.3.240/): released Not available, 17 entries
+- [WEBCON 2023.1.3.231](2023.1.3.231/): released Not available, 44 entries
+- [WEBCON 2023.1.3.202](2023.1.3.202/): released Not available, 38 entries
+- [WEBCON 2023.1.3.169](2023.1.3.169/): released Not available, 52 entries
+- [WEBCON 2023.1.3.131](2023.1.3.131/): released Not available, 34 entries
+- [WEBCON 2023.1.3.118](2023.1.3.118/): released Not available, 61 entries
+- [WEBCON 2023.1.3.76](2023.1.3.76/): released Not available, 55 entries
+- [WEBCON 2023.1.3.29](2023.1.3.29/): released Not available, 217 entries
+- [WEBCON 2023.1.2.123](2023.1.2.123/): released Not available, 29 entries
+- [WEBCON 2023.1.2.99](2023.1.2.99/): released Not available, 37 entries
+- [WEBCON 2023.1.2.68](2023.1.2.68/): released Not available, 29 entries
+- [WEBCON 2023.1.2.44](2023.1.2.44/): released Not available, 213 entries
+- [WEBCON 2023.1.1.89](2023.1.1.89/): released Not available, 40 entries
+- [WEBCON 2023.1.1.56](2023.1.1.56/): released Not available, 26 entries
+- [WEBCON 2023.1.1.41](2023.1.1.41/): released Not available, 433 entries
+- [WEBCON 2022.1.4.471](2022.1.4.471/): released 02.08.2024, 23 entries
+- [WEBCON 2022.1.4.431](2022.1.4.431/): released Not available, 11 entries
+- [WEBCON 2022.1.4.419](2022.1.4.419/): released Not available, 13 entries
+- [WEBCON 2022.1.4.404](2022.1.4.404/): released Not available, 23 entries
+- [WEBCON 2022.1.4.377](2022.1.4.377/): released Not available, 27 entries
+- [WEBCON 2022.1.4.346](2022.1.4.346/): released Not available, 13 entries
+- [WEBCON 2022.1.4.326](2022.1.4.326/): released Not available, 17 entries
+- [WEBCON 2022.1.4.311](2022.1.4.311/): released Not available, 14 entries
+- [WEBCON 2022.1.4.297](2022.1.4.297/): released Not available, 9 entries
+- [WEBCON 2022.1.4.291](2022.1.4.291/): released Not available, 7 entries
+- [WEBCON 2022.1.4.288](2022.1.4.288/): released Not available, 21 entries
+- [WEBCON 2022.1.4.274](2022.1.4.274/): released Not available, 30 entries
+- [WEBCON 2022.1.4.248](2022.1.4.248/): released Not available, 44 entries
+- [WEBCON 2022.1.4.223](2022.1.4.223/): released Not available, 32 entries
+- [WEBCON 2022.1.4.207](2022.1.4.207/): released Not available, 7 entries
+- [WEBCON 2022.1.4.204](2022.1.4.204/): released Not available, 32 entries
+- [WEBCON 2022.1.4.174](2022.1.4.174/): released Not available, 21 entries
+- [WEBCON 2022.1.4.155](2022.1.4.155/): released Not available, 35 entries
+- [WEBCON 2022.1.4.127](2022.1.4.127/): released Not available, 23 entries
+- [WEBCON 2022.1.4.111](2022.1.4.111/): released Not available, 44 entries
+- [WEBCON 2022.1.4.84](2022.1.4.84/): released Not available, 34 entries
+- [WEBCON 2022.1.4.61](2022.1.4.61/): released Not available, 29 entries
+- [WEBCON 2022.1.4.47](2022.1.4.47/): released Not available, 92 entries
+- [WEBCON 2022.1.3.75](2022.1.3.75/): released Not available, 8 entries
+- [WEBCON 2022.1.3.65](2022.1.3.65/): released Not available, 13 entries
+- [WEBCON 2022.1.3.47](2022.1.3.47/): released Not available, 194 entries
+- [WEBCON 2022.1.2.59](2022.1.2.59/): released Not available, 46 entries
+- [WEBCON 2022.1.1.53](2022.1.1.53/): released Not available, 49 entries
+- [WEBCON 2021.1.5.420](2021.1.5.420/): released 25.08.2023, 4 entries

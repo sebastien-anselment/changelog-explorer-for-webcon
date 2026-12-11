@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 43,
+  "pages": [
+    205
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0117-6_2",
+  "title": "When saving a Dashboard with an empty name, the default name will be used, e.g. \"New Dashboard(2)”.",
+  "plainTextOriginal": "• When saving a Dashboard with an empty name, the default name will be used, e.g. \"New Dashboard(2)”.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "820c2501ec2e98ec440810b355e2cf56c83ec0d5bc2e3c90451275d7ce127471",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

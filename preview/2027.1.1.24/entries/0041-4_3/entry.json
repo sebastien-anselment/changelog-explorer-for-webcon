@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Mobile app",
+  "section": "4.3",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    13
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0041-4_3",
+  "title": "Added a message to the authorization method selection screen explaining why authorization via the mobile app is unavailable. The message indicates the cause and the required…",
+  "plainTextOriginal": "• Added a message to the authorization method selection screen explaining why authorization via the mobile app is unavailable. The message indicates the cause and the required action, such as adding a trusted device in the profile settings or setting a PIN in the connection configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a9f79d2be1358f03f2c0cc643355feb236cb73aff1789342c57e41cfd36dee58",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

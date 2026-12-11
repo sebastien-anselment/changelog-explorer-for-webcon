@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 32,
+  "pages": [
+    161
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0126-6_3",
+  "title": "Fixed a bug that caused the display of the superior's login instead of their name in the subordinates view. This issue only occurred when the Allow to work on behalf of another…",
+  "plainTextOriginal": "• Fixed a bug that caused the display of the superior's login instead of their name in the subordinates view. This issue only occurred when the Allow to work on behalf of another user mode was enabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "538b9d723e9adbd3d5b1e250e868c9119bfc221699ac5ecdb44fbcec2d743c43",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

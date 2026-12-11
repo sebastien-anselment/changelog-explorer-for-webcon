@@ -1,0 +1,130 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Performance indicators",
+  "section": "5.17",
+  "sectionTitle": "Performance indicators",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    310,
+    311,
+    312,
+    313
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.17",
+  "entryKey": "0093-5_17",
+  "title": "Added configurable Performance indicators that are used for timekeeping various tasks in the workflow.",
+  "plainTextOriginal": "Added configurable Performance indicators that are used for timekeeping various tasks in the workflow.\nThe time is calculated based on actions that start and stop the calculation of an indicator. This allows the indicator to encompass any number of steps.\nIndicators are licensed based on WEBCON Advanced Analytics Framework.\nConfiguration\nIndicators themselves can be created the Configuration node of each Process.\nThe main parameter of each indicator is its Operating mode, which determines how the time is tallied:\nCalculate based on calendar days, Calculate based on working days, or Calculate based on rule.\nFor Calculate based on working days, it is possible to establish what working hours will count towards the indicator. The working days themselves are configured using the Working days calendar in the System settings.\nFor Calculate based on rule, the value returned by the rule will be the final value of the indicator. The rule editor contains several additional variables to aid this calculation.\nActions\nTo determine what steps are to be included in the performance indicator, two new actions were added: Start performance indicator and Stop performance indicator.\nThe action configuration determines which indicator is affected by it.\nFor the Start performance indicator action, it is possible to define its Operating mode: Start from zero, Continue calculating, or Continue calculating while considering elapsed time.\nThe second and third option allow a stopped indicator to be resumed.\nPresentation\nWhile the configuration of the indicator and placement of actions enable accurate and flexible timekeeping, the presentation of this collected data is key.\nIndicators are presented in a new Statistics tab in the Information panel on each workflow instance.\nThe dial represents the elapsed time as a proportion of the calculated time to the expected time configured in the indicator.\nPerformance indicators can also be found in the Navigation panel on Portal, in the Analysis section.\nConfigured indicators may also be placed on Dashboards, and indicator columns can be added to Reports.\nConfigured performance indicators will appear in the Instance history. These will be show differently depending on if the calculation is ongoing, was paused and restarted, or has finished.\nHistory showing time in one step:\nHistory showing ongoing indicator:\nHistory showing time across multiple steps:",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 310,
+      "bbox": [
+        104.9000015258789,
+        433.44097900390625,
+        513.9500122070312,
+        743.1510009765625
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 311,
+      "bbox": [
+        104.9000015258789,
+        154.802978515625,
+        248.20001220703125,
+        239.6300048828125
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 311,
+      "bbox": [
+        104.9000015258789,
+        285.3599853515625,
+        502.22998046875,
+        405.27996826171875
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 312,
+      "bbox": [
+        174.07000732421875,
+        76.79998779296875,
+        260.32000732421875,
+        364.97998046875
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 312,
+      "bbox": [
+        339.25,
+        223.5,
+        432.04998779296875,
+        299.0
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 312,
+      "bbox": [
+        104.9000015258789,
+        480.24298095703125,
+        497.1999816894531,
+        758.7229614257812
+      ]
+    },
+    {
+      "file": "images/image-007.png",
+      "page": 313,
+      "bbox": [
+        104.9000015258789,
+        111.8399658203125,
+        519.6000366210938,
+        223.41998291015625
+      ]
+    },
+    {
+      "file": "images/image-008.png",
+      "page": 313,
+      "bbox": [
+        104.9000015258789,
+        318.989990234375,
+        341.1000061035156,
+        458.9399719238281
+      ]
+    },
+    {
+      "file": "images/image-009.png",
+      "page": 313,
+      "bbox": [
+        104.9000015258789,
+        503.9959716796875,
+        522.8300170898438,
+        528.1300048828125
+      ]
+    },
+    {
+      "file": "images/image-010.png",
+      "page": 313,
+      "bbox": [
+        104.9000015258789,
+        573.1799926757812,
+        524.2000122070312,
+        624.3299560546875
+      ]
+    }
+  ],
+  "imageCount": 10,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "236e6577c806debf023c080717c6b59f77591acc31bc4888c032f9c65ca77c8f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

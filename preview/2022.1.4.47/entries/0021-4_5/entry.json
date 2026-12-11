@@ -1,0 +1,48 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Tooltips for business rules and automation parameters",
+  "section": "4.5",
+  "sectionTitle": "Tooltips for business rules and automation parameters",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    160,
+    161
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0021-4_5",
+  "title": "Tooltips for business rules parameters and input and output automation parameters are now added to business rules editor and automation editor in WEBCON BPS Designer Studio. The…",
+  "plainTextOriginal": "Tooltips for business rules parameters and input and output automation parameters are now added to business rules editor and automation editor in WEBCON BPS Designer Studio. The tooltips contain information on parameter name and type and its description.\nAfter adding a parameter in business or form rules editor and defining its name and type, and adding description, this information is shown when placing pointer over the parameter added to a rule.\nThe tooltips are also available for input and output automation parameters. Once a new automation is created and an action is added in the Configure automation window opened with the Edit button, it is possible to add parameters in the Parameters tab on the right. Also here, it is possible to define parameter name, type, and description. After adding the defined automation, the added and saved parameter is displayed when a pointer is placed over it.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 161,
+      "bbox": [
+        154.5749969482422,
+        124.38800048828125,
+        485.45880126953125,
+        367.48626708984375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 161,
+      "bbox": [
+        190.52499389648438,
+        483.1570129394531,
+        450.12994384765625,
+        735.2589111328125
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e2ebb4433c08f971b7d35ea73756dafb5a3ee74603e032be47746f7998eb3b40",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    68
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0028-5_2",
+  "title": "Fixed an issue that could cause deadlocks when processing instance checkouts in parallel in high-load environments. The SQL procedures responsible for creating, taking over, and…",
+  "plainTextOriginal": "• Fixed an issue that could cause deadlocks when processing instance checkouts in parallel in high-load environments. The SQL procedures responsible for creating, taking over, and deleting checkouts have been optimized.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2d2d334701e20226159141874ba15aa13a97eacc548b0694184fa4b173ad58b8",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    315
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0222-6_10",
+  "title": "Fixed a bug that caused the license service thread to stop because the service took too long to go through the path or process the attachment during SOLR indexing. Additionally…",
+  "plainTextOriginal": "• Fixed a bug that caused the license service thread to stop because the service took too long to go through the path or process the attachment during SOLR indexing. Additionally, in the event that the duration of a path transition performed by WEBCON BPS Workflow Service exceeds the expected timeframe (for example, in the case of Timer actions or Cyclical actions), a warning log will be generated with details about the long path transition.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e09a4dc609a68af3bab64f9746bb73c418c8c72307f6a15b6bd7c8886335b33c",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}

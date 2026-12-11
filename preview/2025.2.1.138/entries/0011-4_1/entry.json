@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Option to disable or limit AI functionalities",
+  "section": "4.1",
+  "sectionTitle": "Option to disable or limit AI functionalities",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    139
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0011-4_1",
+  "title": "New options have been added in Designer Studio that allow administrators to disable or limit the use of AI features within the system. The following parameters have been…",
+  "plainTextOriginal": "New options have been added in Designer Studio that allow administrators to disable or limit the use of AI features within the system. The following parameters have been introduced in the Global parameters settings:\n• Activate AI Token licenses – enables the use of the AI model throughout the system (including rules, actions, translations, and the Designer Desk).\n• AI Assistant in Designer Desk – enables the use of the AI Process builder in the Designer Desk. Disabling this option hides and deactivates the AI Assistant functionality when creating prototypes in Designer Desk.\nBy default, both parameters are enabled. Disabling them results in a message indicating that no license is available when attempting to use AI, even if AI Tokens are present in the environment.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f0b9e5f430787b024517b82d8d0cea1193c661a2519f81611900a906bd83fdea",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=530b013",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

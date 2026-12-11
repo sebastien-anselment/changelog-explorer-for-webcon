@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.419",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "2.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    15
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0009-2_3",
+  "title": "Fixed a bug that prevented users from entering values greater than \"1023\" in the Port field of the Configuration of sending e-mails when the selected server type was Exchange…",
+  "plainTextOriginal": "• Fixed a bug that prevented users from entering values greater than \"1023\" in the Port field of the Configuration of sending e-mails when the selected server type was Exchange on-premises/SMTP Server.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6f34790f0aaf12168687e6da1a976dce4d49dedfb972014737d8ac6972d37dc6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

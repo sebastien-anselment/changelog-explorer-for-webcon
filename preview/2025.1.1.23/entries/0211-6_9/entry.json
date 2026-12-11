@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.9",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    314
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0211-6_9",
+  "title": "Fixed a bug that caused the default values of form fields configured from the start button to be cleared on a form in the mobile application. The error occurred when the workflow…",
+  "plainTextOriginal": "• Fixed a bug that caused the default values of form fields configured from the start button to be cleared on a form in the mobile application. The error occurred when the workflow was started by scanning the QR code of this start button.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a724b5a328c02eb1be20bfb56c4851ddba199884dab7ffe390655b26d2440b8b",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

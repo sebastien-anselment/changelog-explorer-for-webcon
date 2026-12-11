@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.259",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    102
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0007-4_2",
+  "title": "Fixed an issue with SOLR search not handling the \"-\" character correctly when searching for instance numbers.",
+  "plainTextOriginal": "• Fixed an issue with SOLR search not handling the \"-\" character correctly when searching for instance numbers.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a4d3d3c63b02e2c0d3c23461dbd05a528f2391ae617e0f17d7b49cb604b01130",
+  "releaseDate": "2025-11-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/352?q=6120957",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

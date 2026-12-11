@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.94",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "2.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    239
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0005-2_2",
+  "title": "Improved the display of Table report values when a form field that is not a Data source column is defined as a Standard filter for that report.",
+  "plainTextOriginal": "• Improved the display of Table report values when a form field that is not a Data source column is defined as a Standard filter for that report.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "19bbcb56666e515de5053a6f6339b2cd4315b2b2f6732987564f2e990a7e276e",
+  "releaseDate": "2025-02-13",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/319?q=79d11b1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    241
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0148-6_2",
+  "title": "Improved the barcode printing functionality in the CLOUD installation (Webcon Apps). The system now ignores inactive Portal replicas, allowing labels to be printed even when one…",
+  "plainTextOriginal": "• Improved the barcode printing functionality in the CLOUD installation (Webcon Apps). The system now ignores inactive Portal replicas, allowing labels to be printed even when one of the replicas is unavailable.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5086e7554971d829ee661e084164b2573e43a425a63804dc2a6e4b8e6406155c",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    44
+  ]
+}

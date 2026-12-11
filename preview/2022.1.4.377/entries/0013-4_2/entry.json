@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.377",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    30
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0013-4_2",
+  "title": "Fixed a bug due to which a removed instance remained visible on the SOLR report. The problem resulted from incorrect analysis by the service of multiple pieces of information…",
+  "plainTextOriginal": "• Fixed a bug due to which a removed instance remained visible on the SOLR report. The problem resulted from incorrect analysis by the service of multiple pieces of information about instance reindexation at the same time.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "83fc9ef57d9b7fc1181819b3cd04b0fa1abf030d4defc6c5c2e5415200bb6161",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

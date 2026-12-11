@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "REST API",
+  "section": "5.15",
+  "sectionTitle": "REST API",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    265
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.15",
+  "entryKey": "0046-5_15",
+  "title": "Fixed display of appropriate types in Swagger for individual API versions. • Resolved an issue where new applications added via the admin panel whose type was \"User context\"…",
+  "plainTextOriginal": "• Fixed display of appropriate types in Swagger for individual API versions. • Resolved an issue where new applications added via the admin panel whose type was \"User context\" would fail to save - this would occur if the \"Authorized redirect URI\" was not provided",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "660c91bfb87a1c0f0922543be2fc3fbf24fc02a298418088dac6cd07d4415e1f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

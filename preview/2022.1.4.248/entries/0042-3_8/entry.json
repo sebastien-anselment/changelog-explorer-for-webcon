@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "3.8",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    78
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.8",
+  "entryKey": "0042-3_8",
+  "title": "Improved the format of dates displayed in processes started via Outlook Add-In.",
+  "plainTextOriginal": "• Improved the format of dates displayed in processes started via Outlook Add-In.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "44746cd93763df61404ba17e1c097d65a94fe1f13a0a691d5ab1d322873b585f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

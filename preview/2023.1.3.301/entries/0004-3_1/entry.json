@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.301",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    18
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0004-3_1",
+  "title": "Fixed a bug that caused incorrect assignment of the SQL server type. This issue occurred when the loaded database configuration remained unchanged during the system update.",
+  "plainTextOriginal": "• Fixed a bug that caused incorrect assignment of the SQL server type. This issue occurred when the loaded database configuration remained unchanged during the system update.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b8040c08d7cd4a6c3154ed342b619f57f4b7f282cf39b9a0aeda7ed393575f83",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

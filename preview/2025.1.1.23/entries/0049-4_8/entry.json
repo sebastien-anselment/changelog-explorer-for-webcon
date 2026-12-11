@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.8",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    280
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.8",
+  "entryKey": "0049-4_8",
+  "title": "Changed the approach to the presentation of numerical values after pressing the Test button that verifies whether an SQL query is correct. Currently, the numerical data is…",
+  "plainTextOriginal": "• Changed the approach to the presentation of numerical values after pressing the Test button that verifies whether an SQL query is correct. Currently, the numerical data is displayed with all trailing zero digits of a given number (previously, those zero digits were omitted).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7f7963435eb77eb43eb0df1b9fc1bf6e469dc6e0fa19370986ac6fa84ca16829",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15
+  ]
+}

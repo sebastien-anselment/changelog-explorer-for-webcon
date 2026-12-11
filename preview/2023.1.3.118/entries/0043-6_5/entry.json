@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.118",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    93
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0043-6_5",
+  "title": "Corrected the content of user and administrator messages available in the Instance history after executing the Share workflow instance and Share task actions.",
+  "plainTextOriginal": "• Corrected the content of user and administrator messages available in the Instance history after executing the Share workflow instance and Share task actions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ed65ebb87f4b93e0871db198e824de036312e0f91c84a02a30c7648b5419399c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    182
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0335-6_7",
+  "title": "Fixed an issue related to a migration script. The issue was caused by deleted form fields still existing in the configuration of BPS Internal View data sources. The script is now…",
+  "plainTextOriginal": "• Fixed an issue related to a migration script. The issue was caused by deleted form fields still existing in the configuration of BPS Internal View data sources. The script is now protected against invalid configurations.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e613a29d62b671dd210d49880086b95caf4ad385963728c3e3747ab978cfd2be",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    69
+  ]
+}

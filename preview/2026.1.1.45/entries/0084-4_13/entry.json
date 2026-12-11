@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "API & SDK",
+  "section": "4.13",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    216
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.13",
+  "entryKey": "0084-4_13",
+  "title": "Introduced access restrictions in the User Defined API (UDA) functionality. In the Get data from an element instance mode, it is now no longer possible to modify hidden form…",
+  "plainTextOriginal": "• Introduced access restrictions in the User Defined API (UDA) functionality. In the Get data from an element instance mode, it is now no longer possible to modify hidden form fields. In the Actions on a workflow instance mode, modifying both hidden and read-only fields has been blocked.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "102fbdb8bbf2ab73b8f9b3b2eecc2d005ec3a172a1a4122e2d9ba17836f03b83",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    19
+  ]
+}

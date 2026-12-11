@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0042-3_3",
+  "title": "Changed the validation of values entered for Choice fields. Only values entered manually by the user will be validated, as opposed to those entered automatically by system…",
+  "plainTextOriginal": "• Changed the validation of values entered for Choice fields. Only values entered manually by the user will be validated, as opposed to those entered automatically by system actions. It will not be possible to save a form if the value entered by the user is invalid. Should a reference be created to an unvalidated Choice field value, the returned value will be empty.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f7e37ce483fcf32a702bb271911e274db72cc7b42cfe0a1d271ed0921be8b982",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

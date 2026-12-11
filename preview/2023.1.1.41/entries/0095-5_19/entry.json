@@ -1,0 +1,49 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Change requests",
+  "section": "5.19",
+  "sectionTitle": "Change requests",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    315,
+    316,
+    317
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.19",
+  "entryKey": "0095-5_19",
+  "title": "The new version of WEBCON BPS introduces change request functionality to involve a broader group of system users in enhancing the system. The new functionality now allows…",
+  "plainTextOriginal": "The new version of WEBCON BPS introduces change request functionality to involve a broader group of system users in enhancing the system. The new functionality now allows application users to report errors and suggest improvements directly from the Portal.\nThe functionality is available after enabling it in the Designer Studio configuration or admin panel in the Portal (it is disabled by default). For this purpose a new item in the Designer Studio’s selection tree is created: Change Requests (System settings → Global parameters→ Change Requests) with three possible options to choose from: Disabled (deactivates the functionality), Active – standard handling (default setting), or Active – custom handling (allows users to specify the address of external form for change requests and use user-created process for collecting change requests).\nA new item: Change requests is added in the admin panel in the Portal. The item enables changing configuration of change request functionality in the Handling of change requests field.\nA new Change requests node is added to the user menu in the Portal. The node groups two items: All submitted change requests and Submit change request. The Submit change request option allows users holding access to the application (except for users working in the Allow to work on behalf of another user) to send change requests in a new window. Beside the fields allowing for describing the\nchange request and locate the specific location the change request refers to, the window provides a checkbox Change request visible to all. When checked, the request is visible to all users with access to the application. Unchecking the checkbox makes the change request visible only to the administrator and its author.\nThe All submitted change requests option shows all publicly shared requests along with their status (Pending, Accepted, Done, or Rejected). The requests are displayed using paging, with 20 requests per page, and sorted by modification date by default. However, there are other sorting categories available, such as date of creation, status, or user interest. Added the ability to filter change requests by user and application, allowing users to view requests submitted by a particular user or related to a specific application. Additionally, an advanced search function has been added to help locate specific requests more easily.\nAdded the ability for any user with access to the relevant application to view and interact with publicly shared change requests, including commenting (with the ability to edit or delete comments) and liking (adding or removing likes is considered a request modification). Introduced the ability to copy the link to a change request which can be opened in a web browser window to display the request in full screen. In addition, the request author can edit or remove it provided its status is Reported.\nThe administrator privileges (system administrator, business administrator, or application administrator) include displaying requests to the application to which they have access, irrespective of the request’s visibility set by its author, the ability to edit its status, changing the request availability, and deleting comments and the request itself irrespective of its status. An added option now allows the registration of additional requests based on change requests to the Designer Studio configuration (Allow registering external requests). This option enables the administrator to easily register requests that are based on existing change requests.\nAn identical mechanism of reporting change requests is implemented in Designer Desk. In this case, the functionality can be accessed – after entering a specific prototype – through a new node: Change requests added to the navigation menu. The node groups two previously mentioned options: All submitted change requests and Submit change request. A list of requests contains only changes requested within a specific application.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 315,
+      "bbox": [
+        104.9000015258789,
+        312.0,
+        530.1400146484375,
+        598.739990234375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 316,
+      "bbox": [
+        104.9000015258789,
+        158.39996337890625,
+        504.6499938964844,
+        513.7999877929688
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "72918f0bf24029ae0de14411288f7d2361a2ebbc69bdf4633836faa95b8575f2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

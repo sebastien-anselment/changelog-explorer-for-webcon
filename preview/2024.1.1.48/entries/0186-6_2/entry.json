@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 69,
+  "pages": [
+    170
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0186-6_2",
+  "title": "Fixed filtering on Reports by the Assigned to column in cases where the user that is being searched for is no longer active.",
+  "plainTextOriginal": "• Fixed filtering on Reports by the Assigned to column in cases where the user that is being searched for is no longer active.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "51437c0cbb965929db220b11304b8c967ce16bb67a9eedc8f8be2a781843728d",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    57
+  ]
+}

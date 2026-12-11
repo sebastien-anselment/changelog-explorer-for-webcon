@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.274",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "3.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    70
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0012-3_2",
+  "title": "Fixed an issue where translations weren't displayed correctly for values in a Choice field in dropdown mode.",
+  "plainTextOriginal": "• Fixed an issue where translations weren't displayed correctly for values in a Choice field in dropdown mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c1295aa8fcf4c7e60ce43e8cf070318698eb6c531abbf97a526a59bc2663f9a6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

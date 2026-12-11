@@ -1,0 +1,88 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Navigating the form using the keyboard",
+  "section": "3.25",
+  "sectionTitle": "Navigating the form using the keyboard",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    321,
+    322
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.25",
+  "entryKey": "0039-3_25",
+  "title": "The ability to use the form and fill out values with the keyboard has been added. The changes include the following areas of the form:",
+  "plainTextOriginal": "The ability to use the form and fill out values with the keyboard has been added. The changes include the following areas of the form:\nAttachments\n• Attachment adding window\n• Expand/collapse groups of attachments\n• Attachment preview\n• Context menu for attachments and flagging options\nItem list – selecting related attachments\nAbsence chart",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 321,
+      "bbox": [
+        111.06999969482422,
+        199.30999755859375,
+        529.8300170898438,
+        276.05999755859375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 321,
+      "bbox": [
+        150.82000732421875,
+        329.8499755859375,
+        490.1700134277344,
+        447.54998779296875
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 321,
+      "bbox": [
+        123.06999969482422,
+        500.8899841308594,
+        516.8699951171875,
+        740.0399780273438
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 322,
+      "bbox": [
+        155.32000732421875,
+        103.760009765625,
+        484.6199951171875,
+        174.510009765625
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 322,
+      "bbox": [
+        122.31999969482422,
+        238.29998779296875,
+        518.6199951171875,
+        352.6499938964844
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 322,
+      "bbox": [
+        196.57000732421875,
+        414.9599914550781,
+        443.32000732421875,
+        663.3900146484375
+      ]
+    }
+  ],
+  "imageCount": 6,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "92586ebce4d25a6479516b9b39d58cb004e04b802145a1434cbeaa9247ceb5d7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

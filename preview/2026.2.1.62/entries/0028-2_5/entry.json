@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    78
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0028-2_5",
+  "title": "Changed the approach to logging messages in the browser console.. As a result, information, warnings, and errors related to application operation are no longer logged there. The…",
+  "plainTextOriginal": "• Changed the approach to logging messages in the browser console.. As a result, information, warnings, and errors related to application operation are no longer logged there. The change is intended to improve security.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "85feb9734baf61cf3221df7b44625f0584b1b0bdb228497dfdf44b2a131803bc",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

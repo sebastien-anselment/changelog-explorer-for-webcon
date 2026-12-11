@@ -1,0 +1,31 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    12,
+    13
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0039-4_2",
+  "title": "Added Application ID and Process ID columns to the Excel report containing information about AI token usage (AI Tokens settlement › Users activity), allowing users to identify…",
+  "plainTextOriginal": "• Added Application ID and Process ID columns to the Excel report containing information about AI token usage (AI Tokens settlement › Users activity), allowing users to identify the application and process associated with an AI operation. These columns are also populated for workflow instances at the start\nstep, AI translations of applications and processes, and instances deleted from the system.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0f3b68839268f68b07273db6077734b81821300d181693a0c06ca09bef6fc737",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12,
+    13
+  ]
+}

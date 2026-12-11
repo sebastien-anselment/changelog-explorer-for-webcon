@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.202",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    60
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0007-5_2",
+  "title": "Fixed a bug that caused the current browser tab (previously opened by clicking a link in Portal) to close when using the global search option and selecting one of the search…",
+  "plainTextOriginal": "• Fixed a bug that caused the current browser tab (previously opened by clicking a link in Portal) to close when using the global search option and selecting one of the search results from the list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8bd00b2fa54b39f2a64565c4762ff01811ef2b73c9cecc74252f7ebb731b9c9d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

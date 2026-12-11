@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.161",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    82
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0019-3_2",
+  "title": "Fixed a bug in the Absence chart if its configuration used a data source based on the Vacations history or Days off template where dates were expressed as decimal values.",
+  "plainTextOriginal": "• Fixed a bug in the Absence chart if its configuration used a data source based on the Vacations history or Days off template where dates were expressed as decimal values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "65a7c9924b6892b5ecaa823b98ebd1f2cdcdd66e312f37a24048eb1217bf23f0",
+  "releaseDate": "2024-12-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/305?q=c2722ab",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

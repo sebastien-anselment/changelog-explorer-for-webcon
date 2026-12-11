@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Mobile app",
+  "section": "5.15",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    237
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.15",
+  "entryKey": "0115-5_15",
+  "title": "The dialog window for sound file recording/playback in the mobile app is now unified with the browser's window.",
+  "plainTextOriginal": "• The dialog window for sound file recording/playback in the mobile app is now unified with the browser's window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3aee85bb5f54f61b676773d7257ef7900bc515a93bf69a575c81c84feb33b7d3",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

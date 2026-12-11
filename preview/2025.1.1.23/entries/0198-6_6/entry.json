@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    313
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0198-6_6",
+  "title": "Fixed a bug where adding, removing, or cloning an Item list row did not refresh the configured rules for managing form field requiredness.",
+  "plainTextOriginal": "• Fixed a bug where adding, removing, or cloning an Item list row did not refresh the configured rules for managing form field requiredness.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7e8757bbc8512cfdd316d1e9ec8705ef8e6b8944a4e5236d622bf09310546e3d",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

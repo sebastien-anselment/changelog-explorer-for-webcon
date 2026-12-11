@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "4.7",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    163
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0027-4_7",
+  "title": "Added CustomFilesManager to SDK which can be used to handle temporary files. It can save a temporary file to the WEBCON BPS database that can then be displayed or downloaded via…",
+  "plainTextOriginal": "• Added CustomFilesManager to SDK which can be used to handle temporary files. It can save a temporary file to the WEBCON BPS database that can then be displayed or downloaded via a generated link.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b5be51f3ab45ccd86b1903af88bab258d6c0111bcb1e027d61b05203c8c382a2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

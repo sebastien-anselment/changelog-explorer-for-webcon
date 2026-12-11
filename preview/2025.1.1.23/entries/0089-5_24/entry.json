@@ -1,0 +1,50 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Rules",
+  "section": "5.24",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    302
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.24",
+  "entryKey": "0089-5_24",
+  "title": "Added the IS BUSINESS DAY function to Business rules that will return True if the specified date is a working day. This function works based on the Working days calendar defined…",
+  "plainTextOriginal": "• Added the IS BUSINESS DAY function to Business rules that will return True if the specified date is a working day. This function works based on the Working days calendar defined in the Global parameters.\nAdditionally, existing ADD DATE and DATE DIFF functions now have the ability to operate on working days via the BUSINESS DAY parameter. This allows for working days to be added to the specified date, or for calculating how many working days there are between two dates.\nThe ADD DATE and DATE DIFF are available in both Business and Form rules.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 302,
+      "bbox": [
+        142.40000915527344,
+        432.9460144042969,
+        524.9000244140625,
+        509.4460144042969
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 302,
+      "bbox": [
+        140.90000915527344,
+        589.5269775390625,
+        526.4000244140625,
+        625.5269775390625
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fa3a122ca2ed467c8127e1a2982cd1e40c3ff2ab7b94562dc6219f16d83e8324",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    37
+  ]
+}

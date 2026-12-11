@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    271
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0017-2_1",
+  "title": "The path-to-regexp component has been updated to version 6.3.0 due to the vulnerability patches: - CVE-2024-45801, CWE-1321…",
+  "plainTextOriginal": "• The path-to-regexp component has been updated to version 6.3.0 due to the vulnerability patches: - CVE-2024-45801, CWE-1321 https://security.snyk.io/vuln/SNYK-JS-PATHTOREGEXP-7925106.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9e1151c4bf21250a4edc70366adbadf9a58dcac5c3ff843b77a063243c7a3c45",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

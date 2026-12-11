@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.114",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    99
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0023-5_5",
+  "title": "Fixed incorrect behavior of the Invoke REST Web service action. Previously, when this action modified values in the Choice field, Choice field (picker), and Autocomplete columns…",
+  "plainTextOriginal": "• Fixed incorrect behavior of the Invoke REST Web service action. Previously, when this action modified values in the Choice field, Choice field (picker), and Autocomplete columns, the changes were saved unvalidated in the content database. Now, these values are saved in the validated form whenever possible.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3182089c5241ddb190d6ab7fdbc595d9cae46e3c211faa515501e227798fcf03",
+  "releaseDate": "2024-09-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/287?q=05ebdeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

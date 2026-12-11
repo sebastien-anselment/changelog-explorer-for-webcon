@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    98
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0149-6_2",
+  "title": "Fixed an issue in the stacked percentage chart on the dashboard that caused incorrect rendering for categories that had no values in a given chart column.",
+  "plainTextOriginal": "• Fixed an issue in the stacked percentage chart on the dashboard that caused incorrect rendering for categories that had no values in a given chart column.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0ee2a68f1a21ab25f9bab3fd8a3a5cf1ec59fbd627f8d5a83727b6f3847ce322",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    28
+  ]
+}

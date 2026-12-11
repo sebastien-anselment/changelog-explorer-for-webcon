@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 47,
+  "pages": [
+    177
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0280-6_4",
+  "title": "Improved behavior of the global form field of the Data type in the Variable editor. After the change, the list of variants available in the Editor for this global form field is…",
+  "plainTextOriginal": "• Improved behavior of the global form field of the Data type in the Variable editor. After the change, the list of variants available in the Editor for this global form field is similar to that for the process form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9eecca535dfe1f662ee0862592f2e0fe4be848f43804d4e62bf84949d959ea5e",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    64
+  ]
+}

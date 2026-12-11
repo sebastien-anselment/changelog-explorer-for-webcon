@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.4",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0045-5_4",
+  "title": "Optimized requiredness update mechanism for form fields and item list columns based on business rules. The update now takes place only when there are existing dependencies…",
+  "plainTextOriginal": "• Optimized requiredness update mechanism for form fields and item list columns based on business rules. The update now takes place only when there are existing dependencies between form fields in requiredness rules.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9123becbe925fb51720cc58d6e840365925744ce31d7d1f624de08438418054c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

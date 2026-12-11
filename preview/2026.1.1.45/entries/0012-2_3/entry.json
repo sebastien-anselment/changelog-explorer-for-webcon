@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.3",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    203
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0012-2_3",
+  "title": "The following components have been updated: - react-redux-toastr to version 8.0.0 - redux to version 5.0.1 due to the vulnerability patches: SNYK-JS-BABELRUNTIME-10044504 –…",
+  "plainTextOriginal": "• The following components have been updated: - react-redux-toastr to version 8.0.0 - redux to version 5.0.1 due to the vulnerability patches: SNYK-JS-BABELRUNTIME-10044504 – https://security.snyk.io/vuln/SNYK-JS- BABELRUNTIME-10044504",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d304ad0f86ef90c5090bd1e1a12f86233811f75f1be6c2392ebc6f9cd39913d3",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

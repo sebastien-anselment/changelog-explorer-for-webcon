@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    36
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0040-6_4",
+  "title": "Fixed an issue affecting the Set workflow status action executed during a path transition. After the subworkflow instance status is set to finished, the system now correctly…",
+  "plainTextOriginal": "• Fixed an issue affecting the Set workflow status action executed during a path transition. After the subworkflow instance status is set to finished, the system now correctly verifies all subworkflows and, when the conditions of the Wait for sub- workflows step are met, moves the parent workflow instance to the next step.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "be891171d9a5ac34a7345626b1030ff047b3b78015b87a72dbd3e67be3780115",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=e4e4eeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

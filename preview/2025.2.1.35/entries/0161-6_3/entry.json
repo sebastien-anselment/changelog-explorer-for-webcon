@@ -1,0 +1,31 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 25,
+  "pages": [
+    208,
+    209
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0161-6_3",
+  "title": "Improved logging of email recipient information in the History: - When a standard email is sent (as configured on the path), its recipients are defined, and their email addresses…",
+  "plainTextOriginal": "• Improved logging of email recipient information in the History: - When a standard email is sent (as configured on the path), its recipients are defined, and their email addresses are provided – this operation will be logged in the History along with the recipients' email addresses. - If recipients are defined but their email addresses are not provided – the History will contain their logins, along with information about the failure to send the email, - When a standard email is sent (through the Send standard email action), its\nrecipients are defined, and their email addresses are provided – this action will be logged in the History along with the recipients' email addresses. - If no recipients are defined – the History will inform about unspecified email recipients.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4759c79ce4495d8cc2184c5fc5b1b90510baddc845dbead9239855909321edfa",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    45,
+    46
+  ]
+}

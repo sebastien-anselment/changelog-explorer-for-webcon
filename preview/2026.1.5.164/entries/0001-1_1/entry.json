@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.5.164",
+  "categoryOriginal": "Before upgrading WEBCON",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    144
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0001-1_1",
+  "title": "To upgrade to 2026 R1, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+  "plainTextOriginal": "• To upgrade to 2026 R1, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license package to avoid system interruptions. To do this, make sure that your WEBCON licenses have been updated – check the availability of WEBCON Server 2026.1 licenses in the license report available in WEBCON Designer Studio › system menu in the upper left corner of the application › Licenses. If necessary, download the updated licenses.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a4bf3985fc66b9af778e0339469e145977aed59755f44555796944661b24cd88",
+  "releaseDate": "2026-03-12",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/415?q=14023d0",
+  "changelogUrlType": "original",
+  "originalPages": [
+    3
+  ]
+}

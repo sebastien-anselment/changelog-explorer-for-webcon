@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.3",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    112
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0008-2_3",
+  "title": "The tinymce component has been updated to version 5.10.9 due to vulnerability patches: - CVE-2023-48219, CWE-79 –…",
+  "plainTextOriginal": "• The tinymce component has been updated to version 5.10.9 due to vulnerability patches: - CVE-2023-48219, CWE-79 – https://github.com/tinymce/tinymce/security/advisories/GHSA-v626-r774-j7f8 - CVE-2023-48219, CWE-79 – https://security.snyk.io/vuln/SNYK-JS-TINYMCE- 6062167.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "46510aa69592133cc435e2f52a87aa5b66d1de250458e2a22e8c090862748dd1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

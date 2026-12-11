@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.404",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.6",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    24
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0022-5_6",
+  "title": "Fixed a bug in the exchange rate synchronization for data packages that return no results. Improved the mechanism for logging results.",
+  "plainTextOriginal": "• Fixed a bug in the exchange rate synchronization for data packages that return no results. Improved the mechanism for logging results.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "15903adc6b7d08fd9176503b522d592b7160bd2944f9bf64b834bde651c969e3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

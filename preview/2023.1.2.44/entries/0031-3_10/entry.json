@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "API & SDK",
+  "section": "3.10",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    201
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.10",
+  "entryKey": "0031-3_10",
+  "title": "Code for path validation errors has been changed from \"400\" to \"409\".",
+  "plainTextOriginal": "• Code for path validation errors has been changed from \"400\" to \"409\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "70ab81b9f7308891bd895d2d157150fe54395f5729843758b0e6a4ee2db26f58",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

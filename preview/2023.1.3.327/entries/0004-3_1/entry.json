@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.327",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    11
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0004-3_1",
+  "title": "Fixed an error that prevented exporting an application if one of its elements was a Table report for which Quick paths were configured. The error was caused by the presence of an…",
+  "plainTextOriginal": "• Fixed an error that prevented exporting an application if one of its elements was a Table report for which Quick paths were configured. The error was caused by the presence of an invalid tag retrieving the path ID in the Quick paths configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9c32766848000239e29c3e2d03c9c1c9041b0ae5a1141ede17051a358ad1c52f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    216
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0250-6_9",
+  "title": "The service initialization mechanism now logs warning information about a time difference greater than 29 minutes between the value of the global DatabaseTimeZone parameter in…",
+  "plainTextOriginal": "• The service initialization mechanism now logs warning information about a time difference greater than 29 minutes between the value of the global DatabaseTimeZone parameter in the database and the time zone returned by the SQL dbo.GetDbDateImpl() function. The change makes it easier to identify incorrect environment configuration that can lead to problems with date recording (e.g. WFDC_CheckoutTime). Logs are saved in the AdminServiceLogs table.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "73ca9bc23fc56cd4081771f25fb99eedd092cd34a1357f88512a5560babf58fe",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

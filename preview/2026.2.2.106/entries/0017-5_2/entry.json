@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    67
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0017-5_2",
+  "title": "Fixed a form loading issue that occurred when the Tab panel form field was set as archival. As a result of the issue, attempting to open a form containing such a field could…",
+  "plainTextOriginal": "• Fixed a form loading issue that occurred when the Tab panel form field was set as archival. As a result of the issue, attempting to open a form containing such a field could cause a form error to be displayed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f1a5d41751cb01cb8f232c7bd7598b617bb7cc1734e8d36367362e0a573e3173",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Unification of Error handling in Automations",
+  "section": "3.3",
+  "sectionTitle": "Unification of Error handling in Automations",
+  "kind": "narrative",
+  "ordinal": 14,
+  "pages": [
+    260,
+    261
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0055-3_3",
+  "title": "Error handling in automations will now work differently in cases where there is a series of automations triggered in one continuous transaction e.g.: On exit from a step → On…",
+  "plainTextOriginal": "Error handling in automations will now work differently in cases where there is a series of automations triggered in one continuous transaction e.g.: On exit from a step → On path between steps → On entry to the next step.\nUntil now, an error in one automation would engage the error handling flow for that specific automation.\nIn version 2023 this works analogously, but the error handling flows of all automations previously completed in the same transaction are also activated.\nThe error handling flows of other automations will be executed in reverse order, i.e. from the most recently completed to the first automation.\nThis change also includes automations whose configuration contains nested automations.\nFor example: Automation A contains automations B1, B2, and B3, as seen on the diagram below. These automations are triggered in order A → B1 → B2 → B3. If an error occurs in automation B3, its error handling flow is activated, and then the error handling flows of all previous automations are also engaged from most recent to the first, which means that the error handling flows are triggered in order: B3 → B2 → B1 → A.\nThe state of parameters, variables, form fields, and attachments used for error handling will be remembered from the moment when the automation was originally triggered. Attachments will be returned to the state from before the group of automations was triggered.\nNote: If an instance of a parent workflow leaves the Wait for subworkflows step and encounters an error, the error handling will only include the automations from that parent workflow. The subworkflow instance that caused the parent instance to leave the step will not be affected – its automations were completed in a previous transaction.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 261,
+      "bbox": [
+        104.9000015258789,
+        274.8699951171875,
+        491.1199951171875,
+        392.469970703125
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "76debc3c0c9d53beeeec5586fc6674fa9c79a22b12e7ecc963eef9f0c8f7baf6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

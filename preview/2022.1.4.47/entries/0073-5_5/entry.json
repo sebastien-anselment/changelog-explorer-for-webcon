@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    168
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0073-5_5",
+  "title": "Fixed an issue that caused incorrect plugin package creation and application import. The problem occurred in the environment with two WEBCON BPS Portal instances and load…",
+  "plainTextOriginal": "• Fixed an issue that caused incorrect plugin package creation and application import. The problem occurred in the environment with two WEBCON BPS Portal instances and load balancing through Azure Application Gateway with cookie- based affinity enabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f74e25457ffcb56ee7831b6c2c8f4d7c406d23d49278d41e9d79d74b46505ccb",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

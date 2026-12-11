@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    245
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0007-4_2",
+  "title": "Aligned task counter names across Portal. As a result, the My phrase has been replaced with Active.",
+  "plainTextOriginal": "• Aligned task counter names across Portal. As a result, the My phrase has been replaced with Active.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "81a8b43a25d46a19bd38839e57b1e3f2172dca35c0156c0f36903a867c4347a6",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=b4b4adb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

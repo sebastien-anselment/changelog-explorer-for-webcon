@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.4.125",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    161
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0013-2_2",
+  "title": "The react-router component has been updated to version (7.13.0) in order to deal with the following vulnerabilities: - CVE-2025-68470, CWE-601, - CVE-2025-59057, CWE-79…",
+  "plainTextOriginal": "• The react-router component has been updated to version (7.13.0) in order to deal with the following vulnerabilities: - CVE-2025-68470, CWE-601, - CVE-2025-59057, CWE-79, - CVE-2026-21884, CWE-79, - CVE-2026-22030, CWE-346, CWE-352, - CVE-2026-22029, CWE-79, - CVE-2025-68470, CWE-601 - CVE-2025-68470, CWE-601 - CVE-2026-22029, CWE-79",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "77f41fc7d3cc7129a86eaa0ed84c4f97f419ecd09be8f99f07b82a7e9a6ae6fd",
+  "releaseDate": "2026-02-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/403?q=cd665ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

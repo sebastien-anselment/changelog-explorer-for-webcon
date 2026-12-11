@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "5.10",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    123
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.10",
+  "entryKey": "0052-5_10",
+  "title": "Improved handling of business rules in API Definitions in instance operation mode. Rules referring to Item list values and attachment collections now work correctly.",
+  "plainTextOriginal": "• Improved handling of business rules in API Definitions in instance operation mode. Rules referring to Item list values and attachment collections now work correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "82b466eb13e1cb6b6f45520f2d10c39aa09201eed1d326299aa98c098a47ec06",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

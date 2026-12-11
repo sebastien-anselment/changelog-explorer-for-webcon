@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "A new option in the configuration of the item list appearance",
+  "section": "3.22",
+  "sectionTitle": "A new option in the configuration of the item list appearance",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    319
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.22",
+  "entryKey": "0036-3_22",
+  "title": "A new option in the configuration of the item list appearance has been added – Limited height of the control. It allows you to limit the height of the item list control on the…",
+  "plainTextOriginal": "A new option in the configuration of the item list appearance has been added – Limited height of the control. It allows you to limit the height of the item list control on the form.\nIn case of entering such amount of items their height surpasses provided parameter, a scroll bar will be activated allowing to look through all listed items.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 319,
+      "bbox": [
+        108.62999725341797,
+        174.29998779296875,
+        532.02001953125,
+        496.5999755859375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4fda64a0d87218752164acdbde94171c01f1b2133c19d0b63bed732ccb58c426",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

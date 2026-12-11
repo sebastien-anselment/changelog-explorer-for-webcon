@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.84",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    137
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0012-5_3",
+  "title": "If the attachment preview is opened when the form is loaded - the first added attachment will be displayed (instead of the first one alphabetically).",
+  "plainTextOriginal": "• If the attachment preview is opened when the form is loaded - the first added attachment will be displayed (instead of the first one alphabetically).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d7fc436317b7460d291ff6ee2bd7e01a3b49601315f0352628ecf5e3bf6d09f1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

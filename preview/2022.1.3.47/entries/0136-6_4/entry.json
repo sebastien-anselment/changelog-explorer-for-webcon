@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 21,
+  "pages": [
+    232
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0136-6_4",
+  "title": "Optimized the creation time of a custom OCR AI field in OCR AI projects that contain many custom networks.",
+  "plainTextOriginal": "• Optimized the creation time of a custom OCR AI field in OCR AI projects that contain many custom networks.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8f27587bf6007849b4cc6df56c7eaca593bc1f34378d836f8d8d36b89a828dfb",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.127",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0011-5_2",
+  "title": "Improved the message shown to users who do not have the IT Hit Edit Doc Opener application needed to edit PDF files added as attachments to an instance. The notification will…",
+  "plainTextOriginal": "• Improved the message shown to users who do not have the IT Hit Edit Doc Opener application needed to edit PDF files added as attachments to an instance. The notification will inform users on how to install the browser extensions, and also about needing to refresh the browser after installing.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "21dc7210589e4800c2a4bac4539f0e8dcc2e868a797d8fe83ac903bb472ca711",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

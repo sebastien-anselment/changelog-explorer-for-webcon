@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.131",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    79
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0006-4_1",
+  "title": "Fixed an error that occurred during system version upgrade when transferring active tasks. The issue was resolved by setting the timeout value for this operation to \"0\".",
+  "plainTextOriginal": "• Fixed an error that occurred during system version upgrade when transferring active tasks. The issue was resolved by setting the timeout value for this operation to \"0\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "20833f76f062f336f9745753718399f5bb16438354f40a6b935fec8ada4fa268",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

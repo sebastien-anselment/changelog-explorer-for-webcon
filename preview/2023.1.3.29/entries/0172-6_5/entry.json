@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    165
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0172-6_5",
+  "title": "Fixed a bug that occurred when transferring attachments from the parent workflow using the Add attachment action.",
+  "plainTextOriginal": "• Fixed a bug that occurred when transferring attachments from the parent workflow using the Add attachment action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5b2cec49ea7580a4ac2fef919d8e079f9c0170ee328a8523b6c646ebf9936694",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

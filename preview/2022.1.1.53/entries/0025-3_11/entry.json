@@ -1,0 +1,47 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Extending the configuration of start buttons from the report level",
+  "section": "3.11",
+  "sectionTitle": "Extending the configuration of start buttons from the report level",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    308
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.11",
+  "entryKey": "0025-3_11",
+  "title": "The configuration of start buttons in reports has been extended. This change will allow you to start a new instance from the report level with defined parameters.",
+  "plainTextOriginal": "The configuration of start buttons in reports has been extended. This change will allow you to start a new instance from the report level with defined parameters.\nIn the “Instance start buttons” section in the “Views” tab, an edit icon will appear next to each start button.\nAfter clicking the icon, the start button settings window will be displayed on the screen. The ability to specify additional URL parameters and default parameters has been added.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 308,
+      "bbox": [
+        104.9000015258789,
+        187.92401123046875,
+        535.7000122070312,
+        262.05999755859375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 308,
+      "bbox": [
+        104.9000015258789,
+        357.6300048828125,
+        534.6300048828125,
+        568.4299926757812
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "449143e5a5bc37e54fa4a8c3d7fb1aee486b052a34ef0e9e84f59c83da83030a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    37
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0050-6_8",
+  "title": "Fixed an issue that slowed down attachment indexing in SearchIndex. Previously, processing a file without a text layer increased the time required to retrieve the text layer from…",
+  "plainTextOriginal": "• Fixed an issue that slowed down attachment indexing in SearchIndex. Previously, processing a file without a text layer increased the time required to retrieve the text layer from the next attachment.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "59a9f4891802891b1c1f832df454268587bf42348c70552a56c8574504546a8b",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=e4e4eeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

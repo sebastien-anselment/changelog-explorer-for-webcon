@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    307
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0126-6_2",
+  "title": "Fixed a bug that prevented an instance from being found in a report with SearchIndex source. The issue occurred when the instance was accessible to a group with an \"&\" character…",
+  "plainTextOriginal": "• Fixed a bug that prevented an instance from being found in a report with SearchIndex source. The issue occurred when the instance was accessible to a group with an \"&\" character in its name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8957036f981c112ef0556b1df875f62ab2236f2c2dcf77908c2532123bce52b8",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

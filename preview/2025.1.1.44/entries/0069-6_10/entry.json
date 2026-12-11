@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0069-6_10",
+  "title": "Optimized the number of entries added to the SOLR indexing queue for a workflow instance when executing the Add privileges and Remove privileges actions.",
+  "plainTextOriginal": "• Optimized the number of entries added to the SOLR indexing queue for a workflow instance when executing the Add privileges and Remove privileges actions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "32a0f0a5c88e3bf114b4c0a7af17a1a5e618cf2891370e13a623693b3d132aa0",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

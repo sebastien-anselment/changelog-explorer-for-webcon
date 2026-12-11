@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    337
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0332-6_5",
+  "title": "Fixed ID encoding used for requests to MS Graph. There was an issue where the IDs passed to Graph were not parsed correctly and returned a \"RequestBroker--ParseUri\" error.",
+  "plainTextOriginal": "• Fixed ID encoding used for requests to MS Graph. There was an issue where the IDs passed to Graph were not parsed correctly and returned a \"RequestBroker--ParseUri\" error.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ccca50a4ce6cee4a4a82eea2ac8b07740b33decc8ac37c978354d30d5a1e03ff",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.204",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    97
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0018-5_2",
+  "title": "Fixed an issue related to pasting text into a Multiple lines of text field that caused the copied phrase to be cut off.",
+  "plainTextOriginal": "• Fixed an issue related to pasting text into a Multiple lines of text field that caused the copied phrase to be cut off.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "901447df6a6db0ff2fa7159c34be72277b80309a49ee0877a8c7705e535d7526",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

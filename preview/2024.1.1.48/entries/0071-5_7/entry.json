@@ -1,0 +1,54 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Dashboards",
+  "section": "5.7",
+  "sectionTitle": "Dashboards",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    146,
+    147,
+    148
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0071-5_7",
+  "title": "Changed the configuration process for reports embedded in application dashboards. As a result, users can define data sources for dashboards which can then feed independent…",
+  "plainTextOriginal": "Changed the configuration process for reports embedded in application dashboards. As a result, users can define data sources for dashboards which can then feed independent reports and Report Tiles created within the dashboard.\nCreating reports and Report Tiles on a dashboard\nCurrently, both reports and Report Tiles are fully defined within the dashboard. Such elements are independent of reports created at the application level and are visible only on the dashboard for which they were created.\nThese elements can be defined through the Add New Element menu. After selecting the appropriate type of report or Report Tile and adding or creating a data source, the configuration is performed in a separate window. The appearance of the configuration window depends on the selected type of report and, aside from minor differences (e.g., the Definition tab containing the options of the Source and Columns tabs), generally resembles the configuration window of an application report.\nEmbedding Report Tiles\nWhen embedding Report Tiles on a dashboard, it is no longer necessary to create a dedicated report. Currently, these tiles utilize the dashboard's data source. As a result of this modification, it is now possible to define additional filters for Report Tiles (accessible in the Filters section of the Definition tab within the configuration window).\nCreating data sources for a dashboard\nYou can now define data sources within a dashboard which can then be reused in multiple reports and Report Tiles embedded on it. The dashboard's data source allows you to select the data to be presented on the report, while the report configuration enables you to define how it will be presented (table, chart, Report Tile).\nYou can create a new dashboard’s data source when embedding a new report on it through the Add new element menu. After selecting the type of report, an additional window titled Select dataset for report will appear. Here, you can associate the created report with an existing data source or create a new one by selecting the <Add New> option. (Dedicated data sources are created specifically for the Dictionaries and Document Templates reports.)\nThis data source is configured in a separate window independent of the report and can also be utilized for other reports embedded on the dashboard.\nManaging dashboard’s data sources\nUsers can manage the so-defined data sources in the dashboard configuration window by navigating to the Datasets tab. In this tab, you can select a specific data source from the Available datasets section and then edit it within the Definition and Columns tabs. The options available under those tabs, as well as their appearance, depend on the type of data source being edited. On the other hand, the Usages tab allows you to view which reports utilize a given data source.\nCloning the report and Report Tile configuration\nThe categories of certain elements have been modified within the Add new element menu, and the Clone existing option has been added to the Report category.\nThis option allows you to clone a Report Tile or a report that has been added to any application dashboard, or one of the reports created within the application. Cloning transfers the complete configuration of the element, optionally creating a data source if the cloned element does not belong to a specific dashboard for which a data source has already been created and feeds the cloned report.\nNOTE: Please note that an application report copied to the dashboard does not include any permissions defined for the original. As a result, a report embedded in this way is now displayed to every user with access to the relevant dashboard. Such a report displays all workflow instances to which the user viewing the dashboard has permissions.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 147,
+      "bbox": [
+        187.57000732421875,
+        96.260009765625,
+        452.32000732421875,
+        239.510009765625
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 147,
+      "bbox": [
+        243.07000732421875,
+        554.4400024414062,
+        397.57000732421875,
+        737.4400024414062
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "47f028fc2f6ab166e4432ba568f6e9a254e4040a49909d855337a97df670df9b",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    33,
+    34,
+    35
+  ]
+}

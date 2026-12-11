@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.204",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    97
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0021-5_3",
+  "title": "Improved the validation of path Usages – previously, it was possible to drag the path to another step in the WorkFlow designer, even though the path was used elsewhere in the…",
+  "plainTextOriginal": "• Improved the validation of path Usages – previously, it was possible to drag the path to another step in the WorkFlow designer, even though the path was used elsewhere in the system.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0a98a8052b696bf62858179a9a412ff270939e1f33ec1c3ddf6714289fa85a4c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

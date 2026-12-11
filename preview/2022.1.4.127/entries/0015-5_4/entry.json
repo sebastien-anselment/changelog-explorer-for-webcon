@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.127",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0015-5_4",
+  "title": "The button for testing in Exchange actions will now open a pop-up window for entering the user for which the test Exchange action will be carried out.",
+  "plainTextOriginal": "• The button for testing in Exchange actions will now open a pop-up window for entering the user for which the test Exchange action will be carried out.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3ae94b1c129ac62587abe65e57ee01c9ca4b7164e030dbea0605575e023105fa",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

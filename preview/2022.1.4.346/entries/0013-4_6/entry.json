@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.346",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "4.6",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    38
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0013-4_6",
+  "title": "Fixed an error that occurred when setting an EMPTY value in a query that filters a Fixed values list data source in the configuration of form fields such as Choice field or Data…",
+  "plainTextOriginal": "• Fixed an error that occurred when setting an EMPTY value in a query that filters a Fixed values list data source in the configuration of form fields such as Choice field or Data table.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0194be686b4c972952aa43b6875aabae6a649666b0b3773d678e00b82f5513f9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

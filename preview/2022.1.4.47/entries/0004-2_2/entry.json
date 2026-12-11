@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "2.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    152
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0004-2_2",
+  "title": "In the Color theme settings of Portal: - Removed the Task counter numbers color picker (it was not used), - Changed the font color in the WEBCON Dark theme from white to gray…",
+  "plainTextOriginal": "• In the Color theme settings of Portal: - Removed the Task counter numbers color picker (it was not used), - Changed the font color in the WEBCON Dark theme from white to gray, - Removed coloring options for Filter buttons and Filter button text.\nThe appearance of these elements is now consistent with the appearance of regular buttons and text. To distinguish active filter buttons their background is now dimmed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f497a88738ff8bbe493eddcfea28c5f15f35960d3e03520e5f2dc96055b6a267",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

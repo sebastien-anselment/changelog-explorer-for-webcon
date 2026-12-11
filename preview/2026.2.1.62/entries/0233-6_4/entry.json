@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    105
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0233-6_4",
+  "title": "Fixed issues with the Remove WEBCON group owners action. Previously, an error occurred during attempts to remove a group owner with an inactive user account. Currently, these…",
+  "plainTextOriginal": "• Fixed issues with the Remove WEBCON group owners action. Previously, an error occurred during attempts to remove a group owner with an inactive user account. Currently, these scenarios are properly handled, employing the user's BPSID for owner identification.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c81e39584cde9ff831e1472fbacd292b7114267aed1b1da58e6409c7fd1328fb",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35
+  ]
+}

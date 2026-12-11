@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "API & SDK",
+  "section": "4.6",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    13
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0044-4_6",
+  "title": "Changed the way operation types in which SDK actions can be executed are defined. The AvailableActionTriggers property has been removed from the CustomAction base class, and the…",
+  "plainTextOriginal": "• Changed the way operation types in which SDK actions can be executed are defined. The AvailableActionTriggers property has been removed from the CustomAction base class, and the configuration has been moved to the availableActions node in the add-on manifest.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cc07395a2e180422338fcce107828060f5c8e96e90082b5203411adfc481366b",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

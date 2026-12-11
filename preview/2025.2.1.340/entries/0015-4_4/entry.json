@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.340",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    63
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0015-4_4",
+  "title": "Fixed process documentation generation for workflows that did not contain any transition paths. Due to this issue, documentation generation could not be completed.",
+  "plainTextOriginal": "• Fixed process documentation generation for workflows that did not contain any transition paths. Due to this issue, documentation generation could not be completed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "25372db2f6fafb56b7e058e65f474e143f587612ae243716b35b2bde6c35e4b2",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

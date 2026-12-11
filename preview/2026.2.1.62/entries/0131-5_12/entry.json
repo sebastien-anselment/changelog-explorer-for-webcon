@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    96
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0131-5_12",
+  "title": "Extended the WebCon.WorkFlow.SDK.Tools.Data.Model.SharePointConnection model with properties required to configure OAuth 2.0 authentication for SharePoint Online connections.…",
+  "plainTextOriginal": "• Extended the WebCon.WorkFlow.SDK.Tools.Data.Model.SharePointConnection model with properties required to configure OAuth 2.0 authentication for SharePoint Online connections. Added support for the tenant identifier (Tenant ID), client identifier (Client ID), certificate, and certificate password.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "536de817bf61026a53adbba21396ef8919db9abc7fefa4181d08de16fb0e3af5",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    26
+  ]
+}

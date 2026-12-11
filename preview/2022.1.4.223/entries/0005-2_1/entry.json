@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.223",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "2.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    82
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0005-2_1",
+  "title": "Improved the counting of instances with indicated values in the SOLR report for which two Grouping levels have been defined – by Picker field and step. Previously, instances with…",
+  "plainTextOriginal": "• Improved the counting of instances with indicated values in the SOLR report for which two Grouping levels have been defined – by Picker field and step. Previously, instances with renamed values were not counted and their total number was displayed as \"<Blank value>\". In addition, the names of the values by which the instances are grouped will be displayed similarly to those in the SQL report (without commas).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5fa68348fa0b331ffcb9c369eb96e355bd8712bbfcd1613c858786f7566e6e38",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

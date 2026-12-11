@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    260
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0343-6_5",
+  "title": "Improved the attachment sorting within PDF/DOCX files merged using the Merge attachments into Word/PDF file action. Previously, attachments were sorted disregarding the database…",
+  "plainTextOriginal": "• Improved the attachment sorting within PDF/DOCX files merged using the Merge attachments into Word/PDF file action. Previously, attachments were sorted disregarding the database order and not aligning with the Merge order: according to SQL configuration option. Now, attachments are sorted according to the chosen configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8f482498ccc4a76437bf92a3bfd2f7e76772e85edf9d7f4b8e18b87c96d4a7f1",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    63
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "API & SDK",
+  "section": "3.9",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.9",
+  "entryKey": "0068-3_9",
+  "title": "Added encoding for URL values passed through variables. Use RAW variables if the values should not be encoded. When passing a value e.g. \"Domain\\user\", the \"\\\" will be replaced…",
+  "plainTextOriginal": "• Added encoding for URL values passed through variables. Use RAW variables if the values should not be encoded. When passing a value e.g. \"Domain\\user\", the \"\\\" will be replaced with \"%5C\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "57ad7019fbd93ad11ab3b07176cbeb4e88fdd1b75969d109fc262fb7fbb666a6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.7",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0079-5_7",
+  "title": "Fixed an error that caused complicated Business rules containing many components to treat the multiplication operator as addition.",
+  "plainTextOriginal": "• Fixed an error that caused complicated Business rules containing many components to treat the multiplication operator as addition.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fbb271ae31e65a02de56476e90475626020daa329c1d33e9ae09288b1c21d9fc",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

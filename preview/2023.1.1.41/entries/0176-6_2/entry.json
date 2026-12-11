@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 42,
+  "pages": [
+    326
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0176-6_2",
+  "title": "Fixed an issue where Translations and Add New options were visible in WEBCON BPS Portal with the Edit mode disabled.",
+  "plainTextOriginal": "• Fixed an issue where Translations and Add New options were visible in WEBCON BPS Portal with the Edit mode disabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "16e0454e8037a5a850c7b1cb4aea81bc8fe6f9200c993aeb7ac90d92076bd77a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

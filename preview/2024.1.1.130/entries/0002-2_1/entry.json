@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.130",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    88
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0002-2_1",
+  "title": "The dompurify component has been updated to version 3.1.6 due to the vulnerability patches:",
+  "plainTextOriginal": "• The dompurify component has been updated to version 3.1.6 due to the vulnerability patches:\n- CVE-2024-45801, CWE-1321 https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY-7984421.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8687ae76656f441fc839c18f217bf52a122a1ad25fc0872cebc868d1870db617",
+  "releaseDate": "2024-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/291?q=d59a353",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

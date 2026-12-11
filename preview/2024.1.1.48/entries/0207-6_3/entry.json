@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 21,
+  "pages": [
+    171
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0207-6_3",
+  "title": "Improved handling of invalid color formats when coloring Item list rows. Now, the form will load correctly and the selected Item list rows will be colored according to the…",
+  "plainTextOriginal": "• Improved handling of invalid color formats when coloring Item list rows. Now, the form will load correctly and the selected Item list rows will be colored according to the default settings.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "07a9491cb3af837e2874dacb88a43aa85334391d4aa58a4dc7014dc804537eb2",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    58
+  ]
+}

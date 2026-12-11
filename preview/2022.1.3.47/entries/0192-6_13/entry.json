@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API",
+  "section": "6.13",
+  "sectionTitle": "API",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    236
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.13",
+  "entryKey": "0192-6_13",
+  "title": "The error code caused by missing licenses has been changed to 402 Payment Required (from 403 Forbidden and 500 Internal Server Error).",
+  "plainTextOriginal": "• The error code caused by missing licenses has been changed to 402 Payment Required (from 403 Forbidden and 500 Internal Server Error).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0dc831a290b73d8b397a07d636b44b5c339bb3f90cfcb69c8fa8230faa72f786",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    160
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0020-4_4",
+  "title": "Added information in the main form field matrix on breaking settings inheritance in a respective step. Similarly to compact forms where this feature is already available, the…",
+  "plainTextOriginal": "• Added information in the main form field matrix on breaking settings inheritance in a respective step. Similarly to compact forms where this feature is already available, the information is displayed after placing the pointer over the step column heading displayed in red italics.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0b51a0b2f891f5e34c152da1ef65b1cbc578ba5bb91501d771222108f04cabd0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

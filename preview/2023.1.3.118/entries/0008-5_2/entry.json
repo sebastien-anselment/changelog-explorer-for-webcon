@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.118",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Support for the LDAP(S) protocol in user synchronization",
+  "section": "5.2",
+  "sectionTitle": "Support for the LDAP(S) protocol in user synchronization",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    90
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0008-5_2",
+  "title": "Expanded user synchronization with the LDAP server by adding support for the LDAP(S) protocol. Users can now establish an encrypted connection with the LDAP server through the…",
+  "plainTextOriginal": "Expanded user synchronization with the LDAP server by adding support for the LDAP(S) protocol. Users can now establish an encrypted connection with the LDAP server through the SSL/TLS protocol. Additionally, authentication is possible for users connecting to the server using their login and password.\nAs part of the new functionality, the mapping configuration has been expanded to allow the addition of a prefix to the synchronized user login. In addition, new attributes (ExtensionAttribute01-30) have been added, which can be mapped to any LDAP property.\nIn addition to the mentioned changes, the content of the error messages has been expanded.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "90f5683de975029b080aca462d4ff75534ad581b50e231b98d0c40c2855948e9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

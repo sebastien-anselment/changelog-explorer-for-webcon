@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 53,
+  "pages": [
+    330
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0240-6_3",
+  "title": "Fixed how the column name is displayed in the Data row form field in a Group that displays form fields horizontally.",
+  "plainTextOriginal": "• Fixed how the column name is displayed in the Data row form field in a Group that displays form fields horizontally.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "332eb90d2dea4cefbc5070a0b80834ae5f037fc54e5b9189f2614f68980edcb6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

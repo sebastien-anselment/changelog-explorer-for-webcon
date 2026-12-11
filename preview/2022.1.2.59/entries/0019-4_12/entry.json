@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Configuring token and cookie expiration",
+  "section": "4.12",
+  "sectionTitle": "Configuring token and cookie expiration",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    256
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.12",
+  "entryKey": "0019-4_12",
+  "title": "It is now possible do define expiration times for Access tokens and cookies. The configuration can be found in WEBCON BPS Designer Studio under System settings -> Authentication…",
+  "plainTextOriginal": "It is now possible do define expiration times for Access tokens and cookies. The configuration can be found in WEBCON BPS Designer Studio under System settings -> Authentication providers.\nThis configuration is used to adjust WEBCON BPS Portal to security requirements dictated by company policy.\nWhen the cookie used by the Portal interface expires, the behavior will depend on the configuration of the authentication provider e.g. it can relog automatically or redirect to the login page.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 256,
+      "bbox": [
+        124.56999969482422,
+        148.79998779296875,
+        515.3699951171875,
+        411.5799865722656
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ec43ea091219c71051fc36faec1d3f42f234df1256c58f1406bd12cf72a3a7ee",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

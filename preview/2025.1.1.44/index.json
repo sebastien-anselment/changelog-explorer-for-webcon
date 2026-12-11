@@ -1,0 +1,1434 @@
+{
+  "build": "2025.1.1.44",
+  "source": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 71,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To upgrade to 2025 R1, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        254
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        254
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "The DotNetZip component has been replaced with System.IO.Compression in version 4.0.0 due to the vulnerability patches: - CVE-2024-48510, CWE-22…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        255
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-3_1",
+      "title": "Changes introduced in this version will break the compatibility of the Export-Import mechanism. Exported process packages created in versions 2025.1.1.23 and older cannot be…",
+      "category": "Information",
+      "component": "Important information",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        256
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-3_1/content.html",
+      "json": "entries/0004-3_1/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-3_2",
+      "title": "Updated the SOLR Search Server component to version 9.6. The Installer will verify that Java 11 or newer is installed.",
+      "category": "Information",
+      "component": "Updated components",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        256
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-3_2/content.html",
+      "json": "entries/0005-3_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0006-4_1",
+      "title": "When updating to Solr 9, if the option to skip the export of user activities was chosen, the installer will not attempt to export the user activities during future updates.…",
+      "category": "Changes to existing features",
+      "component": "General",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        257
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-4_1/content.html",
+      "json": "entries/0006-4_1/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0007-4_1",
+      "title": "Due to a change in nomenclature by Microsoft, any use of the Azure Active Directory (AAD) name in the system has been replaced with the current name: Microsoft Entra ID.",
+      "category": "Changes to existing features",
+      "component": "General",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        257
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-4_1/content.html",
+      "json": "entries/0007-4_1/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0008-4_1",
+      "title": "Logs of cyclical actions older than one year will be removed from the AutomationSessionExecutions table. Additionally, deleting logs from the AdminServiceLogs and…",
+      "category": "Changes to existing features",
+      "component": "General",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        257
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-4_1/content.html",
+      "json": "entries/0008-4_1/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0009-4_2",
+      "title": "Made minor adjustments to the appearance of the Description panel and Navigation grid. The modifications included, among other things, adding the widget name to the upper part of…",
+      "category": "Changes to existing features",
+      "component": "Portal",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        257
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-4_2/content.html",
+      "json": "entries/0009-4_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0010-4_2",
+      "title": "Added an expiry date check for the Working on behalf of substituted person with full access substitution. If the expiry date has passed, the Substitute is prompted that they do…",
+      "category": "Changes to existing features",
+      "component": "Portal",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        257
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-4_2/content.html",
+      "json": "entries/0010-4_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0011-4_3",
+      "title": "Added the ability to capitalize all file extensions added in the Attachments section of the workflow instance. In the case of MS Excel files, documents with .XLSX extension will…",
+      "category": "Changes to existing features",
+      "component": "Form",
+      "section": "4.3",
+      "categoryNumber": "4",
+      "sectionNumber": "4.3",
+      "categoryOrder": 4,
+      "pages": [
+        257
+      ],
+      "imageCount": 0,
+      "html": "entries/0011-4_3/content.html",
+      "json": "entries/0011-4_3/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0012-4_4",
+      "title": "In the System fields -> Connected business entities node of the Variables editor, a REGON variable ({COM_REGON}, Polish State Statistical Number) has",
+      "category": "Changes to existing features",
+      "component": "Designer Studio",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        257,
+        258
+      ],
+      "imageCount": 1,
+      "html": "entries/0012-4_4/content.html",
+      "json": "entries/0012-4_4/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0013-4_4",
+      "title": "Changed the system behavior when no license is available for a newly created BPS user profile. In this scenario, the system now registers the exception, records it in the…",
+      "category": "Changes to existing features",
+      "component": "Designer Studio",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        258
+      ],
+      "imageCount": 0,
+      "html": "entries/0013-4_4/content.html",
+      "json": "entries/0013-4_4/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0014-4_4",
+      "title": "Added an option to the Import wizard to select whether to overwrite the application page (System dashboard).",
+      "category": "Changes to existing features",
+      "component": "Designer Studio",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        258
+      ],
+      "imageCount": 0,
+      "html": "entries/0014-4_4/content.html",
+      "json": "entries/0014-4_4/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0015-4_4",
+      "title": "Changed the way in which the Single-Use Access License is checked and used when a subworkflow is initiated by the parent workflow started by an external user. In such cases, two…",
+      "category": "Changes to existing features",
+      "component": "Designer Studio",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        258
+      ],
+      "imageCount": 0,
+      "html": "entries/0015-4_4/content.html",
+      "json": "entries/0015-4_4/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0016-4_5",
+      "title": "A preloader icon animation has been added, which is displayed when a prototype is published to WEBCON BPS Designer Studio, indicating that this operation is in progress.",
+      "category": "Changes to existing features",
+      "component": "Designer Desk",
+      "section": "4.5",
+      "categoryNumber": "4",
+      "sectionNumber": "4.5",
+      "categoryOrder": 4,
+      "pages": [
+        258
+      ],
+      "imageCount": 0,
+      "html": "entries/0016-4_5/content.html",
+      "json": "entries/0016-4_5/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0017-5_1",
+      "title": "A new authentication type, SDK, has been added in the configuration of REST Web Service, MSSQL database, and Oracle database connections. After selecting it, authentication to a…",
+      "category": "New features",
+      "component": "New authentication type – SDK",
+      "section": "5.1",
+      "categoryNumber": "5",
+      "sectionNumber": "5.1",
+      "categoryOrder": 5,
+      "pages": [
+        259
+      ],
+      "imageCount": 2,
+      "html": "entries/0017-5_1/content.html",
+      "json": "entries/0017-5_1/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0018-5_2",
+      "title": "Added a tooltip that displays the full name of the report embedded in the Dashboard. The tooltip appears when hovering over the shortened report name within the widget.",
+      "category": "New features",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        260
+      ],
+      "imageCount": 0,
+      "html": "entries/0018-5_2/content.html",
+      "json": "entries/0018-5_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0019-5_3",
+      "title": "Added a tooltip that displays the full name of the path in the History. The tooltip appears when hovering over a path button with a shortened path name.",
+      "category": "New features",
+      "component": "Form",
+      "section": "5.3",
+      "categoryNumber": "5",
+      "sectionNumber": "5.3",
+      "categoryOrder": 5,
+      "pages": [
+        260
+      ],
+      "imageCount": 0,
+      "html": "entries/0019-5_3/content.html",
+      "json": "entries/0019-5_3/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0020-5_4",
+      "title": "A WEBCON BPS Workflow Service telemetry metric, webcon-workflow-ocr- finereader-licence-remaining-pages, has been added to count pages that can be subjected to optical character…",
+      "category": "New features",
+      "component": "Service",
+      "section": "5.4",
+      "categoryNumber": "5",
+      "sectionNumber": "5.4",
+      "categoryOrder": 5,
+      "pages": [
+        260
+      ],
+      "imageCount": 0,
+      "html": "entries/0020-5_4/content.html",
+      "json": "entries/0020-5_4/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0021-5_5",
+      "title": "Added the new option Encode dangerous HTML tags which allows users to specify whether dangerous HTML tags, i.e. the ones that allow for initiating a JavaScript code, are to be…",
+      "category": "New features",
+      "component": "Designer Desk",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        260
+      ],
+      "imageCount": 0,
+      "html": "entries/0021-5_5/content.html",
+      "json": "entries/0021-5_5/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0022-6_1",
+      "title": "Fixed an issue in the mechanism that waits for form operations to finish. The mechanism is supposed to ensure that operations executed on the form in the background (e.g. setting…",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "6.1",
+      "categoryNumber": "6",
+      "sectionNumber": "6.1",
+      "categoryOrder": 6,
+      "pages": [
+        261
+      ],
+      "imageCount": 0,
+      "html": "entries/0022-6_1/content.html",
+      "json": "entries/0022-6_1/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0023-6_1",
+      "title": "Improved parameter validation during WEBCON BPS installation using Service Principal authentication (Microsoft Entra ID) to SQL Server.",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "6.1",
+      "categoryNumber": "6",
+      "sectionNumber": "6.1",
+      "categoryOrder": 6,
+      "pages": [
+        261
+      ],
+      "imageCount": 0,
+      "html": "entries/0023-6_1/content.html",
+      "json": "entries/0023-6_1/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0024-6_2",
+      "title": "Fixed an error that occurred when importing dictionary items if two form fields had the same name.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        261
+      ],
+      "imageCount": 0,
+      "html": "entries/0024-6_2/content.html",
+      "json": "entries/0024-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0025-6_2",
+      "title": "Fixed an error in the document template report that occurred when the system column, Attachment name, was deleted, preventing further editing of the report.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        261
+      ],
+      "imageCount": 0,
+      "html": "entries/0025-6_2/content.html",
+      "json": "entries/0025-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0026-6_2",
+      "title": "Improved responsiveness of the Recent activities widget. The widget now dynamically resizes to fit the width of the dashboard column or the home page.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        261
+      ],
+      "imageCount": 0,
+      "html": "entries/0026-6_2/content.html",
+      "json": "entries/0026-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0027-6_2",
+      "title": "Fixed a bug where the filtering configuration was not cleared after switching the Absence chart view.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        261
+      ],
+      "imageCount": 0,
+      "html": "entries/0027-6_2/content.html",
+      "json": "entries/0027-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0028-6_2",
+      "title": "Fixed an error that prevented exporting an application if one of its elements was a Table report for which Quick paths were configured. The error was caused by the presence of an…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        261
+      ],
+      "imageCount": 0,
+      "html": "entries/0028-6_2/content.html",
+      "json": "entries/0028-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0029-6_2",
+      "title": "Improved mouse scrolling on the Absence chart page. Scrolling speed is now the same across the entire page.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        261
+      ],
+      "imageCount": 0,
+      "html": "entries/0029-6_2/content.html",
+      "json": "entries/0029-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0030-6_2",
+      "title": "Fixed a bug that prevented going to the workflow instance preview via a link when the database context was missing, such as when searching for an instance on the Portal home page.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        261
+      ],
+      "imageCount": 0,
+      "html": "entries/0030-6_2/content.html",
+      "json": "entries/0030-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0031-6_2",
+      "title": "Improved sorting of My tasks by Days in step.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        261
+      ],
+      "imageCount": 0,
+      "html": "entries/0031-6_2/content.html",
+      "json": "entries/0031-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0032-6_2",
+      "title": "Fixed a bug that prevented editing a report view with misconfigured row coloring. The error was also present in WEBCON BPS Designer Studio.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        261
+      ],
+      "imageCount": 0,
+      "html": "entries/0032-6_2/content.html",
+      "json": "entries/0032-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0033-6_2",
+      "title": "Fixed a bug where a workflow instance could still be edited and modified after it was deleted and would still appear in search results.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        261
+      ],
+      "imageCount": 0,
+      "html": "entries/0033-6_2/content.html",
+      "json": "entries/0033-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0034-6_2",
+      "title": "Fixed a bug that caused the running address to be removed from the Portal URL in Service mode.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        261
+      ],
+      "imageCount": 0,
+      "html": "entries/0034-6_2/content.html",
+      "json": "entries/0034-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0035-6_2",
+      "title": "Fixed an issue where cancelling the creation of a new Data source for a report embedded in the Dashboard did not result in its deletion.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        262
+      ],
+      "imageCount": 0,
+      "html": "entries/0035-6_2/content.html",
+      "json": "entries/0035-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0036-6_2",
+      "title": "Improved the display of the Navigation button and the Navigation menu. After the change, these options are displayed alternately depending on the set browser's window width. The…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        262
+      ],
+      "imageCount": 0,
+      "html": "entries/0036-6_2/content.html",
+      "json": "entries/0036-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0037-6_2",
+      "title": "Fixed an error when switching between report Views if the same numeric column was used in their configuration. The error occurred if the coloring for that column was set to Color…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        262
+      ],
+      "imageCount": 0,
+      "html": "entries/0037-6_2/content.html",
+      "json": "entries/0037-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0038-6_2",
+      "title": "Improved the display of the application name and color on the History banner when the History is accessed from the workflow instance in the My tasks section, rather than in the…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        262
+      ],
+      "imageCount": 0,
+      "html": "entries/0038-6_2/content.html",
+      "json": "entries/0038-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0039-6_2",
+      "title": "Fixed a bug that prevented the new Absence chart view from being set as the default.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        262
+      ],
+      "imageCount": 0,
+      "html": "entries/0039-6_2/content.html",
+      "json": "entries/0039-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0040-6_2",
+      "title": "Improved editing of translations in the text fields of the Description panel, Navigation grid, and Start widgets.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        262
+      ],
+      "imageCount": 0,
+      "html": "entries/0040-6_2/content.html",
+      "json": "entries/0040-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0041-6_2",
+      "title": "Fixed a bug in the Absence chart if its configuration used a data source based on the Vacations history or Days off template where dates were expressed as decimal values.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        262
+      ],
+      "imageCount": 0,
+      "html": "entries/0041-6_2/content.html",
+      "json": "entries/0041-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0042-6_2",
+      "title": "Improved the display of the My tasks number badge in the Navigation menu. After the change, this badge is vertically aligned with the arrows of the sections below.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "6.2",
+      "categoryNumber": "6",
+      "sectionNumber": "6.2",
+      "categoryOrder": 6,
+      "pages": [
+        262
+      ],
+      "imageCount": 0,
+      "html": "entries/0042-6_2/content.html",
+      "json": "entries/0042-6_2/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0043-6_3",
+      "title": "Fixed an issue that caused only one of many selected attachments to be added to a workflow instance. The error occurred if the workflow instance already had an attachment with…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "6.3",
+      "categoryNumber": "6",
+      "sectionNumber": "6.3",
+      "categoryOrder": 6,
+      "pages": [
+        262
+      ],
+      "imageCount": 0,
+      "html": "entries/0043-6_3/content.html",
+      "json": "entries/0043-6_3/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0044-6_3",
+      "title": "Fixed the behavior of panels with many tabs on the form. An error caused the tabs to switch into dropdown mode unnecessarily, even when there was adequate space on the form.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "6.3",
+      "categoryNumber": "6",
+      "sectionNumber": "6.3",
+      "categoryOrder": 6,
+      "pages": [
+        262
+      ],
+      "imageCount": 0,
+      "html": "entries/0044-6_3/content.html",
+      "json": "entries/0044-6_3/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0045-6_3",
+      "title": "Fixed an error that caused the checkout of an instance in the parent workflow to be forcefully removed. The error occurred when going through a path in a subworkflow.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "6.3",
+      "categoryNumber": "6",
+      "sectionNumber": "6.3",
+      "categoryOrder": 6,
+      "pages": [
+        262
+      ],
+      "imageCount": 0,
+      "html": "entries/0045-6_3/content.html",
+      "json": "entries/0045-6_3/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0046-6_3",
+      "title": "Fixed an issue in the Calculated floating-point value column that caused the formula to divide by zero. The mechanism for detecting such operations has been improved.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "6.3",
+      "categoryNumber": "6",
+      "sectionNumber": "6.3",
+      "categoryOrder": 6,
+      "pages": [
+        262
+      ],
+      "imageCount": 0,
+      "html": "entries/0046-6_3/content.html",
+      "json": "entries/0046-6_3/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0047-6_3",
+      "title": "Limited the number of exceptions logged from Aspose to only those related to fonts. The error caused an excessive number of entries in the Event Viewer originating from Aspose…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "6.3",
+      "categoryNumber": "6",
+      "sectionNumber": "6.3",
+      "categoryOrder": 6,
+      "pages": [
+        263
+      ],
+      "imageCount": 0,
+      "html": "entries/0047-6_3/content.html",
+      "json": "entries/0047-6_3/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0048-6_3",
+      "title": "Improved the display of the \"i\" icon with the form field description so that it does not extend beyond the configured Field group or Tab area for long form field names.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "6.3",
+      "categoryNumber": "6",
+      "sectionNumber": "6.3",
+      "categoryOrder": 6,
+      "pages": [
+        263
+      ],
+      "imageCount": 0,
+      "html": "entries/0048-6_3/content.html",
+      "json": "entries/0048-6_3/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0049-6_3",
+      "title": "Improved the display of the default font name in the Multiple lines of text form field editor.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "6.3",
+      "categoryNumber": "6",
+      "sectionNumber": "6.3",
+      "categoryOrder": 6,
+      "pages": [
+        263
+      ],
+      "imageCount": 0,
+      "html": "entries/0049-6_3/content.html",
+      "json": "entries/0049-6_3/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0050-6_3",
+      "title": "Improved cache loading of TinyMCE plugins. This fixed a bug in the Multiple lines of text form field that prevented it from being edited (and adding images to it).",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "6.3",
+      "categoryNumber": "6",
+      "sectionNumber": "6.3",
+      "categoryOrder": 6,
+      "pages": [
+        263
+      ],
+      "imageCount": 0,
+      "html": "entries/0050-6_3/content.html",
+      "json": "entries/0050-6_3/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0051-6_4",
+      "title": "The error message that appears when a task is not assigned to a person has been enhanced to include the name and ID of the path for which the error occurred.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "6.4",
+      "categoryNumber": "6",
+      "sectionNumber": "6.4",
+      "categoryOrder": 6,
+      "pages": [
+        263
+      ],
+      "imageCount": 0,
+      "html": "entries/0051-6_4/content.html",
+      "json": "entries/0051-6_4/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0052-6_4",
+      "title": "Added info about the BPS_ID to logs concerning the user's profile picture synchronization.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "6.4",
+      "categoryNumber": "6",
+      "sectionNumber": "6.4",
+      "categoryOrder": 6,
+      "pages": [
+        263
+      ],
+      "imageCount": 0,
+      "html": "entries/0052-6_4/content.html",
+      "json": "entries/0052-6_4/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0053-6_4",
+      "title": "Fixed a bug that prevented BPS user list synchronization with Microsoft Entra ID (previously Azure Active Directory) from being configured if the extension attributes in the…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "6.4",
+      "categoryNumber": "6",
+      "sectionNumber": "6.4",
+      "categoryOrder": 6,
+      "pages": [
+        263
+      ],
+      "imageCount": 0,
+      "html": "entries/0053-6_4/content.html",
+      "json": "entries/0053-6_4/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0054-6_4",
+      "title": "Fixed a bug where after removing the Dashboard from WEBCON BPS Designer Studio, translations of its text fields were still available in the system, preventing the export of the…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "6.4",
+      "categoryNumber": "6",
+      "sectionNumber": "6.4",
+      "categoryOrder": 6,
+      "pages": [
+        263
+      ],
+      "imageCount": 0,
+      "html": "entries/0054-6_4/content.html",
+      "json": "entries/0054-6_4/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0055-6_4",
+      "title": "Deleted an erroneous message that appeared when saving the REST Web Service connection configuration if different Authentication types were specified for different environments…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "6.4",
+      "categoryNumber": "6",
+      "sectionNumber": "6.4",
+      "categoryOrder": 6,
+      "pages": [
+        263
+      ],
+      "imageCount": 0,
+      "html": "entries/0055-6_4/content.html",
+      "json": "entries/0055-6_4/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0056-6_4",
+      "title": "Fixed a bug where a Business rule created in the configuration of the Waiting for sub-workflows step in the Parent workflow replaced tag values from the context of the current…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "6.4",
+      "categoryNumber": "6",
+      "sectionNumber": "6.4",
+      "categoryOrder": 6,
+      "pages": [
+        263
+      ],
+      "imageCount": 0,
+      "html": "entries/0056-6_4/content.html",
+      "json": "entries/0056-6_4/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0057-6_5",
+      "title": "Fixed a bug that prevented changing the Priority in the Teach OCR AI action configuration in WEBCON BPS Designer Studio.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "6.5",
+      "categoryNumber": "6",
+      "sectionNumber": "6.5",
+      "categoryOrder": 6,
+      "pages": [
+        263
+      ],
+      "imageCount": 0,
+      "html": "entries/0057-6_5/content.html",
+      "json": "entries/0057-6_5/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0058-6_5",
+      "title": "Fixed a bug in the Invoke SOAP Web service action that returned the phrase \"System.Byte[]\" instead of Base64 format values when mapping values returned by the Web service to Item…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "6.5",
+      "categoryNumber": "6",
+      "sectionNumber": "6.5",
+      "categoryOrder": 6,
+      "pages": [
+        263
+      ],
+      "imageCount": 0,
+      "html": "entries/0058-6_5/content.html",
+      "json": "entries/0058-6_5/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0059-6_6",
+      "title": "Fixed an error caused by using SQL COMMAND and DATA SOURCE VALUE functions when configuring the visibility of form fields. The error occurred when attempting to send an email…",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "6.6",
+      "categoryNumber": "6",
+      "sectionNumber": "6.6",
+      "categoryOrder": 6,
+      "pages": [
+        264
+      ],
+      "imageCount": 0,
+      "html": "entries/0059-6_6/content.html",
+      "json": "entries/0059-6_6/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0060-6_7",
+      "title": "Fixed a bug that occurred when trying to remove a non-existent association of a Connection with an application.",
+      "category": "Bug fixes",
+      "component": "Data sources",
+      "section": "6.7",
+      "categoryNumber": "6",
+      "sectionNumber": "6.7",
+      "categoryOrder": 6,
+      "pages": [
+        264
+      ],
+      "imageCount": 0,
+      "html": "entries/0060-6_7/content.html",
+      "json": "entries/0060-6_7/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0061-6_7",
+      "title": "Improved filtering of Data source values based on a condition, so that the configuration of the Data source itself (e.g., limiting the value to a selected process) is also taken…",
+      "category": "Bug fixes",
+      "component": "Data sources",
+      "section": "6.7",
+      "categoryNumber": "6",
+      "sectionNumber": "6.7",
+      "categoryOrder": 6,
+      "pages": [
+        264
+      ],
+      "imageCount": 0,
+      "html": "entries/0061-6_7/content.html",
+      "json": "entries/0061-6_7/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0062-6_8",
+      "title": "Fixed an issue with adding tables (Item list, Data table) to documents via the Word Modern add-in.",
+      "category": "Bug fixes",
+      "component": "Add-In",
+      "section": "6.8",
+      "categoryNumber": "6",
+      "sectionNumber": "6.8",
+      "categoryOrder": 6,
+      "pages": [
+        264
+      ],
+      "imageCount": 0,
+      "html": "entries/0062-6_8/content.html",
+      "json": "entries/0062-6_8/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0063-6_8",
+      "title": "The Word Modern add-in's behavior when switching content databases has been fixed. Form values will be loaded after selecting the database and pressing Search.",
+      "category": "Bug fixes",
+      "component": "Add-In",
+      "section": "6.8",
+      "categoryNumber": "6",
+      "sectionNumber": "6.8",
+      "categoryOrder": 6,
+      "pages": [
+        264
+      ],
+      "imageCount": 0,
+      "html": "entries/0063-6_8/content.html",
+      "json": "entries/0063-6_8/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0064-6_9",
+      "title": "Improved the display of the navigation menu in the mobile application. By default, this menu is hidden so that it does not interfere with the application elements.",
+      "category": "Bug fixes",
+      "component": "Mobile app",
+      "section": "6.9",
+      "categoryNumber": "6",
+      "sectionNumber": "6.9",
+      "categoryOrder": 6,
+      "pages": [
+        264
+      ],
+      "imageCount": 0,
+      "html": "entries/0064-6_9/content.html",
+      "json": "entries/0064-6_9/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0065-6_10",
+      "title": "Fixed a bug where the phrases \"%BodyContent%\" and \"%Content%\" were placed in the body of the e-mail together with the form field values corresponding to these parameters in the…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "6.10",
+      "categoryNumber": "6",
+      "sectionNumber": "6.10",
+      "categoryOrder": 6,
+      "pages": [
+        264
+      ],
+      "imageCount": 0,
+      "html": "entries/0065-6_10/content.html",
+      "json": "entries/0065-6_10/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0066-6_10",
+      "title": "A protective measure was added to ensure that the WebCon WorkFlow Service is not stopped when attempting to read a barcode from a PDF document containing pages with invalid sizes.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "6.10",
+      "categoryNumber": "6",
+      "sectionNumber": "6.10",
+      "categoryOrder": 6,
+      "pages": [
+        264
+      ],
+      "imageCount": 0,
+      "html": "entries/0066-6_10/content.html",
+      "json": "entries/0066-6_10/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0067-6_10",
+      "title": "Optimized logging of the WebCon WorkFlow Service. If the logged operation was carried out in a context that was not the database (e.g. PowerShell actions), the levels of service…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "6.10",
+      "categoryNumber": "6",
+      "sectionNumber": "6.10",
+      "categoryOrder": 6,
+      "pages": [
+        264
+      ],
+      "imageCount": 0,
+      "html": "entries/0067-6_10/content.html",
+      "json": "entries/0067-6_10/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0068-6_10",
+      "title": "Optimized sending of PUSH notifications for task counter updates to iOS mobile devices.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "6.10",
+      "categoryNumber": "6",
+      "sectionNumber": "6.10",
+      "categoryOrder": 6,
+      "pages": [
+        264
+      ],
+      "imageCount": 0,
+      "html": "entries/0068-6_10/content.html",
+      "json": "entries/0068-6_10/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0069-6_10",
+      "title": "Optimized the number of entries added to the SOLR indexing queue for a workflow instance when executing the Add privileges and Remove privileges actions.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "6.10",
+      "categoryNumber": "6",
+      "sectionNumber": "6.10",
+      "categoryOrder": 6,
+      "pages": [
+        264
+      ],
+      "imageCount": 0,
+      "html": "entries/0069-6_10/content.html",
+      "json": "entries/0069-6_10/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0070-6_11",
+      "title": "In the publicly available Designer Desk version, the option to generate documentation in MS Word has been disabled.",
+      "category": "Bug fixes",
+      "component": "Designer Desk",
+      "section": "6.11",
+      "categoryNumber": "6",
+      "sectionNumber": "6.11",
+      "categoryOrder": 6,
+      "pages": [
+        265
+      ],
+      "imageCount": 0,
+      "html": "entries/0070-6_11/content.html",
+      "json": "entries/0070-6_11/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0071-6_12",
+      "title": "Fixed an issue with the API endpoint, /api/data/{ver}/admin/groups. It will no longer require additional permissions for the API account. Each of the required scopes will suffice…",
+      "category": "Bug fixes",
+      "component": "API & SDK",
+      "section": "6.12",
+      "categoryNumber": "6",
+      "sectionNumber": "6.12",
+      "categoryOrder": 6,
+      "pages": [
+        265
+      ],
+      "imageCount": 0,
+      "html": "entries/0071-6_12/content.html",
+      "json": "entries/0071-6_12/entry.json",
+      "releaseDate": "2024-12-16",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    190
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0010-3_1",
+  "title": "Changed the method of searching for values in the source of the Choice field type form field when validating the entered value. Currently, the validation mechanism checks that…",
+  "plainTextOriginal": "• Changed the method of searching for values in the source of the Choice field type form field when validating the entered value. Currently, the validation mechanism checks that the data is correct in three steps:\n1. If the option to search in the ID column is checked in the form field configuration, the entered value is compared (exact match) with the values of this source column. If the value is found, it is considered valid.\n2. If the value is not found, the entered value is compared (exact match) with the other columns of the data source marked in the form field configuration as the columns in which to search for values. If the value is found, it is considered valid.\n3. If the value is still not found, the entered value is compared with the other columns of the data source marked in the form field configuration as the columns in which to search for values. In this step, the search is performed taking into account the Search mode configuration of the form field if it is other than Exact match (e.g., Starts with or Contains phrase).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "93745157ef7727798e7a55c09bd8b9b977fc57e18cbed7b9f953a0a1482a40b7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,47 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0040-3_3",
+  "title": "Changed the behavior of the Single line of text form field configured as a Hyperlink field. After the change, only the Address field will be displayed and available for editing…",
+  "plainTextOriginal": "• Changed the behavior of the Single line of text form field configured as a Hyperlink field. After the change, only the Address field will be displayed and available for editing by default on the form. The Name field will only appear when the user clicks on the pencil icon.\nClicking on the icon again will cause the filled-in Address field to be displayed in read-only mode, the value entered in it to be replaced by a hyperlink, and the Name field to be hidden.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 257,
+      "bbox": [
+        131.25,
+        138.78997802734375,
+        518.25,
+        237.03997802734375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 257,
+      "bbox": [
+        131.25,
+        285.5899658203125,
+        516.75,
+        319.3399658203125
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dfeaf1cac03b33ff3397ef117d0b07056c3b91f5da5b88beed1811ae322fdab2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

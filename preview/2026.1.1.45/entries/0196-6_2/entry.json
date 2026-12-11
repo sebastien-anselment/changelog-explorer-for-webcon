@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 59,
+  "pages": [
+    246
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0196-6_2",
+  "title": "Removed UseWindowsAuthentication and ForceHttpsOnProxy flags from Portal configuration.",
+  "plainTextOriginal": "• Removed UseWindowsAuthentication and ForceHttpsOnProxy flags from Portal configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bd94596a8d15b2cda1f1b7c523e784442aa803b1fe530f5f73935d8ab11513fa",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

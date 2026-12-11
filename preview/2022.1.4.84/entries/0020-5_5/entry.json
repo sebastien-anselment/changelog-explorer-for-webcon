@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.84",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    138
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0020-5_5",
+  "title": "Fixed an issue that occurred when the Generate an Excel file action was configured to create an .xlxs file From url. In that case, the user received a message that the indicated…",
+  "plainTextOriginal": "• Fixed an issue that occurred when the Generate an Excel file action was configured to create an .xlxs file From url. In that case, the user received a message that the indicated file does not exist. After the change, with that configuration, Excel files are correctly generated.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c61bf811a2f9cdbd9f11ff29fc69b3fb741d591f09042bcf2c18892177ea0207",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Data sources",
+  "section": "5.18",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    152
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.18",
+  "entryKey": "0045-5_18",
+  "title": "Added a new filter rule IS ACTIVE that returns only active groups and users. If a user or group is active, it returns the logic value \"TRUE\" and displays only active items. The…",
+  "plainTextOriginal": "• Added a new filter rule IS ACTIVE that returns only active groups and users. If a user or group is active, it returns the logic value \"TRUE\" and displays only active items. The rule is available in a newly created section Users and groups in the Functions tab of the expression editor which is visible only for the BPS users data sources.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "70fd29467d649685da89c3aafdc322134b90aff77e3b893324cb2c3372140603",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

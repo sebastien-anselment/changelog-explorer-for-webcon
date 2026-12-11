@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.289",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    23
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0008-2_1",
+  "title": "The dompurify component has been updated to version 3.1.6 due to the vulnerability patches:",
+  "plainTextOriginal": "• The dompurify component has been updated to version 3.1.6 due to the vulnerability patches:\n- CVE-2024-45801, CWE-1321 https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY-7984421.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8687ae76656f441fc839c18f217bf52a122a1ad25fc0872cebc868d1870db617",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0017-2_2",
+  "title": "The following component has been updated: - js-yaml to version 5.2.2, due to the vulnerability patch: - CWE-407 - https://security.snyk.io/vuln/SNYK-JS-JSYAML-18313070.",
+  "plainTextOriginal": "• The following component has been updated: - js-yaml to version 5.2.2, due to the vulnerability patch: - CWE-407 - https://security.snyk.io/vuln/SNYK-JS-JSYAML-18313070.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "90ce5499186f76bb4860db62e5a7073fb57ff5fe6e0543621c02c6f03bbcc0b6",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

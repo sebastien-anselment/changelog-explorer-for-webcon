@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    20
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0022-5_4",
+  "title": "Fixed an issue that caused the WFD_ID in the AdminFileProcessingLogs table to be set to 0 for instances started by the Service used by the HotMailBox functionality. The logs now…",
+  "plainTextOriginal": "• Fixed an issue that caused the WFD_ID in the AdminFileProcessingLogs table to be set to 0 for instances started by the Service used by the HotMailBox functionality. The logs now contain the correct identifier of the newly started instance.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ef493b1920683acdd7a6cdfd6b2d537fb5af98eefe6db6b0696037b6b34c2311",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=8ba438b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

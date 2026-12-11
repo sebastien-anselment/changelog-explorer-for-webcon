@@ -1,0 +1,47 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Visibility of action columns when editing a form",
+  "section": "5.18",
+  "sectionTitle": "Visibility of action columns when editing a form",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    314
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.18",
+  "entryKey": "0094-5_18",
+  "title": "Action columns are now always visible when the form is edited, irrespectively of the width of the other Item list columns and the presence of a horizontal scroll bar.",
+  "plainTextOriginal": "Action columns are now always visible when the form is edited, irrespectively of the width of the other Item list columns and the presence of a horizontal scroll bar.\nWhen the browser window resolution is less than 768 px, the action columns are moved to the context menu available under the ellipsis icon.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 314,
+      "bbox": [
+        132.07000732421875,
+        160.32098388671875,
+        508.1000061035156,
+        231.45001220703125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 314,
+      "bbox": [
+        130.57000732421875,
+        299.52001953125,
+        509.9200134277344,
+        396.30999755859375
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "564d1f3fc38b23d506d6781cb3197fe9419ec42b4f039e6efae5630b29f9312f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

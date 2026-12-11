@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    333
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0280-6_4",
+  "title": "Fixed an issue that caused transferring configuration values in Hotmailbox when changing server type. Now, the configuration values are cleared when changing the server from MS…",
+  "plainTextOriginal": "• Fixed an issue that caused transferring configuration values in Hotmailbox when changing server type. Now, the configuration values are cleared when changing the server from MS Exchange 2013/2016/2019 to Exchange Online – Microsoft Graph and the other way around.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dd1a262117a6f003b703308a2dc7d928d91c0b9d2d2c337dc2b067f5705997e5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

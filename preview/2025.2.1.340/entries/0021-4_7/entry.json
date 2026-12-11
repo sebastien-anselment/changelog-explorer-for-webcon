@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.340",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "4.7",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    64
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0021-4_7",
+  "title": "Fixed the import and saving of large OCR AI projects in the cloud environment by introducing package uploads in chunks (chunk upload).",
+  "plainTextOriginal": "• Fixed the import and saving of large OCR AI projects in the cloud environment by introducing package uploads in chunks (chunk upload).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "53d5e5bfffa7f199b2ed5dea37d4404506a053324fe3ae37810fb6183ba74e63",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

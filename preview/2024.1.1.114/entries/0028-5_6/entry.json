@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.114",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    99
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0028-5_6",
+  "title": "Fixed the incorrect sending of parameter values used in asynchronous form rules to business rules. Previously, sending a date through a parameter resulted in an error when…",
+  "plainTextOriginal": "• Fixed the incorrect sending of parameter values used in asynchronous form rules to business rules. Previously, sending a date through a parameter resulted in an error when attempting to use that parameter in operations requiring a date. Additionally, fixed the conversion of data types in asynchronous form rules containing the functions SET and SUBSTRING so that the received data types can be used correctly in business rules.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "da07b3b8bc1e509f127431c7f48b7d3bec861d3de687e5223e94d420494a2b93",
+  "releaseDate": "2024-09-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/287?q=05ebdeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

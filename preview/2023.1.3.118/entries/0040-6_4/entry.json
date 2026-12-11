@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.118",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    93
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0040-6_4",
+  "title": "Fixed a bug that occurred when creating a Business rule based on a Condition operator defined in the Automation configuration.",
+  "plainTextOriginal": "• Fixed a bug that occurred when creating a Business rule based on a Condition operator defined in the Automation configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f0f3d289016bdd3c70b0662026d07a1a073869fc492d76776e135a84295c584a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    184
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0366-6_10",
+  "title": "Fixed a deserialization error that arose while synchronizing photos with AAD. Added logging for responses from Microsoft Graph pertaining to the download of photos and their…",
+  "plainTextOriginal": "• Fixed a deserialization error that arose while synchronizing photos with AAD. Added logging for responses from Microsoft Graph pertaining to the download of photos and their metadata during synchronization.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3e4a81c5cb4db931f92855ba2cb39e01ac8c431b6a681cb6be1baabe7af8b3b5",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    71
+  ]
+}

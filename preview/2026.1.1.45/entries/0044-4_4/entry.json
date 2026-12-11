@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.4",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    209
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0044-4_4",
+  "title": "Optimized performance of task and activity retrieval, as well as search result loading in Portal when using on-behalf substitution mode.",
+  "plainTextOriginal": "• Optimized performance of task and activity retrieval, as well as search result loading in Portal when using on-behalf substitution mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6330791081f5532fd2ad5cb734fffc05ef4ba9769f818a9bf15e7298febedcc2",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    227
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0083-6_2",
+  "title": "For some types of filters (columns, step, workflow, form type, form subtype) in the reports, tooltips have been added in the form of the name of the parent element - e.g. for the…",
+  "plainTextOriginal": "• For some types of filters (columns, step, workflow, form type, form subtype) in the reports, tooltips have been added in the form of the name of the parent element - e.g. for the workflow, it will be Process name, and for the step: Process name->Workflow name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ac2208456129dcf3a50f3912d1ef33bb260487a94b49b4911304fc7d71bdfab3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "2.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    152
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0007-2_3",
+  "title": "Suffixes and prefixes in Floating-point number form fields and Item list columns are now placed inside the field frame to improve the overall appearance and harmonize with the…",
+  "plainTextOriginal": "• Suffixes and prefixes in Floating-point number form fields and Item list columns are now placed inside the field frame to improve the overall appearance and harmonize with the already existing layout of the Calculated floating-field value columns.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 152,
+      "bbox": [
+        131.25,
+        596.39501953125,
+        506.40167236328125,
+        643.6641845703125
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5ecc7647c0a725258f219d1129b4f361293938d3d568130022787022f2c532b3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

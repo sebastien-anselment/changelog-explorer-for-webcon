@@ -1,0 +1,48 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "4.7",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    163,
+    164
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0028-4_7",
+  "title": "Data from WEBCON BPS can now be loaded in OData format. Two new custom connectors have been made available that can be added to Power BI Desktop in order to import data easily.…",
+  "plainTextOriginal": "• Data from WEBCON BPS can now be loaded in OData format. Two new custom connectors have been made available that can be added to Power BI Desktop in order to import data easily. The two connectors correspond to the two contexts in which data can be obtained - user (OAuth) or Application with API access. In the latter case, it is necessary to create an API application in the Admin panel that uses the App context type and has App.Odata.Read.All permissions.\nOnce the connectors are placed in the \"Custom connectors\" directory of Power BI Desktop, they can be found through the \"Get Data\" function.\nThe connector will require the Portal address, Content database identifier, and both Client ID and Client secret from the API application.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 164,
+      "bbox": [
+        131.25,
+        76.75,
+        461.3880310058594,
+        533.2130737304688
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 164,
+      "bbox": [
+        131.25,
+        578.7349853515625,
+        506.25,
+        688.9849853515625
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ea275fa3427cb610c026458fbda168adb162264794ca3956fd7d9cd7150d3804",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

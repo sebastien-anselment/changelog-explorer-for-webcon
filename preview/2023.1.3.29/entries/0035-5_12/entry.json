@@ -1,0 +1,58 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Performance indicators on Dashboard",
+  "section": "5.12",
+  "sectionTitle": "Performance indicators on Dashboard",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    148,
+    149
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0035-5_12",
+  "title": "Users can now add and configure the display of Performance indicators on the Dashboard in WEBCON BPS Portal. A new element has been made available in the Reports group to support…",
+  "plainTextOriginal": "Users can now add and configure the display of Performance indicators on the Dashboard in WEBCON BPS Portal. A new element has been made available in the Reports group to support this functionality:\nOnce the widget is added, a configuration window appears where users can select the desired performance indicator, set margins, and adjust horizontal align. They can also choose to group the indicators in the widget based on process (Show groups) and apply filters (Show filters) to compare indicator data from different periods.\nBy default, performance indicators are displayed in alphabetical order by application processes, but this can be changed using the context menu located on the right-hand side (icon with three dots). It is possible to adjust the sequence of processes and their related performance indicators as well as individual indicators within a process.\nAvailability and privileges\nThe new functionality is available to users with an active WEBCON Advanced Analytics Framework license. In addition to the global business administrator and the process business administrator, access to the data in the Performance indicators widgets on the Dashboards is granted to users with both global: Workflow data read- only access and process privileges: Access and edit all workflow instances, Access all workflow instances and attachments, as well as Access all workflow instances (excluding attachments).\nNote: as part of this change, the availability of analytical indicators in Portal (Analytics section) has been extended. Starting with this version of WEBCON BPS, users who have been granted Workflow data read-only access global privileges can also view these indicators.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 148,
+      "bbox": [
+        227.3249969482422,
+        145.0900115966797,
+        413.08502197265625,
+        333.010009765625
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 148,
+      "bbox": [
+        217.5749969482422,
+        409.0710144042969,
+        422.391845703125,
+        690.321044921875
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 149,
+      "bbox": [
+        168.8249969482422,
+        76.75,
+        471.82501220703125,
+        428.332275390625
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "62bf6c90985624937c3eb854fb0e618209ca40b78b51ae0ffd4d80ce9b67e474",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

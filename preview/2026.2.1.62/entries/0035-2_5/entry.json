@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 26,
+  "pages": [
+    79
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0035-2_5",
+  "title": "The ajv component has been updated to version 8.18.0 due to the vulnerability patch: CVE-2025-69873, CWE-1333 - https://security.snyk.io/vuln/SNYK-JS-AJV- 15274295.",
+  "plainTextOriginal": "• The ajv component has been updated to version 8.18.0 due to the vulnerability patch: CVE-2025-69873, CWE-1333 - https://security.snyk.io/vuln/SNYK-JS-AJV- 15274295.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "aac25c2817a83c413a283878638716db7b7a944f66e749a1c671d415f36c78c9",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

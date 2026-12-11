@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0064-5_5",
+  "title": "Fixed an issue with action template modification warning displayed when opening action template configuration at automation level. The warning is now displayed when trying to…",
+  "plainTextOriginal": "• Fixed an issue with action template modification warning displayed when opening action template configuration at automation level. The warning is now displayed when trying to save the configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3c1acb4678c2c1d4a85d66c77175c2b7f98d2977e797fa5aaa18d9def513d11c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

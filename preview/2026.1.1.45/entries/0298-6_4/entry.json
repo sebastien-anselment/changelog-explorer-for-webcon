@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    255
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0298-6_4",
+  "title": "Improved validation of the user-defined Alternative application address to ensure they differ from the current Portal address (preventing their configuration otherwise).",
+  "plainTextOriginal": "• Improved validation of the user-defined Alternative application address to ensure they differ from the current Portal address (preventing their configuration otherwise).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "42f5a989c4d40e11fc4bd5517edce973c56a972baf02901f089e3843596e6f56",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    58
+  ]
+}

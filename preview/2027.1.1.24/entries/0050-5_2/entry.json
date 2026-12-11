@@ -1,0 +1,54 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio MCP Server",
+  "section": "5.2",
+  "sectionTitle": "Designer Studio MCP Server",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    16,
+    17,
+    18
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0050-5_2",
+  "title": "WEBCON now includes a dedicated MCP server for Designer Studio. It lets AI assistants that support the Model Context Protocol (such as Claude) work directly with your process…",
+  "plainTextOriginal": "WEBCON now includes a dedicated MCP server for Designer Studio. It lets AI assistants that support the Model Context Protocol (such as Claude) work directly with your process configuration, so you can build and modify WEBCON processes by describing what you need in a chat.\nThe Designer Studio MCP server provides currently several dozen of tools covering process configuration. Instead of a static list, the server generates its own documentation, which always reflects the current set of tools. A link to this documentation is generated dynamically for your environment and shown in Designer Studio under Global definitions → MCP servers, once the server is activated.\nActivation\nIn Designer Studio, go to Global definitions → MCP servers and turn on Activate Designer Studio MCP server.\nConnecting a client\nTo connect an AI client, register an API application in Administration → Integrations with the following settings:\n• Application type: User Context\n• Authentication type: Authorization Code, with Allow offline access enabled\n• Scopes: Mcp.Tools, User.Designer.ReadWrite.All, openid, profile, email\nThen add the server URL to your MCP client. A ready-made setup skill that guides you through the configuration will be available on the WEBCON GitHub: https://github.com/WEBCON-BPS\nLicensing\nUsers of the Designer Studio MCP server must have a Premium CAL or WEBCON Designer Studio CAL license.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 16,
+      "bbox": [
+        104.89999389648438,
+        469.4010009765625,
+        522.6500244140625,
+        650.159912109375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 18,
+      "bbox": [
+        104.89999389648438,
+        76.75,
+        505.54095458984375,
+        501.99993896484375
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c2a3207d9982e9ae94b3636209df463236167ff47207d7ffcb063c67af096cd9",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16,
+    17,
+    18
+  ]
+}

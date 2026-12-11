@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.297",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "3.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    54
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0006-3_2",
+  "title": "Fixed a timeout error that occurred when removing workflow instances at the form level. Additionally, an associated bug has been fixed that either prevented instance archiving or…",
+  "plainTextOriginal": "• Fixed a timeout error that occurred when removing workflow instances at the form level. Additionally, an associated bug has been fixed that either prevented instance archiving or extended its processing time considerably.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "652ea5b60b793eaaafe06615c70d54433836ef21c8bb37c03aca9abc48043fd0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

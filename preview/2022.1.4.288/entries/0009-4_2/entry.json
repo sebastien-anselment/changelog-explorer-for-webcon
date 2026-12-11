@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.288",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    64
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0009-4_2",
+  "title": "Fixed an issue with displaying substitution tasks in the My tasks view. Tasks would be shown in the task list, but would not appear in search results.",
+  "plainTextOriginal": "• Fixed an issue with displaying substitution tasks in the My tasks view. Tasks would be shown in the task list, but would not appear in search results.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0a07dba54b7c240daa862c185ad5abac2cfac4f6f6693c6e23ca93d7bc9ff6c7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

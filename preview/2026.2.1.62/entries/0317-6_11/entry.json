@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.11",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    113
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0317-6_11",
+  "title": "Removed the unused email field from the public API methods used to create and update WEBCON groups.",
+  "plainTextOriginal": "• Removed the unused email field from the public API methods used to create and update WEBCON groups.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e6feb4403107e6defa7ef1aa1053d375adc3dbb8e6267829b9539d4ade079fba",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43
+  ]
+}

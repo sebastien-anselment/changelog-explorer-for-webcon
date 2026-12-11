@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 38,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0155-6_2",
+  "title": "Added encryption of keys in the DataProtection repository when Portal runs in a container. This change will prevent the display of associated warning messages.",
+  "plainTextOriginal": "• Added encryption of keys in the DataProtection repository when Portal runs in a container. This change will prevent the display of associated warning messages.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0aba3b4b2fef7d35eec8907ea997a1c1eb6d7f1391766fb1bbc1755a1116e588",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    54
+  ]
+}

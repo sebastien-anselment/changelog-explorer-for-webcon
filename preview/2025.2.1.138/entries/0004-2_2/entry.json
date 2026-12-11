@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Portal",
+  "section": "2.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    137
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0004-2_2",
+  "title": "An issue with report editing access has been fixed. Previously, a user with limited permissions for a given application could modify its reports if they had administrative…",
+  "plainTextOriginal": "• An issue with report editing access has been fixed. Previously, a user with limited permissions for a given application could modify its reports if they had administrative privileges for another application. The system now correctly limits report editing access based on the permissions assigned to a specific application.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "db1b503777c01f3651bd39be3eee3ddc9e926c0ccfe4082b79abb323c39b0dc0",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=530b013",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

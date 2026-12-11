@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    255
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0037-3_3",
+  "title": "If the instance signature contained diacritical marks, such as \"ą\", searching for it in a Choice field configured in Autocomplete mode was possible only after replacing such a…",
+  "plainTextOriginal": "• If the instance signature contained diacritical marks, such as \"ą\", searching for it in a Choice field configured in Autocomplete mode was possible only after replacing such a character with a letter from the Latin alphabet (e.g. \"ą\" with \"a\"). The feature is no longer available, and now signatures can be searched by their original wording.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f852e8c6af8bf434254defeefd853d5ac6f8820b9d1779e85f277e16a5dca641",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

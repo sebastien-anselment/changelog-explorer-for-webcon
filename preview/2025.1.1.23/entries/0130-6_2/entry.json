@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 24,
+  "pages": [
+    307
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0130-6_2",
+  "title": "Optimized searching in CacheOrganizationStructure for users whose data is no longer available in the system, but to whom tasks have been assigned. In this case, once the form is…",
+  "plainTextOriginal": "• Optimized searching in CacheOrganizationStructure for users whose data is no longer available in the system, but to whom tasks have been assigned. In this case, once the form is accessed, such users will be searched by BpsId.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "407e7ac84f904acc925da24ae11271577b31e5ecef1a25f10d0c7c2933de8cbd",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

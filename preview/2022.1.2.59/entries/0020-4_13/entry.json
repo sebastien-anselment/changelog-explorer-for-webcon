@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Modern form",
+  "section": "4.13",
+  "sectionTitle": "Modern form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    256
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.13",
+  "entryKey": "0020-4_13",
+  "title": "The appearance of focused controls on the form in WEBCON BPS Portal has been changed. The border thickness has been changed from 2px to 1px, and color will be set according to…",
+  "plainTextOriginal": "• The appearance of focused controls on the form in WEBCON BPS Portal has been changed. The border thickness has been changed from 2px to 1px, and color will be set according to the selected color theme.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 256,
+      "bbox": [
+        141.07000732421875,
+        590.7030029296875,
+        499.6199951171875,
+        759.282958984375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "14a762220efc599806fa5c412dd9e032d0a40980cebd3b868f9e2067141dcc7e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

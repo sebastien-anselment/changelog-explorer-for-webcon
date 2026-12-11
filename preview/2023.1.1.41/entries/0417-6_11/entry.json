@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "6.11",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    343
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0417-6_11",
+  "title": "Fixed a bug that prevented prototype testing when an invalid Global form rule was defined in WEBCON BPS Designer Studio in JavaScript mode. As a result, global form rules will…",
+  "plainTextOriginal": "• Fixed a bug that prevented prototype testing when an invalid Global form rule was defined in WEBCON BPS Designer Studio in JavaScript mode. As a result, global form rules will not run when opening a Designer Desk test from.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6dc3e3aea7a9280b630c2fb01b870d2a47ff26d827d2a5332e1f00ff0cbe442b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

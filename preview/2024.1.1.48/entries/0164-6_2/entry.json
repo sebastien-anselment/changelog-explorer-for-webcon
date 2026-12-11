@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 47,
+  "pages": [
+    168
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0164-6_2",
+  "title": "When synchronizing the BPS user list with Active Directory, optimized loading of data from the CacheOrganizationStructure table at first login, if a user login that does not…",
+  "plainTextOriginal": "• When synchronizing the BPS user list with Active Directory, optimized loading of data from the CacheOrganizationStructure table at first login, if a user login that does not exist in the table is specified as the application supervisor.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0a63b39acf8c03200d4b6227121a922481cef9d563742f9a8d9c3ca76003a037",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

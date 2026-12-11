@@ -1,0 +1,31 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    111,
+    112
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0304-6_9",
+  "title": "Fixed a bug where the parameters defined in the Kestrel:Limits:MaxRequestBodySize section of the appsettings.production.json file were not applied to the",
+  "plainTextOriginal": "• Fixed a bug where the parameters defined in the Kestrel:Limits:MaxRequestBodySize section of the appsettings.production.json file were not applied to the\nWebCon.WorkFlow.Bootstrapper.exe process. As a result, it was not possible to load projects larger than 300 MB (e.g., OCR AI) in Designer Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7664fc8b33bf5d9e9970f654f23dc120f9f26d054e42a8798f05812070b5e717",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41,
+    42
+  ]
+}

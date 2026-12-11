@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.269",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    35
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0022-5_3",
+  "title": "Fixed a bug that occurred when attempting to display a report whose Attachments column included file names containing the semicolon character.",
+  "plainTextOriginal": "• Fixed a bug that occurred when attempting to display a report whose Attachments column included file names containing the semicolon character.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f5cd8fb1208ff97534177eefb7a4fce76229f9f4ae4b842e44781fac31ec27ba",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

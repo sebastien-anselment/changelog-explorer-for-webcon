@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "4.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0027-4_6",
+  "title": "Fixed an issue causing business rules called from form rules to retrieve incorrect values from Item lists. When using Item list variables, the system could return values from the…",
+  "plainTextOriginal": "• Fixed an issue causing business rules called from form rules to retrieve incorrect values from Item lists. When using Item list variables, the system could return values from the last row of the last Item List on the form instead of the row from which the form rule was triggered.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1a8dec5730e5d811d94f90373bd69cfc3031d7327773f4ebc862b98789efbcd3",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=992644e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

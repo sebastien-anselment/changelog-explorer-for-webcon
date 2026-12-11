@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    202
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0087-6_2",
+  "title": "Fixed a bug that occurred after selecting the No color value for the Border color option in the data series style configuration of the line chart. The bug appeared when a user…",
+  "plainTextOriginal": "• Fixed a bug that occurred after selecting the No color value for the Border color option in the data series style configuration of the line chart. The bug appeared when a user had previously set a value for the Lightening / darkening parameter. As a result of the fix, this parameter is no longer available after selecting the No color value.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e61c8e3b3eec59472744ed8f1f45dbf7ebb8ccdf30b2144cf12fa1db02590894",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    39
+  ]
+}

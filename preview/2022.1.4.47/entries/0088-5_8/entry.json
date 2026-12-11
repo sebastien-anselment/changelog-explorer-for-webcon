@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "5.8",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0088-5_8",
+  "title": "Fixed a bug that occurred when trying to delete BPS data source after refreshing its configuration several times.",
+  "plainTextOriginal": "• Fixed a bug that occurred when trying to delete BPS data source after refreshing its configuration several times.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "abd24a576c6e82c4292d287586eae3e00d5d843534a67589d8a08be658dbef1b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

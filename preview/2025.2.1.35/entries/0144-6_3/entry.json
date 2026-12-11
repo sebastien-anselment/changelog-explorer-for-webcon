@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    207
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0144-6_3",
+  "title": "Fixed a bug causing images to display incorrectly in the Instance history. An error occurred when adding an image to a Multiple lines of text form field running in Rich mode.…",
+  "plainTextOriginal": "• Fixed a bug causing images to display incorrectly in the Instance history. An error occurred when adding an image to a Multiple lines of text form field running in Rich mode. Currently, images added to this field are scaled to the column width in the Instance history.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fd85a40333d21f77a0044e2685859f389d28139e1aef6822b618d7760e9f0432",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    44
+  ]
+}

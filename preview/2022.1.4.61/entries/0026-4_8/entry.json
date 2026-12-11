@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.61",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "4.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    147
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.8",
+  "entryKey": "0026-4_8",
+  "title": "Added validation for the Active Directory properties column. It may not contain special characters or spaces.",
+  "plainTextOriginal": "• Added validation for the Active Directory properties column. It may not contain special characters or spaces.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4eecd31a4781416386e0a08c956247644b9c92fd35e7816ce2cb702ec16a456d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

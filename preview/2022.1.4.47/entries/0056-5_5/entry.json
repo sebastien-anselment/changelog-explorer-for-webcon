@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0056-5_5",
+  "title": "Fixed incorrect presentation of a variable instead of data source column name in the DATA SOURCE VALUE element in an unsaved business rule. The variable was also incorrectly…",
+  "plainTextOriginal": "• Fixed incorrect presentation of a variable instead of data source column name in the DATA SOURCE VALUE element in an unsaved business rule. The variable was also incorrectly displayed in the element tooltip.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ace400c6fbd5bf61412e516edffd22cc7b1773384ef1b26c72b2a7a0db15633f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

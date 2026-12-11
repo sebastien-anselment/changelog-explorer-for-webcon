@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "5.8",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    144
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0046-5_8",
+  "title": "Fixed a bug that prevented REST from connecting correctly to the SDK authentication in BPS Studio. Previously, the URL passed wasn't interpreted correctly, resulting in the…",
+  "plainTextOriginal": "• Fixed a bug that prevented REST from connecting correctly to the SDK authentication in BPS Studio. Previously, the URL passed wasn't interpreted correctly, resulting in the error: \"System.InvalidOperationException: An invalid request URI was provided. Either the request URI must be an absolute URI or the BaseAddress must be set.\" This fix ensures that the URL is passed correctly, allowing for a smooth connection.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1ef101ea838f6a4411dab47aae0b46c10a905774c6951b9afc570cd84f68f3ff",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=530b013",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

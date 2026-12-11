@@ -1,0 +1,27 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "2.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    152,
+    153
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0009-2_3",
+  "title": "Due to implementation in the form logic of a mechanism for checking the number of characters entered into the Single line of text form field, the on-path transition is not…",
+  "plainTextOriginal": "• Due to implementation in the form logic of a mechanism for checking the number of characters entered into the Single line of text form field, the on-path transition is not possible if the default value text of this form field exceeds the maximum allowed length (depending on the mode: 255, 243, or 237 characters). In such\ncases, it is necessary to change the configuration so that the default value text would not exceed the allowed length.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8cca437b91cda3c5f8a3136144d863593f442f01f624e081901e6c6e309a5367",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

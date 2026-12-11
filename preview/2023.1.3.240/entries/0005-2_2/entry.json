@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.240",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "2.2",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    41
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0005-2_2",
+  "title": "If an error occurs when parsing Form rules, the error log available in Administration tools will contain the name and ID of the form rule that failed.",
+  "plainTextOriginal": "• If an error occurs when parsing Form rules, the error log available in Administration tools will contain the name and ID of the form rule that failed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9e0eaccb23f95b10fad249e38dfdfb9f40920a95656c203bdb41638fe891fc09",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

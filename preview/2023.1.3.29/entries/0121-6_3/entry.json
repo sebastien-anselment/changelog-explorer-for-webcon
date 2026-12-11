@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 27,
+  "pages": [
+    160
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0121-6_3",
+  "title": "Fixed a bug in which, regardless of the entered configuration, the search panel in reports always displayed the ID and Instance number columns.",
+  "plainTextOriginal": "• Fixed a bug in which, regardless of the entered configuration, the search panel in reports always displayed the ID and Instance number columns.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8372c13a5c57f434a9cb29e08a880f56fc986f97807883ad41b9de7f11911320",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

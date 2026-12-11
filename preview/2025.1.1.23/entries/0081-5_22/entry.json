@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.22",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    300
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.22",
+  "entryKey": "0081-5_22",
+  "title": "The Text widget, embedded within the dashboard, now allows the translation of formatted text. The translated text can then be edited by selecting the desired language from the…",
+  "plainTextOriginal": "• The Text widget, embedded within the dashboard, now allows the translation of formatted text. The translated text can then be edited by selecting the desired language from the toolbar's drop-down list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "88e4ae3c8cbb536a98859dac824e88223e8519d5fe7045b187887a71c193ff78",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35
+  ]
+}

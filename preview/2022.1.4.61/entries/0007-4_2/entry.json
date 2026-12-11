@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.61",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    146
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0007-4_2",
+  "title": "In the Removed users view in the Admin panel, the name of the mass action button was changed to Remove licenses instead of Add/Remove licenses.",
+  "plainTextOriginal": "• In the Removed users view in the Admin panel, the name of the mass action button was changed to Remove licenses instead of Add/Remove licenses.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cb04a5ce68d9eadc54416ceee0447246f7e6d446769bd4f4450ed69f06339c84",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

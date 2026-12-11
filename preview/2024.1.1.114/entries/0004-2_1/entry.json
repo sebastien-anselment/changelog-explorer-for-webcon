@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.114",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    95
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "The following components have been updated: - Azure.Identity to version 1.11.4, - Microsoft.Identity.Client to version 4.61.3 due to the vulnerability patches:",
+  "plainTextOriginal": "• The following components have been updated: - Azure.Identity to version 1.11.4, - Microsoft.Identity.Client to version 4.61.3 due to the vulnerability patches:\n- CVE-2024-35255 https://www.cve.org/CVERecord?id=CVE-2024-35255 - CWE-362 https://cwe.mitre.org/data/definitions/362.html.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9f81fbdaf28984569e215b77b4374171f4fcdb24a730926d6ba808480ea2a4f3",
+  "releaseDate": "2024-09-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/287?q=05ebdeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

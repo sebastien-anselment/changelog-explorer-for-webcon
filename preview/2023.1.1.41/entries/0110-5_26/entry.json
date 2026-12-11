@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.26",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    320
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.26",
+  "entryKey": "0110-5_26",
+  "title": "Added the ability for form fields in Read-only (editable by JavaScript) mode to be edited through the API – endpoints get /elements and get /formlayout can now differentiate and…",
+  "plainTextOriginal": "• Added the ability for form fields in Read-only (editable by JavaScript) mode to be edited through the API – endpoints get /elements and get /formlayout can now differentiate and return the two types of Read-only.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f32036a0694bd5b526e3dadda441ccacbfc5cbacf82a066b259c11be8810948e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

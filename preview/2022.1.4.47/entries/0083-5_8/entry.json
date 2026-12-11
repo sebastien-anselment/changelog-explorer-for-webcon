@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "5.8",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0083-5_8",
+  "title": "Fixed an issue resulting in missing variables in the endpoint address for the REST Web Service data source. Fixed problem with the request body value transfer in JSON grid…",
+  "plainTextOriginal": "• Fixed an issue resulting in missing variables in the endpoint address for the REST Web Service data source. Fixed problem with the request body value transfer in JSON grid conversion. Added insertion of variables in the request body.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "893a09d59ca3321007b33c45af00f2fb7e700aa4bd48dbf398aa2973302721d8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    228
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0093-6_2",
+  "title": "Resizing configuration windows (e.g. row color configuration window in reports in Portal) will also change the size of the options inside the configuration window.",
+  "plainTextOriginal": "• Resizing configuration windows (e.g. row color configuration window in reports in Portal) will also change the size of the options inside the configuration window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "15bc72fef26ae675e61f92130e139ddc4f833fd78236f8842b01af492c2e9bcc",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

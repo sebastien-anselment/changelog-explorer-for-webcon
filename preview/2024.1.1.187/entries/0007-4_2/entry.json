@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.187",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    73
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0007-4_2",
+  "title": "Improved the display of Labels for a report view that is a Horizontal bar chart.",
+  "plainTextOriginal": "• Improved the display of Labels for a report view that is a Horizontal bar chart.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "eb6d561da972fb74c2ca978200b511778a67909f2efdd5540455ba68e3783231",
+  "releaseDate": "2025-01-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/312?q=37c1011",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

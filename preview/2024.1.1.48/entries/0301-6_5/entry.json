@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 16,
+  "pages": [
+    179
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0301-6_5",
+  "title": "Fixed a bug in the execution of an automation featuring the Replace item list and Change value of single field actions that caused the Item list values used to be out of date.",
+  "plainTextOriginal": "• Fixed a bug in the execution of an automation featuring the Replace item list and Change value of single field actions that caused the Item list values used to be out of date.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bb9946af4105dfa0dcdfe3555c48f695efed7e6a9af672fa4d821aaf07dcf54e",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    66
+  ]
+}

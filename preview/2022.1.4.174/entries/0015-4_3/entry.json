@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.174",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    104
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0015-4_3",
+  "title": "Fixed an authentication bug that occurred on opening the Response tab in the Invoke REST Web Service action configuration. The issue resulted from double encryption of action…",
+  "plainTextOriginal": "• Fixed an authentication bug that occurred on opening the Response tab in the Invoke REST Web Service action configuration. The issue resulted from double encryption of action testing.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9d4f1d2db6f66c2c76987959fdb324f151b7c82fc8e5a4b44acf708864a227cd",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 24,
+  "pages": [
+    260
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0347-6_5",
+  "title": "Fixed the behavior of the Remove attachment action in the Remove only history of binary data mode, which incorrectly removed the attachment from the SOLR index. After the fix…",
+  "plainTextOriginal": "• Fixed the behavior of the Remove attachment action in the Remove only history of binary data mode, which incorrectly removed the attachment from the SOLR index. After the fix, the action removes only historical data, leaving the current version correctly indexed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3f856a4e73c23f1d4522b6ff8a69ec5d88b16b025ed743fb17d427f5ff8ab9cb",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    63
+  ]
+}

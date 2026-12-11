@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.419",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "2.5",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    15
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0013-2_5",
+  "title": "Improved public API retrieval of the values of the Creation date and Modification date system columns in reports.",
+  "plainTextOriginal": "• Improved public API retrieval of the values of the Creation date and Modification date system columns in reports.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "39f28cb937dd9d0b8ee6427d628eef2f5c28c89b9c2b23af6ea36031e1639f28",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

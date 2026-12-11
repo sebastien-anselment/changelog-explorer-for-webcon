@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.223",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "2.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    82
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0013-2_2",
+  "title": "Changed the function by which phrases are searched in the BPS internal view data source configured for the Choice field (Popup search window). After the change, the searched…",
+  "plainTextOriginal": "• Changed the function by which phrases are searched in the BPS internal view data source configured for the Choice field (Popup search window). After the change, the searched values will be correctly matched on a form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0543b788d6910ef6a726bf5481a7921699566788807ecc6e52db8392904f2d48",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

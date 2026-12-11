@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.123",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "2.2",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    174
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0004-2_2",
+  "title": "Added the possibility to add the previously unavailable service roles when configuring WEBCON BPS installation in Docker and in the case of running locally the service directly…",
+  "plainTextOriginal": "• Added the possibility to add the previously unavailable service roles when configuring WEBCON BPS installation in Docker and in the case of running locally the service directly from the .exe file. In addition, modified the system behavior in the situation where the service with the Basic features role assigned has not communicated with content database for over 45 s. Now, in such case this role is taken over by other service if it has been selected in its configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a8ac1f90fa02c8d694abbcb22096d9a188215b56892313f1875b0dd7fd219dc5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

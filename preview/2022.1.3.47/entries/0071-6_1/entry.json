@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    226
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0071-6_1",
+  "title": "Fixed an issue that occurred during system installation. The problem involved privileges not being assigned automatically when using an option different from Use application pool…",
+  "plainTextOriginal": "• Fixed an issue that occurred during system installation. The problem involved privileges not being assigned automatically when using an option different from Use application pool account.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5819f4730ffb04c90c2c47f54529018548bfbce0579f6d9046aff46d015bffa3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

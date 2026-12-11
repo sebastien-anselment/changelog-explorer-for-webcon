@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.68",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    191
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0014-3_3",
+  "title": "Fixed a timeout error that occurred when removing workflow instances at the form level. Additionally, an associated bug has been fixed that either prevented instance archiving or…",
+  "plainTextOriginal": "• Fixed a timeout error that occurred when removing workflow instances at the form level. Additionally, an associated bug has been fixed that either prevented instance archiving or extended its processing time considerably.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "652ea5b60b793eaaafe06615c70d54433836ef21c8bb37c03aca9abc48043fd0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

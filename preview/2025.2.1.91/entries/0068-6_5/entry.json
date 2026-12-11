@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    157
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0068-6_5",
+  "title": "Fixed an bug that occurred when using a SharePoint list data source in Timer or On start (cyclical) actions.",
+  "plainTextOriginal": "• Fixed an bug that occurred when using a SharePoint list data source in Timer or On start (cyclical) actions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2b3650b71bd556e2638a0a86a07c5235b40b177a04b84aa39d067d4c668db8a8",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=612d3b8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

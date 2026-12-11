@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "5.8",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0085-5_8",
+  "title": "Fixed an error with importing dictionary instances from Excel in a dictionary process report - the error occurred when attempting to import data after deleting instances using…",
+  "plainTextOriginal": "• Fixed an error with importing dictionary instances from Excel in a dictionary process report - the error occurred when attempting to import data after deleting instances using the Administration tools.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "025bc5b86ac8c3cf8dc9ebe73c3addfa494befcdcdea5070a470cb90c5feb9d3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.68",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "3.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    192
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0026-3_5",
+  "title": "The configuration of Invoke SOAP Web service actions will now display parameters that are an enum within a table of complex types. Additionally, unsupported parameter types (i.e.…",
+  "plainTextOriginal": "• The configuration of Invoke SOAP Web service actions will now display parameters that are an enum within a table of complex types. Additionally, unsupported parameter types (i.e. table of tables or complex types within a table of complex types) will be shown in the configuration if they have configured mapping.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2cf7cc371112005481c0426799eb3fa65cb1ccf0ac9df7110557ddbbb3510870",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

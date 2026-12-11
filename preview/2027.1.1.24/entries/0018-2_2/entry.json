@@ -1,0 +1,31 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    8,
+    9
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0018-2_2",
+  "title": "The following components have been updated: - expo to version 57.0.10, - expo-modules-core / -autolinking / -local-authentication / -screen-orientation to version 57.x…",
+  "plainTextOriginal": "• The following components have been updated: - expo to version 57.0.10, - expo-modules-core / -autolinking / -local-authentication / -screen-orientation to version 57.x, - babel-preset-expo / @expo/metro-config to version 57.x, - react-native to version 0.86.2, - react to version 19.2.3, - @react-native/babel-preset, eslint-config, metro-config, typescript-config, jest- preset to version 0.86.2, - react-native-reanimated to version 4.5.3, - react-native-worklets to version 0.10.3, - @react-navigation/native to version 7.3.14, - @gorhom/bottom-sheet to version 5.2.14, - react-native-logs to version 5.6.0, - brace-expansion to version 5.0.9. due to the vulnerability patch:\n- CVE-2026-73643, CWE-407 - https://security.snyk.io/vuln/SNYK-JS-JSYAML- 18313070.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "86b8c744f952c850e0e4725ab311c40b7a06069bf53ea98a7787b3adeafc5311",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8,
+    9
+  ]
+}

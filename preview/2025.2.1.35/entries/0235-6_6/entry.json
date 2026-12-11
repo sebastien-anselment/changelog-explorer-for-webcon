@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    215
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0235-6_6",
+  "title": "Fixed query generation for the Choice field (form field) as well as the Choice field, Choice field (picker), and Autocomplete columns when using the ANY TRUE or ALL TRUE…",
+  "plainTextOriginal": "• Fixed query generation for the Choice field (form field) as well as the Choice field, Choice field (picker), and Autocomplete columns when using the ANY TRUE or ALL TRUE functions in the data source filter.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bf18ab35be73b7a9814f2a569f27f078824e600c2af257c92f293c6bfbc71799",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    52
+  ]
+}

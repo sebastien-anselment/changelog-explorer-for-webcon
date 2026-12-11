@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    343
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0409-6_10",
+  "title": "Fixed incorrect attachment processing during full Solr indexing. The problem derived from an external component running in the same process as the service, which resulted in the…",
+  "plainTextOriginal": "• Fixed incorrect attachment processing during full Solr indexing. The problem derived from an external component running in the same process as the service, which resulted in the crash of the whole process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "78e471c6db7d7da19736204816e03faa5ca2da36e6729f25613e7c29b32a43f6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

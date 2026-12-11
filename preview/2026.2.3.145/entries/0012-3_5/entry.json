@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "3.5",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    51
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0012-3_5",
+  "title": "Added a mechanism for checking the availability of the License service to the Service module, which is responsible for, among other things, triggering Timers and synchronizing…",
+  "plainTextOriginal": "• Added a mechanism for checking the availability of the License service to the Service module, which is responsible for, among other things, triggering Timers and synchronizing users and currency exchange rates. As a result, if the License service does not respond, the module will be restarted using the standard restart mechanism and will not attempt to activate its roles.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "455f2bb5435c5748d22b44b3f79c74da41a2d5bd8d6915f82ce69fe1cf9c20a9",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=ff8a2d0",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

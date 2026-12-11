@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.269",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    35
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0021-5_3",
+  "title": "Fixed a bug due to which the data in the Data table form field did not change dynamically based on the respective rule after selecting value in a different form field.",
+  "plainTextOriginal": "• Fixed a bug due to which the data in the Data table form field did not change dynamically based on the respective rule after selecting value in a different form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2eac949b62b5b15d258b9d3a863c33e99618000736e9ad43098044bc007238fb",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

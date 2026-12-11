@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    110
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0285-6_7",
+  "title": "Fixed calling data sources via API Definitions (UDA) when a filter compared a source column with a text-type UDA parameter whose value was numeric. Eliminated the integer…",
+  "plainTextOriginal": "• Fixed calling data sources via API Definitions (UDA) when a filter compared a source column with a text-type UDA parameter whose value was numeric. Eliminated the integer conversion error and the resulting failures.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3dc364f627c98de21e77636e33a6351dadf5a03795d93f6df859f21ceee904e3",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

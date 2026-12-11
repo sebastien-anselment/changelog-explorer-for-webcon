@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    342
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0396-6_10",
+  "title": "E-mails processed by a HotMailBox configured to use Exchange Online – Microsoft Graph will be marked as read in the archival mailbox.",
+  "plainTextOriginal": "• E-mails processed by a HotMailBox configured to use Exchange Online – Microsoft Graph will be marked as read in the archival mailbox.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "70e9ddfe02b9bb870f3cb1eabda2db939ac6bdba0754e8711f983773c3ade937",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

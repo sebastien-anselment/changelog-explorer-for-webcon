@@ -1,0 +1,48 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "4.3",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    159,
+    160
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0018-4_3",
+  "title": "Added the Display mode option to the Views tab of a Report configuration. This option is used to determine the display mode in table-type views.",
+  "plainTextOriginal": "• Added the Display mode option to the Views tab of a Report configuration. This option is used to determine the display mode in table-type views.\nAvailable modes: - Dynamic - display mode is dependent on screen width and it is dynamically switched between table and tile display. For small screen widths (e.g. for mobile devices) the Tiles mode is activated. - Table - report data is always (regardless of screen width) presented in table display mode. - Tiles - report data is always (regardless of screen width) presented in tile display mode. When Dynamic mode is chosen and Tiles mode activates, the user may manually switch to Table mode using a button in the report menu.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 159,
+      "bbox": [
+        131.25,
+        388.8590087890625,
+        402.0,
+        489.3590087890625
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 160,
+      "bbox": [
+        131.25,
+        91.29598999023438,
+        512.25,
+        267.5459899902344
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c04df5cffa7db43177c09097988342c6d3d1de551537c6be808f9d62c2297a6d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

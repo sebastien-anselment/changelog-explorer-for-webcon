@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.4.404",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "4.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    22
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0008-4_1",
+  "title": "Reports can now have the (\"OPTION( ... )\") clause added to the query.",
+  "plainTextOriginal": "• Reports can now have the (\"OPTION( ... )\") clause added to the query.\nAdded the ability to execute the SQL query with a hash unique for each user, which allows for more optimal query plans to be saved to the SQL server (excluding KPI reports).",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 22,
+      "bbox": [
+        131.25,
+        155.468994140625,
+        492.0,
+        378.218994140625
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "17e392e16a5f7ceb4088125a642a7894bf2ce5cf6eb7dd5504f587bfbf415146",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

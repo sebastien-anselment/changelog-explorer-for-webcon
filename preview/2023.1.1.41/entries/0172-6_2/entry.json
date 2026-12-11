@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 38,
+  "pages": [
+    325
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0172-6_2",
+  "title": "Fixed a bug that occurred after changing the language in Portal with a default theme set. The problem occurred when the previously set user- created theme had been deleted.",
+  "plainTextOriginal": "• Fixed a bug that occurred after changing the language in Portal with a default theme set. The problem occurred when the previously set user- created theme had been deleted.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e008061ff41a2923855c09163c8ae5e6a5fc7118a7a7605c6745242bcf2d5477",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

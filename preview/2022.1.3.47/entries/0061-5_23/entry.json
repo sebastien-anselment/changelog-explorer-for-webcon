@@ -1,0 +1,58 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Extending privileges in WEBCON BPS Designer Desk",
+  "section": "5.23",
+  "sectionTitle": "Extending privileges in WEBCON BPS Designer Desk",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    224,
+    225
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.23",
+  "entryKey": "0061-5_23",
+  "title": "Introduced the ability to specify user privileges to create and publish prototypes in WEBCON BPS Designer Desk. Licensed users have these privileges by default.",
+  "plainTextOriginal": "Introduced the ability to specify user privileges to create and publish prototypes in WEBCON BPS Designer Desk. Licensed users have these privileges by default.\nUser privileges can be edited in WEBCON BPS Designer Studio in System settings, via the public API, and in the Cloud installation by editing users in the admin panel.\nWhen Project creation privileges are revoked, the Create new and Delete prototype as well as View tutorial buttons will not be visible to the user in WEBCON BPS Designer Desk.\nAfter revoking the Project publishing privileges, the user will not see the Finish and publish to Designer Studio button.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 224,
+      "bbox": [
+        117.43000030517578,
+        209.32000732421875,
+        509.3500061035156,
+        471.41998291015625
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 224,
+      "bbox": [
+        177.07000732421875,
+        547.9189453125,
+        463.1700134277344,
+        745.5489501953125
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 225,
+      "bbox": [
+        117.2300033569336,
+        150.7899932861328,
+        527.5800170898438,
+        333.0199890136719
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "79634677b90587be43c5c0978ec0f533ebca07ff80d7c4ef5c7e4e6b297e1bcf",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.84",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "5.10",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    139
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.10",
+  "entryKey": "0034-5_10",
+  "title": "Fixed an error preventing attachment preview in instances started with Designer Desk.",
+  "plainTextOriginal": "• Fixed an error preventing attachment preview in instances started with Designer Desk.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f73695d372b472eccf641e0e9086e14414c42d849c5e8ca17f1ec1dab2f0f273",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

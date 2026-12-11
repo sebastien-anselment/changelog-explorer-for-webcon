@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.155",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    110
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0012-3_3",
+  "title": "Fixed how the row grouping function on Item lists works, especially in the case of business rules that operate on the current row.",
+  "plainTextOriginal": "• Fixed how the row grouping function on Item lists works, especially in the case of business rules that operate on the current row.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cb94bc8e7b917b92a2b0cc04fa56511b972b027b087719f724d5554d796efc09",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

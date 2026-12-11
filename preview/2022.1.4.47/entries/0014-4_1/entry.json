@@ -1,0 +1,60 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Working with OneDrive files",
+  "section": "4.1",
+  "sectionTitle": "Working with OneDrive files",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    155,
+    156,
+    157,
+    158
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0014-4_1",
+  "title": "Introduced the ability to work with attachments in the form of files stored on OneDrive. The user will be able to edit MS Office files (Word, Excel) in Microsoft 365 both in a…",
+  "plainTextOriginal": "Introduced the ability to work with attachments in the form of files stored on OneDrive. The user will be able to edit MS Office files (Word, Excel) in Microsoft 365 both in a desktop browser and from mobile devices (app, browser).\nNew connection type – connection to OneDrive\nIn the Data sources section, the user can now configure a new connection type – OneDrive. When adding a new such connection, it is possible to define the following parameters:\n• Tenant ID • Application ID • App Secret • OneDrive Owner (it is necessary to create a dedicated technical account and indicate the owner of the drive where the documents will be stored).\nThe connection configuration allows to enter various parameters for DEV/TEST/PROD environments. The connection, like all other connections in the system, will be transferred via Import/Export, i.e. the connection will appear in the tooltip when importing files, if used in the process.\nThe connection ID will be saved in the metadata of attachments so that the user can work with the right file at the form level.\nNew actions in the OneDrive group\nThe list of available actions has been expanded to include the OneDrive group which has 3 items:\nStart editing a file using OneDrive\nThe action allows to add a copy of a file in the indicated location on OneDrive. The permission to edit the file in OneDrive is granted only to the users authorized to edit the instance to which such a file is attached.\nThe action Start editing a file using OneDrive can be configured in a dedicated window:\nwith the following options available:\n• Name and extension – a field in which to specify the name and/or extension of the file.\no Category – allows to select the category in which attachments are searched. The available categories are: All, Custom, None. o All or one – the user can indicate whether the following will be returned: ▪ All attachments [that meet the criteria], ▪ The oldest attachment, ▪ The newest attachment. o Regular expression – a field specifying the standard action when selecting an attachment. • OneDrive location, including:\no Data connection – allows to select a connection to OneDrive from the list of defined connections. o Destination folder – allows to select a folder in text format.\nFinish editing a file using OneDrive\nThe action retrieves the file from OneDrive and removes the link of the file in the database with the file in OneDrive.\nThe action operates on all attachments linked to the instance in the context of which it was triggered (or in the context of a single file if it was triggered from the Attachments menu or in the automation (For each operator)). The appropriate file on the corresponding OneDrive is referenced based on the information saved for the file during its check-in.\nCancel editing a file using OneDrive\nThe action allows to cancel the link to an attachment in the workflow and restore the version from before publication, e.g. in situations where unexpected errors occur.\nSimilar to Finish editing a file using OneDrive, the action affects all attachments linked to the instance in the context of which it was triggered (or in the context of a single file if triggered from the Attachments menu or in the automation (For each operator)).\nThe action removes the selected files from OneDrive, restores the file from before it was checked in the database, and also deletes all information about the file's link in OneDrive.\nThe above actions are available for all action triggers except for the following:\n• On start (cyclical) • Attachments menu in the View mode",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 155,
+      "bbox": [
+        108.5,
+        360.2439880371094,
+        531.808349609375,
+        660.6666870117188
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 156,
+      "bbox": [
+        179.3249969482422,
+        214.57200622558594,
+        461.324951171875,
+        368.9195861816406
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 157,
+      "bbox": [
+        104.9000015258789,
+        76.75,
+        534.83837890625,
+        360.7338562011719
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1374856c7776ed5528eef685a549e908b721d30661120f0caaef68ef88adbd7f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

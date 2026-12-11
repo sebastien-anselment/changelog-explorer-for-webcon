@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "The Generate a text file action",
+  "section": "5.11",
+  "sectionTitle": "The Generate a text file action",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    295
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.11",
+  "entryKey": "0070-5_11",
+  "title": "The Attachments action group now includes a new action called Generate a text file.",
+  "plainTextOriginal": "The Attachments action group now includes a new action called Generate a text file.\nThe action operates in one of the three available modes (the Working mode field in the Template tab) which enable creating a new file, appending text to an existing file in the attachments panel, or overwriting that file. The created or processed file can include text inserted using context variables entered through the variables editor (in the Content tab). In addition, it is possible to select the encoding applied to characters specific to a particular alphabet. The file generated or updated by the action is added as a form attachment.\nThe execution of the action always results in creating only one version of the instance, regardless of the number of operations modifying the attachment.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3ca18514bfbfa2c8a3095231ea14390e727baf548a12ca03bf5d4220252f91ac",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    30
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    185
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.12",
+  "entryKey": "0376-6_12",
+  "title": "Fixed a bug that caused some Instance history logs to be deleted if an exception was not caught in a custom action.",
+  "plainTextOriginal": "• Fixed a bug that caused some Instance history logs to be deleted if an exception was not caught in a custom action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b9a7fcef9f65a4cfb5a756314a1704050134c7e42e9f5e8f5cd220192258ae04",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    72
+  ]
+}

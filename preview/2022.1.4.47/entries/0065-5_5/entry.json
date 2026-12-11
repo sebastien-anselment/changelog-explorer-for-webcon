@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0065-5_5",
+  "title": "Added missing instance number nodes in the Expression editor window. The problem appeared when editing form custom instance number (Application name - > Configuration -> Form…",
+  "plainTextOriginal": "• Added missing instance number nodes in the Expression editor window. The problem appeared when editing form custom instance number (Application name - > Configuration -> Form types).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3b21b2975c295e1e467e94cfe1c36a56905c83ca24df7cef95aea60b003fa2d5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

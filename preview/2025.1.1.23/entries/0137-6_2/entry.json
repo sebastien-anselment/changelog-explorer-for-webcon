@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 31,
+  "pages": [
+    308
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0137-6_2",
+  "title": "Fixed a bug that occurred for reports with the SearchIndex (SOLR) source set when searching for report items from a defined range and one of the range values was not specified.",
+  "plainTextOriginal": "• Fixed a bug that occurred for reports with the SearchIndex (SOLR) source set when searching for report items from a defined range and one of the range values was not specified.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "63ee9b46555290863ff178b0cfc2af4f07225af9b3102f8962fd7b55c541dc1f",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43
+  ]
+}

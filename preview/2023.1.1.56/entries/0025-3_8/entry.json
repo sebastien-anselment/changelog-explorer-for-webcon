@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.56",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "3.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    244
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.8",
+  "entryKey": "0025-3_8",
+  "title": "Improved the way external user accounts are searched when synchronizing with Azure Active Directory.",
+  "plainTextOriginal": "• Improved the way external user accounts are searched when synchronizing with Azure Active Directory.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "62ebd6fb30ffc03cad83e10b07fb2cdad495dcc9af54431c6717e4f9e14559e6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

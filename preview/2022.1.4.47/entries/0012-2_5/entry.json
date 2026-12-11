@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "API & SDK",
+  "section": "2.5",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    153
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0012-2_5",
+  "title": "CompanyStructureHelper can now load the manager/subordinate without passing the process ID (information is obtained from the context).",
+  "plainTextOriginal": "• CompanyStructureHelper can now load the manager/subordinate without passing the process ID (information is obtained from the context).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3aa93a4bca59ccc58f1313c5fdd9cd9a307bca5cb4a52ca6d47e009ae97486fc",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

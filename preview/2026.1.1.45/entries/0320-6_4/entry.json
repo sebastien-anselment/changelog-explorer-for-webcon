@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 37,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0320-6_4",
+  "title": "Fixed an issue with importing and exporting process packages that occurred when privileges were being transferred during this operation while deployment mode was enabled.",
+  "plainTextOriginal": "• Fixed an issue with importing and exporting process packages that occurred when privileges were being transferred during this operation while deployment mode was enabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8e29cc72f1ababe0a4384a1bcad68de3e3dc5df6983c060f22eed3732743cfa8",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    60
+  ]
+}

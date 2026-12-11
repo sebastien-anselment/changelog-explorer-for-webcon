@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 40,
+  "pages": [
+    326
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0174-6_2",
+  "title": "Fixed an issue that caused the number of rows shown on Reports embedded in Dashoards to be calculated incorrectly – for some zoom levels, only 1 instance was shown per page.",
+  "plainTextOriginal": "• Fixed an issue that caused the number of rows shown on Reports embedded in Dashoards to be calculated incorrectly – for some zoom levels, only 1 instance was shown per page.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b6bf887b377eda9905d9d98e1bebffdd33b6b28344ba8b4706e74e9a3f642a8a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

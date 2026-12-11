@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.26",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    321
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.26",
+  "entryKey": "0114-5_26",
+  "title": "Added TemporaryEntitiesManager – used for storing data in between multiple action executions.",
+  "plainTextOriginal": "• Added TemporaryEntitiesManager – used for storing data in between multiple action executions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "83ad1c2eb63a80910df8dc6b7be69a664c2522ba872abffff259a4f740555467",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

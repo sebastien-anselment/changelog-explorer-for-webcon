@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.56",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    243
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0005-3_1",
+  "title": "Improved the version update logs added to the folder with the installer. The log.txt file will now include information regarding each step of adding change request…",
+  "plainTextOriginal": "• Improved the version update logs added to the folder with the installer. The log.txt file will now include information regarding each step of adding change request templates/collections.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ec61d542d7776e879caa07efedad2b13e1847b2e27c8eb688370f3b525152ad8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

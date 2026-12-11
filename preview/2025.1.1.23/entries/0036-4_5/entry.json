@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.5",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    279
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0036-4_5",
+  "title": "Introduced the ability to integrate logs and logging tools with OpenTelemetry in WEBCON BPS Portal.",
+  "plainTextOriginal": "• Introduced the ability to integrate logs and logging tools with OpenTelemetry in WEBCON BPS Portal.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3f9cce257eda6f8a83835bec473dfcf0a7a58fb50f12d476446bf16a9f43123e",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

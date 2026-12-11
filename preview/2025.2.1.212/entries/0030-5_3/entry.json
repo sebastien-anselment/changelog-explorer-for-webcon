@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    120
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0030-5_3",
+  "title": "Improved an issue with delays during Item list initialization. Previously, coloring rows of the Item List caused a significant delay, noticeable when retrieving data from data…",
+  "plainTextOriginal": "• Improved an issue with delays during Item list initialization. Previously, coloring rows of the Item List caused a significant delay, noticeable when retrieving data from data sources. Enhanced logging was added, enabling tracking of query and internal operation execution times.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5b757f097fc03696570207037d3ef1d6380a2d204f147b14271ec5d47f8fecb9",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

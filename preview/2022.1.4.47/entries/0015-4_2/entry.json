@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "4.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    158
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0015-4_2",
+  "title": "Expanded the Licenses and Users section of the Admin Panel in Portal.",
+  "plainTextOriginal": "• Expanded the Licenses and Users section of the Admin Panel in Portal.\nThis report is used to assign licenses to users - including Single Solution Access licenses for individual processes.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 158,
+      "bbox": [
+        131.25,
+        386.9570007324219,
+        522.0,
+        481.4570007324219
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2a88e1c69c13312e7e45282985c91d1e9c6f924a6824e1bdbc020d42fd42343a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

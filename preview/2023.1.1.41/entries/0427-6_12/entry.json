@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    344
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.12",
+  "entryKey": "0427-6_12",
+  "title": "Fixed an issue resulting in long user synchronization time. The endpoint returning incorrect user synchronization status was fixed in API 3.0 and 4.0.",
+  "plainTextOriginal": "• Fixed an issue resulting in long user synchronization time. The endpoint returning incorrect user synchronization status was fixed in API 3.0 and 4.0.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b2367754aef490577d8d8bda56b041ea88e8307b10212bd000d069cd693efe3f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

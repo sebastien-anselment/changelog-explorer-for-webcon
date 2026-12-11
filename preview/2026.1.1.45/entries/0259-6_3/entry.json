@@ -1,0 +1,31 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 34,
+  "pages": [
+    251,
+    252
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0259-6_3",
+  "title": "Fixed styling of tooltips in the Info panel that display HTML from the Description field in step configuration. Ensured consistent font size (14 px) and proper line",
+  "plainTextOriginal": "• Fixed styling of tooltips in the Info panel that display HTML from the Description field in step configuration. Ensured consistent font size (14 px) and proper line\nspacing, resolving the issue of overlapping text when large font sizes were used.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f752a79c27ce9e0948d13275ffde624c5d47df13c2de3758d878c05dc981c3f8",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    54,
+    55
+  ]
+}

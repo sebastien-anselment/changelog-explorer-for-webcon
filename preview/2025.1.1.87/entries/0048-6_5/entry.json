@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0048-6_5",
+  "title": "Fixed an error of the Invoke REST Web service action. If multiple sub-collections were added as part of a single collection in the value mapping, only the last one was sent to…",
+  "plainTextOriginal": "• Fixed an error of the Invoke REST Web service action. If multiple sub-collections were added as part of a single collection in the value mapping, only the last one was sent to the service.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6a172c93e11f8070e65e9c1e9da47ccc8c05fed67179c354141aad4e75dbf0fe",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=b4b4adb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

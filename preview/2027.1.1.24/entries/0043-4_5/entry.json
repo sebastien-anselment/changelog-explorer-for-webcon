@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Desk",
+  "section": "4.5",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    13
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0043-4_5",
+  "title": "Improved process generation in AI Assistant. Workflow diagrams are now created using a more horizontal layout, which improves their readability. BPMN file support has also been…",
+  "plainTextOriginal": "• Improved process generation in AI Assistant. Workflow diagrams are now created using a more horizontal layout, which improves their readability. BPMN file support has also been extended – the diagram structure is converted into a clear description before AI analysis is performed. This allows AI Assistant to interpret business logic more accurately, including merging related steps, converting notification-related activities into automations, adding missing rejection paths, and creating the process data model.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "592d832c5424f036c3e0a0966595a87ddce04144ec88b9c4ffb30e595ada9b64",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

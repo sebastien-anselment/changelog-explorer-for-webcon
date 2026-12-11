@@ -1,0 +1,49 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Improved digital accessibility of WEBCON BPS Portal",
+  "section": "5.6",
+  "sectionTitle": "Improved digital accessibility of WEBCON BPS Portal",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    136,
+    137,
+    138
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0029-5_6",
+  "title": "Changes have been made to WEBCON BPS Portal to improve its digital accessibility for end users (including those with disabilities).",
+  "plainTextOriginal": "Changes have been made to WEBCON BPS Portal to improve its digital accessibility for end users (including those with disabilities).\nAs part of this release, a number of modifications have been initiated that will make Portal easier for users to navigate, while at the same time bringing it into compliance with the applicable Web Content Accessibility Guidelines (WCAG).\nKeyboard operation\nA new component has been added to allow keyboard users to navigate Portal more quickly. The component sequentially sets the focus on the logo (side panel), application selection, or search pane in the top menu.\nIn addition, focus visibility has been improved for navigation on the Portal home page and application page. The focus can now be set on the sub-elements of the above areas – in the case of the side panel, these are the license selection modal window and the drop-down lists of the Process Design in Edit mode; in the case of the application, the application selection drop-down list; and in the case of the search pane, the drop-down list of search prompts.\nIncreased focus visibility in Portal\nIn addition to making the focus visible when using the keyboard, it is also possible to specify the width of the focus border in the color theme definition. The default border is 1px, changing it to 2px will make it more visible to users who have such needs. This functionality is available from Admin panel → Color themes → Edit themes (pencil icon).\nAfter the change, the focus will also be visible when using the Contrast theme in Windows system settings.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 137,
+      "bbox": [
+        109.57499694824219,
+        305.8480224609375,
+        531.0750122070312,
+        518.8480224609375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 138,
+      "bbox": [
+        104.89999389648438,
+        188.0260009765625,
+        532.5799560546875,
+        265.7860107421875
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b1d288fd6665ec86236d04b16d267dc8533432e1367f81af7fdb7a0aaf49a0d3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

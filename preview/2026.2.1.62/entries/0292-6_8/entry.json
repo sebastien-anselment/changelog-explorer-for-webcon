@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.8",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    110
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0292-6_8",
+  "title": "Fixed an issue in the mobile app where changing the app icon before logging in caused AD/AAD authentication to fail and returned the user to the connection selection screen.",
+  "plainTextOriginal": "• Fixed an issue in the mobile app where changing the app icon before logging in caused AD/AAD authentication to fail and returned the user to the connection selection screen.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "17c67e6777933c7c6211c8088faaed956cb46ca2a8c6dcb85b3103feb467e8ff",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

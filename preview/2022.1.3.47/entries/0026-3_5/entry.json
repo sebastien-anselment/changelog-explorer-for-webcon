@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "3.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    194
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0026-3_5",
+  "title": "Standardized behavior of an action in the system in the absence of its configuration. Currently, if an action has an empty configuration (the user has not completed its…",
+  "plainTextOriginal": "• Standardized behavior of an action in the system in the absence of its configuration. Currently, if an action has an empty configuration (the user has not completed its configuration after adding the action), when the action is launched, it will cause an error, all changes made as part of the automation will be withdrawn, and the error handling automation will be launched. Until now, the behavior of an unconfigured action depended on its type: the action could end with an error, be correctly executed with the logging of information about missing configuration, or be executed with the default configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d2e28b376fc79eba496d8a1012293d0f8aca06510761bb71bbf748e5c90fae95",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

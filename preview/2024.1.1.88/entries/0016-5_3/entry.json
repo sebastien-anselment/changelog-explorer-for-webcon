@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Actions",
+  "section": "5.3",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    109
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0016-5_3",
+  "title": "In the Add attachment action configuration, a button was added next to the",
+  "plainTextOriginal": "• In the Add attachment action configuration, a button was added next to the\ncategory selection used to refresh and load categories defined in the Attachment\ndetails node of a process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dad836c8416b3d0bf9862cc7826f15ef264fbe7b43e6cc1a605c5ad746b45860",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

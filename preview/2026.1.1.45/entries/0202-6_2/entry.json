@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 65,
+  "pages": [
+    246
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0202-6_2",
+  "title": "Improved handling of substitutions in the Working on behalf of substituted person with full access mode. It will not be possible to create a substitution for a user whose account…",
+  "plainTextOriginal": "• Improved handling of substitutions in the Working on behalf of substituted person with full access mode. It will not be possible to create a substitution for a user whose account is not synchronized with the system. A corresponding message now appears when selecting this mode – the system requires that the user exist and be active.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "aad6265dac21db27c3f3db1fd93a53170e483f84f66afc6744a1a3f2b9920cc2",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

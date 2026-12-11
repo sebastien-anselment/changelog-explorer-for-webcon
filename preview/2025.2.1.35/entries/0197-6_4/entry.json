@@ -1,0 +1,31 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 35,
+  "pages": [
+    211,
+    212
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0197-6_4",
+  "title": "Improved handling of application package import in case of dependencies between automations. Fixed an error that could occur when importing changes made in the source environment…",
+  "plainTextOriginal": "• Improved handling of application package import in case of dependencies between automations. Fixed an error that could occur when importing changes made in the source environment to the target environment. The problem occurred when the imported package contained dependencies for automations not yet imported in the\ngiven environment. The system now correctly handles such cases, allowing the import of automations in the correct order.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "014e9d85e38dda9af3b39faf1acbff65697aa19e2035cbbafdfb15707c0beba8",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48,
+    49
+  ]
+}

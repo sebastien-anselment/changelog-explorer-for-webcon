@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.202",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "5.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    62
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0030-5_7",
+  "title": "Fixed a bug that resulted in prolonged search times for instance numbers in the SOLR data source. Consequently, the method of generating queries for this data source was modified.",
+  "plainTextOriginal": "• Fixed a bug that resulted in prolonged search times for instance numbers in the SOLR data source. Consequently, the method of generating queries for this data source was modified.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7860a8d69b80eaf429fd135715221064adc820a1e83781893633fcb69cb8e87e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

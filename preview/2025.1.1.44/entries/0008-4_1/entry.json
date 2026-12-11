@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0008-4_1",
+  "title": "Logs of cyclical actions older than one year will be removed from the AutomationSessionExecutions table. Additionally, deleting logs from the AdminServiceLogs and…",
+  "plainTextOriginal": "• Logs of cyclical actions older than one year will be removed from the AutomationSessionExecutions table. Additionally, deleting logs from the AdminServiceLogs and WFRecurrentActionsExecutions tables has been optimized.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "39553ded802d1dcf255ad6f0883153327c087506ee0d8c534f2b984232922b16",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

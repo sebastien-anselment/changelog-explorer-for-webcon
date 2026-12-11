@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 29,
+  "pages": [
+    161
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0123-6_3",
+  "title": "Improved the refreshing of values in Item list columns that use a data source. Filters defined on these data sources that make use of other values entered on the form will…",
+  "plainTextOriginal": "• Improved the refreshing of values in Item list columns that use a data source. Filters defined on these data sources that make use of other values entered on the form will correctly filter available values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "46299b5fdf8fce36c13b4d980783080a09eb31e79f5d4b62b9d4358d4f6026c2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

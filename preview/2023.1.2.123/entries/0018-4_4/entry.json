@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.123",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    177
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0018-4_4",
+  "title": "Fixed a bug that caused the Connection description to be replaced with the Connection name each time it was edited. After the change, the Description and Name fields behave…",
+  "plainTextOriginal": "• Fixed a bug that caused the Connection description to be replaced with the Connection name each time it was edited. After the change, the Description and Name fields behave independently.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fd7ba1899300891655bf3858c93ffce3f2c92c4bed3521bd6b1d7e30fc569ef5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

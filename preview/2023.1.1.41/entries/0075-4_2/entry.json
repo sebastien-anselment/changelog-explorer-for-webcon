@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "4.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0075-4_2",
+  "title": "Updated component BouncyCastle.Crypto to version 1.9.0.0 due to it being erroneously treated as a threat: https://www.virustotal.com/gui/file/de1c0dd2bbcdf8a3af539a8de3…",
+  "plainTextOriginal": "• Updated component BouncyCastle.Crypto to version 1.9.0.0 due to it being erroneously treated as a threat: https://www.virustotal.com/gui/file/de1c0dd2bbcdf8a3af539a8de3 51d55a01a9dde5d1bcdc5dc564ec70cc0784a2/detection",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "332581e48a4f35c59ecec6b3871d7f75f3d1ce6b021b4eb84d943ddf2acc58a0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

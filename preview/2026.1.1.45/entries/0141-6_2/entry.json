@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    241
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0141-6_2",
+  "title": "Fixed a bug where the dropdown list in the Substitute form field (part of the Substitutions functionality) did not display any items. The issue was caused by incorrect data…",
+  "plainTextOriginal": "• Fixed a bug where the dropdown list in the Substitute form field (part of the Substitutions functionality) did not display any items. The issue was caused by incorrect data loading from the Custom business structure data source, which occurred when the data source used the <Current BPS database> connection.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4641403f5cfc31cd3b44c5b6bfefe825aa24fe3d3d2807ea2e55b25ec9f5e604",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    44
+  ]
+}

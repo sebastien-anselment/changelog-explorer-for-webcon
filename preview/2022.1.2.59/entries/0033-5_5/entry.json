@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form fields",
+  "section": "5.5",
+  "sectionTitle": "Form fields",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    261
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0033-5_5",
+  "title": "Fixed an error in the \"Multiple lines of text\" form field (rich editor). The text containing the links was incorrectly displayed and it was related to the behavior of the HTML…",
+  "plainTextOriginal": "• Fixed an error in the \"Multiple lines of text\" form field (rich editor). The text containing the links was incorrectly displayed and it was related to the behavior of the HTML structure (especially the classes and IDs) when pasting the text. After the correction, classes and IDs of tags will be cleared and style will not be overwritten. • Improved the appearance and behavior of the “Data row” form fields when the “Horizontal arrangement of form fields in group” option was selected. In this case, column headers were displayed twice and there is no option to uncheck the “Show column headers” field. • Fixed an error when initialization of one choice field (B) with another choice field (A). If a link to another instance was entered in field B, then when a value was passed from field A to field B - the link was not displayed (only the text appeared). • Fixed an issue with Choice fields in Dropdown mode that had a configured Empty element display name - refreshing default values caused the empty element to multiply in the dropdown list. • Fixed an error with the E-mail form field (Outlook). The error caused that despite the lack of defining the CC and BCC fields – the CC field was filled in, after opening a new e-mail window. • A validation error message has been added to display when importing a value from an Excel file to the item list. The error message will appear if a value that is not a floating-point number was imported into a floating-point column. Until now, a blank field appeared in the column in such a situation. • The design of the Yes/No choice column should now match other columns on the item list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c9be60f2b243c734d5c8c67bb98fe5c8ae711a04f0ac91b1fc9483e5510e2a9d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

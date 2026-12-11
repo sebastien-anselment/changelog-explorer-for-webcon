@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    153
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0017-6_1",
+  "title": "Improved event log entries regarding document indexing errors in SOLR. Previously, when an attachment required for indexing was unavailable in the database, the system logged an…",
+  "plainTextOriginal": "• Improved event log entries regarding document indexing errors in SOLR. Previously, when an attachment required for indexing was unavailable in the database, the system logged an error as SOLR indexing failed. Now, the entry has been altered to SOLR indexing skipped due to missing attachment, providing a more specific description of the situation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7f93de9bf0b1b052731ef87f418faddbe7158e6c714b1510710cadd54a41752b",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=612d3b8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

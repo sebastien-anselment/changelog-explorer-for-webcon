@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    168
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0067-5_5",
+  "title": "Fixed an issue resulting in incorrect coloring of variables in Designer Studio when entering them in lower case.",
+  "plainTextOriginal": "• Fixed an issue resulting in incorrect coloring of variables in Designer Studio when entering them in lower case.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0825ca585eac50798680595014dfc7cdd481c3f9f7a0fa0edad088b193fb918b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

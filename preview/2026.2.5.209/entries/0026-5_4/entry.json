@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    21
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0026-5_4",
+  "title": "Fixed an error that prevented an instance from moving from a Wait for sub- workflows step to the next step when the subworkflows it was waiting for reached their final steps at…",
+  "plainTextOriginal": "• Fixed an error that prevented an instance from moving from a Wait for sub- workflows step to the next step when the subworkflows it was waiting for reached their final steps at the same time.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "df914a03669d0023d70a647d1985423b2d8400eb8fe94215f0ea5292ef0cb547",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=8ba438b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.111",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "6.8",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    130
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0038-6_8",
+  "title": "Improved the loading of translations into the Outlook Classic Add-in.",
+  "plainTextOriginal": "• Improved the loading of translations into the Outlook Classic Add-in.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c11d3f2aa390073946112fbaa15b5206c48317dd13d06abc9489794c85e53cce",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

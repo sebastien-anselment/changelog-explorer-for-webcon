@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    24
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0093-6_6",
+  "title": "Fixed an issue causing the Return value column list in the DATA SOURCE VALUE function configuration to appear empty in the German version of Legacy Designer Studio, despite…",
+  "plainTextOriginal": "• Fixed an issue causing the Return value column list in the DATA SOURCE VALUE function configuration to appear empty in the German version of Legacy Designer Studio, despite containing available values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4d10f99c8bb4b94906609479ec0c3b196614664fd406269700122168232cd2df",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    24
+  ]
+}

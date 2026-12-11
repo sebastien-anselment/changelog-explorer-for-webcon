@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    215
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0236-6_6",
+  "title": "Fixed an issue that prevented the generation of rule documentation and previews when using an empty value in the execution conditions of actions in automations. This error led to…",
+  "plainTextOriginal": "• Fixed an issue that prevented the generation of rule documentation and previews when using an empty value in the execution conditions of actions in automations. This error led to an exception that prevented the rule from rendering in both the Studio preview and the generated documentation. After the fix, the rule documentation and previews are generated correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a9350bf39c6019d5f389e475701ec0a303a2dba212ba96c9d383226035c2a7c7",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    52
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    192,
+    193
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0020-3_3",
+  "title": "Changed display of row and cell colors in reports in WEBCON BPS Portal. After the upgrade, it will be possible to change the saturation of the selected color in the report…",
+  "plainTextOriginal": "• Changed display of row and cell colors in reports in WEBCON BPS Portal. After the upgrade, it will be possible to change the saturation of the selected color in the report configuration. The set color will be accurately reflected in the report view. Previously, the color transparency was set automatically, so that the color\nof rows and cells was less saturated than the one selected during configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dde578605e8002436ed485a59dad842f422a9709f401ddc7db621f9d095f5d5c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

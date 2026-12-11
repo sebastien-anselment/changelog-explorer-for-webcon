@@ -1,0 +1,52 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "4.4",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    139,
+    140
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0014-4_4",
+  "title": "The User Defined API mechanism has been expanded to include a new Running mode: Actions on a workflow instance, which can be used to start and save a workflow instance, and to…",
+  "plainTextOriginal": "• The User Defined API mechanism has been expanded to include a new Running mode: Actions on a workflow instance, which can be used to start and save a workflow instance, and to move it to the next step using a path.\nAfter selecting the Actions on a workflow instance mode, the configuration and\nmapping will be available in the Access to workflow instances tab.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 139,
+      "bbox": [
+        131.25,
+        552.9130249023438,
+        522.75,
+        598.6630249023438
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 140,
+      "bbox": [
+        131.25,
+        91.29598999023438,
+        516.75,
+        343.2959899902344
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0c2f6f9a43ac5289ecba7103e8f2ff7e77138c6e260ae27779260d228da42c52",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=530b013",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6,
+    7
+  ]
+}

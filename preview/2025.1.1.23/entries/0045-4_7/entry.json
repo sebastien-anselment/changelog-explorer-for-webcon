@@ -1,0 +1,31 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.7",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    279,
+    280
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0045-4_7",
+  "title": "Changed the moment when the Update item list values action sets the value of target fields dependent on Choice columns. Currently, after setting the value in a",
+  "plainTextOriginal": "• Changed the moment when the Update item list values action sets the value of target fields dependent on Choice columns. Currently, after setting the value in a\nChoice column, this value is immediately copied into the target field and then potentially replaced by the action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "58483470b22cd043651d23519ede2bfed71eaa6d7dd811af476712711482c696",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14,
+    15
+  ]
+}

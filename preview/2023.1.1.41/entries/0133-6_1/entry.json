@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 16,
+  "pages": [
+    323
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0133-6_1",
+  "title": "The window for choosing a content database will not appear after switching Portal addresses if there is only one content database to choose from.",
+  "plainTextOriginal": "• The window for choosing a content database will not appear after switching Portal addresses if there is only one content database to choose from.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a9890aea2945df0fea4c6477b4e6062d008a242e2aaf8ce6a0efb6c6aac46c29",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

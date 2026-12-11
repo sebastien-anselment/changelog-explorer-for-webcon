@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 33,
+  "pages": [
+    157
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0089-6_2",
+  "title": "Fixed an issue where the superior would not see the substitutions configured for employees who report to them but are not their direct subordinates, even though the Active of my…",
+  "plainTextOriginal": "• Fixed an issue where the superior would not see the substitutions configured for employees who report to them but are not their direct subordinates, even though the Active of my subordinates filter was set.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ab1d9ca63d20b4227733308447aa772056360097a76a6feb15396fb4496a476f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

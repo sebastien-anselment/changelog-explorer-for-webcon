@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 32,
+  "pages": [
+    100
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0179-6_2",
+  "title": "Fixed an issue with loading forms that occurred for form fields placed in Groups with the Archival field option enabled. As a result of the error, attempting to open a form…",
+  "plainTextOriginal": "• Fixed an issue with loading forms that occurred for form fields placed in Groups with the Archival field option enabled. As a result of the error, attempting to open a form containing form fields in such a Group could cause an error and prevent the entire form from loading.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "595dc59ba773737251f0d3bbad5cc82bd81af0ca31abf1c12822f81c5d195854",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    30
+  ]
+}

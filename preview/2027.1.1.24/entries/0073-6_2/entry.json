@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    22
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0073-6_2",
+  "title": "Fixed inconsistent validation of visibility settings for Portal navigation elements. Removed validation that blocked saving folders and links with custom visibility settings…",
+  "plainTextOriginal": "• Fixed inconsistent validation of visibility settings for Portal navigation elements. Removed validation that blocked saving folders and links with custom visibility settings without specifying authorized users, aligning their behavior with start buttons.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "484572a28b06bb3d24f338952472705f14e703ee91e8cc2dc85faaf3b1c1bd89",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    22
+  ]
+}

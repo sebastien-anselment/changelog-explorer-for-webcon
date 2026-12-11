@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.56",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "2.1",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    242
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "Added time zone information to the Sent parameter in the tooltip displayed when hovering over a file in the E-mail conversations tab of the form.",
+  "plainTextOriginal": "• Added time zone information to the Sent parameter in the tooltip displayed when hovering over a file in the E-mail conversations tab of the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ecdee74bbd2beca0b05398740e08daca7b502a9bff902c722955f4b5d6a41739",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    228
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0095-6_2",
+  "title": "Fixed an issue preventing the document template from being reimported in WEBCON BPS Portal. The user who deleted a template was not able to re- add it from the .zip file. Deleted…",
+  "plainTextOriginal": "• Fixed an issue preventing the document template from being reimported in WEBCON BPS Portal. The user who deleted a template was not able to re- add it from the .zip file. Deleted document templates can now be reimported.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "54be8388f06f8badade3f5a54a594e85b36b2feef407030b6774710e6ca0cedd",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

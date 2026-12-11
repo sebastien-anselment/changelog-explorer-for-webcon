@@ -1,0 +1,52 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Rules",
+  "section": "5.24",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    302,
+    303
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.24",
+  "entryKey": "0090-5_24",
+  "title": "The DATE PART function can now return the day of the week via the WEEKDAY parameter. The value is returned as text in English.",
+  "plainTextOriginal": "• The DATE PART function can now return the day of the week via the WEEKDAY parameter. The value is returned as text in English.\nTo allow comparisons, the Date and time group will now have functions that represent the days of the week in English.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 303,
+      "bbox": [
+        140.90000915527344,
+        76.75,
+        526.4000244140625,
+        141.25
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 303,
+      "bbox": [
+        275.1500244140625,
+        196.78500366210938,
+        392.1500244140625,
+        384.2850036621094
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b2b2c0ee508fe2149c048f7e9c079dad2298b69bc4551472e221aced0e93cc1f",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    37,
+    38
+  ]
+}

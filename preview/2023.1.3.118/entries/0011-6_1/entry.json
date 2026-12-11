@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.118",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    91
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0011-6_1",
+  "title": "Improved error handling when migrating Active tasks using the Installer. After the change, exceptions are handled in such a way that application errors do not occur.",
+  "plainTextOriginal": "• Improved error handling when migrating Active tasks using the Installer. After the change, exceptions are handled in such a way that application errors do not occur.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6ed66a8272c50bfd1bf407dcd482300e722d16e322827e53a9d2694153398e13",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

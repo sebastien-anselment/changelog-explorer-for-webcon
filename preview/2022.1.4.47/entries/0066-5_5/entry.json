@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    168
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0066-5_5",
+  "title": "Fixed an issue causing an incorrect change of data format in a Single line of text form field. The problem appeared when a string entered in the form field was a date in a…",
+  "plainTextOriginal": "• Fixed an issue causing an incorrect change of data format in a Single line of text form field. The problem appeared when a string entered in the form field was a date in a specific format, making saving a particular data string in a database impossible.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4e8e65ef5485896c5f57871e52f08b9f18f9bb65e7fe89b59461fbc3f49b2378",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

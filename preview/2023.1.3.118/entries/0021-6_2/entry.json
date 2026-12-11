@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.118",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    92
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0021-6_2",
+  "title": "Fixed a bug where a task was not correctly created for a Substitute if that task referred to an instance for which they already had a task assigned as a result of Task delegation…",
+  "plainTextOriginal": "• Fixed a bug where a task was not correctly created for a Substitute if that task referred to an instance for which they already had a task assigned as a result of Task delegation substitution.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a7b41537d45b376a787c34ca866a507a390014df28c42ad83f32b1845abb789d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

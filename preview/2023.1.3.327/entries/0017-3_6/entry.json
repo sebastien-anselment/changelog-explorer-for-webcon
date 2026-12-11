@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.327",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "3.6",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    12
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.6",
+  "entryKey": "0017-3_6",
+  "title": "Improved filtering of Data source values based on a condition, so that the configuration of the Data source itself (e.g., limiting the value to a selected process) is also taken…",
+  "plainTextOriginal": "• Improved filtering of Data source values based on a condition, so that the configuration of the Data source itself (e.g., limiting the value to a selected process) is also taken into account.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d52ae4015d2e5374158cfef754b38fbdf6db7dca21c4836dce298100c15f4972",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.26",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    320
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.26",
+  "entryKey": "0111-5_26",
+  "title": "Expanded endpoint /api/data/beta/db/{dbId}/formlayout in API version 4.0 and higher. Added the dbColumn property which returns the field name from the database, and the…",
+  "plainTextOriginal": "• Expanded endpoint /api/data/beta/db/{dbId}/formlayout in API version 4.0 and higher. Added the dbColumn property which returns the field name from the database, and the editability property which returns information about field editability.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f61148ae09f3074daf4d25e941b7f493d41093649a98a24f9b89d61e0abb726a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

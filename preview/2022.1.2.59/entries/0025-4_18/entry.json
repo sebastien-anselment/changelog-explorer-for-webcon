@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "REST API",
+  "section": "4.18",
+  "sectionTitle": "REST API",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.18",
+  "entryKey": "0025-4_18",
+  "title": "Added a new type of REST authentication - Custom authentication - which can be used to define all configuration fields. It can only be used in SDK Plugins. • Added support for…",
+  "plainTextOriginal": "• Added a new type of REST authentication - Custom authentication - which can be used to define all configuration fields. It can only be used in SDK Plugins. • Added support for the Implicit Grant authentication method for REST API applications of user context type. • For REST API, a new option has been introduced to obtain a refresh token by providing an additional query access_type parameter with the \"offline\" value in the request. • Added the ability to analyze the history of operations related to OAuth2 authentication in REST API. Added the ability to verify the method of creating tasks and handling authentication events logs.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1c6f14244e9d49014cb7bd203447e6f15842d46cb24abfabcb4b4332fc167627",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

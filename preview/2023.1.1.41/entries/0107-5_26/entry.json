@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.26",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    320
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.26",
+  "entryKey": "0107-5_26",
+  "title": "Added the isFinished property (informing whether an instance is in an end step) to the /api/data/{ver}/db/{dbId}/elements/{id} endpoint in API 4.0 and Beta.",
+  "plainTextOriginal": "• Added the isFinished property (informing whether an instance is in an end step) to the /api/data/{ver}/db/{dbId}/elements/{id} endpoint in API 4.0 and Beta.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c859ba04978a21b6172e14b787bd426da53ee09d6f2007c93a1f2dfd5d404342",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,52 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Statistics on using WEBCON BPS functionalities",
+  "section": "5.16",
+  "sectionTitle": "Statistics on using WEBCON BPS functionalities",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    197,
+    198
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.16",
+  "entryKey": "0057-5_16",
+  "title": "A new functionality has been introduced that automatically transmits statistical data on the usage of WEBCON BPS functionalities within a given installation to WEBCON. The data…",
+  "plainTextOriginal": "A new functionality has been introduced that automatically transmits statistical data on the usage of WEBCON BPS functionalities within a given installation to WEBCON. The data is collected exclusively for analytical and statistical purposes and does not include any information that could enable the identification of end users or their devices, nor does it contain names of configuration elements or file contents.\nThe consent for data transmission is granted by default, regardless of the environment type, and the user is informed about the transmission of statistical data during the platform installation process at the License approval stage. The data collected within the system is automatically sent in an aggregated form every 30 days (every 5th day of each month at the time specified in the Database maintenance hours field in the service operation schedule configuration).\nThe functionality can be managed through a new section, WEBCON BPS Statistics, (System settings -> Global parameters), which was added to Designer Studio. The section allows users to withdraw their consent (the Allow sending statistics checkbox) (note that in such cases, the information is still collected even though it is not transmitted), check the last data delivery time (Date of last sent data), view a file listing delivered data (Show sent data), and send previously unsent, but already calculated, data manually at any time (Send now).\nNOTE: this functionality cannot be disabled for installations based on the Freemium Edition license.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 197,
+      "bbox": [
+        108.07499694824219,
+        284.00396728515625,
+        532.4267578125,
+        566.1773681640625
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 198,
+      "bbox": [
+        104.89999389648438,
+        76.75,
+        522.7113037109375,
+        435.4022216796875
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0adf67bd620463f72aafb041afdbe0e8e1d20a8c17ce85b0662c733b54be4dce",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    34,
+    35
+  ]
+}

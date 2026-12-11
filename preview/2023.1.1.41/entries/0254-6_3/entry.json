@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 67,
+  "pages": [
+    331
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0254-6_3",
+  "title": "Fixed an issue that caused displaying a false message informing that a file is edited by a different user, which precluded its edition.",
+  "plainTextOriginal": "• Fixed an issue that caused displaying a false message informing that a file is edited by a different user, which precluded its edition.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "38adfcb6a877c46a266434d7155f7640a6c85b29d63b316f8409c8e645d83934",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

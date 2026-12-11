@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.174",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "4.7",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    105
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0020-4_7",
+  "title": "Code changes have been made so that global form rules are no longer generated when testing a prototype. Previously, the error occurred as a result of defining in WEBCON BPS…",
+  "plainTextOriginal": "• Code changes have been made so that global form rules are no longer generated when testing a prototype. Previously, the error occurred as a result of defining in WEBCON BPS Designer Studio, in JavaScript mode, a global form rule that contained a reference to a Field name in the process form field database, in the context of which the form in Designer Desk was also started.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "74598e41426be88c4c02d523d744fec7df32159f49535e26f67edea9ea0a8a2f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

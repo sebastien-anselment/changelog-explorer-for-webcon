@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.61",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "4.7",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    147
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0024-4_7",
+  "title": "Fixed an issue in WEBCON APPS that resulted in displaying a false message informing that a file is edited by a different user, which precluded its edition. The problem was caused…",
+  "plainTextOriginal": "• Fixed an issue in WEBCON APPS that resulted in displaying a false message informing that a file is edited by a different user, which precluded its edition. The problem was caused by a file edition lock entered in the WebDavLocks table. A mechanism checking whether the lock expired has been added. Removal of expired entries in the table has been introduced.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "95dbf9ed873287cc4327056171d0ba046d4f2d15c5fb61df5175b6003764c2b0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

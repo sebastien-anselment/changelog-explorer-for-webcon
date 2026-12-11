@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.111",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "6.8",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    130
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0039-6_8",
+  "title": "The Outlook Modern Add-in will show correct info about not supporting Outlook 2019.",
+  "plainTextOriginal": "• The Outlook Modern Add-in will show correct info about not supporting Outlook 2019.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "73f11781d0a3542d03d3e50be51c46420cb2f1b21a4cb400a554cb3f76cc1da0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

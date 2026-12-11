@@ -1,0 +1,31 @@
+{
+  "build": "2025.2.1.242",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    108,
+    109
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0014-3_1",
+  "title": "Fixed a bug that occurred when searching in an SQL report. The issue appeared when a user initiated a search from the [System] Assigned to column, which—",
+  "plainTextOriginal": "• Fixed a bug that occurred when searching in an SQL report. The issue appeared when a user initiated a search from the [System] Assigned to column, which—\nalthough included in the Search panel—was hidden in the report View configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8fe6796c1c57ce2b86bb268426cb2f218dce0d50d11011bb6adcabb380990660",
+  "releaseDate": "2025-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/348?q=0d6789f",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5,
+    6
+  ]
+}

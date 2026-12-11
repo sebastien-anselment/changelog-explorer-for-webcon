@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0191-6_6",
+  "title": "Improved the creation of Business rules using the SQL Command function – when editing, the focus is automatically moved to the edit button (three-dot icon) next to the function…",
+  "plainTextOriginal": "• Improved the creation of Business rules using the SQL Command function – when editing, the focus is automatically moved to the edit button (three-dot icon) next to the function name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "52f61d54509aaefd7dee2822e4080880b686e8f1f54a37feab7a6caa6bd8dbd4",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

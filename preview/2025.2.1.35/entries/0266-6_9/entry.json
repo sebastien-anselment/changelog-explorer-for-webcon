@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 21,
+  "pages": [
+    218
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0266-6_9",
+  "title": "Fixed an issue that occurred when extracting text for large attachments in the SOLR queue. This will ensure stable and efficient processing of attachments, even of larger size.",
+  "plainTextOriginal": "• Fixed an issue that occurred when extracting text for large attachments in the SOLR queue. This will ensure stable and efficient processing of attachments, even of larger size.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a9de069588b9c21ac26106772d395ae4d14c91e83f0b0723b9b58e754595a18c",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0022-5_2",
+  "title": "Restored the ability to use calculated columns as a filter in the Data source URL parameter within Report configuration. Previously, a bug caused calculated columns to be…",
+  "plainTextOriginal": "• Restored the ability to use calculated columns as a filter in the Data source URL parameter within Report configuration. Previously, a bug caused calculated columns to be unavailable in the Report configuration, even though filtering worked correctly when the parameter was manually provided in the URL.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8f26a987d49b00598551d1a0b3eb9f16fcdf356d6773aa2225770e0896de7c76",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

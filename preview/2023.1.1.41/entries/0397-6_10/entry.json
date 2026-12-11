@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    342
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0397-6_10",
+  "title": "Fixed an issue with the attachment processing history logs of HotFolders. The problem was too many logs in the Designer Studio reports. Excessive logs will now be displayed as…",
+  "plainTextOriginal": "• Fixed an issue with the attachment processing history logs of HotFolders. The problem was too many logs in the Designer Studio reports. Excessive logs will now be displayed as service activity.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b53492fe2b0f76fe898dc09821068ef02173ea640a282589d761689b36ce36d1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

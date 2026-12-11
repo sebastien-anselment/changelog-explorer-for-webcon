@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.152",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    228
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0053-4_5",
+  "title": "Fixed a bug that caused the filter in the Exceptions field (Configuration -> Notifications) to operate incorrectly when using the Send a custom email action. As a result, despite…",
+  "plainTextOriginal": "• Fixed a bug that caused the filter in the Exceptions field (Configuration -> Notifications) to operate incorrectly when using the Send a custom email action. As a result, despite specifying a BPS group in the filter, its members still received an email.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2a5d11f9f28985b86bd6a448c220cb8b048d59a4b3e83d061dd82de4ee611da1",
+  "releaseDate": "2025-04-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/325?q=0c60c5d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

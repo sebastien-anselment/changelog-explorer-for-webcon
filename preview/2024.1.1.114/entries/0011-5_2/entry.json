@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.114",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    98
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0011-5_2",
+  "title": "Fixed a bug that prevented an instance from being found in the SOLR report. The issue occurred when the instance was accessible to a group with an \"&\" character in its name.",
+  "plainTextOriginal": "• Fixed a bug that prevented an instance from being found in the SOLR report. The issue occurred when the instance was accessible to a group with an \"&\" character in its name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5a0dc2ed5487aecf880f3f538b6c25ac9e2640c1b3aff8728d9909f89c7e320f",
+  "releaseDate": "2024-09-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/287?q=05ebdeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    259,
+    260
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0341-6_5",
+  "title": "Improved the connection type selection issue in the Invoke REST Web service action configuration. Previously, a user configuring the action could not",
+  "plainTextOriginal": "• Improved the connection type selection issue in the Invoke REST Web service action configuration. Previously, a user configuring the action could not\nchange authentication methods (e.g., from OAuth) even when an alternative option was available in the configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "67990c93c02d7c7357ad49cc2b5f60dd304db50f9de5c3711dc3615a369fac28",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    62,
+    63
+  ]
+}

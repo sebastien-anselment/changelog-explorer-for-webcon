@@ -1,0 +1,31 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    103,
+    104
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0212-6_3",
+  "title": "Fixed an issue with the Choice field operating in the Popup search window mode. Due to the error, after entering a value and starting the search, the user",
+  "plainTextOriginal": "• Fixed an issue with the Choice field operating in the Popup search window mode. Due to the error, after entering a value and starting the search, the user\nreceived immediately a message that no results were found before they were loaded from the data source.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4a00ef98aa1822c4dfd252a2b15355c82fbe20b24ec7c5a0819a7ae2fdae5b5d",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    33,
+    34
+  ]
+}

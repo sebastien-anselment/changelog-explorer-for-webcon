@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    337
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0329-6_5",
+  "title": "Fixed an issue that caused the mapping of Item list columns to be lost when configuring the Invoke REST Web service action and reloading the response for JSON Grid. As a result…",
+  "plainTextOriginal": "• Fixed an issue that caused the mapping of Item list columns to be lost when configuring the Invoke REST Web service action and reloading the response for JSON Grid. As a result, the values of these columns were not entered on the form. In addition, improved the cleaning of tree fields in the Values mapping table when complex field types are changed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b6624dd272916c77e79db70366e8c335ba4002260257c70d7cc32245efe8e494",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

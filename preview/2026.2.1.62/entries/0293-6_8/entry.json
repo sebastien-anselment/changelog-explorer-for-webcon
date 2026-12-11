@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.8",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0293-6_8",
+  "title": "Fixed the recipient filtering mechanism for PUSH notifications. As a result, the filter of the system <Users and Groups> data source is now taken into account when sending such…",
+  "plainTextOriginal": "• Fixed the recipient filtering mechanism for PUSH notifications. As a result, the filter of the system <Users and Groups> data source is now taken into account when sending such notifications, so users excluded by this filter no longer receive them.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "691d6b1877d6e57dc15a9104157a3d4e6c9b76f7d9b69bd869c6fe0575078d70",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

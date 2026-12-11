@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.76",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    103
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0028-4_2",
+  "title": "Fixed a bug where the message regarding the instance check-out displayed incorrect time. The issue occurred when a user took over the instance due to the inactivity of the person…",
+  "plainTextOriginal": "• Fixed a bug where the message regarding the instance check-out displayed incorrect time. The issue occurred when a user took over the instance due to the inactivity of the person who had previously edited it.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f4d33f29a254aa3b56ae5b7c1ff5a6c619c640a232d7e285a3115e6291d32cd6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

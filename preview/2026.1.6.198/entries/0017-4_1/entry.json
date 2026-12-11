@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.1",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    126
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0017-4_1",
+  "title": "Improved matching of the configured mailbox in MailApproval when multiple results are possible (a single unambiguous match by UPN or SAMAccountName is preferred; if the match…",
+  "plainTextOriginal": "• Improved matching of the configured mailbox in MailApproval when multiple results are possible (a single unambiguous match by UPN or SAMAccountName is preferred; if the match remains ambiguous, an error is raised with the list of candidate addresses).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b89096e887f8246f40cd88f86142127be4fc6042447d0edfafdcdee3cb47f5d7",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=6501d3e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

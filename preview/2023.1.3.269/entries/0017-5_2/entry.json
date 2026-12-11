@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.269",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    35
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0017-5_2",
+  "title": "Improved filtering of Report items by Person or group form field. When a person is selected from the list in the filter configuration, sorting will be automatically enabled.…",
+  "plainTextOriginal": "• Improved filtering of Report items by Person or group form field. When a person is selected from the list in the filter configuration, sorting will be automatically enabled. Person list will be displayed and sorted correctly also when multiple users are selected/unselected.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9a380159879948d652c60319c2da9fcd018ae9937c6d32ae5a267eeb62145b7f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

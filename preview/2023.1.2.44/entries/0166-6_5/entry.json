@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    227
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0166-6_5",
+  "title": "Fixed a bug where the Move workflow (SQL) action would have moved a workflow instance even though it had been in a different step than the one bound to the path specified in the…",
+  "plainTextOriginal": "• Fixed a bug where the Move workflow (SQL) action would have moved a workflow instance even though it had been in a different step than the one bound to the path specified in the action configuration. After the change, the system will first check whether the path is bound to the step in which the moved workflow instance is currently located.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "183d7b6ace58ccda9fc7417952fb5b61c9644a072cde7a5151be144c516fc377",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

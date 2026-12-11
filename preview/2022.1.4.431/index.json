@@ -1,0 +1,233 @@
+{
+  "build": "2022.1.4.431",
+  "source": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 11,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To avoid interruptions in the system operation, make sure that WEBCON BPS licenses are up to date. To do this, verify the availability of the WEBCON BPS Server 2022 license in…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        9
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        9
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0003-1_2",
+      "title": "As was announced, WEBCON BPS Authorization Service (auth.webconbps.com) has been retired. Users that have WEBCON BPS Authorization Service configured in their system should…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "General",
+      "section": "1.2",
+      "categoryNumber": "1",
+      "sectionNumber": "1.2",
+      "categoryOrder": 1,
+      "pages": [
+        9
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-1_2/content.html",
+      "json": "entries/0003-1_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0004-2_1",
+      "title": "Due to the detected security vulnerability, the SOLR Search Server component was updated to version 8.11.3.",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        10
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-2_1/content.html",
+      "json": "entries/0004-2_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0005-3_1",
+      "title": "In the substitution mechanism, fixed an issue that caused the list of potential substitutes to be incomplete.",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-3_1/content.html",
+      "json": "entries/0005-3_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0006-3_2",
+      "title": "Fixed an issue in the Data row form field - it would sometimes cause an unknown error or BadRequest.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-3_2/content.html",
+      "json": "entries/0006-3_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0007-3_2",
+      "title": "Fixed a bug that prevented setting the date in ISO-compliant format (YYYY-MM- DDThh:mm:ssZ) for the Date and time form field.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-3_2/content.html",
+      "json": "entries/0007-3_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0008-3_3",
+      "title": "The GetMode function has been returned to the editor in JavaScript mode.",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-3_3/content.html",
+      "json": "entries/0008-3_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0009-3_4",
+      "title": "Fixed an issue related to migration script 6264. The script is now guarded from invalid configurations. The issue was caused by deleted form fields still existing in the…",
+      "category": "Bug fixes",
+      "component": "Data sources",
+      "section": "3.4",
+      "categoryNumber": "3",
+      "sectionNumber": "3.4",
+      "categoryOrder": 3,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-3_4/content.html",
+      "json": "entries/0009-3_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0010-3_5",
+      "title": "Improved processing of .tiff files by WEBCON BPS Workflow Service.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "3.5",
+      "categoryNumber": "3",
+      "sectionNumber": "3.5",
+      "categoryOrder": 3,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-3_5/content.html",
+      "json": "entries/0010-3_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0011-3_5",
+      "title": "Fixed a deserialization error that arose while synchronizing photos with AAD. Added logging for responses from Microsoft Graph pertaining to the download of photos and their…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "3.5",
+      "categoryNumber": "3",
+      "sectionNumber": "3.5",
+      "categoryOrder": 3,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0011-3_5/content.html",
+      "json": "entries/0011-3_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

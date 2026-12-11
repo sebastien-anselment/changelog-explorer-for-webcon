@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0175-6_5",
+  "title": "Enhanced the WSDL verification when configuring SOAP data sources and the Invoke SOAP Web service action. When the WSDL definition contains complex type table that is unsupported…",
+  "plainTextOriginal": "• Enhanced the WSDL verification when configuring SOAP data sources and the Invoke SOAP Web service action. When the WSDL definition contains complex type table that is unsupported by the system, a warning message is displayed and the definition of such a table is not loaded.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "69594e4643e40538640010bb5650bd8ad37dbaf0bd949f7e620db9fd3af5e733",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

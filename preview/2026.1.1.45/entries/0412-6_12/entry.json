@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    267
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.12",
+  "entryKey": "0412-6_12",
+  "title": "Improved application import package validation. The mechanism now displays an error message when the package lacks an SDK add-on required by a REST-type connection.",
+  "plainTextOriginal": "• Improved application import package validation. The mechanism now displays an error message when the package lacks an SDK add-on required by a REST-type connection.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "12f078bc6c77b51a4076fc4eda52679cceea3bec367166414a2b40edf1733c64",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    70
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 24,
+  "pages": [
+    214
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0229-6_5",
+  "title": "Fixed a bug that occurred when sending values from two different Item lists through the Invoke REST Web service action. As a result, a NULL value was sent specifically for the…",
+  "plainTextOriginal": "• Fixed a bug that occurred when sending values from two different Item lists through the Invoke REST Web service action. As a result, a NULL value was sent specifically for the Item list that was configured as second in sequence.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "961a8fa27ec311e69cb109861fd2b9e8648064067572f9615dd5d750f274e87f",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    51
+  ]
+}

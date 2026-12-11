@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 36,
+  "pages": [
+    101
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0183-6_2",
+  "title": "Fixed the display of the PUSH notification sending error message for a task assigned on the transition path. As a result, information about a failed operation is now displayed…",
+  "plainTextOriginal": "• Fixed the display of the PUSH notification sending error message for a task assigned on the transition path. As a result, information about a failed operation is now displayed correctly in the logs.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fe24883e2e5752a80933189e7da399972a17a5b96f1e63345cbef396b01f2b3e",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    31
+  ]
+}

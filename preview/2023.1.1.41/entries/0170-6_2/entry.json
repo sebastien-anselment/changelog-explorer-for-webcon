@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 36,
+  "pages": [
+    325
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0170-6_2",
+  "title": "Fixed an issue that caused zeroes after the decimal point to be ignored when exporting from a Report to Excel.",
+  "plainTextOriginal": "• Fixed an issue that caused zeroes after the decimal point to be ignored when exporting from a Report to Excel.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b34a0daaccc81d5fe7c0d775cbf37ae65a7787b56bbe9a6befe48ac8d1b1362c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

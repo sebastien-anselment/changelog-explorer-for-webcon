@@ -1,0 +1,273 @@
+{
+  "build": "2022.1.3.65",
+  "source": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 13,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To avoid unnecessary interruptions in the system operation, make sure that WEBCON BPS licenses are up to date. To do this, verify the availability of the WEBCON BPS Server 2022…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Before upgrading WEBCON BPS",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        180
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Before upgrading WEBCON BPS",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        180
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "Fixed an issue where the task counter on the My tasks view on Portal would temporarily display an incorrect number of tasks - there will now be a loading icon displayed in place…",
+      "category": "Changes to existing features",
+      "component": "Portal",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        181
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0004-3_1",
+      "title": "Improved the efficiency of loading default values.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        182
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-3_1/content.html",
+      "json": "entries/0004-3_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0005-3_1",
+      "title": "Fixed an issue with copying the column total of an Item list to a form field.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        182
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-3_1/content.html",
+      "json": "entries/0005-3_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0006-3_1",
+      "title": "Fixed the spacing between form fields in tabs - if the Tab panel had the Show title option enabled, the form fields in the tabs would not be displayed correctly.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        182
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-3_1/content.html",
+      "json": "entries/0006-3_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0007-3_2",
+      "title": "Fixed an error when exporting processes. The error was related to the incorrect removal of translations.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        182
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-3_2/content.html",
+      "json": "entries/0007-3_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0008-3_3",
+      "title": "Fixed an error that blocked action templates from being created at Automation level.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        182
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-3_3/content.html",
+      "json": "entries/0008-3_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0009-3_3",
+      "title": "Added \"raw\" data mode for text fields used in Invoke REST Web service actions.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        182
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-3_3/content.html",
+      "json": "entries/0009-3_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0010-3_3",
+      "title": "Fixed an error that prevented duplicate Actions from being deleted from an Automation.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        182
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-3_3/content.html",
+      "json": "entries/0010-3_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0011-3_3",
+      "title": "Fixed an issue with the Hyperlink action not working correctly when redirecting from the My tasks view.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        182
+      ],
+      "imageCount": 0,
+      "html": "entries/0011-3_3/content.html",
+      "json": "entries/0011-3_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0012-3_4",
+      "title": "Fixed an issue where variables referencing form field groups and tabs were not showing up in the Form rules editor.",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "3.4",
+      "categoryNumber": "3",
+      "sectionNumber": "3.4",
+      "categoryOrder": 3,
+      "pages": [
+        182
+      ],
+      "imageCount": 0,
+      "html": "entries/0012-3_4/content.html",
+      "json": "entries/0012-3_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0013-3_5",
+      "title": "In the Outlook Modern add-in, certain actions were unavailable (grayed out) when not in the context of an e-mail - this has now been fixed, and actions from the ribbon menu will…",
+      "category": "Bug fixes",
+      "component": "Add-In",
+      "section": "3.5",
+      "categoryNumber": "3",
+      "sectionNumber": "3.5",
+      "categoryOrder": 3,
+      "pages": [
+        182
+      ],
+      "imageCount": 0,
+      "html": "entries/0013-3_5/content.html",
+      "json": "entries/0013-3_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 29,
+  "pages": [
+    251
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0254-6_3",
+  "title": "Added a scrollbar to the tooltip displaying information about actions performed in the instance History. Previously, the missing scrollbar made it impossible for users to view…",
+  "plainTextOriginal": "• Added a scrollbar to the tooltip displaying information about actions performed in the instance History. Previously, the missing scrollbar made it impossible for users to view the full history when the list of actions was long.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6f0dd38de01c528c65f0a4d236fdb0750f5d8603fb7cad53fa478cad1d6a8ea6",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    54
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 47,
+  "pages": [
+    102
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0194-6_2",
+  "title": "Fixed an issue affecting SOLR report filtering for Choice fields. In some cases, after adding an attachment to an instance, its values were no longer visible in report filters…",
+  "plainTextOriginal": "• Fixed an issue affecting SOLR report filtering for Choice fields. In some cases, after adding an attachment to an instance, its values were no longer visible in report filters until the form was saved again. Now, Choice field values are correctly included in filters also after attachments are added.\nNOTE: after deploying this change, a full SOLR reindex is required for the processes where the issue occurred.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4eceb722f14459688291c18457428f763455698ad6462974801d663762e7d77a",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    32
+  ]
+}

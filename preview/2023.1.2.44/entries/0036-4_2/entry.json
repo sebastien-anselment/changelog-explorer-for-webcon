@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "4.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    202
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0036-4_2",
+  "title": "Updated component System.Security.Cryptography.Pkcs to version 6.0.3 due to CWE-400: https://security.snyk.io/vuln/SNYK-DOTNET- SYSTEMSECURITYCRYPTOGRAPHYPKCS-5708426.",
+  "plainTextOriginal": "• Updated component System.Security.Cryptography.Pkcs to version 6.0.3 due to CWE-400: https://security.snyk.io/vuln/SNYK-DOTNET- SYSTEMSECURITYCRYPTOGRAPHYPKCS-5708426.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d9fed01fc5c1decfbb383a8dec1b191eb5f5d9dd0b50c7c80b607c2fd25fde54",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

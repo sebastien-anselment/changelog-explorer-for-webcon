@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.288",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "4.6",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    65
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0019-4_6",
+  "title": "Expanded the message of ORA-00904 error that occurs when querying a database to include the final contents of the Oracle query. Furthermore, a tooltip has been included in the…",
+  "plainTextOriginal": "• Expanded the message of ORA-00904 error that occurs when querying a database to include the final contents of the Oracle query. Furthermore, a tooltip has been included in the Oracle data source configuration window to notify users of unsupported column aliases enclosed in quotation marks within queries.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "eed14279c9684e1b5c0d4bb5c6b130419829a7e781d164e251b0bc828486ab81",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

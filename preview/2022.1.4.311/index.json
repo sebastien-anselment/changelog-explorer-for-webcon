@@ -1,0 +1,293 @@
+{
+  "build": "2022.1.4.311",
+  "source": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 14,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To avoid interruptions in the system operation, make sure that WEBCON BPS licenses are up to date. To do this, verify the availability of the WEBCON BPS Server 2022 license in…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        48
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        48
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0003-1_2",
+      "title": "Please remember that WEBCON BPS Authorization Service (auth.webconbps.com) will be retired by the end of 2023. Users that have WEBCON BPS Authorization Service configured in…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "General",
+      "section": "1.2",
+      "categoryNumber": "1",
+      "sectionNumber": "1.2",
+      "categoryOrder": 1,
+      "pages": [
+        48
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-1_2/content.html",
+      "json": "entries/0003-1_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0004-2_1",
+      "title": "Changed the message informing the user that they do not have permissions to display a List of substitutions.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        49
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-2_1/content.html",
+      "json": "entries/0004-2_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0005-2_1",
+      "title": "The SearchIndex source option can no longer be selected for Document templates Reports.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        49
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-2_1/content.html",
+      "json": "entries/0005-2_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0006-2_1",
+      "title": "Fixed errors caused by date formatting after setting Portal to Danish language.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        49
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-2_1/content.html",
+      "json": "entries/0006-2_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0007-2_2",
+      "title": "Fixed a bug that prevented the correct validation of form fields in case of their large number on the form, which was supported by the message \"Error during saga execution\".",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        49
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-2_2/content.html",
+      "json": "entries/0007-2_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0008-2_2",
+      "title": "Fixed an error that occurred when changing the order of Form fields on the form. This fix will clear up duplicate field ordinal numbers, therefore the order of existing fields…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        49
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-2_2/content.html",
+      "json": "entries/0008-2_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0009-2_2",
+      "title": "Fixed an issue that prevented attachments from being deleted if their name contained an ampersand (&). This was caused by & being a special character in XML. The fix changes all…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        49
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-2_2/content.html",
+      "json": "entries/0009-2_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0010-2_2",
+      "title": "Standardized the way the Choice field target values are set on the form in OCR verification mode. Previously, when that form field was configured to allow multiple values to be…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        49
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-2_2/content.html",
+      "json": "entries/0010-2_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0011-2_2",
+      "title": "Fixed an issue that occurred when adding new rows to an Item list with grouping active.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        49
+      ],
+      "imageCount": 0,
+      "html": "entries/0011-2_2/content.html",
+      "json": "entries/0011-2_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0012-2_2",
+      "title": "Improved loading of a file preview in OCR verification mode when working on behalf of another user.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        49
+      ],
+      "imageCount": 0,
+      "html": "entries/0012-2_2/content.html",
+      "json": "entries/0012-2_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0013-2_3",
+      "title": "Fixed a bug that caused instances imported with the Dictionary process to be assigned to the wrong business entity.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "2.3",
+      "categoryNumber": "2",
+      "sectionNumber": "2.3",
+      "categoryOrder": 2,
+      "pages": [
+        49
+      ],
+      "imageCount": 0,
+      "html": "entries/0013-2_3/content.html",
+      "json": "entries/0013-2_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0014-2_4",
+      "title": "Improved the way that privileges are granted to edit/read files on OneDrive. Only properly authorized users will now be able to edit such files.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "2.4",
+      "categoryNumber": "2",
+      "sectionNumber": "2.4",
+      "categoryOrder": 2,
+      "pages": [
+        49
+      ],
+      "imageCount": 0,
+      "html": "entries/0014-2_4/content.html",
+      "json": "entries/0014-2_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

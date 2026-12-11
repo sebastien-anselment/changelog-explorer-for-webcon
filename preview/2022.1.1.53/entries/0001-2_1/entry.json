@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "MS Exchange",
+  "section": "2.1",
+  "sectionTitle": "MS Exchange",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    273
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0001-2_1",
+  "title": "Support for the MS Exchange platform versions older than 2013 has ended. A prerequisite has been added that blocks the ability to upgrade to version 2022 if the system uses the…",
+  "plainTextOriginal": "Support for the MS Exchange platform versions older than 2013 has ended. A prerequisite has been added that blocks the ability to upgrade to version 2022 if the system uses the older version of Exchange. The prerequisite allows you to migrate the configuration to version 2013 in the case of the following functionalities: HotMailBox, MailApproval, and actions using connections to MS Exchange.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c29116df2bb09cbee76d148a51f5501758de09bdeb8cdab65245f642cdb72f16",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

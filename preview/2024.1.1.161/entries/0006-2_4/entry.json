@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.161",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Desk",
+  "section": "2.4",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    80
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.4",
+  "entryKey": "0006-2_4",
+  "title": "A preloader icon animation has been added, which is displayed when a prototype is published to WEBCON BPS Designer Studio, indicating that this operation is in progress.",
+  "plainTextOriginal": "• A preloader icon animation has been added, which is displayed when a prototype is published to WEBCON BPS Designer Studio, indicating that this operation is in progress.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9db93158d533b11b21c55fbdb1264fa238e902c922a528c29f5c1d1353a49ee4",
+  "releaseDate": "2024-12-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/305?q=c2722ab",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

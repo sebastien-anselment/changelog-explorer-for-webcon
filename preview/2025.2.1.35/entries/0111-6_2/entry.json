@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 37,
+  "pages": [
+    204
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0111-6_2",
+  "title": "Fixed a bug where the Absence chart report excluded day-offs in the next calendar year, despite the applicable configuration.",
+  "plainTextOriginal": "• Fixed a bug where the Absence chart report excluded day-offs in the next calendar year, despite the applicable configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5e0112a50ed662bb7c8e4a475e6ba0e3b863dbe5f1596e9c1289cd4cf3e82866",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

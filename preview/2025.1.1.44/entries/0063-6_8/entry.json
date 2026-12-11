@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "6.8",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0063-6_8",
+  "title": "The Word Modern add-in's behavior when switching content databases has been fixed. Form values will be loaded after selecting the database and pressing Search.",
+  "plainTextOriginal": "• The Word Modern add-in's behavior when switching content databases has been fixed. Form values will be loaded after selecting the database and pressing Search.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0b5d58ac86e69987046ac544f5511098e2ea1ec41bde6d716709b8208341d8a7",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

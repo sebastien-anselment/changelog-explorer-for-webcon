@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    261
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0032-5_4",
+  "title": "Fixed the mechanism of logging out a user from WEBCON BPS Designer Studio after selecting the \"Close and logout\" option. Additionally, an option to log out the user when losing…",
+  "plainTextOriginal": "• Fixed the mechanism of logging out a user from WEBCON BPS Designer Studio after selecting the \"Close and logout\" option. Additionally, an option to log out the user when losing the privileges to use WEBCON BPS Designer Studio has been added. • In WEBCON BPS Designer Studio the handling of logging in to an external browser has been changed. Previously, a user logged out by default, which also applied to WEBCON BPS Portal sessions previously opened in the default browser. After the correction, if a user selects the same authentication provider, they will not have to re-enter the credentials. • Fixed an error of the Webview2 control when starting the second WEBCON BPS Designer Studio instance and trying to change a user interface language. • Fixed an error where the documentation generated in WEBCON BPS Designer Studio did not contain the applied action patterns - in the chapter Action templates -> Usages, information that the pattern is not used has been displayed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "69492c9da9391810341c2771ce35cc257f10e019a3ac5e3de59db5d4786bd91a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

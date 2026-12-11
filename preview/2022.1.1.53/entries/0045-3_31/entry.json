@@ -1,0 +1,79 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "OAuth2 authentication in the context of a user and application in REST API",
+  "section": "3.31",
+  "sectionTitle": "OAuth2 authentication in the context of a user and application in REST API",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    326,
+    327,
+    328
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.31",
+  "entryKey": "0045-3_31",
+  "title": "In version 2022, WEBCON BPS supports OAuth2 authentication when using REST API. There are two scenarios for authenticating with OAuth2: In the context of an application and in…",
+  "plainTextOriginal": "In version 2022, WEBCON BPS supports OAuth2 authentication when using REST API. There are two scenarios for authenticating with OAuth2: In the context of an application and in the context of a user.\nThe configuration of an API application by which an external system will integrate with WEBCON BPS through REST API is found in the Administration Panel in the Integration node under API.\nApart from the type (user context or app context), this configuration is used to generate a secret key used for OAuth2 authentication and to define the scope of permissions that the app communicating with WEBCON BPS will have in the system.\nFor applications operating in user context, it is also necessary to define an Authorized redirect URL.\nIn user context it is also possible to configure authorization flows, these options specify whether the application can use Refresh Tokens, and whether the user will see a notification with the permissions required by the application.\nThe latter makes it possible to configure the API application in such a way, that during authentication, the user will see the permissions required by the application – and can then choose to accept or reject access.\nThe list of applications that were allowed access in a user’s name can be found in their Profile settings. The user may use this interface to revoke an application’s access to the system.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 326,
+      "bbox": [
+        104.9000015258789,
+        318.47998046875,
+        537.8500366210938,
+        440.8799743652344
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 327,
+      "bbox": [
+        104.9000015258789,
+        76.79998779296875,
+        527.5499877929688,
+        434.8999938964844
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 327,
+      "bbox": [
+        182.32000732421875,
+        565.9199829101562,
+        458.1700134277344,
+        671.489990234375
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 328,
+      "bbox": [
+        193.57000732421875,
+        76.79998779296875,
+        446.9700012207031,
+        413.6999816894531
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 328,
+      "bbox": [
+        182.32000732421875,
+        490.323974609375,
+        458.1199951171875,
+        744.4739990234375
+      ]
+    }
+  ],
+  "imageCount": 5,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "11b8478388a86ab14473a92e4ef265ecbc2c272b652d423d55f4b6071fa1396f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

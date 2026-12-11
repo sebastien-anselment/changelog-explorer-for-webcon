@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    154
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0034-6_2",
+  "title": "Fixed an issue with chart display for pie and donut charts when data is missing. Previously, missing data caused display errors, such as \"e.data.datasets[0] is undefined\" or…",
+  "plainTextOriginal": "• Fixed an issue with chart display for pie and donut charts when data is missing. Previously, missing data caused display errors, such as \"e.data.datasets[0] is undefined\" or \"Cannot read properties of undefined (reading 'backgroundColor')\". Now, charts are correctly displayed as empty without errors when data is absent.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "877915cde0799f88d908003909e6cb03a3fec517b2bb02f3b97a75e785d7ac81",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=612d3b8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

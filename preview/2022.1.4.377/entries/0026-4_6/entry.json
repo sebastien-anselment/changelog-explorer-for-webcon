@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.377",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "4.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    31
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0026-4_6",
+  "title": "Fixed an error that occurred when completing the values of Item list columns that are Choice fields (Popup search window and Autocomplete) based on the value in a related Item…",
+  "plainTextOriginal": "• Fixed an error that occurred when completing the values of Item list columns that are Choice fields (Popup search window and Autocomplete) based on the value in a related Item list column of the same type. If its value was used to complete the abovementioned Choice fields (for example, in column edit restrictions), their values were inadvertently cleared when a new row was added.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "04a843019fed10ab6ac9d28009c3ff9e5b404cb4a2fee28a43695a3411a46282",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

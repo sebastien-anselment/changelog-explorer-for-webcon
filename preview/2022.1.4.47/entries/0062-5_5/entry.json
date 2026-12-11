@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0062-5_5",
+  "title": "Fixed an error that caused the Mass actions tab to momentarily become visible in the configuration of a report configured to show data from the archive database (set to Process…",
+  "plainTextOriginal": "• Fixed an error that caused the Mass actions tab to momentarily become visible in the configuration of a report configured to show data from the archive database (set to Process -> Archived).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fc2c678abf6ab3f49596f5dd116a1e1f1276ba84be75560011977bd571d34f9c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    142
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0029-5_2",
+  "title": "Restored visibility of the percent sign (%) in the Gauge and Circular progress bar widgets when the Show as % of expected value option is selected. The issue was caused by an…",
+  "plainTextOriginal": "• Restored visibility of the percent sign (%) in the Gauge and Circular progress bar widgets when the Show as % of expected value option is selected. The issue was caused by an incorrect visibility: hidden style applied to the element displaying the percent sign.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "86823adbf37404bce42cf202fc4a2b297a9b3c4f4e673c346acab9f9f6ea1ab5",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=530b013",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

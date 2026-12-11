@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.127",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.5",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    120
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0020-5_5",
+  "title": "Fixed the comparison operations in In form rules that were using business rules (i.e. rules in asynchronous mode). Comparing form fields containing numerical values would return…",
+  "plainTextOriginal": "• Fixed the comparison operations in In form rules that were using business rules (i.e. rules in asynchronous mode). Comparing form fields containing numerical values would return incorrect results.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2cf07b4143bc6a1720c195846bde7da11a201bd292e415165410f31b40888ecb",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

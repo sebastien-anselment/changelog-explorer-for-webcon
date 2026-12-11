@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.174",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    104
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0016-4_4",
+  "title": "Fixed a bug that occurred when creating Process automation based on actions defined on a step. Previously, the automation disappeared as soon as it was created.",
+  "plainTextOriginal": "• Fixed a bug that occurred when creating Process automation based on actions defined on a step. Previously, the automation disappeared as soon as it was created.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "283769b71f4f4b21cf7d3e148a3d3105795d95c67cc7b2e8cd197b969d170054",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

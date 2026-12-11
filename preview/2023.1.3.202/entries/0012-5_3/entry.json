@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.202",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    60
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0012-5_3",
+  "title": "Restored the ability to use the \"Enter\" key to expand the list of values for a Choice field in Autocomplete mode when the number of characters entered in the field is less than…",
+  "plainTextOriginal": "• Restored the ability to use the \"Enter\" key to expand the list of values for a Choice field in Autocomplete mode when the number of characters entered in the field is less than the number defined in its configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c98ac16e9209c0e00009efe56b0e77453dab3fba209e03110d39f2b542921927",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

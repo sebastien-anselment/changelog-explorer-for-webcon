@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "5.8",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0086-5_8",
+  "title": "Fixed missing values in the Edit parameters mapping of SOAP and REST Web Service data sources",
+  "plainTextOriginal": "• Fixed missing values in the Edit parameters mapping of SOAP and REST Web Service data sources",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4b3cff3d9e0c71523d0834080ad533f9d19588020fbeb1ecf1f7f3febe615928",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

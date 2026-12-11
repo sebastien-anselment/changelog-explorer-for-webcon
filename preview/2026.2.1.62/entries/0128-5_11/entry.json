@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Service",
+  "section": "5.11",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    96
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.11",
+  "entryKey": "0128-5_11",
+  "title": "Added support for handling the 429 (TooManyRequests) error for requests sent to Google generative models by automatically retrying the request after 1 second until successful or…",
+  "plainTextOriginal": "• Added support for handling the 429 (TooManyRequests) error for requests sent to Google generative models by automatically retrying the request after 1 second until successful or until the timeout is reached.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5200c14a5926e070fca0403e5dcc1dc694dce140b3a94c3ecec85ed42ee4f143",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    26
+  ]
+}

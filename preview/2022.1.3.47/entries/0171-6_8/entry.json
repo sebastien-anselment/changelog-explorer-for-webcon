@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.8",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    234
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0171-6_8",
+  "title": "Fixed an issue that blocked the response from being loaded for REST actions and data sources when using Oauth2.App authentication.",
+  "plainTextOriginal": "• Fixed an issue that blocked the response from being loaded for REST actions and data sources when using Oauth2.App authentication.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "106148a48f43bbf6c93c215ab6ec38c06ad20683c0a9b1ca77c2d7bd9b503b26",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

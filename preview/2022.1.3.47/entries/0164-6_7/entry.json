@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.7",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    234
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0164-6_7",
+  "title": "Fixed an issue with the SET rule when used to copy multiple values from a choice field. The error caused the rule to copy the first value from the field and insert it multiple…",
+  "plainTextOriginal": "• Fixed an issue with the SET rule when used to copy multiple values from a choice field. The error caused the rule to copy the first value from the field and insert it multiple times in place of other values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f73f15c923ff40794b7e60a58b50d8d2cad98b33e1a054fa1e18cd3892585839",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

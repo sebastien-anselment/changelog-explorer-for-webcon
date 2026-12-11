@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    168
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0005-2_1",
+  "title": "The SOLR component has been updated to version 9.8.1 due to the vulnerability patches: CVE-2024-52012 – https://nvd.nist.gov/vuln/detail/CVE-2024-52012 CVE-2025-24814 –…",
+  "plainTextOriginal": "• The SOLR component has been updated to version 9.8.1 due to the vulnerability patches: CVE-2024-52012 – https://nvd.nist.gov/vuln/detail/CVE-2024-52012 CVE-2025-24814 – https://nvd.nist.gov/vuln/detail/CVE-2025-24814.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "599ffd1fd5ca356a9b6eda20e20e86fe733ae0480e326e3e91fb7d2a633960c0",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

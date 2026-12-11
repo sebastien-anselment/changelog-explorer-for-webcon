@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 35,
+  "pages": [
+    325
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0169-6_2",
+  "title": "Improved the visual marking of the leave report basic view in the side panel when the view was selected again. Previously, after switching to another report view and reselecting…",
+  "plainTextOriginal": "• Improved the visual marking of the leave report basic view in the side panel when the view was selected again. Previously, after switching to another report view and reselecting the basic view, the view name was not highlighted in the side panel.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c94780cd809f3b3fb23c0a56e465ffcd71d4ab969cd6e268a5c7abf81d8d2b36",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,68 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Coloring the entire row of a report",
+  "section": "3.8",
+  "sectionTitle": "Coloring the entire row of a report",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    304,
+    305
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.8",
+  "entryKey": "0022-3_8",
+  "title": "The ability to define conditions for coloring rows in the table report configuration has been added. The “Row color” button appears in the “Views” tab.",
+  "plainTextOriginal": "The ability to define conditions for coloring rows in the table report configuration has been added. The “Row color” button appears in the “Views” tab.\nThe user can define conditions for coloring the row. After clicking the “Add condition” button, one can specify the condition that must be met (depending on the data type of the selected column) for the row to be colored.\nA sample report with the colored row:\nColoring in a cell overrides the color defined for the entire row.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 304,
+      "bbox": [
+        128.32000732421875,
+        433.91998291015625,
+        511.9100036621094,
+        707.77001953125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 305,
+      "bbox": [
+        191.77999877929688,
+        127.27996826171875,
+        448.8800048828125,
+        307.27996826171875
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 305,
+      "bbox": [
+        104.9000015258789,
+        352.3199768066406,
+        524.0900268554688,
+        440.469970703125
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 305,
+      "bbox": [
+        104.9000015258789,
+        485.8599853515625,
+        518.7999877929688,
+        575.1599731445312
+      ]
+    }
+  ],
+  "imageCount": 4,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "70bbc292b68ab0b1479701d6f292e6202e35e9df2b47132fc9ac94d0a2beec76",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

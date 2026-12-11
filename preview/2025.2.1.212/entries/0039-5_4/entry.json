@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    121
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0039-5_4",
+  "title": "Fixed a bug that caused application export reports to incorrectly indicate the export of the Presentation layer, even when both the Presentation node and its master application…",
+  "plainTextOriginal": "• Fixed a bug that caused application export reports to incorrectly indicate the export of the Presentation layer, even when both the Presentation node and its master application node (the Exported applications and processes field) were unselected. Additionally, fixed an issue where the application import mechanism selected presentation layer elements for removal, even if they had been unselected during export. Furthermore, improved the behavior of the export mechanism when exporting reports contained on the Application home page.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e7e1bfa05c2d3f1628f6255d09d40540cc8b029540a812afb52c59e87877b021",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

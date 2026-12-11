@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "6.11",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    266
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0401-6_11",
+  "title": "Fixed an issue that prevented launching an application prototype created using the Start with AI feature and generating its documentation. The error occurred when the generated…",
+  "plainTextOriginal": "• Fixed an issue that prevented launching an application prototype created using the Start with AI feature and generating its documentation. The error occurred when the generated prototype included a Users and groups form field. In such cases, the AI module incorrectly created a Fixed values list data source for that form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3bc3ce36b9dfd3a3a7f4c6c3ea03c1c17f455b7f03e0ce20f43ba6fd39d53c11",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    69
+  ]
+}

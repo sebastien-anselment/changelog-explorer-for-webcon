@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    178
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0291-6_5",
+  "title": "Fixed a bug that prevented the Run an SDK action configuration window from opening within Global automation if a reference to a Choice field, Data source or Connection was used…",
+  "plainTextOriginal": "• Fixed a bug that prevented the Run an SDK action configuration window from opening within Global automation if a reference to a Choice field, Data source or Connection was used in its configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d15f469da979c28e52f0a7ea04c443b27a732395f08587f65c9f128116403712",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    65
+  ]
+}

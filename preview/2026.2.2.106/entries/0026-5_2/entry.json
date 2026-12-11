@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    68
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0026-5_2",
+  "title": "Fixed an issue in the My tasks panel that caused the search engine to omit tasks created as part of a substitution. As a result of the issue, tasks assigned through substitution…",
+  "plainTextOriginal": "• Fixed an issue in the My tasks panel that caused the search engine to omit tasks created as part of a substitution. As a result of the issue, tasks assigned through substitution were not displayed when searching in this panel.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3c9f7cf6a40a29ac9196b2db7178bf9c19b01ec891fdfbe1f32645afd9cad578",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

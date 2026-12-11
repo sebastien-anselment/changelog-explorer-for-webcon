@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.242",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    110
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0026-3_3",
+  "title": "Fixed a bug causing incorrect logging of business rule execution errors utilized in mass notifications. This issue was triggered when a defined rule included curly braces \"{” and…",
+  "plainTextOriginal": "• Fixed a bug causing incorrect logging of business rule execution errors utilized in mass notifications. This issue was triggered when a defined rule included curly braces \"{” and “}”.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7f615bfaf54babc64419bcd065a93a7f0b9894707b63f42af495ae504d37f913",
+  "releaseDate": "2025-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/348?q=0d6789f",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

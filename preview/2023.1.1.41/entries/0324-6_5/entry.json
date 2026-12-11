@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    336
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0324-6_5",
+  "title": "If the WSDL file used in the Invoke SOAP Web service action is too large, the user will receive a warning (same as with data sources).",
+  "plainTextOriginal": "• If the WSDL file used in the Invoke SOAP Web service action is too large, the user will receive a warning (same as with data sources).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "47ed644f5a3cb7345046b5741dbabd0ea18a5ae0249fd1863b7004e682011c12",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

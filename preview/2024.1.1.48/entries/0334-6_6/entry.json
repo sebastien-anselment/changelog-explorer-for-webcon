@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    182
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0334-6_6",
+  "title": "Fixed a bug that prevented the update of information in the Usage tab of the Global business rule when it was used in a Condition of a Global automation.",
+  "plainTextOriginal": "• Fixed a bug that prevented the update of information in the Usage tab of the Global business rule when it was used in a Condition of a Global automation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cbaf795ecaa12a0922681982f760d5219deb5b15b47898feeb3f529cae97bc39",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    69
+  ]
+}

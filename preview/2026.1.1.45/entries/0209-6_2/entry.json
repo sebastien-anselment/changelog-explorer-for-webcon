@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 72,
+  "pages": [
+    247
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0209-6_2",
+  "title": "Fixed incorrect support for user dates and time zones in Portal. Previously, there were issues with date display and conversions, particularly for dates before 1970 and between…",
+  "plainTextOriginal": "• Fixed incorrect support for user dates and time zones in Portal. Previously, there were issues with date display and conversions, particularly for dates before 1970 and between 1940 and 1942, due to incorrect accounting for historical daylight saving time changes. Switching to the IANA standard resolved these issues, ensuring correct date display and conversion across all time zones.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b16a2fa514540df91b409d441282b99d3c2afebdae24a246fec5d10b6c585f7e",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    118
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0013-4_2",
+  "title": "Added the ability to define how the business entity is determined when registering a new instance. Two options are now available in the start configuration:",
+  "plainTextOriginal": "• Added the ability to define how the business entity is determined when registering a new instance. Two options are now available in the start configuration:\n• Selected at start – if the user has access to more than one business entity, a window for selecting the business entity will appear after clicking the Start button. If only one business entity is available (and no other selection is required), the window is skipped.\n• Selected on the form – the selection window is skipped, and the business entity can be chosen directly on the form (if the business entity form field is available). If not, the default business entity is automatically assigned.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2b867593790be98cbf67e329c953d24a78a1ca07775c9c1d2961932bc7ce1fc4",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

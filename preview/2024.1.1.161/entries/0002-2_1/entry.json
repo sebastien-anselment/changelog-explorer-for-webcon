@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.161",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "2.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    79
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0002-2_1",
+  "title": "Added an expiry date check for the Working on behalf of substituted person with full access substitution. If the expiry date has passed, the Substitute is prompted that they do…",
+  "plainTextOriginal": "• Added an expiry date check for the Working on behalf of substituted person with full access substitution. If the expiry date has passed, the Substitute is prompted that they do not have the privileges to perform operations for the Replaced person.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "aab13eb73fc058ad720aa46dd922f9855d6c5d0632caf75230ffe5b63342aabb",
+  "releaseDate": "2024-12-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/305?q=c2722ab",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

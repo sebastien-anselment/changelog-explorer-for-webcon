@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "General",
+  "section": "1.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.2",
+  "entryKey": "0009-1_2",
+  "title": "Word document templates created with the add-in from version 2017.1 will no longer be supported. Before upgrading the system, the templates used in the Generate/Update a Word…",
+  "plainTextOriginal": "• Word document templates created with the add-in from version 2017.1 will no longer be supported. Before upgrading the system, the templates used in the Generate/Update a Word file actions should be replaced with templates created with the latest version of the Word Modern add-in.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "51da0d7001151205b08af75fa8c9a98aa4b0eb5c31ba13cbb0f84c39bee60dea",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

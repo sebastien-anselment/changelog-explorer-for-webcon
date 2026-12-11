@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 26,
+  "pages": [
+    221
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0091-6_2",
+  "title": "Fixed a bug where the report status did not match the filtering settings, i.e. after displaying a workflow instance and going back to the report, the filtering was different than…",
+  "plainTextOriginal": "• Fixed a bug where the report status did not match the filtering settings, i.e. after displaying a workflow instance and going back to the report, the filtering was different than set.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8b6bc07de7bfcacb50ad4505c3adff8f4371646727c9467fff29ea8633b70451",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

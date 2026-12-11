@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    120
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0033-5_3",
+  "title": "Fixed the bug in importing data from Excel file into Choice field (picker) and Autocomplete columns. Due to the bug, despite the validation error displayed during the import, the…",
+  "plainTextOriginal": "• Fixed the bug in importing data from Excel file into Choice field (picker) and Autocomplete columns. Due to the bug, despite the validation error displayed during the import, the values, which were not matched with the values existing in the data source, were inserted in the aforementioned columns.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "15a75f5026a38b1287a66e6dae83bca917ef316896443ace7f7c480b136470d5",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

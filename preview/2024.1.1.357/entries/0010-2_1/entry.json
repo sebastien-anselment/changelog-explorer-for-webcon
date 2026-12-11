@@ -1,0 +1,31 @@
+{
+  "build": "2024.1.1.357",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    8,
+    9
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0010-2_1",
+  "title": "The uuid component has been updated to version 14.0.0 due to the vulnerability patch:",
+  "plainTextOriginal": "• The uuid component has been updated to version 14.0.0 due to the vulnerability patch:\nCVE-2026-41907, CWE-1285 - https://security.snyk.io/vuln/SNYK-JS-UUID- 16133035.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d96e6aca33399d350977dda490416102a92750f8b25855651ea5d6872e881f04",
+  "releaseDate": "2026-05-11",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/433?q=b68bd27",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4,
+    5
+  ]
+}

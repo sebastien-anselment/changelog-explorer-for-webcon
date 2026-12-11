@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Rules",
+  "section": "4.8",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    213
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.8",
+  "entryKey": "0071-4_8",
+  "title": "Updated button descriptions for the Confirm function in the tooltip. Button names are now correctly specified as Yes and No, in accordance with the actual notification displayed…",
+  "plainTextOriginal": "• Updated button descriptions for the Confirm function in the tooltip. Button names are now correctly specified as Yes and No, in accordance with the actual notification displayed on the form. The change applies to the Polish, English, and German language version.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3f0998c3fba3dc4449ec30baa9c6644dbada27b91487a06f3c4081f343b3020a",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

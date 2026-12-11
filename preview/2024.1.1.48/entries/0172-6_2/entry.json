@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 55,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0172-6_2",
+  "title": "Optimized the display of messages to ensure they are visible immediately when another user checks out and modifies an instance that has been open for editing in the background.",
+  "plainTextOriginal": "• Optimized the display of messages to ensure they are visible immediately when another user checks out and modifies an instance that has been open for editing in the background.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "26a07bd29351ced544a62d473c7fb077a8bebfc68b1c3cf3e7342e046d4b434d",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    56
+  ]
+}

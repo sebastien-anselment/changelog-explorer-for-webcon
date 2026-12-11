@@ -1,0 +1,47 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "WEBCON White color theme",
+  "section": "4.9",
+  "sectionTitle": "WEBCON White color theme",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    254
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.9",
+  "entryKey": "0016-4_9",
+  "title": "A new WEBCON White system color theme has been added – it is not possible to edit individual elements.",
+  "plainTextOriginal": "A new WEBCON White system color theme has been added – it is not possible to edit individual elements.\nThe ability to set the default color theme for embedded elements has been added (WEBCON White by default).",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 254,
+      "bbox": [
+        107.69999694824219,
+        152.78997802734375,
+        532.9400024414062,
+        492.3899841308594
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 254,
+      "bbox": [
+        110.30000305175781,
+        552.9599609375,
+        530.3499755859375,
+        670.6900024414062
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "751fede743644ef9ac760c7cd1c5b34f9fa033980ec6a8ba7ad21fa4073f785a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

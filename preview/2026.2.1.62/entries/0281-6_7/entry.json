@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    110
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0281-6_7",
+  "title": "Fixed a bug that occurred when using the ANY TRUE or ALL TRUE logic operations in a filter defined on a data source. The issue appeared when these functions were used in…",
+  "plainTextOriginal": "• Fixed a bug that occurred when using the ANY TRUE or ALL TRUE logic operations in a filter defined on a data source. The issue appeared when these functions were used in combination with other functions or operators.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ac38423cf70c931f5c6c03b533c73553e96a2a74306fd068e75c533eea22e5fd",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

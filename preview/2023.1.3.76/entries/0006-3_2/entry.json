@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.76",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "3.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    100
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0006-3_2",
+  "title": "Changed the logic regulating the availability of the Act on behalf widget on the application page in Portal. Now, for the widget to be accessible, substitutions on behalf of…",
+  "plainTextOriginal": "• Changed the logic regulating the availability of the Act on behalf widget on the application page in Portal. Now, for the widget to be accessible, substitutions on behalf of another user must be enabled in at least one application process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2ef591f068d8c8f07a56f262f2fc986dcd47effe2050531c799bd550cc7a94be",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    262
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0046-6_3",
+  "title": "Fixed an issue in the Calculated floating-point value column that caused the formula to divide by zero. The mechanism for detecting such operations has been improved.",
+  "plainTextOriginal": "• Fixed an issue in the Calculated floating-point value column that caused the formula to divide by zero. The mechanism for detecting such operations has been improved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "15cf918c111330cc461f88a902345e600c274a9e3fb8e9d29f37647037b858d8",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

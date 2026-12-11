@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.3",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    203
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0014-2_3",
+  "title": "The following components have been updated: - react-native-firebase/app to 21.14.0 - react-native-firebase/messaging to 21.14.0 due to the vulnerability patch…",
+  "plainTextOriginal": "• The following components have been updated: - react-native-firebase/app to 21.14.0 - react-native-firebase/messaging to 21.14.0 due to the vulnerability patch: - https://security.snyk.io/vuln/SNYK-JS-UNDICI-8641354",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "39fbad7bb667a29a7d0d930670749760e19ebae2f8ef8e12df8c966429fec277",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

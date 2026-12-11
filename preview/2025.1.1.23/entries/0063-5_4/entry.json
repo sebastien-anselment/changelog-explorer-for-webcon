@@ -1,0 +1,40 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New styles for Report tile",
+  "section": "5.4",
+  "sectionTitle": "New styles for Report tile",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    287
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0063-5_4",
+  "title": "The Report tile element added to the dashboard now offers additional style variants. Users can choose from four tile visualization styles: Numeric value, Progress bar, Circular…",
+  "plainTextOriginal": "The Report tile element added to the dashboard now offers additional style variants. Users can choose from four tile visualization styles: Numeric value, Progress bar, Circular progress bar, and Gauge (similar to the types available for the Widget form field, but offering wider configuration options). Consequently, the information within the tile can now be presented against other values.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 287,
+      "bbox": [
+        120.82499694824219,
+        200.7279815673828,
+        519.4170532226562,
+        320.96685791015625
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5b7e8420289c7760de4b2d6bbfe3e78621e4b5f4a7a291648e190e66e2af91f7",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    22
+  ]
+}

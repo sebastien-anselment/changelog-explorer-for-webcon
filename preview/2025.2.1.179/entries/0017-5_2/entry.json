@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    130
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0017-5_2",
+  "title": "Fixed incorrect display of the application Creation date in the filter under Analysis › Suggested on the Portal. In certain time zones, the date was shifted one year back.",
+  "plainTextOriginal": "• Fixed incorrect display of the application Creation date in the filter under Analysis › Suggested on the Portal. In certain time zones, the date was shifted one year back.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "96842d0de74ff3f0e0fd9def05ff416cae4de1f9972a66be7a455d398851a518",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=3d7cea9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

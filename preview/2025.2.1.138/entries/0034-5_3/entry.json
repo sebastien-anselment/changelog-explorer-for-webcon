@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    142
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0034-5_3",
+  "title": "Fixed an issue with converting .TIF files to .PDF that occurred when executing the action to add a barcode to .TIF files. As a result, a .PDF file was generated with the barcode…",
+  "plainTextOriginal": "• Fixed an issue with converting .TIF files to .PDF that occurred when executing the action to add a barcode to .TIF files. As a result, a .PDF file was generated with the barcode added but without the original content.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bb5b73ac956c291b22fb6709af676caac58efa884b2d733882d3ddd0fb28f103",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=530b013",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

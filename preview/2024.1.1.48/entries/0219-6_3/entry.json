@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 33,
+  "pages": [
+    172
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0219-6_3",
+  "title": "Fixed an issue with the tooltip that appears when hovering the cursor over the Task details – it should now interpret HTML code correctly.",
+  "plainTextOriginal": "• Fixed an issue with the tooltip that appears when hovering the cursor over the Task details – it should now interpret HTML code correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "282be2ab32dfbc8296f2570242b58ec27bf9e6ed671afe730b9b7cef7cf78bf8",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    59
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.111",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "2.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    124
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "Additional indexes will be created in the WFElementTasks table to improve the archiving performance. Depending on the amount of data stored in WFElementTasks, it will be…",
+  "plainTextOriginal": "• Additional indexes will be created in the WFElementTasks table to improve the archiving performance. Depending on the amount of data stored in WFElementTasks, it will be necessary to provide additional disk space to store the new indexes. If the number of records in WFElementTasks exceeds 100,000, then, before starting the system upgrade, the installer's requirements verification step will display a message containing the estimated script execution time and the required additional disk space.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "66971fa5ff3de952b4c722cc7d62d562ce8243a4b5f3787a48a114e50a47b011",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

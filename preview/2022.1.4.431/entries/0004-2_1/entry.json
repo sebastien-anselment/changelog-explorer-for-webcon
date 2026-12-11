@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.431",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    10
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "Due to the detected security vulnerability, the SOLR Search Server component was updated to version 8.11.3.",
+  "plainTextOriginal": "• Due to the detected security vulnerability, the SOLR Search Server component was updated to version 8.11.3.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6a66e4b4aa35d594bdd75598329ae45484552d742bd8042db824314138300c23",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

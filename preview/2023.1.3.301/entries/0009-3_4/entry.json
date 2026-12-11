@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.301",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    18
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0009-3_4",
+  "title": "Improved validation of user data in webcon.pl\\svc.bps format in a non-domain environment, as well as connecting to and retrieving OUs and user data from such a domain when…",
+  "plainTextOriginal": "• Improved validation of user data in webcon.pl\\svc.bps format in a non-domain environment, as well as connecting to and retrieving OUs and user data from such a domain when synchronizing BPS users.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c6cc9399058ff23d26c1597610a55ad30d83ee8c5513a9f492d30f746fb776d4",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

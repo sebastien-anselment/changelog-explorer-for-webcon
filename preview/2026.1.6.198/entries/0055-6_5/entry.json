@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    132
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0055-6_5",
+  "title": "Fixed an issue related to incorrect encoding of special characters in attachment names downloaded from SharePoint lists by the Download an attachment from a list. As a result…",
+  "plainTextOriginal": "• Fixed an issue related to incorrect encoding of special characters in attachment names downloaded from SharePoint lists by the Download an attachment from a list. As a result, file names were saved on the form in an incorrect format, e.g., with spaces replaced by \"%20\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ddc76d660dcb3fb6a126c9615df35480ec78fe0305c9a900539c7d37605fe433",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=6501d3e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

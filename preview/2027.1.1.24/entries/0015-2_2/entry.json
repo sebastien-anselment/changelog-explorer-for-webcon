@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0015-2_2",
+  "title": "The following component has been updated: - ws to version 6.2.5, 7.5.12 and 8.21.1, accordingly, due to the vulnerability patch: - CVE-2026-48779…",
+  "plainTextOriginal": "• The following component has been updated: - ws to version 6.2.5, 7.5.12 and 8.21.1, accordingly, due to the vulnerability patch: - CVE-2026-48779 (https://github.com/advisories/GHSA-96hv-2xvq-fx4p).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a29b1ae7e46605698d9c08c4dd01f9f03e86bd9035923be4f10cbd46e3939c56",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

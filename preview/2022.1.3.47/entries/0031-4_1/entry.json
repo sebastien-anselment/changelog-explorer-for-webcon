@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Security fixes",
+  "section": "4.1",
+  "sectionTitle": "Security fixes",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    196
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0031-4_1",
+  "title": "Upgrade of NuGet.CommandLine to version (6.2.1) due to vulnerabilities: CVE-2022-30184 and CWE-200 https://security.snyk.io/vuln/SNYK-DOTNET-NUGETCOMMANDLINE-2871345",
+  "plainTextOriginal": "• Upgrade of NuGet.CommandLine to version (6.2.1) due to vulnerabilities: CVE-2022-30184 and CWE-200 https://security.snyk.io/vuln/SNYK-DOTNET-NUGETCOMMANDLINE-2871345",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1e2259dc8b3eacc13ffed0015ebd1a7c1478356c756c82534d7f690475c29397",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.118",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    91
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0014-6_2",
+  "title": "Fixed a bug related to the execution of the Hyperlink action triggered by the Menu button. The problem occurred when the form contained unsaved Item list.",
+  "plainTextOriginal": "• Fixed a bug related to the execution of the Hyperlink action triggered by the Menu button. The problem occurred when the form contained unsaved Item list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6278ee62bc80b0816ef4b76ce04f58e50478defb78b8a2db2cd612555e9bc73e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

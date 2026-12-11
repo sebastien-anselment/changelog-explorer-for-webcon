@@ -1,0 +1,29 @@
+{
+  "build": "2022.1.4.471",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    5
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0013-3_3",
+  "title": "Fixed a bug that prevented copying an Item list to another process where at least one column had a default value set.",
+  "plainTextOriginal": "• Fixed a bug that prevented copying an Item list to another process where at least one column had a default value set.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fd9bdbb7b9e5263e478fd9d087b499af42118eb8356f1683730339223ad94f92",
+  "releaseDate": "2024-08-02",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=f97a21a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

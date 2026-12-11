@@ -1,0 +1,40 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Updated ranges of Administrative notifications",
+  "section": "5.13",
+  "sectionTitle": "Updated ranges of Administrative notifications",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    154
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.13",
+  "entryKey": "0077-5_13",
+  "title": "The designated recipients of Administrative notifications will no longer receive messages regarding Asynchronous OCR. The list of notification areas has been updated to include…",
+  "plainTextOriginal": "The designated recipients of Administrative notifications will no longer receive messages regarding Asynchronous OCR. The list of notification areas has been updated to include Barcode print and Barcode add areas. A preview of the updated areas is available in the Administrative notifications configuration window in WEBCON BPS Designer Studio (System settings → Global parameters → E-mail notifications).",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 154,
+      "bbox": [
+        115.4000015258789,
+        283.3599853515625,
+        524.77001953125,
+        565.9099731445312
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c1370651bf910ce1f9e89b45684b0f47d556b10044388af5069863b7b018ed14",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

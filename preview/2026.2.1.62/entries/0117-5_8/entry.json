@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.8",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    93
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0117-5_8",
+  "title": "Updated the AI Concierge conversation interface – two buttons were added next to user prompts: Copy (saves the prompt to the clipboard) and Edit (reloads the previous prompt into…",
+  "plainTextOriginal": "• Updated the AI Concierge conversation interface – two buttons were added next to user prompts: Copy (saves the prompt to the clipboard) and Edit (reloads the previous prompt into the input field). Messages not sent with the current prompt are grayed out and separated by a line, indicating that the user issues individual commands rather than engaging in an ongoing conversation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e1dad8066d1bdea4cd63b1831e4ad7672500741cb1fb3bb1a1eb479b97adda5f",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    23
+  ]
+}

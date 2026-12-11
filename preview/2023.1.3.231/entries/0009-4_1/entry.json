@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.231",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Service",
+  "section": "4.1",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    50
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0009-4_1",
+  "title": "Improved diagnostics for BPS user and group synchronization with Active Directory.",
+  "plainTextOriginal": "• Improved diagnostics for BPS user and group synchronization with Active Directory.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0e8a54f18dac51ef4b005c7e5683a5af5e9b694d0cc8634300dc5f71b559e46a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

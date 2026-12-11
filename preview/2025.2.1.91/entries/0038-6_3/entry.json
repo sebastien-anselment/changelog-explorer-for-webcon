@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    155
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0038-6_3",
+  "title": "Fixed a bug that prevented width constraints defined in the Width field (in the column configuration window) from being respected for Item list columns. This issue affected…",
+  "plainTextOriginal": "• Fixed a bug that prevented width constraints defined in the Width field (in the column configuration window) from being respected for Item list columns. This issue affected Single line of text and Calculated text value columns, causing them to expand when non-breaking character strings were inserted.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bfcb71cd702cb64872a068c06c5168b3aea99eccd1bc62c3db4e301ac9ba26cf",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=612d3b8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New automation operator – For each",
+  "section": "4.1",
+  "sectionTitle": "New automation operator – For each",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    246,
+    247,
+    248
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0008-4_1",
+  "title": "A new For Each operator has been added to the automation. This operator allows you to configure an action/automation/operation for each element from the selected collection.",
+  "plainTextOriginal": "A new For Each operator has been added to the automation. This operator allows you to configure an action/automation/operation for each element from the selected collection.\nThere are four collection types:\n• Item list • Data sources • Attachments • Any collection\nItem list\nThe ability to select all available item lists.\nData source\nThe ability to select from a list of all sources or connections associated with the application (only SQL and Oracle connections). After clicking the edit button, you can define a filter.\nAttachments\nAfter clicking the edit button, you can define attachments.\nAny collection\nAfter clicking the edit button, you can define a business rule returning any collection.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 246,
+      "bbox": [
+        135.07000732421875,
+        190.489990234375,
+        505.6700134277344,
+        407.0199890136719
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 246,
+      "bbox": [
+        211.57000732421875,
+        526.5700073242188,
+        429.4100036621094,
+        746.5700073242188
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 247,
+      "bbox": [
+        197.97999572753906,
+        135.27996826171875,
+        442.67999267578125,
+        251.7099609375
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 247,
+      "bbox": [
+        198.07000732421875,
+        368.8599853515625,
+        442.02001953125,
+        491.54998779296875
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 247,
+      "bbox": [
+        186.82000732421875,
+        577.4400024414062,
+        453.52001953125,
+        703.02001953125
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 248,
+      "bbox": [
+        183.07000732421875,
+        150.84002685546875,
+        457.3600158691406,
+        279.739990234375
+      ]
+    }
+  ],
+  "imageCount": 6,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6725be307dca27fbbce7e6d99d460db3eacaecd0ad0696d758ec87159ffa0111",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

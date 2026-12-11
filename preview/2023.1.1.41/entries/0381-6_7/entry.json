@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    341
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0381-6_7",
+  "title": "Fixed a bug hindering synchronization of users between domains when the number of users resulted in generating a query exceeding the maximum allowed length.",
+  "plainTextOriginal": "• Fixed a bug hindering synchronization of users between domains when the number of users resulted in generating a query exceeding the maximum allowed length.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f712ba8b4dce154375b67651d61db15664c94439f2fead6b688565eb9f38217c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

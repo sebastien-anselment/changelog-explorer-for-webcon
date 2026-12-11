@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    323
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0132-6_1",
+  "title": "Fixed the \"Migrate column names to ID tags in item lists' configurations\" error which occurred when updating from WEBCON BPS version 2019.",
+  "plainTextOriginal": "• Fixed the \"Migrate column names to ID tags in item lists' configurations\" error which occurred when updating from WEBCON BPS version 2019.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "91e1820889e25adc68b5ada061833413788b145c56bbf586febef84f91a75816",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    332
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0265-6_4",
+  "title": "Fixed an issue with the edit button for accessing the expression editor in various places in Designer Studio – it would sometimes cause an error if an empty configuration field…",
+  "plainTextOriginal": "• Fixed an issue with the edit button for accessing the expression editor in various places in Designer Studio – it would sometimes cause an error if an empty configuration field was focused beforehand.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f580894d00ad81b52c1e91c0ffdfee5ced5650bf86dc3b16ca22746f0e58f573",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

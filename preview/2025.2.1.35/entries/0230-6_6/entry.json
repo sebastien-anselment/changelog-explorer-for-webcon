@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    214
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0230-6_6",
+  "title": "Fixed an issue in the configuration of the Default value of a form field that contained a Business rule with the DATA SOURCE VALUE function. The error occurred after cloning such…",
+  "plainTextOriginal": "• Fixed an issue in the configuration of the Default value of a form field that contained a Business rule with the DATA SOURCE VALUE function. The error occurred after cloning such a form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4d834adbf73a03c9e0f35854d876cf964cba8f5bd5dce8a6f117da2e1c5a8f7b",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    51
+  ]
+}

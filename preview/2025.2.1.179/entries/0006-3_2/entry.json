@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "3.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    128
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0006-3_2",
+  "title": "Improved the display of long text in the Single line of text form field. The previous HTML input control has been replaced with textarea, enabling full content visibility without…",
+  "plainTextOriginal": "• Improved the display of long text in the Single line of text form field. The previous HTML input control has been replaced with textarea, enabling full content visibility without scrolling.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5594b62607cf0995690d7dee4bbf139f646b09ea30ec55a5e6d3ec86885929cb",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=3d7cea9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

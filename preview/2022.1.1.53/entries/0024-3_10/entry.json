@@ -1,0 +1,47 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Cloning a view in the report configuration",
+  "section": "3.10",
+  "sectionTitle": "Cloning a view in the report configuration",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    307
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.10",
+  "entryKey": "0024-3_10",
+  "title": "The ability to clone public and private report views has been added. This option allows you to quickly create a view based on an existing one.",
+  "plainTextOriginal": "The ability to clone public and private report views has been added. This option allows you to quickly create a view based on an existing one.\nThe entire configuration of the view is cloned, and its name changes into the “Original name (copy number)”.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 307,
+      "bbox": [
+        137.1999969482422,
+        139.27999877929688,
+        503.41998291015625,
+        452.17999267578125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 307,
+      "bbox": [
+        210.07000732421875,
+        532.8399658203125,
+        429.82000732421875,
+        731.93994140625
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7cae682579f6e743cb3d57b883b16a0636378b12dbd596ea51e3dcfa8709be46",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

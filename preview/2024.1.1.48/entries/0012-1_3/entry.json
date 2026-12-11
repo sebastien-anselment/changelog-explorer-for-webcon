@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "API & SDK",
+  "section": "1.3",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.3",
+  "entryKey": "0012-1_3",
+  "title": "Changed the method of license control when using SDK extensions. The change applies to perpetual license environments where SDK extensions are actively used. Currently, the…",
+  "plainTextOriginal": "• Changed the method of license control when using SDK extensions. The change applies to perpetual license environments where SDK extensions are actively used. Currently, the license that allows the use of SDK extensions is verified before the plugin is run. Before upgrading the system, it is recommended to verify the availability of the WEBCON BPS SDK Framework license in the environment. A list of current licenses is available in Designer Studio under Reports › Licenses › License usage. Regardless of the availability of the WEBCON BPS SDK Framework license, SDK extensions created by authorized WEBCON partners, who have signed the extensions with their key previously provided to WEBCON, can be run on the environment. For environments running under a subscription-based licensing model, no action is required – the WEBCON BPS SDK Framework is licensed by default under this model. The SDK plugins can also be used freely in time-limited environments (demo license) and in installations based on the Freemium version.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "20a7aeca949de41ff1e3f2dc1c3c6131af16cd72dbdb2f3e62468760957a3eb7",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

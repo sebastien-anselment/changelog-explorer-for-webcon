@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.3",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    84
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0074-4_3",
+  "title": "Updated the content presented in the report's Grouping panel for Link-type calculated columns and for columns representing the Single line of text form field where the Hyperlink…",
+  "plainTextOriginal": "• Updated the content presented in the report's Grouping panel for Link-type calculated columns and for columns representing the Single line of text form field where the Hyperlink field checkbox has been selected. The names of the items displayed in this panel now correspond to the values contained in the relevant columns.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e1bd9b8e2bad152c286b4ab953b4907de2dc5c013ac51a6ffcc7913be6e54e1f",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

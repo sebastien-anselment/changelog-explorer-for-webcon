@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0055-6_4",
+  "title": "Deleted an erroneous message that appeared when saving the REST Web Service connection configuration if different Authentication types were specified for different environments…",
+  "plainTextOriginal": "• Deleted an erroneous message that appeared when saving the REST Web Service connection configuration if different Authentication types were specified for different environments (DEV/TEST/PROD/Common).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9cbcb99a638ce9ae483763c4a1d7a5ceccfc825f239161982874ebf63cfb288a",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

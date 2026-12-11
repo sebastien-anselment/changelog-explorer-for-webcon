@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 68,
+  "pages": [
+    170
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0185-6_2",
+  "title": "Resolved an issue where the Chart report was not displaying correctly when the defined X-axis label was Workflow.",
+  "plainTextOriginal": "• Resolved an issue where the Chart report was not displaying correctly when the defined X-axis label was Workflow.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ab567b35455c7156ecd4b230d6339d927013bd292f631a66d76a8d05c83c17b9",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    57
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 31,
+  "pages": [
+    251
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0256-6_3",
+  "title": "Optimized the behavior of the horizontal scrollbar across the entire BPS Portal for Chromium-based browsers. Its visibility and width have been increased to improve navigation in…",
+  "plainTextOriginal": "• Optimized the behavior of the horizontal scrollbar across the entire BPS Portal for Chromium-based browsers. Its visibility and width have been increased to improve navigation in tables with a large number of columns.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d523f0f750ca4758514454b74a80d3c60bc8f9d5c6a06baf3d1071a4f81a2150",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    54
+  ]
+}

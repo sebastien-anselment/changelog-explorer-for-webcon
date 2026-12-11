@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.123",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    177
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0022-4_5",
+  "title": "Fixed an issue that blocked Automations from being added on entry to a step. Improved the mechanism that checks if an Automation was already configured for the given trigger.",
+  "plainTextOriginal": "• Fixed an issue that blocked Automations from being added on entry to a step. Improved the mechanism that checks if an Automation was already configured for the given trigger.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "946d5d3873a5fbaf84c582d9cca84dad39c8cbc04539cd4bf439e4dd95b496e7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

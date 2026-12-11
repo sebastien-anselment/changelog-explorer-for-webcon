@@ -1,0 +1,59 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Expanded Add a text layer action",
+  "section": "5.13",
+  "sectionTitle": "Expanded Add a text layer action",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    210,
+    211,
+    212
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.13",
+  "entryKey": "0051-5_13",
+  "title": "WEBCON BPS Designer Studio users, who want to configure the Add a text layer action, now have the ability to define the number of pages from the start of the document that will…",
+  "plainTextOriginal": "WEBCON BPS Designer Studio users, who want to configure the Add a text layer action, now have the ability to define the number of pages from the start of the document that will have the text layer created. This applies to files that contain pages, for example, with a .pdf or .tiff extension.\nAdditionally, the system has been expanded to include the OCR Configuration tab in System settings. The new tab contains some of the options previously available in the Configuration tab, as well as a new option Text layer supported file extensions, which allows to check the extensions of supported files.\nAfter going to Template configuration – Add a text layer, users can decide whether the action will also be performed for .pdf files that already have a text layer or signatures. This is possible by checking/unchecking the new options: Skip PDF files with text layer and Skip PDF files with signature.\nWhen these options are checked, the action execution log will show that action execution was skipped for such files.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 210,
+      "bbox": [
+        151.57000732421875,
+        487.91998291015625,
+        488.70001220703125,
+        749.5399780273438
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 211,
+      "bbox": [
+        140.89999389648438,
+        162.29998779296875,
+        499.25,
+        416.6299743652344
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 211,
+      "bbox": [
+        157.57000732421875,
+        508.87298583984375,
+        482.6199951171875,
+        762.06298828125
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dfa113cd389a8bf25b250f03b09979f7e51521f40d8e9b25b188c3fb69173937",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

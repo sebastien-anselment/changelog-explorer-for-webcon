@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.269",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    36
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0031-5_6",
+  "title": "Fixed a bug that prevented utilization of values returned by the MIN and MAX functions in comparison rules. As a result, in the case of dates, the values returned by the…",
+  "plainTextOriginal": "• Fixed a bug that prevented utilization of values returned by the MIN and MAX functions in comparison rules. As a result, in the case of dates, the values returned by the aforementioned functions were of string type, which prevented their comparison with the values retrieved directly from form fields. Now, the MIN and MAX functions return values of specific type.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b12916d6284ebf00bf30db180c2afd494f2342994fd5f4011b4c78da9846bee3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

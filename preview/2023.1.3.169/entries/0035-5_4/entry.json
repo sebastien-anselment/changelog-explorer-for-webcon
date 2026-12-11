@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    72
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0035-5_4",
+  "title": "Fixed a bug where pressing the Delete not sent button in the Email sending report window caused the entire content of WFMails table to be deleted.",
+  "plainTextOriginal": "• Fixed a bug where pressing the Delete not sent button in the Email sending report window caused the entire content of WFMails table to be deleted.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ba114aa08c309a6087b86c71d6b55d99de1107ee98c5653439dca45d44d7cb25",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

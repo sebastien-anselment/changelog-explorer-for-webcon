@@ -1,0 +1,31 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Important information",
+  "section": "4.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    206,
+    207
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0026-4_1",
+  "title": "The error logging method has been changed from text-based logs (NLog) to structured logs (Serilog). Main assumptions - The general goal of switching to structured logging is to…",
+  "plainTextOriginal": "• The error logging method has been changed from text-based logs (NLog) to structured logs (Serilog). Main assumptions - The general goal of switching to structured logging is to modernize the logging technology. - The parameter previously called ErrorGuid is now named CorrelationID. - Configuration is located in the appsettings.json file in the installation folder for the Portal and Service, respectively. - Serilog supports the OpenTelemetry standard, which allows logs to be transmitted and processed through various standardized tools in a unified manner. - Available OpenTelemetry-compatible tools can be configured under the Exporters section of the appsettings.json file. - Thanks to the OpenTelemetry standard, logs can be linked with traces and metrics. - Appropriate tools can process and display selected data. - The database structure has been updated to store log objects, but the overall logging behavior remains unchanged. - Since logs are no longer based on a fixed text formula, their content is now standardized. What are the logging levels?\n- Verbose – the most detailed and least frequently used level. Useful for debugging and tracing complex scenarios. - Debug – detailed information helpful for troubleshooting in test environments. - Information – general information and events in the system that help trace execution flow, key actions, and states (e.g., form validation). - Warning – unexpected events that do not interrupt execution. Useful for identifying potential issues (e.g., failed login attempt, blocked path transition). This is the default level for the MinimumLevel node in Appsettings.json. - Error – errors that interrupt the execution of the current operation, but do not disrupt the operation of the entire application. - Fatal – the highest level, critical errors affecting the entire system or preventing the application from running (e.g., the Portal fails to start after an update).\nWhere are logs stored?\nConfiguration is defined under the WriteTo node in Appsettings.json. - Fatal-level logs (e.g., those preventing the system from starting) are written to a file in the “logs” folder according to the Appsettings.json. - Logs of level Warning and above are written to an MSSQL database configured in the MSsqlServer node (by default, this is the Infrastructure.Logs table in the WEBCON BPS Configuration Database). Note: For large environments, it is recommended to create a dedicated MSSQL database for logs, or use specialized logging tools (Sinks). - All logs from the IIS console are sent to a file in the appropriate inetpub folder. - EventLog will receive Errors and above.\nComponents not affected by this change\nSome loggers will continue writing to their respective tables as before. They will be replaced with Serilog-based logging in future versions. Information about these updates will be included in the version roadmap. Components that remain unchanged in this version:\n- Debug mode in Designer Studio - AdminWfEventLogs - logging by the Service - Diagnostic sessions - logs for REST API and UDA",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d4df9fe4abb720c5c9901b5881915e49ad1f4f7093236f83500cf4d3f1233d7b",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9,
+    10
+  ]
+}

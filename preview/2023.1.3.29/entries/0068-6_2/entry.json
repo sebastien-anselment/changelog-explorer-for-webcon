@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    156
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0068-6_2",
+  "title": "Fixed a bug that resulted in missing available values for the Choice field and Choice tree form fields in the Mass actions window in Reports.",
+  "plainTextOriginal": "• Fixed a bug that resulted in missing available values for the Choice field and Choice tree form fields in the Mass actions window in Reports.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cea5baae16b1129713e4f342534c0663060a2dc0a267dc7b24c0905d1fc11112",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    83
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0062-4_2",
+  "title": "Reduced the number of logs related to discrepancies in the database identifier between the value configured in the application and the identifier provided in the URL.",
+  "plainTextOriginal": "• Reduced the number of logs related to discrepancies in the database identifier between the value configured in the application and the identifier provided in the URL.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "79bcd7f9a0cc3bffc8edb1294a437de1bca014b17a51d43e1e515d8c42a52f4b",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

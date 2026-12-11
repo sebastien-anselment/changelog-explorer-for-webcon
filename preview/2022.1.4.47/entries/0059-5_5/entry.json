@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0059-5_5",
+  "title": "Fixed an issue consisting in inserting blank lines in standard e-mail text obtained from the Multiple lines of text form field operating in Append mode with the editor working in…",
+  "plainTextOriginal": "• Fixed an issue consisting in inserting blank lines in standard e-mail text obtained from the Multiple lines of text form field operating in Append mode with the editor working in Rich mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bd8250a1c1bc291bd25ef07da0e9e9003f5820963102ee87bb1bbcbf924c4699",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "4.11",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    215
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.11",
+  "entryKey": "0080-4_11",
+  "title": "Updated the non-configurable server response timeout for REST actions/sources executed from the Service level. The timeout is now set to 100 s, matching the timeout used for REST…",
+  "plainTextOriginal": "• Updated the non-configurable server response timeout for REST actions/sources executed from the Service level. The timeout is now set to 100 s, matching the timeout used for REST actions/sources executed from the Portal process. The other limits remain unchanged.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ae4a830783d35b8651a2d55d06413592e28edc5cb50b5f1212c0c44c80ad3de1",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    18
+  ]
+}

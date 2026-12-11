@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    230
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0209-6_10",
+  "title": "Fixed an issue related to the incorrect loading of additional attachments in HotMailBoxes and HotFolders. Unified and improved the method for filtering and matching additional…",
+  "plainTextOriginal": "• Fixed an issue related to the incorrect loading of additional attachments in HotMailBoxes and HotFolders. Unified and improved the method for filtering and matching additional attachments (see New features section).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8ea4fa174d8ba73207daca2c8ca412aefafb3afd5f62f3f6e59d99a9fbd1ab91",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

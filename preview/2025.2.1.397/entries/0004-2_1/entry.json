@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.397",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    24
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "The following package has been removed: - SharpCompress, and the following component has been updated: - Clowd.Squirrel to version 2.1.1. due to the vulnerability patch…",
+  "plainTextOriginal": "• The following package has been removed: - SharpCompress, and the following component has been updated: - Clowd.Squirrel to version 2.1.1. due to the vulnerability patch: - CVE-2026-44788, CWE-22 - https://security.snyk.io/vuln/SNYK-DOTNET- SHARPCOMPRESS-16624501.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9758db28e9d2bcf3df64db403db94f2d71083a41894965d38d45b837a7a53139",
+  "releaseDate": "2026-09-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/460?q=fcf7485",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

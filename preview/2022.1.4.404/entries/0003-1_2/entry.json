@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.404",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "General",
+  "section": "1.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    18
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.2",
+  "entryKey": "0003-1_2",
+  "title": "As was announced, WEBCON BPS Authorization Service (auth.webconbps.com) has been retired. Users that have WEBCON BPS Authorization Service configured in their system should…",
+  "plainTextOriginal": "• As was announced, WEBCON BPS Authorization Service (auth.webconbps.com) has been retired. Users that have WEBCON BPS Authorization Service configured in their system should consider switching to other authentication providers.\nThe system’s built-in authentication providers (OpenID Connect or ADFS) should be used instead of WEBCON BPS Authorization Service.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2f40339399f26d7fa5e768788412eed36033a7bd392fe1c5047b9333ad5581ef",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

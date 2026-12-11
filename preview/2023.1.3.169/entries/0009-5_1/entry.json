@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    70
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0009-5_1",
+  "title": "When a person who had a task shared with them via public link opens it, the TSK_ElementWasDisplayed column in the ActiveTasks table will be correctly updated.",
+  "plainTextOriginal": "• When a person who had a task shared with them via public link opens it, the TSK_ElementWasDisplayed column in the ActiveTasks table will be correctly updated.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "114296d6e452bddba00cf0b4f2a01b9cb6ddedcbfe04fd0d2bcf3257e2faa9dd",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

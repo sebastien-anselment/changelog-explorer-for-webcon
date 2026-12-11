@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    342
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0400-6_10",
+  "title": "Fixed an issue with the license activation packs. Attempting to update the license packs could result in an error if the service was activated in a version older than 2022.1.4.",
+  "plainTextOriginal": "• Fixed an issue with the license activation packs. Attempting to update the license packs could result in an error if the service was activated in a version older than 2022.1.4.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b8d359bc7f1dc0fd1083792cee8124c825be435c970f07e04c896b8dfa850b85",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

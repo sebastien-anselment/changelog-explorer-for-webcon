@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.111",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Data sources",
+  "section": "3.1",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    125
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0004-3_1",
+  "title": "The PickerVal tag will return the value from the first searched column (if more than one column of the choice field is searched).",
+  "plainTextOriginal": "• The PickerVal tag will return the value from the first searched column (if more than one column of the choice field is searched).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "08cb676e207dca37a2b1dafeb25fc209c30b78b56b1c85efa1bf69eb433c8db0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

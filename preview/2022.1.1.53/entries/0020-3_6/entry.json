@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New columns in substitution reports",
+  "section": "3.6",
+  "sectionTitle": "New columns in substitution reports",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    301
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.6",
+  "entryKey": "0020-3_6",
+  "title": "Two new columns have been added to the substitution report views:",
+  "plainTextOriginal": "Two new columns have been added to the substitution report views:\n• Type – it displays the substitution type, two values are available: “Delegate tasks” and “On behalf of”. • Application – it displays applications in which the substitution is enabled, two values are available: <All> and <Selected> (without specifying the selected applications).",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 301,
+      "bbox": [
+        104.9000015258789,
+        230.8819580078125,
+        526.22998046875,
+        308.72998046875
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9d8eceb5eae6c4fc55a2a4686e08dba009a1cb7387e5ee5d78cc84b23f523d2b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

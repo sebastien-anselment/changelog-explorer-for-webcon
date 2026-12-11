@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.202",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    61
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0024-5_5",
+  "title": "Improved the performance of the Add attachment action when the query defined in its configuration does not return any attachments. In this case, the action will be aborted and a…",
+  "plainTextOriginal": "• Improved the performance of the Add attachment action when the query defined in its configuration does not return any attachments. In this case, the action will be aborted and a corresponding message will be displayed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6d5257fe7fbc75d6358f396ef453c0b94e049539c3c2a5be29aa6d9317128b69",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    35
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0026-6_2",
+  "title": "Fixed an issue that could prevent the form from loading for users with a very large number of subordinates. The issue occurred in processes with subordinate tasks and instances…",
+  "plainTextOriginal": "• Fixed an issue that could prevent the form from loading for users with a very large number of subordinates. The issue occurred in processes with subordinate tasks and instances sharing enabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "519ece465b1c8d997501a7cce44aaeea503353fc911b41c33116724727292d21",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=e4e4eeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

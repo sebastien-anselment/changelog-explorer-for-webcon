@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.4",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    19
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0056-5_4",
+  "title": "Added the ability to preview Markdown attachments. The preview is available on forms and in modal windows in the Portal, its mobile version, and the mobile application. For…",
+  "plainTextOriginal": "• Added the ability to preview Markdown attachments. The preview is available on forms and in modal windows in the Portal, its mobile version, and the mobile application. For security reasons, HTML elements included in Markdown files are not interpreted and are displayed as plain text.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "36c700c06f23d3651d7b0e73001b87dffc6577a948bdbea0e763f8c49a32f8b2",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    19
+  ]
+}

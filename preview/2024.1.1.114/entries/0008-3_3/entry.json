@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.114",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "3.3",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    96
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0008-3_3",
+  "title": "Changed the behavior of the Add attachment action. Now, the action allows path transition even when a user does not add an attachment.",
+  "plainTextOriginal": "• Changed the behavior of the Add attachment action. Now, the action allows path transition even when a user does not add an attachment.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8af5857d28e7894c2e5bd8b8939fb219ce7bb183481e7f5f7f1f15d8b93a36c0",
+  "releaseDate": "2024-09-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/287?q=05ebdeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

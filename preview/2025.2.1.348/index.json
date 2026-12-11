@@ -1,0 +1,173 @@
+{
+  "build": "2025.2.1.348",
+  "source": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 8,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To upgrade to 2025 R2, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+      "category": "Before upgrading WEBCON",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        54
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2026-04-27",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/428?q=be3c31d",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        54
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": "2026-04-27",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/428?q=be3c31d",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "The yaml component has been updated to version 1.10.3 due to the vulnerability patch: CVE-2026-33532, CWE-674 - https://security.snyk.io/vuln/SNYK-JS-YAML- 15765520.",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        55
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2026-04-27",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/428?q=be3c31d",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-2_1",
+      "title": "The iTextSharp component has been removed due to the vulnerability patches: CWE-611 https://security.snyk.io/vuln/SNYK-DOTNET-ITEXTSHARP-540928, CWE-189…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        55
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-2_1/content.html",
+      "json": "entries/0004-2_1/entry.json",
+      "releaseDate": "2026-04-27",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/428?q=be3c31d",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-2_1",
+      "title": "Due to the discovery of the security vulnerability https://security.snyk.io/vuln/SNYK- DOTNET-AUTOMAPPER-15602868, the use of the AutoMapper library in the WEBCON platform has…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        55
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-2_1/content.html",
+      "json": "entries/0005-2_1/entry.json",
+      "releaseDate": "2026-04-27",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/428?q=be3c31d",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0006-3_1",
+      "title": "Changes introduced in this version will break the compatibility of the Export-Import mechanism. Exported process packages created in versions 2025.2.1.343 and older cannot be…",
+      "category": "Information",
+      "component": "Important information",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        56
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-3_1/content.html",
+      "json": "entries/0006-3_1/entry.json",
+      "releaseDate": "2026-04-27",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/428?q=be3c31d",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0007-4_1",
+      "title": "Added the ability to configure a SharePoint Online connection in the SharePoint Site Collection settings window using OAuth 2.0 authentication (the Credentials field).…",
+      "category": "New features",
+      "component": "Designer Studio",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        57
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-4_1/content.html",
+      "json": "entries/0007-4_1/entry.json",
+      "releaseDate": "2026-04-27",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/428?q=be3c31d",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0008-4_2",
+      "title": "Extended the WebCon.WorkFlow.SDK.Tools.Data.Model.SharePointConnection model with properties required to configure OAuth 2.0 authentication for SharePoint Online connections.…",
+      "category": "New features",
+      "component": "API & SDK",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        57
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-4_2/content.html",
+      "json": "entries/0008-4_2/entry.json",
+      "releaseDate": "2026-04-27",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/428?q=be3c31d",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2026-04-27",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/428?q=be3c31d",
+  "changelogUrlType": "original"
+}

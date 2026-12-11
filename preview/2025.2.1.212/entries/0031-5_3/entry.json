@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    120
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0031-5_3",
+  "title": "Changed the behavior of the AddNewElementLink in Picker columns on Item lists so that values from list columns are correctly mapped when opening the form for adding a new…",
+  "plainTextOriginal": "• Changed the behavior of the AddNewElementLink in Picker columns on Item lists so that values from list columns are correctly mapped when opening the form for adding a new element. Improved handling of variable tags ({{…}}) ensures that data passed to the form is now correctly resolved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4b9d383a136ba7f7607c8cf18f3135a06f13ff515661faac0bf30dea4096ac99",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

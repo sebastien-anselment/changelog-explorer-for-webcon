@@ -1,0 +1,69 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "License management and External User Access",
+  "section": "5.3",
+  "sectionTitle": "License management and External User Access",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    278,
+    279,
+    280
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0079-5_3",
+  "title": "Added a series of improvements to the interface for managing licenses:",
+  "plainTextOriginal": "Added a series of improvements to the interface for managing licenses:\n• Enhanced the existing Users management node in the Admin Panel on Portal. Added a new page for settling External User Access licenses. • Added a version of this node in Designer Studio. In the System settings, the License allocation node was added – this acts as a simplified version of the Users and licenses report in the Admin Panel on Portal.\nThis report is used to allocate all 5 types of licenses to users:\n• Designer Studio Access • Designer Desk Access • Unlimited Solution Access (previously CAL) • Single Solution Access (for a single process, only used in the subscription model) • External User Access (new type of license for external users, only used in the subscription model)\nLicenses can also be edited from the Edit user panel, which is accessed by clicking on the chosen row on the Report.\nThe Users and licenses report in the Admin Panel on Portal had certain features added (that are not available in the Designer Studio version of this Report). This includes buttons for exporting/importing the licenses template in Excel, as well as the ability to add/remove/edit user data.\nIn the Settings tab of a process, there is now an option to toggle the use of External User Access and Single Solution Access licenses (the latter is only visible for the subscription model).\nFor Single Solution Access – choose the users that will have access to this process based on this license (the licenses will be subtracted from the Single Solution Access pool for each added user).\nFor External User Access – it is enough to toggle the option, access to workflow instances is granted based on a link being sent to the user’s e-mail.\nA license is subtracted from the pool when a user with External User Access licensing performs an operation on the form (e.g. path transition, saving the instance, adding an attachment). Such a user can then perform any number of operations on the same instance in the same month.\nIf a user with External User Access licensing uses a total of 20 licenses in one month, each next operation in the same month will not use further licenses.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 278,
+      "bbox": [
+        115.3499984741211,
+        346.90997314453125,
+        525.25,
+        570.3599853515625
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 279,
+      "bbox": [
+        222.07000732421875,
+        76.79998779296875,
+        418.02001953125,
+        444.739990234375
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 279,
+      "bbox": [
+        104.9000015258789,
+        536.4000244140625,
+        522.5599975585938,
+        725.5700073242188
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 280,
+      "bbox": [
+        128.32000732421875,
+        127.27996826171875,
+        511.57000732421875,
+        207.52996826171875
+      ]
+    }
+  ],
+  "imageCount": 4,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "322d3b93e469c5aec0d6cb9da4079762c931ecd5f9ea86d1707423878db887a7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 38,
+  "pages": [
+    329
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0225-6_3",
+  "title": "Unified how path buttons are displayed on the form in view mode (i.e. not in edit mode) – fixed an issue that caused path buttons to appear twice.",
+  "plainTextOriginal": "• Unified how path buttons are displayed on the form in view mode (i.e. not in edit mode) – fixed an issue that caused path buttons to appear twice.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2b4f5a6af6971ba8bc30616d27eb31dedd4fa111fe3ef746cad2dd5426e70e5e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

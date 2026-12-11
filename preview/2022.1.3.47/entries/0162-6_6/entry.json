@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.6",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    234
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0162-6_6",
+  "title": "In the Manage users action, if there is an attempt to edit a variable that cannot be modified, the following message will be displayed: \"Manage Users\" action cannot update name…",
+  "plainTextOriginal": "• In the Manage users action, if there is an attempt to edit a variable that cannot be modified, the following message will be displayed: \"Manage Users\" action cannot update name of the Active Directory object.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4a9efee3777e19d6f2590df527ee39fe45e64cf8c30866a860dc73e08bb518b6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

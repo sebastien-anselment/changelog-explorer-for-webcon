@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.231",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "3.1",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    49
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0006-3_1",
+  "title": "Changed the way in which the Single-Use Access License is checked and used when a subworkflow is initiated by the parent workflow started by an external user. In such cases, two…",
+  "plainTextOriginal": "• Changed the way in which the Single-Use Access License is checked and used when a subworkflow is initiated by the parent workflow started by an external user. In such cases, two Single-Use Access licenses will be used: the first one as a result of initiating the parent workflow, and the second one due to the initiation of the subworkflow. Previously, the initiation of the subworkflow was interrupted by a message indicating that no license was assigned.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c33e1664fa9dc72fa61724c312356216fc77a1f1cdefd8c782b8e706cfd45e70",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    336
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0320-6_5",
+  "title": "Fixed a bug occurring when attempting to process certain PDF files. The bug occurred in some cases when users checked the Skip PDF files with text layer and Skip PDF files with…",
+  "plainTextOriginal": "• Fixed a bug occurring when attempting to process certain PDF files. The bug occurred in some cases when users checked the Skip PDF files with text layer and Skip PDF files with signatures options in the configuration of the Add a text layer action. Improved logging into the OCRSpace service.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8f3c3bcf823e2f53de144e3199d6cc66c7bd6e72ec63ea597be1bcd1bc57e351",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

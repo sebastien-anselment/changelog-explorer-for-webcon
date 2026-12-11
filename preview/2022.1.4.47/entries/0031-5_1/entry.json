@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    165
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0031-5_1",
+  "title": "Fixed missing check-in mark in the Integrated authentication checkbox in WEBCON Business Process Suite Installer on the SQL connection parameters step after changing connection…",
+  "plainTextOriginal": "• Fixed missing check-in mark in the Integrated authentication checkbox in WEBCON Business Process Suite Installer on the SQL connection parameters step after changing connection parameters from SQL Server to Azure SQL Managed Instance and back to SQL Server.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8d3e9ed6a54f77897f4fc0c7df7183bd76aab0506fa52ac9d784754e84574daf",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    68
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0027-5_2",
+  "title": "Fixed an issue that prevented changes made to a Report tile on a dashboard from being saved. The issue occurred when the tile contained a name translation in a language that was…",
+  "plainTextOriginal": "• Fixed an issue that prevented changes made to a Report tile on a dashboard from being saved. The issue occurred when the tile contained a name translation in a language that was not available (was removed) in the given environment anymore.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "75221f60cad2e0f166f9d67f0f45ed4b2d3b2003abcf91207a5e87326ebeaa43",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

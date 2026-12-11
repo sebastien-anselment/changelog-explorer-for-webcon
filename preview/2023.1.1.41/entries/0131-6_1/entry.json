@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    323
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0131-6_1",
+  "title": "Fixed the SQL query used to load the user list in the Admin Panel. The issue was caused by a reference to a SQL function unavailable in SQL Server 2014.",
+  "plainTextOriginal": "• Fixed the SQL query used to load the user list in the Admin Panel. The issue was caused by a reference to a SQL function unavailable in SQL Server 2014.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b1a2954eba028cc9267275c5282b1116df21e5cc88963148ea1494db08a8b73e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

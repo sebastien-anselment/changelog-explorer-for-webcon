@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 16,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0241-6_3",
+  "title": "Fixed an issue with returning Item list rows when the list was hidden on the form in the first step of a path. Previously, the List was not read in the first step and rows became…",
+  "plainTextOriginal": "• Fixed an issue with returning Item list rows when the list was hidden on the form in the first step of a path. Previously, the List was not read in the first step and rows became available only after reprocessing. The system now correctly returns the Item list on the first execution.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ac21524224a4c9dfe57c15c0cb816ecca5e28b319a50390186da9c0883ae18aa",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

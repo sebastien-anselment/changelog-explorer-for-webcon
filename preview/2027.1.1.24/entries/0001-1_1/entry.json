@@ -1,0 +1,31 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Before upgrading WEBCON",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    4,
+    5
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0001-1_1",
+  "title": "Support for the BIGINT data type has been introduced for primary keys in the WFElements, WFElementDetails, WFHistoryElements, WFHistoryElementDetails, and WFActionExecutions…",
+  "plainTextOriginal": "• Support for the BIGINT data type has been introduced for primary keys in the WFElements, WFElementDetails, WFHistoryElements, WFHistoryElementDetails, and WFActionExecutions tables. This change allows the database to store a larger number of records by eliminating the maximum identifier value limitation imposed by the previously used INT data type (2,147,483,647).\nNOTE: migrating data from INT to BIGINT may significantly extend the WEBCON upgrade time, particularly for large databases. Depending on the number of records and environment performance, the operation may take several hours and require additional free disk space on the SQL Server.\nFor large databases, the installer displays a warning with the estimated migration time and the required amount of free disk space. This message appears when the upgrade includes the migration and the five tables listed above contain a total of at least 40 million records. To reduce the upgrade time, it is recommended to perform the migration in advance using the BigIntMigrator console tool, which allows the operation to be carried out independently of the WEBCON version upgrade (the tool along with its manual can be downloaded in WEBCON 2027 downloads page on Community platform).\nNOTE: The minimum WEBCON version supported by BigIntMigrator is 2025.1. However, it is recommended to first upgrade WEBCON to the latest 2026.x version, then perform the migration using BigIntMigrator, and only after its completion upgrade to version 2027.\nBefore starting the migration, it is also recommended to remove manually created indexes from the affected tables. After the migration is completed, verify whether these indexes need to be recreated. The migration introduces the following changes to the database structure:\n- WFElements – the primary key data type has been changed to BIGINT. - WFElementDetails – the DET_ID and DET_WFDID columns have been changed to BIGINT. - WFHistoryElements – the WFH_ID and WFH_OrgID columns have been changed to BIGINT. - WFHistoryElementDetails – the HDT_ID, HDT_DETID, and HDT_WFDID columns have been changed to BIGINT. - WFActionExecutions – the LOG_WTHID column has been renamed to LOG_WFHID, and the LOG_ID, LOG_ParentActionID, and LOG_WFHID columns have been changed to BIGINT. The unused WFLogs view has also been\nremoved. - WfMails – the MAIL_WTHID column has been renamed to MAIL_WFHID, and its data type has been changed to BIGINT. - ActiveTasks – the TSK_WFHID and TSK_WFHIDTaskFinished columns have been changed to BIGINT. - HistoryTasks – the WFT_WFHID and WFT_WFHIDTaskFinished columns have been changed to BIGINT. - PathTransitionLocations – the PTL_WFHID column has been changed to BIGINT. - AgentExecutions – the AGE_WFHID column has been changed to BIGINT. - WFHistoryAttachments – the WFA_WFHID column has been changed to BIGINT. - WFHistoryElementTraceLogs – the HTL_WFHID column has been changed to BIGINT.\nColumns storing related workflow instance identifiers in other database tables have also been adjusted. In total, approximately 30 tables are affected by these changes. Additionally, some keys and indexes have been standardized between the content and archive databases.\nIMPORTANT: these database structure changes may cause compatibility issues with custom solutions that use direct SQL queries against the modified tables. This particularly applies to queries, stored procedures, views, and integrations referencing renamed columns, the removed WFLogs view, or assuming that identifiers are stored as INT.\nBefore upgrading, it is recommended to review custom solutions and adjust them to the new database structure.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "644c0e11affa0a19e9fe0204e6d33f5239b15b4f6bda7073a4c33c63d01750ae",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4,
+    5
+  ]
+}

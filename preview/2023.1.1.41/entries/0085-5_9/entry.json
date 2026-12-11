@@ -1,0 +1,111 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Privileges to manage BPS groups",
+  "section": "5.9",
+  "sectionTitle": "Privileges to manage BPS groups",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    295,
+    296,
+    297,
+    298,
+    299
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0085-5_9",
+  "title": "WEBCON BPS has been enhanced with a new mechanism that allows users with no global administrator privileges to manage BPS groups. Expanding the system with additional roles of…",
+  "plainTextOriginal": "WEBCON BPS has been enhanced with a new mechanism that allows users with no global administrator privileges to manage BPS groups. Expanding the system with additional roles of BPS groups administrator and BPS group owner constitutes a significant change in this regard.\nBPS groups administrator\nThis privilege is granted to individual users by the system administrator. BPS group administrators can be added by selecting System settings → Global parameters → BPS users and groups list and opening the BPS groups tab in WEBCON BPS Designer Desk.\nA user who has been granted that privilege can freely manage BPS groups from WEBCON BPS Portal. This is possible by going to the Admin Panel and selecting the node User management → BPS groups.\nBPS group administrator can add, delete, and edit new/existing groups. All they need to do is click on the desired group or select the Add button from the top menu.\nOnly system administrators can view BPS groups administrators via the dedicated control in the top menu. They can also add new BPS groups administrators from here.\nAny changes in this regard are directly visible in WEBCON BPS Designer Studio after the synchronization and refreshing the window.\nBPS group owner\nIn the context of a BPS group, the ability to define not only its administrator, but also owner has been added. The group owner can edit the group (e.g. rename it), add and delete its members, add more owners, but – unlike the administrator – they cannot create or delete groups.\nGroup owner configuration is available from the aforementioned BPS groups tab in WEBCON BPS Designer Studio. Any system user can be granted this privilege.\nBPS group owner can also be defined by system administrator or BPS group administrator from Portal. This configuration is available by following the path: Administration → User management → BPS groups. The Group owner will be the person indicated in the corresponding section of the Edit group window.\nExporting/Importing BPS group owners\nOne of the new features is the possibility of exporting and importing BPS group owners.\nIf a BPS group has certain privileges to a process, and such a process is exported and subsequently imported into the target environment, information about the BPS group, including its Owner, will also be transferred.\nFor this to happen, the following two boxes must be checked in the dedicated wizard: Do you want to overwrite security settings? and Import BPS groups?.\nOnce the process has been correctly imported in the target environment, the imported group will appear in WEBCON BPS Portal under Admin Panel → Users management → BPS groups, along with information about its Owner.\nNote: information about BPS group members is not imported into the target environment, even if these members were previously defined.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 295,
+      "bbox": [
+        108.06999969482422,
+        293.3599853515625,
+        532.0899658203125,
+        579.1599731445312
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 296,
+      "bbox": [
+        111.52999877929688,
+        76.79998779296875,
+        529.0499877929688,
+        238.0
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 296,
+      "bbox": [
+        232.5,
+        311.29998779296875,
+        408.1499938964844,
+        502.78997802734375
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 296,
+      "bbox": [
+        129.82000732421875,
+        575.8499755859375,
+        510.5500183105469,
+        678.0499877929688
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 297,
+      "bbox": [
+        202.97999572753906,
+        213.32000732421875,
+        437.6400146484375,
+        380.3199768066406
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 297,
+      "bbox": [
+        231.77999877929688,
+        468.3799743652344,
+        408.8800048828125,
+        736.9099731445312
+      ]
+    },
+    {
+      "file": "images/image-007.png",
+      "page": 298,
+      "bbox": [
+        128.82000732421875,
+        244.34002685546875,
+        511.8000183105469,
+        483.3399963378906
+      ]
+    },
+    {
+      "file": "images/image-008.png",
+      "page": 298,
+      "bbox": [
+        121.56999969482422,
+        567.4000244140625,
+        518.75,
+        761.75
+      ]
+    }
+  ],
+  "imageCount": 8,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d94807bee33761b58b864208bea9d4075a9bbd57b5dd928dff2fdb3cae141e25",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

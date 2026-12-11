@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    130
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0037-6_2",
+  "title": "Fixed mass notification delivery so that users without a Portal profile (never logged in) also receive mass notifications unless they have explicitly opted out.",
+  "plainTextOriginal": "• Fixed mass notification delivery so that users without a Portal profile (never logged in) also receive mass notifications unless they have explicitly opted out.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "39f44e9c0077797741e91fb14f12edb8b3e2c0ff91def48b67736b3e5f4dcbc7",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=6501d3e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

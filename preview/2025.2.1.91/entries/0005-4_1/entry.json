@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    150
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0005-4_1",
+  "title": "Updated the appearance of file-type icons in the attachments panel. The new icons align with the Microsoft Fluent UI system.",
+  "plainTextOriginal": "• Updated the appearance of file-type icons in the attachments panel. The new icons align with the Microsoft Fluent UI system.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "93d31d66da77da4d6ada20a41a68ba5bfaf9a9d0fcd491b5af2b365a0977c2e5",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=612d3b8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.8",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0038-5_8",
+  "title": "Fixed an issue preventing a partially configured IF THEN business rule from being saved if it contained a GET ATTACHMENTS function. • Fixed the \"Test\" feature for business rules…",
+  "plainTextOriginal": "• Fixed an issue preventing a partially configured IF THEN business rule from being saved if it contained a GET ATTACHMENTS function. • Fixed the \"Test\" feature for business rules containing the DATA SOURCE VALUE function that used an unsaved parameter.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1623a962f146f7e9c256b143050874da493bf96597350710acf6c1b6f9c3ef8d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

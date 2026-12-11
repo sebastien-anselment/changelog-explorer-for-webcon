@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    164
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0118-6_2",
+  "title": "Improved the display of numerical data in the Chart report view. After the change, numbers are correctly rounded according to the configuration and there are no duplicate values…",
+  "plainTextOriginal": "• Improved the display of numerical data in the Chart report view. After the change, numbers are correctly rounded according to the configuration and there are no duplicate values on the Y-axis.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0f6a010c4abff2793bf749ac6b93c3273957ede86128722f64066b9c8272df6f",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    51
+  ]
+}

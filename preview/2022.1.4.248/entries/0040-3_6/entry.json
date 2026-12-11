@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "3.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    78
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.6",
+  "entryKey": "0040-3_6",
+  "title": "Fixed how the Empty function works in process business rules. If a rule was configured to return a specific data type, the lowest possible value was set instead of the \"empty\"…",
+  "plainTextOriginal": "• Fixed how the Empty function works in process business rules. If a rule was configured to return a specific data type, the lowest possible value was set instead of the \"empty\" value (0 for Decimal, 0001-01-01 for Date). It will now be possible to set an \"empty\" value and thus \"clear\" fields using such rules.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4976c42014b3af299a68c26a0710cd669a7c80f8fa65b1f8254e33fb7954b00e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

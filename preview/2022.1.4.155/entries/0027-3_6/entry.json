@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.155",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "3.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.6",
+  "entryKey": "0027-3_6",
+  "title": "Fixed and issue with a form rule based on a business rule where the EMPTY value was treated as '0' when compared to a numeric form field value.",
+  "plainTextOriginal": "• Fixed and issue with a form rule based on a business rule where the EMPTY value was treated as '0' when compared to a numeric form field value.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ef3db4698732447671a2a37eb4cb3a701f4d9498b7372ca8208e65d4aa18e72d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

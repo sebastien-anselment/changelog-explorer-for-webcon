@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    248
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0028-6_2",
+  "title": "Fixed a bug that prevented dashboards with the Application supervisor widget from opening due to missing translations for the supervisor's name.",
+  "plainTextOriginal": "• Fixed a bug that prevented dashboards with the Application supervisor widget from opening due to missing translations for the supervisor's name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "464e494f0d5e63cbd57eb1aad96851383069d09b5a8b2369ae6e1aea504705bb",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=b4b4adb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

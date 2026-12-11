@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 40,
+  "pages": [
+    244
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0177-6_2",
+  "title": "Fixed incorrect system behavior when saving custom folder visibility settings. Due to a bug, newly granted folder access permissions were removed after clicking the Save button.…",
+  "plainTextOriginal": "• Fixed incorrect system behavior when saving custom folder visibility settings. Due to a bug, newly granted folder access permissions were removed after clicking the Save button. These permissions were then restored after adding and saving permissions for other users or groups.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "aeb3863809305ded30fd62c8249d7a3614068c294fd59dba468153db3bec9fcc",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    47
+  ]
+}

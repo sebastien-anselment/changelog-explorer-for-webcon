@@ -1,0 +1,38 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Setting the sort option other than in the data source",
+  "section": "3.20",
+  "sectionTitle": "Setting the sort option other than in the data source",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    316,
+    317
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.20",
+  "entryKey": "0034-3_20",
+  "title": "For form fields and columns of the item list that make use of a data source to provide values (choice field, choice tree, data row, data table, graph, item list: data row, choice…",
+  "plainTextOriginal": "For form fields and columns of the item list that make use of a data source to provide values (choice field, choice tree, data row, data table, graph, item list: data row, choice list, search option, Autocomplete, choice tree) it is now possible to define sorting different than in the data source configuration. This functionality is available by selecting the \"Override sort\" option in the form field settings.\nAfter marking the “Override sort” option, which is inactive by default, the user can select columns available in the data source as well as the sequence the columns will be sorted. By pressing the \"+\" button, the user can add another sort level and by using the \"arrow\" icon, the user can change the sort level. The user has the possibility to select a few columns of the data source according to which the data will be sorted.\nBy applying the \"Test\" button the user can check the configured sort (data is returned in the set order).\nDepending on the data source type, the sort is carried out in the data source or in WEBCON BPS system.\nThe sort settings will not be available for the sources for which the sort sequence cannot be changed in the form field settings, for example, SQL or Oracle database. Also, sorting in the form field settings is not available for connections.\nIf the data source column that has been used for the form field sort settings is removed in some way, WEBCON BPS Portal will display an error on the form. After refreshing the form field settings, the name of the deleted column will be empty - in such a case, you should choose a different one or completely remove it from the sorting settings.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 316,
+      "bbox": [
+        104.9000015258789,
+        521.9969482421875,
+        541.8800048828125,
+        758.626953125
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b66afeaf5c80737fc5cfbdf9ca5ef3886d464362512830ed7d37ebba6d4728f1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

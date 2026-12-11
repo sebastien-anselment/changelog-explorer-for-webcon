@@ -1,0 +1,31 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Rules",
+  "section": "5.24",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    303,
+    304
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.24",
+  "entryKey": "0092-5_24",
+  "title": "The variables library available in the rules editor now includes a new context variable, {PORTALADDRESS} (in JavaScript mode, it is accessible under the",
+  "plainTextOriginal": "• The variables library available in the rules editor now includes a new context variable, {PORTALADDRESS} (in JavaScript mode, it is accessible under the\nname GetPortalAddress). The variable returns the currently set full Portal address, ending with a slash character (/).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "990934fca05f38dfed8932a30de749b42f6c700cf5e44477dfb0cdbd520e23e0",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38,
+    39
+  ]
+}

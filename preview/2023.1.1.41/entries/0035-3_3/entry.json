@@ -1,0 +1,37 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    255
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0035-3_3",
+  "title": "Fixed the layout of the Choice field window when choosing multiple values – it will no longer cover up the search field. Added verification which will check the length of the…",
+  "plainTextOriginal": "• Fixed the layout of the Choice field window when choosing multiple values – it will no longer cover up the search field. Added verification which will check the length of the data to verify whether it will fit into the target column – instead of cutting off the value, the user will receive a notification about exceeding the limit.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 255,
+      "bbox": [
+        131.25,
+        380.41998291015625,
+        523.5,
+        442.66998291015625
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9afc087683c496012de938719879f5ef4ca92ab3a60b91b4a8a14d50ea8a52b3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "6.8",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    341
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0389-6_8",
+  "title": "Fixed an issue that occurred when attempting to delete configuration elements (e.g. paths, steps) that were used in the configuration of Outlook Add-in tiles. Deleting such an…",
+  "plainTextOriginal": "• Fixed an issue that occurred when attempting to delete configuration elements (e.g. paths, steps) that were used in the configuration of Outlook Add-in tiles. Deleting such an element will cause the given value to be cleared in the tile configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d2bd6e99f7dbe40004fde36e0406e7155d37f3b393745f93bf9b136fdbc1d0ea",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

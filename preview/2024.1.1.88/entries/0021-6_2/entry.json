@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    110
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0021-6_2",
+  "title": "Optimized search for users whose data is no longer available in the system but who have been assigned tasks. In this case, once the form is accessed, such users will be searched…",
+  "plainTextOriginal": "• Optimized search for users whose data is no longer available in the system but who have been assigned tasks. In this case, once the form is accessed, such users will be searched by BpsId.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9db54dedb8e4736236f40e26a9e6682827425e62dd455126188501e084f35cba",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

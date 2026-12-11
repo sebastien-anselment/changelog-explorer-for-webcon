@@ -1,0 +1,50 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Changed author of related workflows (MailApproval)",
+  "section": "4.3",
+  "sectionTitle": "Changed author of related workflows (MailApproval)",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    278
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0032-4_3",
+  "title": "The information recorded in the instance History when a path transition has occurred via the MailApproval functionality has been changed. The full information in this case will…",
+  "plainTextOriginal": "The information recorded in the instance History when a path transition has occurred via the MailApproval functionality has been changed. The full information in this case will now read “path transition – mail approval”.\nAdditionally, if such a path transition using the MailApproval command triggers a subworkflow as a result of executing an action configured on the path, the user who went through the path will be shown as the author of such a change in the related workflow’s History. Previously this was always the WebCon Workflow Service. The information “path transition – other workflow” will also be displayed there.\nThe change relates to starting/modifying related workflows using the actions: Start a subworkflow, Start a subworkflow (SQL), Move workflow (SQL), Update related workflow instance, and Add attachment to another workflow instance.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 278,
+      "bbox": [
+        125.14999389648438,
+        265.4580078125,
+        292.3999938964844,
+        498.7080078125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 278,
+      "bbox": [
+        302.1499938964844,
+        341.9580078125,
+        469.3999938964844,
+        499.4580078125
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "05f2aee0946f76841a3617f9b4318a51f219f3bd7574d2fe73ec3a02a5848dab",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

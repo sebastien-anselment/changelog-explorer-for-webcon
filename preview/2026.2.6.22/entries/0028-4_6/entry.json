@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "4.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0028-4_6",
+  "title": "Fixed an issue with the GROUP MEMBERS rule used in the data source filter of a Person or group form field. As a result of the issue, the rule did not return users belonging to…",
+  "plainTextOriginal": "• Fixed an issue with the GROUP MEMBERS rule used in the data source filter of a Person or group form field. As a result of the issue, the rule did not return users belonging to the specified group, even though the group had members.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5ea03daa19182ddb68ea7d2328e522522482d773d2307b58ffb2482a44e0fb77",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=992644e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

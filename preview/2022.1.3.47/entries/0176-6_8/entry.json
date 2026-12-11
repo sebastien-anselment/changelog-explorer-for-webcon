@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.8",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    235
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0176-6_8",
+  "title": "Fixed the erroneous list of completed user tasks indexed in the SOLR index.",
+  "plainTextOriginal": "• Fixed the erroneous list of completed user tasks indexed in the SOLR index.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "535b30a09e3bb371d04e0682fa0bc640e1b66f3d9f5195f3a11431feb510dc40",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

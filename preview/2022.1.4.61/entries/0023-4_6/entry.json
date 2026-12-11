@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.61",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "4.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    147
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0023-4_6",
+  "title": "Fixed the context menu in Rules that is accessed via the Ctrl + Space shortcut. The values in the menu will be displayed in the correct order.",
+  "plainTextOriginal": "• Fixed the context menu in Rules that is accessed via the Ctrl + Space shortcut. The values in the menu will be displayed in the correct order.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a13ef141fc10e609a939147ee31164aa3eb23829ea3bf8624c61d325089d6803",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

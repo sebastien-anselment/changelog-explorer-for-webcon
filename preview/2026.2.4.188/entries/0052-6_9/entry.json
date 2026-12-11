@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "6.9",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    37
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0052-6_9",
+  "title": "Fixed an issue in the recalculation of the visibility of form fields nested in grouping form fields. Because of the bug, some of the form fields placed in a Group or on a Tab…",
+  "plainTextOriginal": "• Fixed an issue in the recalculation of the visibility of form fields nested in grouping form fields. Because of the bug, some of the form fields placed in a Group or on a Tab panel were not displayed on the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "626912bb8761acd1ee715850f1f14d67201902a67966e54b60f6a9e59784c12b",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=e4e4eeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

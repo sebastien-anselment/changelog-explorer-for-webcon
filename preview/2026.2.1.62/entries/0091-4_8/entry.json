@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Mobile app",
+  "section": "4.8",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    86
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.8",
+  "entryKey": "0091-4_8",
+  "title": "Added a mechanism that blocks logging into Portal after a user enters an incorrect PIN five times in a row. This change applies to the Portal connection edition in mobile device…",
+  "plainTextOriginal": "• Added a mechanism that blocks logging into Portal after a user enters an incorrect PIN five times in a row. This change applies to the Portal connection edition in mobile device browsers.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "220326e6ddc6706e94db5b50f604ed0ca2629151f34ed69b3035b43a82b3c3b1",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

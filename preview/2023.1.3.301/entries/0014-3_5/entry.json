@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.301",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "3.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    19
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0014-3_5",
+  "title": "Fixed a bug that resulted in doubling the execution of the SQL procedure in the course of the Change value of single field action. The implemented fix prevents queries utilizing…",
+  "plainTextOriginal": "• Fixed a bug that resulted in doubling the execution of the SQL procedure in the course of the Change value of single field action. The implemented fix prevents queries utilizing SQL connections from sending excessive query to database.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a5c0d2c4963c5ae020fe3c605774d59538964608589f3a4d9c9dd4c913f603a3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 46,
+  "pages": [
+    173
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0232-6_3",
+  "title": "Improved the display of the values used to fill the Choice fields (Autocomplete, Popup search window). After the change, the values are correctly aligned horizontally.",
+  "plainTextOriginal": "• Improved the display of the values used to fill the Choice fields (Autocomplete, Popup search window). After the change, the values are correctly aligned horizontally.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8a2292253678dbb7d6fe584ac2f6069ebd0af8e07662e1d6bf926b7eaeebe322",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    60
+  ]
+}

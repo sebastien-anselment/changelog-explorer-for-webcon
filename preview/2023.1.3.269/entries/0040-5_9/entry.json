@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.269",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "5.9",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    37
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0040-5_9",
+  "title": "Fixed the issue with updating SDK packages containing files for Portal and service environments. Now, files that do not exist in a package are correctly removed, regardless of…",
+  "plainTextOriginal": "• Fixed the issue with updating SDK packages containing files for Portal and service environments. Now, files that do not exist in a package are correctly removed, regardless of the environment.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "45540bfca5d4f6c9cc2853a3e1f16c584f8bbdf40e5bb352eff41074ec4e05fe",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    228
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0188-6_6",
+  "title": "Fixed an issue that occurred when using SELECT VALUES and GET ROW functions on an Item list that contained no valid columns.",
+  "plainTextOriginal": "• Fixed an issue that occurred when using SELECT VALUES and GET ROW functions on an Item list that contained no valid columns.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "73631dd7e24ff81e09c15d39c7af541055f9de3b780de11de7a305ce097c8c94",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

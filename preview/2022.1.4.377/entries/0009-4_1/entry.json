@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.377",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    30
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0009-4_1",
+  "title": "Disabled execution in a transaction of an SQL script that removes items from the AutomationSessionExecutions table during system migration.",
+  "plainTextOriginal": "• Disabled execution in a transaction of an SQL script that removes items from the AutomationSessionExecutions table during system migration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a262b4a1cc3cef7f8da00ed7b80cd1bc3d0431a8f7c45ab090e6472d5cf031af",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

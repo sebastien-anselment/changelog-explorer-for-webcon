@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 41,
+  "pages": [
+    177
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0274-6_4",
+  "title": "Fixed a bug that occurred when configuring the Send custom email action without a defined Template in a Global automation.",
+  "plainTextOriginal": "• Fixed a bug that occurred when configuring the Send custom email action without a defined Template in a Global automation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b9b2233518f47fbd4f0b6c457c0fe546cd13aa240eac44a1cd04a9bf908bf829",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    64
+  ]
+}

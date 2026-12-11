@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.3",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    127
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0042-4_3",
+  "title": "As a result of modification to the reports and Report Tiles configuration on application dashboards, it is no longer possible to create links to existing application reports on…",
+  "plainTextOriginal": "• As a result of modification to the reports and Report Tiles configuration on application dashboards, it is no longer possible to create links to existing application reports on dashboards (application reports and dashboard reports are now created independently). In addition, it is not possible to create Private report views from the dashboard. During the process of upgrading to the latest version, the configuration of all reports and Report Tiles visible on the application dashboards will be changed in such a way that a copy of the original report configuration and the appropriate data source for the report or Report Tile will be created within the dashboard. Note, however, that the Private views configuration will not be copied during the system upgrade.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "998ad7e97184de2078110494c18333b5848c4f97eea2ae5a54694e129845b4f0",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

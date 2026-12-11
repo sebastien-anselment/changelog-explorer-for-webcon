@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 49,
+  "pages": [
+    326
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0183-6_2",
+  "title": "Fixed an error that suggested incorrectly that a Report has unsaved changes. Saving such a faulty Report would reset its column configuration.",
+  "plainTextOriginal": "• Fixed an error that suggested incorrectly that a Report has unsaved changes. Saving such a faulty Report would reset its column configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f11882eca9ed8bf467653cf8b6487953cc38eb0900523a2089f8d7e1e16d7940",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

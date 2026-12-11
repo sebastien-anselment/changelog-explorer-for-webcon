@@ -1,0 +1,38 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "4.3",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    158,
+    159
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0016-4_3",
+  "title": "Changed appearance of drop-down lists in Portal. A highly transparent, slightly visible hover with Portal theme text color is displayed on the active element background.",
+  "plainTextOriginal": "• Changed appearance of drop-down lists in Portal. A highly transparent, slightly visible hover with Portal theme text color is displayed on the active element background.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 159,
+      "bbox": [
+        131.25,
+        91.29600524902344,
+        382.5350341796875,
+        307.326171875
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0e100a5a73092f8530acfbeae0d90e71086da506f33d56ef2b40f556e5317cca",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

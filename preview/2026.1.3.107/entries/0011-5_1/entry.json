@@ -1,0 +1,50 @@
+{
+  "build": "2026.1.3.107",
+  "categoryOriginal": "New features",
+  "componentOriginal": "LDAP Directory",
+  "section": "5.1",
+  "sectionTitle": "LDAP Directory",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    177
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0011-5_1",
+  "title": "It is now possible to create a new connection type and data source – LDAP Directory. It enables retrieving filtered employee data directly from an LDAP directory, allowing the…",
+  "plainTextOriginal": "It is now possible to create a new connection type and data source – LDAP Directory. It enables retrieving filtered employee data directly from an LDAP directory, allowing the system to use this data without storing sensitive information in the WEBCON database.\nThe Search base of the data source is the same as the Base DN in the selected LDAP Directory connection.\nAvailable Scopes are: Object, One level and Subtree.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 177,
+      "bbox": [
+        104.89999389648438,
+        183.8199920654297,
+        581.0999755859375,
+        347.6199951171875
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 177,
+      "bbox": [
+        104.89999389648438,
+        423.7010192871094,
+        581.0999755859375,
+        744.551025390625
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bb66641bb2a26e3c64ea7c30bf977fee0f46f92e7b36797f3a6edb64b08e291c",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/393?q=34eba1e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

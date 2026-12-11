@@ -1,0 +1,38 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "4.7",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    162,
+    163
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0025-4_7",
+  "title": "Added support for CORS (Cross-Origin Resource Sharing) in WEBCON BPS. In the configuration of Applications with API access (in the BPS Portal Admin Panel), if Implicit grant is…",
+  "plainTextOriginal": "• Added support for CORS (Cross-Origin Resource Sharing) in WEBCON BPS. In the configuration of Applications with API access (in the BPS Portal Admin Panel), if Implicit grant is chosen as the Authentication type - the entire list of\nAuthorized redirect URIs will be added to the CORS policy as allowed origins.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 163,
+      "bbox": [
+        131.25,
+        91.29598999023438,
+        512.25,
+        220.29598999023438
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f6d74a4aeac8d67bf1605d5fd66effd4d23f71f5e396d16a2c6667fc65e57dd5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

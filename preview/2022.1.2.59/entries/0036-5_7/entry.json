@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.7",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    262
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0036-5_7",
+  "title": "If an action is configured whose type isn't compatible with the given trigger, the error message should now display this action's name and ID. • Expanded the logging for Exchange…",
+  "plainTextOriginal": "• If an action is configured whose type isn't compatible with the given trigger, the error message should now display this action's name and ID. • Expanded the logging for Exchange actions - the logs will contain info about users for whom an event was created in the calendar, as well as information about users and e-mail addresses that could not be found.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a0df9fb72220f0920eaeaf9fd2fcc6d75523dd3ee02979422aa75991dcf05011",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

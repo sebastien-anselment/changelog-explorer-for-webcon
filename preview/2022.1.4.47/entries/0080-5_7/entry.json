@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.7",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0080-5_7",
+  "title": "Fixed an issue that caused a Business rule to load the incorrect parameter type, e.g. it would treat a decimal-type parameter as text.",
+  "plainTextOriginal": "• Fixed an issue that caused a Business rule to load the incorrect parameter type, e.g. it would treat a decimal-type parameter as text.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "658b35c58083c28c70d56699d8c35318fd6c0cf309150c91b75d2e4da4f6b69a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

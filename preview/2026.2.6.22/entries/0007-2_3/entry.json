@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.3",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    4
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0007-2_3",
+  "title": "The following component has been updated: - fast-uri to version 3.1.9, due to the vulnerability patches: - CVE-2026-110725, CWE-41…",
+  "plainTextOriginal": "• The following component has been updated: - fast-uri to version 3.1.9, due to the vulnerability patches: - CVE-2026-110725, CWE-41 - https://snyk.io/vuln/SNYK-JS-FASTURI-21279301, - CVE-2026-110306, CWE-172 - https://snyk.io/vuln/SNYK-JS-FASTURI- 21279303, - CVE-2026-110180, CWE-1284 - https://snyk.io/vuln/SNYK-JS-FASTURI- 21279304, - CVE-2026-110095, CWE-41 - https://snyk.io/vuln/SNYK-JS- FASTURI-21279306.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cd65b2203ef678958d70d9223b8960f397b92463513e49b429af487e6c2a2e0a",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=992644e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

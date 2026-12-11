@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.105",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    234
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0004-3_1",
+  "title": "Fixed a bug that occurred when updating environments from version 2023, which in some cases caused the update script to fail (7335). The problem was related to, among other…",
+  "plainTextOriginal": "• Fixed a bug that occurred when updating environments from version 2023, which in some cases caused the update script to fail (7335). The problem was related to, among other things, updating report view translations and a large number of reports on dashboards.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8d06c54f9de0ab190dd6aa520043bb386805d8e78dfbb5afb85f2296cfc2d722",
+  "releaseDate": "2025-02-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

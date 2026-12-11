@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.61",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    147
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0022-4_5",
+  "title": "Fixed an issue with the Generate/Update a Word file action - the issue occurred when the template used in the action was edited at the form level, this led to some fields used in…",
+  "plainTextOriginal": "• Fixed an issue with the Generate/Update a Word file action - the issue occurred when the template used in the action was edited at the form level, this led to some fields used in the template not working correctly during document generation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "064e1db57153105b2768610b114ff290a09408a23f2f704dc968e5304f23eb6c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

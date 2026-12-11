@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 25,
+  "pages": [
+    328
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0212-6_3",
+  "title": "Fixed the centering of Yes/No choice fields (i.e. checkboxes) on Item lists.",
+  "plainTextOriginal": "• Fixed the centering of Yes/No choice fields (i.e. checkboxes) on Item lists.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bfca0fc6075f6cf422d211c5e97b305b2bc561b927f846c49a3da9933a359fbb",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

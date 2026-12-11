@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.99",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    185
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0021-4_2",
+  "title": "Fixed a bug that prevented the correct validation of form fields in case of their large number on the form, which was supported by the message \"Error during saga execution\".",
+  "plainTextOriginal": "• Fixed a bug that prevented the correct validation of form fields in case of their large number on the form, which was supported by the message \"Error during saga execution\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a6f1f6ba5f6dd12956dd6b1f6114e01da9760532822e3bead73a5b8ec14bab33",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/215?q=4a8ab29",
+  "changelogUrlType": "original"
+}

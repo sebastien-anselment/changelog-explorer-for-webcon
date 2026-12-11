@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.269",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    35
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0020-5_2",
+  "title": "Fixed an error that occurred when opening the instance History in a language that uses the minus sign (U+2212) as a prefix for negative numbers instead of the regular…",
+  "plainTextOriginal": "• Fixed an error that occurred when opening the instance History in a language that uses the minus sign (U+2212) as a prefix for negative numbers instead of the regular hyphen-minus (U+002D). This applies to languages such as Swedish, Finnish, Croatian, Norwegian, and Lithuanian.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dad31dc41e8f370e5000c5a4b15e3779c3de39dfde20c2a7aeaeee052ce847eb",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

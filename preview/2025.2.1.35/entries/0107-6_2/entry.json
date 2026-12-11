@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 33,
+  "pages": [
+    204
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0107-6_2",
+  "title": "Fixed a bug that allowed users to save a report even when a column used in the coloring condition of another column was hidden. A validation error message is now displayed in…",
+  "plainTextOriginal": "• Fixed a bug that allowed users to save a report even when a column used in the coloring condition of another column was hidden. A validation error message is now displayed in such cases.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b8daa35a2b9bd7f51ec25d597cc97e4702ea6fcdaf6ab39fbdad113db5847994",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

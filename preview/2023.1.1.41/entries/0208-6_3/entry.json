@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 21,
+  "pages": [
+    328
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0208-6_3",
+  "title": "Fixed an error on the form which occurred when attempting to perform some operation on an Item list after an unsuccessful Validate form action.",
+  "plainTextOriginal": "• Fixed an error on the form which occurred when attempting to perform some operation on an Item list after an unsuccessful Validate form action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4e0634f35dd3255e6909d1ee032792278ebbcdbe0554441701cfd7b9ea550704",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

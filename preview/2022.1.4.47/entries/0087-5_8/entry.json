@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "5.8",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0087-5_8",
+  "title": "Fixed a connection error to the database that occurred when the connection string contained a non-standard port before the SQL server name and was also separated with a space.",
+  "plainTextOriginal": "• Fixed a connection error to the database that occurred when the connection string contained a non-standard port before the SQL server name and was also separated with a space.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "98d0b17cd4a50b1ac0decd531b56a8b09ff85675d1072e5989b6cd6551431287",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

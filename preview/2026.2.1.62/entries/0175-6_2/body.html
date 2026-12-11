@@ -1,0 +1,1 @@
+<p>Fixed server-side required-field validation for Yes/No choice form field. An empty value for this type of field is now stored in the database as <strong>NULL</strong> instead of <strong>FALSE</strong>. As a result, required-field validation works correctly when the field does not yet have a stored value, for example because it was not visible in previous workflow steps.</p>

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    70
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0013-5_2",
+  "title": "Fixed a bug that caused a Substitute to see in the My tasks section and in reports instances from processes that had the Working on behalf of another user option disabled.",
+  "plainTextOriginal": "• Fixed a bug that caused a Substitute to see in the My tasks section and in reports instances from processes that had the Working on behalf of another user option disabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "66ba44793790e4477aa3334dea3d2a1efb120aacddc76944eba6c49ff9eb9c27",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

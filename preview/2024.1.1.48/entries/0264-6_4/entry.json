@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 31,
+  "pages": [
+    176
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0264-6_4",
+  "title": "Fixed an error that prevented accessing the configuration window of an automation defined under the For each operator in a cloned workflow.",
+  "plainTextOriginal": "• Fixed an error that prevented accessing the configuration window of an automation defined under the For each operator in a cloned workflow.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1de68381610ba63cafbdbe06271736a59347240c79ce85732cb678df3f00bbfc",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    63
+  ]
+}

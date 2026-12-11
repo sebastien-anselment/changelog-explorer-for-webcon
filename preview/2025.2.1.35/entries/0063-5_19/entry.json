@@ -1,0 +1,40 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Rules",
+  "section": "5.19",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    199
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.19",
+  "entryKey": "0063-5_19",
+  "title": "Additional placeholders have been introduced for the CONCAT and IS IN functions, making it easier to insert new values anywhere in an expression while editing it. It has also…",
+  "plainTextOriginal": "• Additional placeholders have been introduced for the CONCAT and IS IN functions, making it easier to insert new values anywhere in an expression while editing it. It has also been made possible to change the orientation of expressions created with these functions – the user can now switch between vertical and horizontal layout of the expression.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 199,
+      "bbox": [
+        131.25,
+        530.7720336914062,
+        394.5367736816406,
+        680.79296875
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bf8f60522716db64f0436b246d8944b6f77173963aabb72088cf51cbfb99139a",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    36
+  ]
+}

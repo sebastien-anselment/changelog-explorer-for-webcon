@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 30,
+  "pages": [
+    176
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0263-6_4",
+  "title": "Added additional information to the message displayed when an error occurs while testing a rule containing the SQL COMMAND function.",
+  "plainTextOriginal": "• Added additional information to the message displayed when an error occurs while testing a rule containing the SQL COMMAND function.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "70850408b8ce1acae04f0df3e31f64b7aa6c63c10e78b54d42aad0243a863e4b",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    63
+  ]
+}

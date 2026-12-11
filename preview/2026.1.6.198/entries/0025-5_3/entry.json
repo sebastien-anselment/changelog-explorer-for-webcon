@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    129
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0025-5_3",
+  "title": "NOTE: adding the new authentication method makes it possible to preserve connectivity with the SharePoint platform after Microsoft retires legacy client authentication for…",
+  "plainTextOriginal": "• NOTE: adding the new authentication method makes it possible to preserve connectivity with the SharePoint platform after Microsoft retires legacy client authentication for SharePoint Online on May 1, 2026.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7e641d5ae5841e18c21102c3926c11b5359be96a7ac6e45655089b98a3eaddc3",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=6501d3e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Timers replace Timeouts and related functional changes",
+  "section": "4.1",
+  "sectionTitle": "Timers replace Timeouts and related functional changes",
+  "kind": "narrative",
+  "ordinal": 2,
+  "pages": [
+    276,
+    277
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0030-4_1",
+  "title": "The latest system release introduces numerous changes and improvements to the operation of Timers (formerly known as Timeouts). Among other things, it is now possible to…",
+  "plainTextOriginal": "The latest system release introduces numerous changes and improvements to the operation of Timers (formerly known as Timeouts). Among other things, it is now possible to configure timers for immediate initial activation and subsequent activations at a specified Interval, as well as to remove activated timers from related workflow instances. These changes have been made by extending and customizing the Timer details configuration window.\nAs part of the functionality, the configuration associated with the handling of validation/execution errors of timer-related actions has also been enhanced by introducing two additional parameters: Acceptable number of consecutive errors and Number of minutes to retry after error.\nAdditionally, a Test button has been added to allow users to check the planned execution dates of their configured timer via an additional Planned timer executions window. The view contains a maximum of 10 scheduled timer executions.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 277,
+      "bbox": [
+        149.3249969482422,
+        76.75,
+        491.2794189453125,
+        327.3869934082031
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 277,
+      "bbox": [
+        196.125,
+        451.1719970703125,
+        399.209716796875,
+        590.8694458007812
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1fbc7c2ea43ae65e4954fd105e0f98f7698bccba12733d62b6fb6bea2e8d8693",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11,
+    12
+  ]
+}

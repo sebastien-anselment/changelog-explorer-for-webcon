@@ -1,0 +1,27 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Data sources",
+  "section": "5.23",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    318,
+    319
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.23",
+  "entryKey": "0101-5_23",
+  "title": "A new option named Validate Connection was added for Oracle database connections. Toggling this checkbox will add the \"ValidateConnection=true\" parameter to the Oracle connection…",
+  "plainTextOriginal": "• A new option named Validate Connection was added for Oracle database connections. Toggling this checkbox will add the \"ValidateConnection=true\" parameter to the Oracle connection string. Thanks to this, connections from the connection pool will be validated before being used. In cases where the connection is lost (e.g. through proxy) it will not cause an error, but a new connection will be opened\ninstead.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4b2a5ee5d24d6995cf6f490a3b188a0af43bc9c297d52cdfe17d9c989bdc559a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

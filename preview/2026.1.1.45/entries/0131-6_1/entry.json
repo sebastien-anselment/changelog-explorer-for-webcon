@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    240
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0131-6_1",
+  "title": "Fixed the Import-Export mechanism bug, which caused incorrect values for archive and attachment databases to be inserted when importing applications via API.",
+  "plainTextOriginal": "• Fixed the Import-Export mechanism bug, which caused incorrect values for archive and attachment databases to be inserted when importing applications via API.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "42d60bb22403f9621ba4106c4e8642646c6bd2c1978e4791fcdd32b46ce9b17e",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43
+  ]
+}

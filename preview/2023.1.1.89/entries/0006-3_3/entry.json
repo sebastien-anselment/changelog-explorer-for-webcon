@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.89",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Add-In",
+  "section": "3.3",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    235
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0006-3_3",
+  "title": "The title of an Email notification received in Outlook Add-In when delegating a task now contains instance ID.",
+  "plainTextOriginal": "• The title of an Email notification received in Outlook Add-In when delegating a task now contains instance ID.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f120c9969b90f6fb6eae9945606df1131ab00d7c74eb16cef65a15d388e92d8d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/195?q=7a0fa7e",
+  "changelogUrlType": "original"
+}

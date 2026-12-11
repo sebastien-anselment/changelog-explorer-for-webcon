@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.89",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    237
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0025-4_2",
+  "title": "Fixed a bug that caused a blank value to be duplicated in an Item list column of the Choice field type when a filtering rule was configured for another column of that List.",
+  "plainTextOriginal": "• Fixed a bug that caused a blank value to be duplicated in an Item list column of the Choice field type when a filtering rule was configured for another column of that List.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b78b28b53421f3ffebfc54b0107439929e1963c79cb870fc5f469c59f60a1167",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/195?q=7a0fa7e",
+  "changelogUrlType": "original"
+}

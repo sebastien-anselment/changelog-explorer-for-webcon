@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.289",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "3.3",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    90
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0007-3_3",
+  "title": "Fixed an OCR verification error on the form, where users could click form field suggestions before the image was fully loaded. A safeguard was introduced to block interaction…",
+  "plainTextOriginal": "• Fixed an OCR verification error on the form, where users could click form field suggestions before the image was fully loaded. A safeguard was introduced to block interaction until loading is complete.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "52451e52bb6c2c578a300fd25c47bbe5f7a69b15c7028370243f6f08ded64c61",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/391?q=7469193",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

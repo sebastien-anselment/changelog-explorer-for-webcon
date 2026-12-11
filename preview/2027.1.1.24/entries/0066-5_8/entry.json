@@ -1,0 +1,31 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.8",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    20,
+    21
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0066-5_8",
+  "title": "Added support for processing attachment content as streams in the Plugin packages module. Attachment content can now be loaded directly into a stream created by the developer…",
+  "plainTextOriginal": "• Added support for processing attachment content as streams in the Plugin packages module. Attachment content can now be loaded directly into a stream created by the developer using the new GetContentToStreamAsync(Stream stream) method. Additionally, when adding or updating an attachment, its content can be provided as a stream and saved directly to the database without having to load it into the WEBCON process. Streams can be used with the\nAddNewAttachmentAsync and UpdateAttachmentAsync operations in the DocumentAttachmentsManager class.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "64b0324d8b649b29f420e5132ab390b9d498825dad6187996d2da17c3ea4594f",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    20,
+    21
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Plugins",
+  "section": "2.10",
+  "sectionTitle": "Plugins",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    279
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.10",
+  "entryKey": "0011-2_10",
+  "title": "SDK Project templates have been updated to Visual Studio 2022 and Standard 2.0. The sample manifest has been cleaned up. Due to SharePoint Classic installations of WEBCON BPS…",
+  "plainTextOriginal": "• SDK Project templates have been updated to Visual Studio 2022 and Standard 2.0. The sample manifest has been cleaned up. Due to SharePoint Classic installations of WEBCON BPS being discontinued, SharePoint projects will no longer be published, and the logic part of form field customizations has been removed - More information about this will be published in a separate SDK Migration document.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e0beb610a4d8869ec9140320f418c31182beacd33d018366e6d399da8acda3e1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

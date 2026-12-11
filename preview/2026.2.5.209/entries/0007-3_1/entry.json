@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Important information",
+  "section": "3.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    18
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0007-3_1",
+  "title": "Optimized the mechanism for assigning permissions to workflow instances. Read- only permissions are no longer automatically added for the Service account when it is the author or…",
+  "plainTextOriginal": "• Optimized the mechanism for assigning permissions to workflow instances. Read- only permissions are no longer automatically added for the Service account when it is the author or modifier of an instance. This reduces the number of unnecessary permission entries, including for operations executed by Timers.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ed8f5e195598ab9f1dd823d00c565947918ca57384568d3aa04b69e54e4a50e6",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=8ba438b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

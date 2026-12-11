@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    115
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0015-4_3",
+  "title": "Changed the behavior of NULL values during sorting in Data table form fields. When sorting numerical columns (ascending and descending), NULL values will always be placed at the…",
+  "plainTextOriginal": "• Changed the behavior of NULL values during sorting in Data table form fields. When sorting numerical columns (ascending and descending), NULL values will always be placed at the bottom of the table.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3ea69b74084cc3ede7f6a28eeb7303d4e53e3bc16f0cb8310080414219541072",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

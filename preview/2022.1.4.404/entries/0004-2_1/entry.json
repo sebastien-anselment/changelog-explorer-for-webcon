@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.404",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "API & SDK",
+  "section": "2.1",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    19
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "In REST API versions 4.0, 5.0, and beta, operations that add, edit, and remove attachments will now have additional protection against unauthorized checkout of instances by users…",
+  "plainTextOriginal": "• In REST API versions 4.0, 5.0, and beta, operations that add, edit, and remove attachments will now have additional protection against unauthorized checkout of instances by users that do not have privileges for such an operation. This issue occurred only when the REST API was called in the context of an application that had the parameter forceCheckout=1. This fix ensures that: - admin privileges will be verified before the checkout operation, - connections in the context of the user will require the scope: User.Elements.Admin.All lub User.Elements.Admin.<ProcGuid>, - it will no longer be possible to force checkout in the context of an application with impersonation enabled. In REST API beta version, all operations that force checkout (forceCheckout=1) and connect in the context of the application, will now have an additional scope privilege verification App.Elements.Admin.All.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d346fb1e3a97e4021caca8c4bd3f8d93652463a61af9adda74dbc4c65c641f39",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

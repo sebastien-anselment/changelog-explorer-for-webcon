@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.274",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    47
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0008-4_2",
+  "title": "Fixed an issue with displaying reports on dashboards. Previously, switching between dashboards from different content databases resulted in errors.",
+  "plainTextOriginal": "• Fixed an issue with displaying reports on dashboards. Previously, switching between dashboards from different content databases resulted in errors.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e52a208885c8cf40cf59c6ad06d93f3137d7ae26792c3a6123616ea3888d5de6",
+  "releaseDate": "2025-06-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/335?q=efde6f7",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

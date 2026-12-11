@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    339
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0364-6_6",
+  "title": "Fixed and issue with a form rule based on a business rule where the EMPTY value was treated as \"0\" when compared to a numeric form field value.",
+  "plainTextOriginal": "• Fixed and issue with a form rule based on a business rule where the EMPTY value was treated as \"0\" when compared to a numeric form field value.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c9c9d23700c5850ed8af8519db671a9540ba02feedeaa59f29b9c7d03336b25d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

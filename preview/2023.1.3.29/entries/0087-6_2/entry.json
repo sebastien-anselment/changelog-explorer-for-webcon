@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 31,
+  "pages": [
+    157
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0087-6_2",
+  "title": "Fixed a bug where setting the ASPNETCORE_ENVIRONMENT variable to \"Development\" made it impossible to run WEBCON BPS Portal.",
+  "plainTextOriginal": "• Fixed a bug where setting the ASPNETCORE_ENVIRONMENT variable to \"Development\" made it impossible to run WEBCON BPS Portal.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1de75597c5c27b7cab2d61300cde4791da8e3802d76080e8decf9a6d6c7d0e23",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

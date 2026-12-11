@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 48,
+  "pages": [
+    326
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0182-6_2",
+  "title": "Fixed an issue with the loading icon so that it displays in the correct theme color – it would sometimes display the default color before the theme settings loaded.",
+  "plainTextOriginal": "• Fixed an issue with the loading icon so that it displays in the correct theme color – it would sometimes display the default color before the theme settings loaded.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4d41fd8436064803c83f733297165f639c9e6b13f9fbe69fea34e396e44f395f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Before upgrading WEBCON BPS",
+  "section": "1.1",
+  "sectionTitle": "Before upgrading WEBCON BPS",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    186
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0003-1_1",
+  "title": "This update changes the SOLR search database structure. During the update, it will be necessary to provide the SOLR database admin's password in order to update the database and…",
+  "plainTextOriginal": "• This update changes the SOLR search database structure. During the update, it will be necessary to provide the SOLR database admin's password in order to update the database and correctly complete the update process. Depending on the size of the SOLR database, this update may take some time.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9393fb8ea83ee05b2bd72618f4be2c0ea38ffa36210aab27fda82953f3370066",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

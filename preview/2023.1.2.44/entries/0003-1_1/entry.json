@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    197
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0003-1_1",
+  "title": "It is not possible to update to the newest version from a version older than 2019 R1 or any system that has been installed using the WEBCON BPS SharePoint Classic mode. Please…",
+  "plainTextOriginal": "• It is not possible to update to the newest version from a version older than 2019 R1 or any system that has been installed using the WEBCON BPS SharePoint Classic mode. Please contact our support team to discuss the most optimal strategy for updating your environments to the newest version. Information about possible scenarios can be found on our community site https://community.webcon.com.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9bf074903db197ba9cba1331d835d3c2f4d67b0f31ec936ecb2ed2f9f96c4001",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

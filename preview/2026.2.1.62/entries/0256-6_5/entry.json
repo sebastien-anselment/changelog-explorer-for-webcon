@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    107
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0256-6_5",
+  "title": "Fixed an issue affecting the Start workflow (SQL) and Move workflow (SQL) actions configured as cyclic actions. The issue occurred when using an MSSQL database data source and…",
+  "plainTextOriginal": "• Fixed an issue affecting the Start workflow (SQL) and Move workflow (SQL) actions configured as cyclic actions. The issue occurred when using an MSSQL database data source and could cause cycle execution to fail and an error to be displayed in the cyclic actions report.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "549dd23bf37dc540bd9e8f21b303206f67f1f64798b56e74594dce895da65208",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    37
+  ]
+}

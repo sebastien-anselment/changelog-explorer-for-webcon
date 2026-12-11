@@ -1,0 +1,773 @@
+{
+  "build": "2023.1.3.202",
+  "source": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 38,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        56
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "To avoid interruptions in the system operation, make sure that WEBCON BPS licenses are up to date. To do this, verify the availability of the WEBCON BPS Server 2023 license in…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        56
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "The System.Security.Cryptography.Pkcs component has been updated to version 6.0.3 due to the vulnerability patches: CVE-2023-29331, CWE-400 –…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        57
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0004-3_1",
+      "title": "The system's performance has been enhanced to handle increased loads. As part of the changes, support for asynchronous calls to SQL Server has been optimized. The modifications…",
+      "category": "Information",
+      "component": "General",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        58
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-3_1/content.html",
+      "json": "entries/0004-3_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0005-4_1",
+      "title": "To store cyclical action logs, a new table was added to the content database: WFRecurrentActionExecutions. Until now, those logs were stored in the WFActionsExecutions table. The…",
+      "category": "New features",
+      "component": "General",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        59
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-4_1/content.html",
+      "json": "entries/0005-4_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0006-5_1",
+      "title": "Fixed a synchronization error that occurred after adding an AAD group to a BPS group.",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "5.1",
+      "categoryNumber": "5",
+      "sectionNumber": "5.1",
+      "categoryOrder": 5,
+      "pages": [
+        60
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-5_1/content.html",
+      "json": "entries/0006-5_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0007-5_2",
+      "title": "Fixed a bug that caused the current browser tab (previously opened by clicking a link in Portal) to close when using the global search option and selecting one of the search…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        60
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-5_2/content.html",
+      "json": "entries/0007-5_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0008-5_2",
+      "title": "Restored the correct behavior of the Search everywhere field in Portal, so that values entered in it are cleared after returning to the home page.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        60
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-5_2/content.html",
+      "json": "entries/0008-5_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0009-5_2",
+      "title": "Fixed a bug that caused duplicate entries in the instance history regarding the status of sending e-mails.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        60
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-5_2/content.html",
+      "json": "entries/0009-5_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0010-5_2",
+      "title": "Fixed a bug that restricted available value filters in report columns with over 100 displayed items. Due to this bug, the search results included items that did not comply with…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        60
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-5_2/content.html",
+      "json": "entries/0010-5_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0011-5_2",
+      "title": "Resolved an issue where the Chart report was not displaying correctly when the defined X-axis label was Workflow.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        60
+      ],
+      "imageCount": 0,
+      "html": "entries/0011-5_2/content.html",
+      "json": "entries/0011-5_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0012-5_3",
+      "title": "Restored the ability to use the \"Enter\" key to expand the list of values for a Choice field in Autocomplete mode when the number of characters entered in the field is less than…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "5.3",
+      "categoryNumber": "5",
+      "sectionNumber": "5.3",
+      "categoryOrder": 5,
+      "pages": [
+        60
+      ],
+      "imageCount": 0,
+      "html": "entries/0012-5_3/content.html",
+      "json": "entries/0012-5_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0013-5_3",
+      "title": "Fixed a bug that hindered opening the attached PDF file for editing at the form level. The problem occurred after refreshing a form site where such a file had been previously…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "5.3",
+      "categoryNumber": "5",
+      "sectionNumber": "5.3",
+      "categoryOrder": 5,
+      "pages": [
+        60
+      ],
+      "imageCount": 0,
+      "html": "entries/0013-5_3/content.html",
+      "json": "entries/0013-5_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0014-5_3",
+      "title": "Fixed an issue that caused the form to refresh when clicking a link in Data table form field if that link contained a href attribute (e.g. used to activate menu button actions).",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "5.3",
+      "categoryNumber": "5",
+      "sectionNumber": "5.3",
+      "categoryOrder": 5,
+      "pages": [
+        60
+      ],
+      "imageCount": 0,
+      "html": "entries/0014-5_3/content.html",
+      "json": "entries/0014-5_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0015-5_4",
+      "title": "Fixed a bug that prevented the correct loading of the Email sending report in case the process referred to by the report item no longer exists.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "5.4",
+      "categoryNumber": "5",
+      "sectionNumber": "5.4",
+      "categoryOrder": 5,
+      "pages": [
+        60
+      ],
+      "imageCount": 0,
+      "html": "entries/0015-5_4/content.html",
+      "json": "entries/0015-5_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0016-5_4",
+      "title": "Improved behavior of the global form field of the Data type in the Variable editor. After the change, the list of variants available in the Editor for this global form field is…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "5.4",
+      "categoryNumber": "5",
+      "sectionNumber": "5.4",
+      "categoryOrder": 5,
+      "pages": [
+        60
+      ],
+      "imageCount": 0,
+      "html": "entries/0016-5_4/content.html",
+      "json": "entries/0016-5_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0017-5_4",
+      "title": "Fixed a bug that prevented saving the edited parameters of tasks added to SOLR indexer queue.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "5.4",
+      "categoryNumber": "5",
+      "sectionNumber": "5.4",
+      "categoryOrder": 5,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0017-5_4/content.html",
+      "json": "entries/0017-5_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0018-5_4",
+      "title": "Fixed an error that prevented accessing the configuration window of an automation defined under the For each operator in a cloned workflow.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "5.4",
+      "categoryNumber": "5",
+      "sectionNumber": "5.4",
+      "categoryOrder": 5,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0018-5_4/content.html",
+      "json": "entries/0018-5_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0019-5_4",
+      "title": "Improved saving and reading of changes made in the HotFolder Advanced settings tab in WEBCON BPS Designer Studio.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "5.4",
+      "categoryNumber": "5",
+      "sectionNumber": "5.4",
+      "categoryOrder": 5,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0019-5_4/content.html",
+      "json": "entries/0019-5_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0020-5_5",
+      "title": "Resolved an issue that resulted in the loss of saved translations for the Validate form action based on which the Action template was created.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0020-5_5/content.html",
+      "json": "entries/0020-5_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0021-5_5",
+      "title": "The description \"Additional information\" in the header of the email notification sent by the Add a substitution action has been replaced with \"Delegated task description\".",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0021-5_5/content.html",
+      "json": "entries/0021-5_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0022-5_5",
+      "title": "Fixed a bug that prevented the Run an SDK action configuration window from opening within Global automation if a reference to a Choice field, Data source or Connection was used…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0022-5_5/content.html",
+      "json": "entries/0022-5_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0023-5_5",
+      "title": "Fixed a bug that occurred when executing Cyclical actions with the For each operator defined.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0023-5_5/content.html",
+      "json": "entries/0023-5_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0024-5_5",
+      "title": "Improved the performance of the Add attachment action when the query defined in its configuration does not return any attachments. In this case, the action will be aborted and a…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0024-5_5/content.html",
+      "json": "entries/0024-5_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0025-5_5",
+      "title": "Fixed a bug that prevented the Move workflow (SQL) action from setting an empty value.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0025-5_5/content.html",
+      "json": "entries/0025-5_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0026-5_6",
+      "title": "Fixed a bug that prevented the update of information in the Usage tab of the Global business rule when it was used in a Condition of a Global automation.",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "5.6",
+      "categoryNumber": "5",
+      "sectionNumber": "5.6",
+      "categoryOrder": 5,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0026-5_6/content.html",
+      "json": "entries/0026-5_6/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0027-5_7",
+      "title": "Fixed a bug with REST Web Service connections using Salesforce authentication. Changed the token type to \"Bearer\".",
+      "category": "Bug fixes",
+      "component": "Data sources",
+      "section": "5.7",
+      "categoryNumber": "5",
+      "sectionNumber": "5.7",
+      "categoryOrder": 5,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0027-5_7/content.html",
+      "json": "entries/0027-5_7/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0028-5_7",
+      "title": "Fixed a bug that prevented the proper completion of Choice columns configured based on a REST Web Service data source, for which values were retrieved from Single lines of text…",
+      "category": "Bug fixes",
+      "component": "Data sources",
+      "section": "5.7",
+      "categoryNumber": "5",
+      "sectionNumber": "5.7",
+      "categoryOrder": 5,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0028-5_7/content.html",
+      "json": "entries/0028-5_7/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0029-5_7",
+      "title": "Improved filtering of BPS internal view data source values in the Choice field configuration when the defined filter compared the Data source column to a Floating-point number.",
+      "category": "Bug fixes",
+      "component": "Data sources",
+      "section": "5.7",
+      "categoryNumber": "5",
+      "sectionNumber": "5.7",
+      "categoryOrder": 5,
+      "pages": [
+        61
+      ],
+      "imageCount": 0,
+      "html": "entries/0029-5_7/content.html",
+      "json": "entries/0029-5_7/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0030-5_7",
+      "title": "Fixed a bug that resulted in prolonged search times for instance numbers in the SOLR data source. Consequently, the method of generating queries for this data source was modified.",
+      "category": "Bug fixes",
+      "component": "Data sources",
+      "section": "5.7",
+      "categoryNumber": "5",
+      "sectionNumber": "5.7",
+      "categoryOrder": 5,
+      "pages": [
+        62
+      ],
+      "imageCount": 0,
+      "html": "entries/0030-5_7/content.html",
+      "json": "entries/0030-5_7/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0031-5_8",
+      "title": "Fixed a bug that occurred in the Word Modern add-in in the desktop and mobile versions. The bug prevented the template from being correctly populated with process data using the…",
+      "category": "Bug fixes",
+      "component": "Add-In",
+      "section": "5.8",
+      "categoryNumber": "5",
+      "sectionNumber": "5.8",
+      "categoryOrder": 5,
+      "pages": [
+        62
+      ],
+      "imageCount": 0,
+      "html": "entries/0031-5_8/content.html",
+      "json": "entries/0031-5_8/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0032-5_9",
+      "title": "Fixed a bug that prevented the use of the global search option in the mobile app.",
+      "category": "Bug fixes",
+      "component": "Mobile app",
+      "section": "5.9",
+      "categoryNumber": "5",
+      "sectionNumber": "5.9",
+      "categoryOrder": 5,
+      "pages": [
+        62
+      ],
+      "imageCount": 0,
+      "html": "entries/0032-5_9/content.html",
+      "json": "entries/0032-5_9/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0033-5_10",
+      "title": "In the event that irregularities are identified in HotMailBox operations, the related diagnostic information will include the data pertinent to the task in which such…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "5.10",
+      "categoryNumber": "5",
+      "sectionNumber": "5.10",
+      "categoryOrder": 5,
+      "pages": [
+        62
+      ],
+      "imageCount": 0,
+      "html": "entries/0033-5_10/content.html",
+      "json": "entries/0033-5_10/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0034-5_10",
+      "title": "Changes have been made so that in WEBCON Workflow Service, the log \"Empty content databases for running services\" is only available if there is no connection to the database…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "5.10",
+      "categoryNumber": "5",
+      "sectionNumber": "5.10",
+      "categoryOrder": 5,
+      "pages": [
+        62
+      ],
+      "imageCount": 0,
+      "html": "entries/0034-5_10/content.html",
+      "json": "entries/0034-5_10/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0035-5_10",
+      "title": "Fixed a bug that caused WEBCON WorkFlow Service to hang during restart. Extended the scope of information registered in the event log to address such situations.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "5.10",
+      "categoryNumber": "5",
+      "sectionNumber": "5.10",
+      "categoryOrder": 5,
+      "pages": [
+        62
+      ],
+      "imageCount": 0,
+      "html": "entries/0035-5_10/content.html",
+      "json": "entries/0035-5_10/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0036-5_10",
+      "title": "Fixed an issue with the Number of seconds allotted per operation when connecting to SOLR server parameter in the service configuration. The timeout was not being correctly…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "5.10",
+      "categoryNumber": "5",
+      "sectionNumber": "5.10",
+      "categoryOrder": 5,
+      "pages": [
+        62
+      ],
+      "imageCount": 0,
+      "html": "entries/0036-5_10/content.html",
+      "json": "entries/0036-5_10/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0037-5_10",
+      "title": "Corrected an error message returned by WEBCON BPS Workflow Service when an editability condition is configured for a form field with the {CurrentPath} tag. The updated message…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "5.10",
+      "categoryNumber": "5",
+      "sectionNumber": "5.10",
+      "categoryOrder": 5,
+      "pages": [
+        62
+      ],
+      "imageCount": 0,
+      "html": "entries/0037-5_10/content.html",
+      "json": "entries/0037-5_10/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0038-5_11",
+      "title": "Improved download of prototypes available in Designer Desk in environments where Content database with ID 1 does not exist.",
+      "category": "Bug fixes",
+      "component": "Designer Desk",
+      "section": "5.11",
+      "categoryNumber": "5",
+      "sectionNumber": "5.11",
+      "categoryOrder": 5,
+      "pages": [
+        62
+      ],
+      "imageCount": 0,
+      "html": "entries/0038-5_11/content.html",
+      "json": "entries/0038-5_11/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "changelogUrlType": "cumulative"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

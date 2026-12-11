@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.2.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    192
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0025-5_3",
+  "title": "Fixed the user import issue in Portal and Studio that caused an Object reference exception due to an uninitialized user template object.",
+  "plainTextOriginal": "• Fixed the user import issue in Portal and Studio that caused an Object reference exception due to an uninitialized user template object.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6332d22c57f3187e14f7edfb00cbdf93b5b365df89fdfbbeac63b65f22f0f26a",
+  "releaseDate": "2025-12-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/389?q=18b1aa1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

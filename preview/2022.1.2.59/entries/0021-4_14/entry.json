@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "4.14",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.14",
+  "entryKey": "0021-4_14",
+  "title": "Added the ability to send e-mails via Exchange Online. • Introduced the possibility of an emergency deactivation of the local license service. This functionality is available in…",
+  "plainTextOriginal": "• Added the ability to send e-mails via Exchange Online. • Introduced the possibility of an emergency deactivation of the local license service. This functionality is available in the WEBCON BPS installer tools.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b80774ae9fac34ef0fe961e967a12c498774f55beff260de3da7bc718bf3707d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

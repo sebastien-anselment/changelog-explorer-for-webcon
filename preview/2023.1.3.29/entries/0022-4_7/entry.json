@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "API & SDK",
+  "section": "4.7",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    117
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0022-4_7",
+  "title": "The method of logging the moment of calling the REST API method has been changed. Currently, the log is created before the operation performed by the REST API method is…",
+  "plainTextOriginal": "• The method of logging the moment of calling the REST API method has been changed. Currently, the log is created before the operation performed by the REST API method is performed. This makes it possible to chronologically analyze the invocation of individual methods.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bfb96ecc84d07c9972b59597278ee00b3892f9e031351754b773719015929e2d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

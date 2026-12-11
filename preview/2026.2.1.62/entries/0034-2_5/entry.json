@@ -1,0 +1,31 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 25,
+  "pages": [
+    78,
+    79
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0034-2_5",
+  "title": "The System.Net.Http component has been updated to version 4.3.4 due to the vulnerability patch:",
+  "plainTextOriginal": "• The System.Net.Http component has been updated to version 4.3.4 due to the vulnerability patch:\nCVE-2018-8292, CWE-200 - https://snyk.io/vuln/SNYK-DOTNET- SYSTEMNETHTTP-72439.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0bb8d925f70f0ffa290ba9854fec9c7bbff0c7daf999c51db19b3c891ad24e8c",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8,
+    9
+  ]
+}

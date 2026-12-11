@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.2.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "5.6",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    193
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0030-5_6",
+  "title": "Fixed a bug that prevented elements on Portal pages from responding to user taps. The issue occurred on devices using the iOS operating system.",
+  "plainTextOriginal": "• Fixed a bug that prevented elements on Portal pages from responding to user taps. The issue occurred on devices using the iOS operating system.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2abcc58a7ca65fc213c69f3d1a423c54814240d5e318019d63212dc2453ecfa8",
+  "releaseDate": "2025-12-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/389?q=18b1aa1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

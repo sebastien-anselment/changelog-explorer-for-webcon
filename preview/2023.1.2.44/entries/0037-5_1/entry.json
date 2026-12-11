@@ -1,0 +1,37 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Option to force undoing user checkout in the “Update related workflow instance” action",
+  "section": "5.1",
+  "sectionTitle": "Option to force undoing user checkout in the “Update related workflow instance” action",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    203
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0037-5_1",
+  "title": "The configuration window of the action Update related workflow instance (Advanced tab) now has a new option – Force undoing user checkout:",
+  "plainTextOriginal": "The configuration window of the action Update related workflow instance (Advanced tab) now has a new option – Force undoing user checkout:\nIf a related workflow instance is checked out by another user and this new option is checked, the action will first force undoing the user’s checkout, so that the instance can subsequently be updated according to the configuration. When the option is unchecked, the action will not be executed due to another user editing the instance.\nThe information on undone checkout associated with the actions Move workflow (SQL) and Update related workflow instance will be recorded in the details displayed in the admin mode in History.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 203,
+      "bbox": [
+        113.31999969482422,
+        196.989990234375,
+        527.27001953125,
+        482.80999755859375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d455bdae709d9226dd54eb1a94006d13bbd5adb718de7bf4dc8e6697d9e2208b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

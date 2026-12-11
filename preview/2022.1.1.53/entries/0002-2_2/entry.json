@@ -1,0 +1,38 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Change in the configuration method of the mass e-mail notifications",
+  "section": "2.2",
+  "sectionTitle": "Change in the configuration method of the mass e-mail notifications",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    273,
+    274
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0002-2_2",
+  "title": "In light of the expansion of the functionality of mass e-mail notifications, their configuration will no longer be available from the process configuration level in WEBCON BPS…",
+  "plainTextOriginal": "In light of the expansion of the functionality of mass e-mail notifications, their configuration will no longer be available from the process configuration level in WEBCON BPS Designer Studio. It will be transferred to the Global parameters tab.\nDuring the system update, notification definitions will be created, taking into account the original rules defining to whom not to send notifications.\nAfter updating the system, the layout and contents of the masse-mail notification will change - the notification details will contain the information (form field values) specified in the \"Compact view\" configuration of each process.\n2.3. The ability to define substitutions per process and per business entity has been removed from the global configuration of substitutions.\nA user will be able to select applications (and processes) and business entities when adding a substitution in WEBCON BPS Portal.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 274,
+      "bbox": [
+        151.3000030517578,
+        76.79998779296875,
+        489.3499755859375,
+        442.1999816894531
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cf7ffaf0872219669e9b6b7ac8de058ce06873d7bff1e04663befd73b73e34d7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

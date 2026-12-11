@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.269",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    36
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0025-5_4",
+  "title": "Fixed a bug where no asterisk character was displayed next to the Main form item in the selection tree after a modification was made in the Field matrix. The bug occurred when a…",
+  "plainTextOriginal": "• Fixed a bug where no asterisk character was displayed next to the Main form item in the selection tree after a modification was made in the Field matrix. The bug occurred when a step column was dragged to the right and the moved step had been preceded by at least two Workflow control steps.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "69c30879dcc54dab66d3d4dc86c0e8e321c4832035d40686e9670d612734b9f0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

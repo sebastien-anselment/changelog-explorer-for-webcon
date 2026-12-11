@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.269",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    36
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0029-5_5",
+  "title": "Fixed a bug where the Generate/Update Word file action incorrectly referenced the SQL query, even when the SQL query option was not selected in the action configuration.",
+  "plainTextOriginal": "• Fixed a bug where the Generate/Update Word file action incorrectly referenced the SQL query, even when the SQL query option was not selected in the action configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f031ec6d476ec7d83e2f5877f32aef020ca206e16765c081167e2b43596a0446",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

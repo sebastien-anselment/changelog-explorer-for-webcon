@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "4.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0070-4_2",
+  "title": "Updated component JSON 5 to version 2.2.3 due to CVE-2022-46175 – https://github.com/advisories/GHSA-9c47-m6qq-7p4h",
+  "plainTextOriginal": "• Updated component JSON 5 to version 2.2.3 due to CVE-2022-46175 – https://github.com/advisories/GHSA-9c47-m6qq-7p4h",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f12385a779d7c25cf359c793e2ad86fd566b7a8fa53225e2e82169716c40f12e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

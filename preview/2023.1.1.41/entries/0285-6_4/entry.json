@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 23,
+  "pages": [
+    334
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0285-6_4",
+  "title": "If the default start button is the only one in the application, it will no longer erroneously show an asterisk next to its name (i.e. inform about unsaved changes which are not…",
+  "plainTextOriginal": "• If the default start button is the only one in the application, it will no longer erroneously show an asterisk next to its name (i.e. inform about unsaved changes which are not there).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "514930410e3dd2c2b0e2c8b2db7b9f1ace29e51e635571f3c041b0975f7f7e59",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

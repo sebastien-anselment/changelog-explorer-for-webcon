@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    126
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0040-4_2",
+  "title": "As previously announced, it is no longer possible to configure form subtypes. The form subtypes defined so far will still be visible from WEBCON BPS Designer Studio, and…",
+  "plainTextOriginal": "• As previously announced, it is no longer possible to configure form subtypes. The form subtypes defined so far will still be visible from WEBCON BPS Designer Studio, and information about them will be available in the database. However, it will not be possible to configure new form subtypes, and information about them will not be available on the form. In the future, the visibility of form subtypes will also be disabled in Designer Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2c81b950df98ed1b553cc4bf5ae238fcbe8b2656a3e341dd863ab9a7a8339a09",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

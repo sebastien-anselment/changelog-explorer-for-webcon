@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    168
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0070-5_5",
+  "title": "Fixed incorrect validation of e-mail address in deployment mode. Previously, after selecting the checkbox Redirect all e-mail notifications in E-mail notifications and leaving…",
+  "plainTextOriginal": "• Fixed incorrect validation of e-mail address in deployment mode. Previously, after selecting the checkbox Redirect all e-mail notifications in E-mail notifications and leaving the E-mail receiver field empty, the system accepted the configuration as correct. Now, it is not possible to save settings without entering the e-mail address.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "56e6ab1360ac00b1863a8dbdc03722d37b73da544817598db99d8258498182e9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

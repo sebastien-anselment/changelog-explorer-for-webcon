@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    199
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0015-3_3",
+  "title": "All data of the archived instance will be visible in the Admin mode, regardless of the visibility settings in the Field matrix. If the form is outside the archive, any defined…",
+  "plainTextOriginal": "• All data of the archived instance will be visible in the Admin mode, regardless of the visibility settings in the Field matrix. If the form is outside the archive, any defined visibility restrictions on elements (also for admin) will apply.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "df8c4f748ab16d698e486c0e00b31e84d2613669544f442cc30c18e419b75281",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

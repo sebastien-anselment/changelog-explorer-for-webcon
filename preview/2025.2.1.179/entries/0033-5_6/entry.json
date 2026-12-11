@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    132
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0033-5_6",
+  "title": "Fixed a bug where the Date and time form field value was not cleared by the EMPTY operation used within the SET function. This occurred when the field value did not have a valid…",
+  "plainTextOriginal": "• Fixed a bug where the Date and time form field value was not cleared by the EMPTY operation used within the SET function. This occurred when the field value did not have a valid date format.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0a39abdb31005218a3a8d6c32fb20a6187cdf7009898e2a5cc8041254806020b",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=3d7cea9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

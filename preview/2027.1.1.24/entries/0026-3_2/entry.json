@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "3.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    11
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0026-3_2",
+  "title": "The WEBCON platform has been updated to .NET 10. As part of the migration, the WEBCON WorkFlow Service, Oracle database support, and integration with SharePoint Online and…",
+  "plainTextOriginal": "• The WEBCON platform has been updated to .NET 10. As part of the migration, the WEBCON WorkFlow Service, Oracle database support, and integration with SharePoint Online and SharePoint Server have been updated. Support for secure REST communication between Portal and Service modules using mTLS certificates has also been introduced. Additionally, the execution environment for PowerShell actions has been changed from PowerShell 5.1 to PowerShell 7.\nSharePoint Server Client Components are no longer required on the WEBCON server. SharePoint Online connections now require certificate-based OAuth 2.0 authentication.\nNOTE: Before upgrading, connections to SharePoint Online configured with a username and password must be switched to OAuth 2.0. Additionally, ensure that the Portal and Service certificates are correctly configured in the WEBCON registration. The installer detects SharePoint Online connections using username and password authentication and displays an appropriate warning.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e0aeaeab1636f7c4572e5bd1bd690448bb2e9e111b72035b9a2298df298abbb1",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

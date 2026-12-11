@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Modern form",
+  "section": "5.3",
+  "sectionTitle": "Modern form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    259
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0029-5_3",
+  "title": "Fixed an error that caused the image to be added to all \"Image\" form fields on the form, instead of only the currently selected field.",
+  "plainTextOriginal": "• Fixed an error that caused the image to be added to all \"Image\" form fields on the form, instead of only the currently selected field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1f42bf8e6766e52571f2269f4cd2b86255693cddbb0e6d7b0955f0ece4d1d24b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

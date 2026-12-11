@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    168
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0069-5_5",
+  "title": "Fixed incorrect display of login window when starting WEBCON BPS Designer Studio in administrative mode. As a result, the login window was displayed behind the Designer Studio…",
+  "plainTextOriginal": "• Fixed incorrect display of login window when starting WEBCON BPS Designer Studio in administrative mode. As a result, the login window was displayed behind the Designer Studio banner.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dcc2d8fa034f5a3f69e106255e3d0769564fe7ed408c614213c927eb59d4d46a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

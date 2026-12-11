@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form fields",
+  "section": "6.5",
+  "sectionTitle": "Form fields",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    233
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0149-6_5",
+  "title": "Fixed an issue that caused WEBCON BPS Portal to stop working if there was a Data row form field that had a filter referencing the same form field.",
+  "plainTextOriginal": "• Fixed an issue that caused WEBCON BPS Portal to stop working if there was a Data row form field that had a filter referencing the same form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1a34a4d80723556fe7ed376c1c0e0cc12654d3e36ac61d445ddf70b20e844d25",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,76 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Predefined form templates",
+  "section": "5.2",
+  "sectionTitle": "Predefined form templates",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    131,
+    132,
+    133,
+    134
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0066-5_2",
+  "title": "It is now possible to modify the proportions of the left and right panels of a form in WEBCON BPS. This enhancement enables users to adjust the width of the side panels to better…",
+  "plainTextOriginal": "It is now possible to modify the proportions of the left and right panels of a form in WEBCON BPS. This enhancement enables users to adjust the width of the side panels to better align with the content of their forms, allowing them to make the most of the available workspace while designing forms that are more visually appealing.\nConfiguration changes\nA new Form template parameter has been added to the Form properties section of the Global form template tab in Designer Studio. The list of available options is as follows:\n− 50/50 – the left and right panels will have the same width. This is the default form template. − 30/70 – the left panel will occupy 30% of the form width, while the right panel 70%, − 70/30 – the left panel will occupy 70% of the form width, while the right panel 30%, − One column – the form content will have a continuous form and will be displayed in one column with a maximum width of 768 px. This is the default template for newly created Dictionary processes.\nOnce an option has been selected, the form preview on the right will be updated accordingly.\nForm templates can also be selected when defining individual workflow steps.\nNote: after the system upgrade, the forms previously defined by users will be displayed with a default 50/50 template, regardless of the process type.\nExample of a form based on the 70/30 template\nWEBCON BPS Designer Desk\nThe functionality has also been introduced in WEBCON BPS Designer Desk. A drop-down list has appeared on the top menu bar, from which users can select one of the predefined form templates. The list of templates is analogous to the one available in Designer Studio.\nWhen a prototype is published to Designer Studio, the settings made are saved and available in the target Global form template.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 132,
+      "bbox": [
+        127.25,
+        278.8699645996094,
+        513.4000244140625,
+        581.719970703125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 133,
+      "bbox": [
+        109.56999969482422,
+        76.79998779296875,
+        530.5,
+        384.7499694824219
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 133,
+      "bbox": [
+        108.06999969482422,
+        441.78997802734375,
+        532.0800170898438,
+        585.989990234375
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 134,
+      "bbox": [
+        110.80000305175781,
+        76.79998779296875,
+        529.7899780273438,
+        384.7499694824219
+      ]
+    }
+  ],
+  "imageCount": 4,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e5922ea5a07aed4c0ab6616656de83ef427159ad3f945871130b5a53b41d32ab",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    18,
+    19,
+    20,
+    21
+  ]
+}

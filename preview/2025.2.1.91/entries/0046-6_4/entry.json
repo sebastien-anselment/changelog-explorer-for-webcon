@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    155
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0046-6_4",
+  "title": "Fixed the bug causing incorrect sorting of values in the Choice field operating in the Dropdown mode. Previously, values in this form field were not sorted alphabetically…",
+  "plainTextOriginal": "• Fixed the bug causing incorrect sorting of values in the Choice field operating in the Dropdown mode. Previously, values in this form field were not sorted alphabetically, despite the Sort by Display Field option being selected.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "624f7d5d3721976c8412d86c2c1545c49cd3145c39b7f8f754656dfdd3e5da64",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=612d3b8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

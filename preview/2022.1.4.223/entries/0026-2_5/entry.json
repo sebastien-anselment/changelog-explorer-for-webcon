@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.223",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "2.5",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    83
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0026-2_5",
+  "title": "Fixed an error on the form caused by asynchronous Form rules being incorrectly aborted during execution. The error occurred when changing the form.",
+  "plainTextOriginal": "• Fixed an error on the form caused by asynchronous Form rules being incorrectly aborted during execution. The error occurred when changing the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7dace0b7f6cf6fb385387cff4c3a8440d09318115aad098f08b0d0096cf6a3a2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

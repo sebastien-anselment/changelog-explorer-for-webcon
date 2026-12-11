@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.123",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    177
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0025-4_5",
+  "title": "Unified the operation of the Change value of single field and Change values of multiple fields with respect to empty entries. After the change, it will be possible to clear the…",
+  "plainTextOriginal": "• Unified the operation of the Change value of single field and Change values of multiple fields with respect to empty entries. After the change, it will be possible to clear the field values using both actions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "71b1d1093a7a20ead841179abe1feb26d599d873b728a7baf1668cbe5464f18c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

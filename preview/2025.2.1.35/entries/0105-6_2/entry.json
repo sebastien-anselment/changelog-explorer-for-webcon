@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 31,
+  "pages": [
+    204
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0105-6_2",
+  "title": "Fixed a bug that occurred when changing or adding a step, workflow, or form type in an existing report configuration. Such modifications resulted in the removal of all process…",
+  "plainTextOriginal": "• Fixed a bug that occurred when changing or adding a step, workflow, or form type in an existing report configuration. Such modifications resulted in the removal of all process columns from the report configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "75de3d6242cfbae2d66fb404bbb009a1cf647a2248fec1acf40b2c6750f42b7a",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

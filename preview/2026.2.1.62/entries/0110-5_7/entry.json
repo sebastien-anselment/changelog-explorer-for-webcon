@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.7",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    93
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0110-5_7",
+  "title": "In API Definitions (User Defined API), added an option for choosing which API definitions should be mapped onto MCP tools for use in MCP Servers.",
+  "plainTextOriginal": "• In API Definitions (User Defined API), added an option for choosing which API definitions should be mapped onto MCP tools for use in MCP Servers.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "251b678ff6fd843c1470b7d9610d1c60c8c89efd7e6da1fa4521983091f807de",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    23
+  ]
+}

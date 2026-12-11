@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    156
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0067-6_2",
+  "title": "Fixed a bug that prevented the correct display of reports when using the Substitutes functionality in Acting on behalf of mode. In addition, when selecting the replaced person…",
+  "plainTextOriginal": "• Fixed a bug that prevented the correct display of reports when using the Substitutes functionality in Acting on behalf of mode. In addition, when selecting the replaced person subordinate view and switching to Direct subordinate's view, the data of the respective subordinate are now correctly displayed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9ae9baaef869316c5710c13ab2f4242b947099ab5d01d6046bd519bd9c91941d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

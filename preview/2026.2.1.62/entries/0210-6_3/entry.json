@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    103
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0210-6_3",
+  "title": "Fixed a bug that prevented users authenticated via Microsoft Entra ID from editing Word attachments. As a result, the system now correctly supports opening and editing files also…",
+  "plainTextOriginal": "• Fixed a bug that prevented users authenticated via Microsoft Entra ID from editing Word attachments. As a result, the system now correctly supports opening and editing files also in scenarios involving shared instances and on-behalf operations.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "906cd6d9f18331105fd4e8d4027f8110bd3cd8958a73198a88f76bad240bf12b",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    33
+  ]
+}

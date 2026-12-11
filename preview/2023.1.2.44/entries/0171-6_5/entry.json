@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    227
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0171-6_5",
+  "title": "The Change value of a single field action that affects a Multiple lines of text field will now show the Current user variable in the Comment author parameter. This does not…",
+  "plainTextOriginal": "• The Change value of a single field action that affects a Multiple lines of text field will now show the Current user variable in the Comment author parameter. This does not change how the action works.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e1fc39025795a8a224f43425c5dbd7d2296fca3d9ec33127908d2892dff5a569",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

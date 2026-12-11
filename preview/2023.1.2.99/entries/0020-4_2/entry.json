@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.99",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    185
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0020-4_2",
+  "title": "Fixed an issue that prevented attachments from being deleted if their name contained an ampersand (&). This was caused by & being a special character in XML. The fix changes all…",
+  "plainTextOriginal": "• Fixed an issue that prevented attachments from being deleted if their name contained an ampersand (&). This was caused by & being a special character in XML. The fix changes all & characters into their XML counterpart, &amp;",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "de733b56b2c1f011ad68e6749a97d816954b5b1343136c5ec7146b2f5bd5249b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/215?q=4a8ab29",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    63
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0005-2_1",
+  "title": "The following package has been removed: OpenTelemetry.Instrumentation.Wcf due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-DOTNET-OPENTELEMETRYAPI-16189068.",
+  "plainTextOriginal": "• The following package has been removed: OpenTelemetry.Instrumentation.Wcf due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-DOTNET-OPENTELEMETRYAPI-16189068.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "322579c1a6c7c54194ba324e698dc91a1abff4a058a691d7bf01fb063675d6e9",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

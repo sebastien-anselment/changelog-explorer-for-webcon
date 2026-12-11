@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.174",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    104
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0009-4_2",
+  "title": "Fixed an issue with calculating the value of a Hyperlink column on Item lists. The issue made it so that the hyperlink was built based on the first row of the item list and…",
+  "plainTextOriginal": "• Fixed an issue with calculating the value of a Hyperlink column on Item lists. The issue made it so that the hyperlink was built based on the first row of the item list and displayed in all rows.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b3d4925eb51a8133c359ec4675084e3015413a2dcd1726619b998192f6470448",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

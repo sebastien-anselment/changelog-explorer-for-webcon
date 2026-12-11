@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    262
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0038-6_2",
+  "title": "Improved the display of the application name and color on the History banner when the History is accessed from the workflow instance in the My tasks section, rather than in the…",
+  "plainTextOriginal": "• Improved the display of the application name and color on the History banner when the History is accessed from the workflow instance in the My tasks section, rather than in the context of that application.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "da668557a71d2e5c4af348c57450c9d52678a19a793918643e205feddbd2121b",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

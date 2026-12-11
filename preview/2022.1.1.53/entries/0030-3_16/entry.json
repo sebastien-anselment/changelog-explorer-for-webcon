@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "The behavior of the tool bar in the form in WEBCON BPS Portal has been changed",
+  "section": "3.16",
+  "sectionTitle": "The behavior of the tool bar in the form in WEBCON BPS Portal has been changed",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    313
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.16",
+  "entryKey": "0030-3_16",
+  "title": "A toolbar with buttons when scrolling has been added to the form in the WEBCON BPS Portal. The toolbar option displayed in the form will be available only with the use of Google…",
+  "plainTextOriginal": "A toolbar with buttons when scrolling has been added to the form in the WEBCON BPS Portal. The toolbar option displayed in the form will be available only with the use of Google Chrome and Microsoft Edge. This option will not be available for the Safari browser, on which the toolbar will function as before, i.e. it will scroll with the form.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 313,
+      "bbox": [
+        108.06999969482422,
+        515.3800048828125,
+        532.219970703125,
+        566.8800048828125
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a17e4a0c3e87d5768d52b363f0cc1a4a6ae8f2f2ea1460b781de3afec5b2191c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

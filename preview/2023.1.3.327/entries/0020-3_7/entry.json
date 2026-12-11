@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.327",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "3.7",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    12
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.7",
+  "entryKey": "0020-3_7",
+  "title": "A protective measure was added to ensure that the WebCon WorkFlow Service is not stopped when attempting to read a barcode from a PDF document containing pages with invalid sizes.",
+  "plainTextOriginal": "• A protective measure was added to ensure that the WebCon WorkFlow Service is not stopped when attempting to read a barcode from a PDF document containing pages with invalid sizes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "71b00e3a3555b4a66de0b0c72b1e0225fb48ea986994b72d04fcc6d65fab6ef6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

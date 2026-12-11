@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0299-6_9",
+  "title": "Fixed certificate-based Portal-Service communication (TCP/IP), which in some cases required permissions to access the user’s Windows certificate store. The issue occurred when…",
+  "plainTextOriginal": "• Fixed certificate-based Portal-Service communication (TCP/IP), which in some cases required permissions to access the user’s Windows certificate store. The issue occurred when the user did not have a Windows profile, which could prevent proper communication with Workflow Service.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "65ee35042787e66619afadb94cc7ad0921567ad3ffe29d034c625ad5e5d369a5",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    117
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0004-1_1",
+  "title": "In version 2024 R1, the approach to distributing the Microsoft Edge WebView2 runtime environment necessary to run Designer Studio and Outlook Classic Add-In has been changed.…",
+  "plainTextOriginal": "• In version 2024 R1, the approach to distributing the Microsoft Edge WebView2 runtime environment necessary to run Designer Studio and Outlook Classic Add-In has been changed. Until now, the environment was distributed as installation packages for both components. It will now require the Microsoft Edge WebView2 runtime environment to be installed, with its minimum version of 105.0.1343.22. In the overwhelming majority of cases, the Microsoft Edge WebView2 runtime environment comes with the operating system. Nonetheless, the availability of Microsoft Edge WebView2 depends on the operating system and its configuration. If WebView2 is not available on computers that will run Designer Studio and Outlook Classic, the installation package can be found here: https://developer.microsoft.com/en- us/microsoft-edge/webview2?form=MA13LH#download",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ed28f6724cfe8edd922df1a2a939350d19eed8930098ed0c2436e2d34e2ecc71",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

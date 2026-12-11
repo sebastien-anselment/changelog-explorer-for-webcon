@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Data sources",
+  "section": "4.3",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    126
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0019-4_3",
+  "title": "Added SELECT permissions for the BPS_User account with regard to cyclical actions. As a result, this user can now use SQL queries to read from the database information about the…",
+  "plainTextOriginal": "• Added SELECT permissions for the BPS_User account with regard to cyclical actions. As a result, this user can now use SQL queries to read from the database information about the configuration, statistics, and logs of those actions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8ca5caadc05578baf76b6433078fcd189c22b8ce87679ffbab7f0b9649c8d0d4",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=6501d3e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

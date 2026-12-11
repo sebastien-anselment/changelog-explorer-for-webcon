@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    71
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0026-5_3",
+  "title": "Fixed an issue that prevented Mass actions from being used if the form contained choice fields that used a REST source that had OAuth2 app type authentication.",
+  "plainTextOriginal": "• Fixed an issue that prevented Mass actions from being used if the form contained choice fields that used a REST source that had OAuth2 app type authentication.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0e12d88dd0d6566cdc259760ddfab03f25f1319ad83b32df5f8483599ce89733",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

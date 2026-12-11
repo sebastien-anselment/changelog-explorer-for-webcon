@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    96
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0133-5_12",
+  "title": "Improved how statistics for the public API are presented, including the number of calls for each endpoint.",
+  "plainTextOriginal": "• Improved how statistics for the public API are presented, including the number of calls for each endpoint.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e69b78d26eb398a806840d2f11f5a14b2389e218240f3b87f6ec03ad61a09fa8",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    26
+  ]
+}

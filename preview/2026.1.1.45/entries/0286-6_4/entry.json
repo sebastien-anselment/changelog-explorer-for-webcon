@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    254
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0286-6_4",
+  "title": "Fixed a bug that caused incorrect assignment of tasks to BPS group members when the system referred to user information stored in multiple databases.",
+  "plainTextOriginal": "• Fixed a bug that caused incorrect assignment of tasks to BPS group members when the system referred to user information stored in multiple databases.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3ea755d78e3044503b0c8b892e9a3576e53f74f327a4bccc57a58076f3818d90",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    57
+  ]
+}

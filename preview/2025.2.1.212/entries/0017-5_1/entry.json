@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0017-5_1",
+  "title": "Fixed an issue with the configuration of Reports created via both the Portal and Studio. Restored correct functionality of the Close button for table reports, dictionary reports…",
+  "plainTextOriginal": "• Fixed an issue with the configuration of Reports created via both the Portal and Studio. Restored correct functionality of the Close button for table reports, dictionary reports, and document templates. Enabled selection of the Form type in dictionary reports and document templates without the need to save the report first.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "86be56bf388912e819adc636d32428050a3c0b6fb612ca94102420386e34310b",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

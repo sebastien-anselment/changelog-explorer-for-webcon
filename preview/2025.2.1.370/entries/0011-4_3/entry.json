@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.370",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    46
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0011-4_3",
+  "title": "Fixed an issue causing Incremental synchronization of the organizational structure with Entra ID to fail. The issue occurred when duplicated user photo entries were present. As…",
+  "plainTextOriginal": "• Fixed an issue causing Incremental synchronization of the organizational structure with Entra ID to fail. The issue occurred when duplicated user photo entries were present. As part of the update, old photo entries are removed, preventing duplicates from being created.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "65587fe9ba0dd54c078b6aee0f25a4c6c5fbbbf3030cf067e24b9d75f75f5cb4",
+  "releaseDate": "2026-05-29",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/436?q=6218ea1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

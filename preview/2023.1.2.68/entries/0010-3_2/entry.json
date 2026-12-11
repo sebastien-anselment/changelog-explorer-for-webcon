@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.68",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    191
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0010-3_2",
+  "title": "Improved readability of values in pie and donut chart Report views. The tooltip that appears when the cursor is hovered over a value in a chart now includes both the chart series…",
+  "plainTextOriginal": "• Improved readability of values in pie and donut chart Report views. The tooltip that appears when the cursor is hovered over a value in a chart now includes both the chart series name and the label name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f10bbe195223d5f4f7e78424d26fbd5333eb7943db0412da1df2ba9c2cfcd674",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "2.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0008-2_1",
+  "title": "Added calculated columns to the WFElements table which will allow identifiers of choice fields to be loaded more efficiently. Until now, the dbo.ClearWFElemID function was used.…",
+  "plainTextOriginal": "• Added calculated columns to the WFElements table which will allow identifiers of choice fields to be loaded more efficiently. Until now, the dbo.ClearWFElemID function was used. Queries will now use new calculated columns e.g. WFD_AttChoose[Number]_ID. This should increase the loading speed of Reports, BPS internal view data sources, and SQL COMMAND functions in Business rules.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "494df1570db18e326869999d18759b352f79bbfcb57fe49ebbae6411901892d4",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

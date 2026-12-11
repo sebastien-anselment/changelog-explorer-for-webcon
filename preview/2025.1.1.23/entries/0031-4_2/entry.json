@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Configuration of the Widget form field in the Process design tool",
+  "section": "4.2",
+  "sectionTitle": "Configuration of the Widget form field in the Process design tool",
+  "kind": "narrative",
+  "ordinal": 2,
+  "pages": [
+    277
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0031-4_2",
+  "title": "Expanded the configuration options for the Widget form field within the Portal's Process design tool. As a result, after navigating to the Advanced settings of the form field and…",
+  "plainTextOriginal": "Expanded the configuration options for the Widget form field within the Portal's Process design tool. As a result, after navigating to the Advanced settings of the form field and opening the Configuration tab, users can now configure most options that were previously available only in Designer Studio. Consequently, users can modify various settings, including widget type and color, define the visibility and location of the form field name, as well as enable color scale.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "93913e0746cce296028f64cb33e13022b62bbb0d25766fdfdc19d49fbbc1cd29",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

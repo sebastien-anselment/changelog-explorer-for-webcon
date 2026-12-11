@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 58,
+  "pages": [
+    246
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0195-6_2",
+  "title": "Fixed the flickering issue affecting the Filter widget embedded on the dashboard. This issue occurred when using custom zoom levels (Firefox 80% and Chrome 75%) in the browser.",
+  "plainTextOriginal": "• Fixed the flickering issue affecting the Filter widget embedded on the dashboard. This issue occurred when using custom zoom levels (Firefox 80% and Chrome 75%) in the browser.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d206b89fc6309d4958e9d24a5ea52512fc28afc015a46bed88d918c30b429442",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

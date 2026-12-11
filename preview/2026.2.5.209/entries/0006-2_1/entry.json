@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    17
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0006-2_1",
+  "title": "The following components have been updated: - MimeKit to version 4.18.1, - MailKit to version 4.18.1, - BouncyCastle.Cryptography to version 2.7.0, due to the vulnerability…",
+  "plainTextOriginal": "• The following components have been updated: - MimeKit to version 4.18.1, - MailKit to version 4.18.1, - BouncyCastle.Cryptography to version 2.7.0, due to the vulnerability patches, i.a.: - CVE-2026-63574, CWE-789 - https://security.snyk.io/vuln/SNYK-DOTNET- BOUNCYCASTLECRYPTOGRAPHY-20537000, - CVE-2026-63566, CWE-789 - https://security.snyk.io/vuln/SNYK-DOTNET- BOUNCYCASTLECRYPTOGRAPHY-20537001, - CVE-2026-103603, CWE-789 - https://security.snyk.io/vuln/SNYK-DOTNET- BOUNCYCASTLECRYPTOGRAPHY-20537002, - CVE-2026-63575, CWE-835 - https://security.snyk.io/vuln/SNYK-DOTNET- BOUNCYCASTLECRYPTOGRAPHY-20537005.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "14949b070625a886c1402bd9b0210c274185a99c4b19dc933dcb3a153d1bf7bf",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=8ba438b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

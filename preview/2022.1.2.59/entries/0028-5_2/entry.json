@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    259
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0028-5_2",
+  "title": "Removed an unnecessary button that appears next to the graphic report added to the application dashboard. The button was displayed if the report was added to a column with a…",
+  "plainTextOriginal": "• Removed an unnecessary button that appears next to the graphic report added to the application dashboard. The button was displayed if the report was added to a column with a width of 1/3. • Fixed a problem with loading the Integration tab -> API -> edition of the selected application, and the Service agents tab - if the diagnostic session was enabled. • Added the option for highlighting buttons (e.g. the Clear button) on hovering the mouse to the \"Picture\" and \"Handwritten signature\" form fields. Standardized the cursor appearing next to the buttons in the \"Picture\" form field. • Fixed an incorrect display of a form field with multiple values in the suggested reports in WEBCON BPS Designer Studio. Instead of displaying only the value names, the id# prefix appeared before each of them. • Fixed a bug when trying to change the default style for controls and labels - the styles set did not match the deafult styles. By using the font-weight: inherit reset rule, the font normal rule has been changed to inherit the weight style given in global styles. • Fixed an error when searching for instances in the related processes in WEBCON BPS Designer Studio. If a user tries to search in the application for instances that were in the process related to this application - the list of results was empty. • Fixed incorrect display of report on the dashboard in a \"Three columns\" layout section. The \"Suggested dashboards and reports\" report added to the dashboard was displayed in a color different than the application color. • Fixed a problem with query performance e.g. in reports. The error occurred if the compatibility level in SQL databases (SQL 2019) was equal to 150. • In the search results of the \"Search everywhere\" feature on Portal, unnecessary commas and spaces will be trimmed from the end of the found phrase. • Fixed an error with the activities report on WEBCON BPS Portal. The error was related to displaying instances created in business entities to which a user has no privileges. After the change, the user will not see such instances on the list. • Restored the ability to navigate using up/down arrows in the \"My tasks\" panel. • Optimized SQL queries related to the visibility of columns on reports. • Display of the Yes/No form field on the form is vertically aligned. • Fixed an error in private report views - after renaming the private view and saving the configuration - its name did not change.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b51e088d0503c23bd23306eda6ad1734a949fc9ed692d8233bc833fe1dea57e1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

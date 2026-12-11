@@ -1,0 +1,93 @@
+{
+  "build": "2026.1.1.47",
+  "source": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 4,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To upgrade to 2026 R1, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        196
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2025-12-10",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/388?q=6389735",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        196
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": "2025-12-10",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/388?q=6389735",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "Updated the node-forge: 1.3.2 and min-document: 2.19.1 components used by the Word plugin due to vulnerability patches:",
+      "category": "Security fixes",
+      "component": "Add-In",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        197
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2025-12-10",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/388?q=6389735",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-2_2",
+      "title": "The following components have been updated: - glob to 10.5.0, - js-yaml to 3.14.2, due to the vulnerability patches: - https://security.snyk.io/vuln/SNYK-JS-GLOB-14040952…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        197
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-2_2/content.html",
+      "json": "entries/0004-2_2/entry.json",
+      "releaseDate": "2025-12-10",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/388?q=6389735",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2025-12-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/388?q=6389735",
+  "changelogUrlType": "original"
+}

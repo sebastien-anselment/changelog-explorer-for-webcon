@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Moving between rows of the item list",
+  "section": "4.5",
+  "sectionTitle": "Moving between rows of the item list",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    251
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0012-4_5",
+  "title": "On the form, the ability to move between individual elements of the item list with the “Save and previous” and “Save and next” buttons has been added. This option is available in…",
+  "plainTextOriginal": "On the form, the ability to move between individual elements of the item list with the “Save and previous” and “Save and next” buttons has been added. This option is available in the “Single row editing” mode.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 251,
+      "bbox": [
+        106.4000015258789,
+        648.7739868164062,
+        527.72998046875,
+        749.3739624023438
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c0bbcaafaf32c62ea5f17d3488a6fac351ae4a335cf73f1fbba16cb7b7d389b7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

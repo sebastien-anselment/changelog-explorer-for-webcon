@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    130
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0015-5_2",
+  "title": "Fixed a bug issue causing extra, unselected (or unavailable) options to appear in the Search panel when using a SearchIndex-based report configuration. The problem appeared when…",
+  "plainTextOriginal": "• Fixed a bug issue causing extra, unselected (or unavailable) options to appear in the Search panel when using a SearchIndex-based report configuration. The problem appeared when an SQL data source was previously saved for the report, and then changed to SearchIndex.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0a6bef4ff0a6f86c7d6600343753375bc8d7da4c57b59b9e6d796fa5182a4598",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=3d7cea9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

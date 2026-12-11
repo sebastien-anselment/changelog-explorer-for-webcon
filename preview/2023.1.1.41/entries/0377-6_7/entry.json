@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    340
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0377-6_7",
+  "title": "Fixed the substitution of the CurrentLoginName variable in the filters of Reports using Searchindex as their source.",
+  "plainTextOriginal": "• Fixed the substitution of the CurrentLoginName variable in the filters of Reports using Searchindex as their source.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6b372fffdc4bb5bee51c586b5bb909e5021c66e2139ec0dfdd20664eef8f9075",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0052-6_5",
+  "title": "Fixed an issue that prevented the opening of action configurations within a For each operator. This error occurred when the operator’s collection was an Item list that contained…",
+  "plainTextOriginal": "• Fixed an issue that prevented the opening of action configurations within a For each operator. This error occurred when the operator’s collection was an Item list that contained overlapping IDs for the list itself and one of its columns.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4ce3a3bc7ce7b551e8555f4c1ebe1c7cf72ae441b5eeb258c07abf3172e5c898",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=b4b4adb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

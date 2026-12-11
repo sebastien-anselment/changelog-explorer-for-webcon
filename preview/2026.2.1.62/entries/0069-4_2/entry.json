@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    83
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0069-4_2",
+  "title": "The use of AI Concierge and MCP Server features now requires that the user has either Core CAL or Premium CAL licenses allocated and that the license package contains the AI…",
+  "plainTextOriginal": "• The use of AI Concierge and MCP Server features now requires that the user has either Core CAL or Premium CAL licenses allocated and that the license package contains the AI Agentic Framework component license. This also means that being on the new licensing model implemented in version 2026.1.4 is also a prerequisite for these functionalities.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0167db719e7262a46d8ba24a4da7f7460397e632a4b1f21fb1c67ce686b35fd3",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

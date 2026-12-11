@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 82,
+  "pages": [
+    248
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0219-6_2",
+  "title": "Improved remembering access authorization on reports. Authorization remains valid after navigating to a different element and returning to the report.",
+  "plainTextOriginal": "• Improved remembering access authorization on reports. Authorization remains valid after navigating to a different element and returning to the report.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "935aa7ceb152553bccab778cdce4d42a49cd3c3f851662a1961578c9bde302d9",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    51
+  ]
+}

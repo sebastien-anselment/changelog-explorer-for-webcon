@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.21",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    300
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.21",
+  "entryKey": "0080-5_21",
+  "title": "Added support for Security Information and Event Management (SIEM) providers, allowing users to integrate with Google Cloud, AWS CloudWatch, and Microsoft Sentinel through the…",
+  "plainTextOriginal": "• Added support for Security Information and Event Management (SIEM) providers, allowing users to integrate with Google Cloud, AWS CloudWatch, and Microsoft Sentinel through the OpenTelemetry tool in WEBCON BPS.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5598fe10cea779e66701d5759bcd1eeadff0e13a3bc6de63539257116d697a30",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35
+  ]
+}

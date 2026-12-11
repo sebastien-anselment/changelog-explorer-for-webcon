@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.4",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    208
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0034-4_4",
+  "title": "Updated the colors of ghost, subtle, and transparent button styles (buttons with minimal or transparent backgrounds) to improve contrast and consistency with the interface theme.",
+  "plainTextOriginal": "• Updated the colors of ghost, subtle, and transparent button styles (buttons with minimal or transparent backgrounds) to improve contrast and consistency with the interface theme.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c3948bd2527ba3b0529341afe42b06122aa8547e5f96ad64b82a04cc950e3370",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "New features",
+  "componentOriginal": "System data source <Users and groups>",
+  "section": "5.1",
+  "sectionTitle": "System data source <Users and groups>",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    118,
+    119,
+    120,
+    121,
+    122
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0024-5_1",
+  "title": "The configuration of the form field Person or group has been changed – it is now possible to select a data source and configure a filter on the side of the form field (just like…",
+  "plainTextOriginal": "The configuration of the form field Person or group has been changed – it is now possible to select a data source and configure a filter on the side of the form field (just like it is possible for the Choice field).\nTo avoid manually creating data sources for all existing form fields, a new system data source <Users and groups> has been created instead. By default, it contains all (active) elements from the CacheOrganizationStructure table.\nFiltering this data source will limit the list of users available throughout the system. The goal of creating this new data source and changing the Person or group field is to enable the creation of complex, multi-level filters to handle the following scenarios:\n• Filter users available in the system in situations where the user synchronization configuration does not allow users to define the scope of the synchronization (e.g. AAD),\n• Allow data sources to be selected in Person or group fields, and to create data sources that can be used by these fields, so that different filters can be applied in different use cases.\nThe data source is associated with all Applications by default.\nIt can be used in:\n• Person or group fields,\n• Item list columns that Use people field data source,\n• The Any person option in predefined task assignment,\n• Delegating tasks in Portal,\n• Adding privileges by admin action in Portal,\n• Business rule functions in the “Users” node, such as CURRENT USER IS ONE OF, USER IS ONE OF, etc.,\n• Privileges at Global, Application, Process, and Workflow levels,\n• Application supervisor.\nNote: all of the above areas use the <Users and groups> system data source. Since this source is used globally and extensively, any changes to its configuration (filter) should be carefully considered.\nIf a filter is required for a specific (local) use, e.g. to limit the accounts returned in a specific process, form, or form field, it is recommended to create a dedicated data source – either by cloning the <Users and groups> system data source, creating a new Users and groups source, or configuring the filter at the form field level.\nThe full, unfiltered list of users can still be accessed in the following places:\n• An overview can be seen in the Users and groups synchronization in the System settings,\n• By creating additional custom Users and groups data sources and configuring them independently of the system source.\nV_CacheOrganizationStructure is a new view that returns the data from the CacheOrganizationStructure table and takes into account any filters defined on the <Users and groups> system data source.\nFiltering\nThe core aspect of the new <Users and groups> system data source is the ability to define global filters that will limit the users and groups shown throughout the system. The main purpose of this is to:\n• Exclude certain accounts synchronized to the WEBCON BPS users cache (e.g. test accounts, guest accounts),\n• Limit the values available in Person or group fields (e.g. by an attribute like location or position).\nThe default filter is IS ACTIVE that returns active accounts (COS_IsActive=1).\nThis filter is applied along with the predefined filter from the Query kind option.\nNote: it is important that this filter does not exclude people who grant privileges or administrators. If the ability to log in is lost, it will be necessary to use the Local Admin account defined in the Installer.\nQuery kind\nPredefined filters that are used in conjunction with the custom filter. There are two available options:\n• All users,\n• All users and groups (default option).\nAvailable columns\nThis area is used to define which columns will be returned by the data source. The columns with a gray background are required and cannot be unchecked.\nThese are:\n• COS_BpsID*\n• COS_Department*\n• COS_DisplayName*\n• COS_Email*\n• COS_JobTitle*\n• COS_Login*\n• COS_ManagerBpsID\n• COS_ManagerDisplayName\nThe columns marked with an asterisk are the default columns loaded into the configuration of each Person or group field. Other columns can be loaded manually in the configuration of the form field.\nData source type: person or group\nFor the default system data source <Users and groups> this option is always enabled and cannot be disabled.\nThis option determines whether the data source can be used in a Person or group field or in Item list columns that have the Use people field data source enabled. This option also causes the data source to be automatically associated with all Applications.\nWhen this option is enabled, the icon of the data source changes and is filled.\nWhen enabled, the data source will always return the 8 mandatory columns mentioned above, with no way to skip them.\nChanges to Person or group fields\nExisting Person or group fields will now use the <Users and groups> system data source.\nIt is now be possible to switch the data source for Person or group fields. Only data sources that are of the Users and groups type and have Data source type: person or group enabled can be selected.\nBy default, 6 of the 8 columns listed above are loaded into the field configuration.\nOther columns can be loaded manually in the configuration of the form field.\nThe advanced configuration of Person or group fields still contains additional filters in the Picker tab that can be used to modify the Available data range.\nIn effect, each Person or group field can have filters defined at multiple levels, allowing the location and specificity of the filters to be tailored to the particular process and organization.\n• Filter at the <Users and groups> or Users and groups data source level,\n• Query kind at the <Users and groups> or Users and groups data source level,\n• Filter at the Person or group field level,\n• Available data range in the advanced configuration of a Person or group field.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 118,
+      "bbox": [
+        228.8249969482422,
+        231.45797729492188,
+        411.82501220703125,
+        465.49176025390625
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 119,
+      "bbox": [
+        114.64999389648438,
+        76.75,
+        480.6499938964844,
+        363.3327331542969
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 120,
+      "bbox": [
+        104.89999389648438,
+        397.5419921875,
+        371.8999938964844,
+        442.0419921875
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 120,
+      "bbox": [
+        104.89999389648438,
+        586.260986328125,
+        375.70001220703125,
+        610.4609985351562
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 121,
+      "bbox": [
+        104.89999389648438,
+        76.74999237060547,
+        524.9000244140625,
+        167.3909912109375
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 121,
+      "bbox": [
+        104.89999389648438,
+        497.00299072265625,
+        287.04998779296875,
+        518.5029907226562
+      ]
+    },
+    {
+      "file": "images/image-007.png",
+      "page": 121,
+      "bbox": [
+        107.95599365234375,
+        590.583984375,
+        347.70599365234375,
+        647.6339721679688
+      ]
+    },
+    {
+      "file": "images/image-008.png",
+      "page": 122,
+      "bbox": [
+        104.89999389648438,
+        76.75,
+        421.3999938964844,
+        113.75
+      ]
+    }
+  ],
+  "imageCount": 8,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d9a23aef107d9f11f502350fed22e5086b0b66140ac04c3088d567165abeb433",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    77
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0022-3_3",
+  "title": "Fixed a bug in fields settings based on the value of the Item list column configured as Choice field (Popup search window). The column value was not loaded correctly in target…",
+  "plainTextOriginal": "• Fixed a bug in fields settings based on the value of the Item list column configured as Choice field (Popup search window). The column value was not loaded correctly in target fields when going through a path.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "58d7529b0170e2fcb196c106051a08509ec1e260652856396ad9d9796bdb6be5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

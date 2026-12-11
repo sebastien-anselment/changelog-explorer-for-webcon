@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    182
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0340-6_7",
+  "title": "Fixed a bug that prevented the proper completion of Choice columns configured based on a REST Web Service data source, for which values were retrieved from Single lines of text…",
+  "plainTextOriginal": "• Fixed a bug that prevented the proper completion of Choice columns configured based on a REST Web Service data source, for which values were retrieved from Single lines of text defined on the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "090983497b4b010bf1440337fe65b9395dce60acde6f34f9be53d9f628e36b69",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    69
+  ]
+}

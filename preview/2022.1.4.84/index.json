@@ -1,0 +1,693 @@
+{
+  "build": "2022.1.4.84",
+  "source": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 34,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To avoid unnecessary interruptions in the system operation, make sure that WEBCON BPS licenses are up to date. To do this, verify the availability of the WEBCON BPS Server 2022…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Before upgrading WEBCON BPS",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        133
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Before upgrading WEBCON BPS",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        133
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "Due to the support for Internet Explorer and the BPS ActiveX plugin being discontinued, the Signature performed by user option is being removed from the Sign an attachment action…",
+      "category": "Information",
+      "component": "Actions",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        134
+      ],
+      "imageCount": 1,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0004-2_2",
+      "title": "The names and descriptions of our Add-ins for Outlook and Word have been updated to: WEBCON BPS Add-In for Microsoft Outlook A web Office add-in for Microsoft Outlook online and…",
+      "category": "Information",
+      "component": "Add-In",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        134
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-2_2/content.html",
+      "json": "entries/0004-2_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0005-3_1",
+      "title": "The 200-character limit for URLs in the configuration of applications has been removed.",
+      "category": "Changes to existing features",
+      "component": "API & SDK",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        135
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-3_1/content.html",
+      "json": "entries/0005-3_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0006-4_1",
+      "title": "Added the ability to define a list of all error codes that will interrupt the user synchronization. All other error codes will not interrupt the user synchronization – it will be…",
+      "category": "New features",
+      "component": "Service",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        136
+      ],
+      "imageCount": 1,
+      "html": "entries/0006-4_1/content.html",
+      "json": "entries/0006-4_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0007-5_1",
+      "title": "DBO has been correctly assigned in the script for creating the PublishedAttachments table and new action kinds related to editing files with OneDrive.",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "5.1",
+      "categoryNumber": "5",
+      "sectionNumber": "5.1",
+      "categoryOrder": 5,
+      "pages": [
+        137
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-5_1/content.html",
+      "json": "entries/0007-5_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0008-5_1",
+      "title": "Fixed an issue that prevented connection to Microsoft Dynamics 365 used by selected sources and actions in the system.",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "5.1",
+      "categoryNumber": "5",
+      "sectionNumber": "5.1",
+      "categoryOrder": 5,
+      "pages": [
+        137
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-5_1/content.html",
+      "json": "entries/0008-5_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0009-5_2",
+      "title": "Fixed an issue that caused the Recent activities view to display the activities of other users.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        137
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-5_2/content.html",
+      "json": "entries/0009-5_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0010-5_3",
+      "title": "Fixed an issue that occurred when entering from an OCR project a value to a form field, which is a number greater than or equal to 1,000,000.00 and whose thousands separator is a…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "5.3",
+      "categoryNumber": "5",
+      "sectionNumber": "5.3",
+      "categoryOrder": 5,
+      "pages": [
+        137
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-5_3/content.html",
+      "json": "entries/0010-5_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0011-5_3",
+      "title": "Fixed an issue with the attachment preview that was caused by its placement on the form being other than the default.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "5.3",
+      "categoryNumber": "5",
+      "sectionNumber": "5.3",
+      "categoryOrder": 5,
+      "pages": [
+        137
+      ],
+      "imageCount": 0,
+      "html": "entries/0011-5_3/content.html",
+      "json": "entries/0011-5_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0012-5_3",
+      "title": "If the attachment preview is opened when the form is loaded - the first added attachment will be displayed (instead of the first one alphabetically).",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "5.3",
+      "categoryNumber": "5",
+      "sectionNumber": "5.3",
+      "categoryOrder": 5,
+      "pages": [
+        137
+      ],
+      "imageCount": 0,
+      "html": "entries/0012-5_3/content.html",
+      "json": "entries/0012-5_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0013-5_3",
+      "title": "Fixed an issue that caused Item list columns set using the Change item list values action to not also set relevant target fields.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "5.3",
+      "categoryNumber": "5",
+      "sectionNumber": "5.3",
+      "categoryOrder": 5,
+      "pages": [
+        137
+      ],
+      "imageCount": 0,
+      "html": "entries/0013-5_3/content.html",
+      "json": "entries/0013-5_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0014-5_3",
+      "title": "Fixed an error on the form which occurred when attempting to perform some operation on an item list after an unsuccessful Validate form action.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "5.3",
+      "categoryNumber": "5",
+      "sectionNumber": "5.3",
+      "categoryOrder": 5,
+      "pages": [
+        137
+      ],
+      "imageCount": 0,
+      "html": "entries/0014-5_3/content.html",
+      "json": "entries/0014-5_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0015-5_3",
+      "title": "Fixed an error that prevented e-mail conversations containing large attachments (>4MB) from being added as attachments to a workflow instance.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "5.3",
+      "categoryNumber": "5",
+      "sectionNumber": "5.3",
+      "categoryOrder": 5,
+      "pages": [
+        137
+      ],
+      "imageCount": 0,
+      "html": "entries/0015-5_3/content.html",
+      "json": "entries/0015-5_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0016-5_3",
+      "title": "Fixed an issue involving data not being saved on the form. The issue occurred when the form was first opened in read-only mode, then switched to edit mode, and was left open in…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "5.3",
+      "categoryNumber": "5",
+      "sectionNumber": "5.3",
+      "categoryOrder": 5,
+      "pages": [
+        137
+      ],
+      "imageCount": 0,
+      "html": "entries/0016-5_3/content.html",
+      "json": "entries/0016-5_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0017-5_3",
+      "title": "Fixed an issue with calculating the value of a Hyperlink column on Item lists. The issue made it so that the hyperlink was built based on the first row of the item list and…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "5.3",
+      "categoryNumber": "5",
+      "sectionNumber": "5.3",
+      "categoryOrder": 5,
+      "pages": [
+        137
+      ],
+      "imageCount": 0,
+      "html": "entries/0017-5_3/content.html",
+      "json": "entries/0017-5_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0018-5_4",
+      "title": "Fixed an issue with refreshing the Workflow Designer, in some cases, deleting paths from the designer would prevent saving.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "5.4",
+      "categoryNumber": "5",
+      "sectionNumber": "5.4",
+      "categoryOrder": 5,
+      "pages": [
+        137
+      ],
+      "imageCount": 0,
+      "html": "entries/0018-5_4/content.html",
+      "json": "entries/0018-5_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0019-5_4",
+      "title": "Fixed incorrect deletion of space character at the beginning and the end of the text entered in the TEXT business rule.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "5.4",
+      "categoryNumber": "5",
+      "sectionNumber": "5.4",
+      "categoryOrder": 5,
+      "pages": [
+        138
+      ],
+      "imageCount": 0,
+      "html": "entries/0019-5_4/content.html",
+      "json": "entries/0019-5_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0020-5_5",
+      "title": "Fixed an issue that occurred when the Generate an Excel file action was configured to create an .xlxs file From url. In that case, the user received a message that the indicated…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        138
+      ],
+      "imageCount": 0,
+      "html": "entries/0020-5_5/content.html",
+      "json": "entries/0020-5_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0021-5_5",
+      "title": "Fixed an issue that caused the mapping of Item list columns to be lost when configuring the Invoke REST Web service action and reloading the response for JSON Grid. As a result…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        138
+      ],
+      "imageCount": 0,
+      "html": "entries/0021-5_5/content.html",
+      "json": "entries/0021-5_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0022-5_5",
+      "title": "Adding privileges to a SharePoint list element via the Add SP privileges action will add privileges to the selected element only - an error caused the privileges to be added for…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        138
+      ],
+      "imageCount": 0,
+      "html": "entries/0022-5_5/content.html",
+      "json": "entries/0022-5_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0023-5_5",
+      "title": "Timeout triggers will now be ordered alphabetically (instead of by ID).",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        138
+      ],
+      "imageCount": 0,
+      "html": "entries/0023-5_5/content.html",
+      "json": "entries/0023-5_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0024-5_5",
+      "title": "Fixed an error in the Update attachment action - changing the name of the attachment to include a dot '.' would add two instead.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        138
+      ],
+      "imageCount": 0,
+      "html": "entries/0024-5_5/content.html",
+      "json": "entries/0024-5_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0025-5_5",
+      "title": "When using Business rules in the configuration of Invoke REST Web service actions, the action will now correctly save the type of data returned by the rule.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        138
+      ],
+      "imageCount": 0,
+      "html": "entries/0025-5_5/content.html",
+      "json": "entries/0025-5_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0026-5_6",
+      "title": "Fixed an issue with the STRING REPLACE function, an error would occur if a business rule was used inside this function.",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "5.6",
+      "categoryNumber": "5",
+      "sectionNumber": "5.6",
+      "categoryOrder": 5,
+      "pages": [
+        138
+      ],
+      "imageCount": 0,
+      "html": "entries/0026-5_6/content.html",
+      "json": "entries/0026-5_6/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0027-5_6",
+      "title": "Fixed an issue after defining a Form rule on a page load with respect to the Item list whose visibility on the Field matrix was hidden. A similar issue occurred when the Item…",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "5.6",
+      "categoryNumber": "5",
+      "sectionNumber": "5.6",
+      "categoryOrder": 5,
+      "pages": [
+        138
+      ],
+      "imageCount": 0,
+      "html": "entries/0027-5_6/content.html",
+      "json": "entries/0027-5_6/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0028-5_6",
+      "title": "Fixed an issue that prevented the GET ATTACHMENTS function from working correctly in a path's Availability restriction on form business rule.",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "5.6",
+      "categoryNumber": "5",
+      "sectionNumber": "5.6",
+      "categoryOrder": 5,
+      "pages": [
+        138
+      ],
+      "imageCount": 0,
+      "html": "entries/0028-5_6/content.html",
+      "json": "entries/0028-5_6/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0029-5_7",
+      "title": "Fixed a migration issue with the XML configuration of the Data table type form field. The issue occurred for data source columns whose names consisted only of spaces.",
+      "category": "Bug fixes",
+      "component": "Data sources",
+      "section": "5.7",
+      "categoryNumber": "5",
+      "sectionNumber": "5.7",
+      "categoryOrder": 5,
+      "pages": [
+        138
+      ],
+      "imageCount": 0,
+      "html": "entries/0029-5_7/content.html",
+      "json": "entries/0029-5_7/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0030-5_8",
+      "title": "Fixed an error that appeared when creating a new profile in the mobile app. The error was related to WEBCON BPS license checking.",
+      "category": "Bug fixes",
+      "component": "Mobile app",
+      "section": "5.8",
+      "categoryNumber": "5",
+      "sectionNumber": "5.8",
+      "categoryOrder": 5,
+      "pages": [
+        138
+      ],
+      "imageCount": 0,
+      "html": "entries/0030-5_8/content.html",
+      "json": "entries/0030-5_8/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0031-5_9",
+      "title": "Fixed an issue with the license activation packs. Attempting to update the license packs could result in an error if the service was activated in a version older than 2022.1.4.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "5.9",
+      "categoryNumber": "5",
+      "sectionNumber": "5.9",
+      "categoryOrder": 5,
+      "pages": [
+        139
+      ],
+      "imageCount": 0,
+      "html": "entries/0031-5_9/content.html",
+      "json": "entries/0031-5_9/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0032-5_9",
+      "title": "Fixed an issue and behavior in case the currency exchange rate synchronization fails.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "5.9",
+      "categoryNumber": "5",
+      "sectionNumber": "5.9",
+      "categoryOrder": 5,
+      "pages": [
+        139
+      ],
+      "imageCount": 0,
+      "html": "entries/0032-5_9/content.html",
+      "json": "entries/0032-5_9/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0033-5_9",
+      "title": "Fixed an issue that cause service modules to be activated multiple times - this would cause e.g. the same e-mail to be sent more than once.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "5.9",
+      "categoryNumber": "5",
+      "sectionNumber": "5.9",
+      "categoryOrder": 5,
+      "pages": [
+        139
+      ],
+      "imageCount": 0,
+      "html": "entries/0033-5_9/content.html",
+      "json": "entries/0033-5_9/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0034-5_10",
+      "title": "Fixed an error preventing attachment preview in instances started with Designer Desk.",
+      "category": "Bug fixes",
+      "component": "Designer Desk",
+      "section": "5.10",
+      "categoryNumber": "5",
+      "sectionNumber": "5.10",
+      "categoryOrder": 5,
+      "pages": [
+        139
+      ],
+      "imageCount": 0,
+      "html": "entries/0034-5_10/content.html",
+      "json": "entries/0034-5_10/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

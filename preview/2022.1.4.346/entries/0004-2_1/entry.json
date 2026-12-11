@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.346",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    35
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "The following components have been updated: - Azure.Identity to version 1.10.3, - Azure.Core to version 1.35.0 due to a vulnerability patch: CVE-2023-36414, CWE-94 –…",
+  "plainTextOriginal": "• The following components have been updated: - Azure.Identity to version 1.10.3, - Azure.Core to version 1.35.0 due to a vulnerability patch: CVE-2023-36414, CWE-94 – https://security.snyk.io/vuln/SNYK-DOTNET- AZUREIDENTITY-6009155 .",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9d9a8f7bc595370ded2d22a76e7e351d1b898e526ae5888b9e7b40d8939b36cc",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 33,
+  "pages": [
+    329
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0220-6_3",
+  "title": "Changed the function by which phrases are searched in the BPS internal view data source configured for the Choice field (Popup search window). After the change, the searched…",
+  "plainTextOriginal": "• Changed the function by which phrases are searched in the BPS internal view data source configured for the Choice field (Popup search window). After the change, the searched values will be correctly matched on a form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0543b788d6910ef6a726bf5481a7921699566788807ecc6e52db8392904f2d48",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

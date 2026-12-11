@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Removal of typed data sources to support substitutions",
+  "section": "2.4",
+  "sectionTitle": "Removal of typed data sources to support substitutions",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    274
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.4",
+  "entryKey": "0003-2_4",
+  "title": "From version 2022, data sources based on the “Substitutions” template are no longer supported and cannot be used to configure substitutions.",
+  "plainTextOriginal": "From version 2022, data sources based on the “Substitutions” template are no longer supported and cannot be used to configure substitutions.\nInstead, REST API was provided to handle substitutions by an external system.\nDuring the update, the use of the “Substitutions” data source will be checked. The migration process will not be stopped, but after its completion – substitutions will be disabled if it was configured to use a “Substitutions” data source type. The source will be converted to a standard source.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 274,
+      "bbox": [
+        106.4000015258789,
+        573.3300170898438,
+        501.7699890136719,
+        620.1300048828125
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7cd56f3fce18dd6ce60b239bdb60c684820ac1168ed637ccfc5dc8850bb83a9d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

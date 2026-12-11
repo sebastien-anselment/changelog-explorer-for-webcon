@@ -1,0 +1,31 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.3",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    18,
+    19
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0052-5_3",
+  "title": "Added the ability to configure the maximum response timeout for individual system health checks in the healthChecks section of the appsettings.json file. The section now includes…",
+  "plainTextOriginal": "• Added the ability to configure the maximum response timeout for individual system health checks in the healthChecks section of the appsettings.json file. The section now includes the sqlTimeout parameter for the configuration database connection, wcfTimeout for the WCF service and license service, and solrTimeout for the SOLR server. Their default values are 1000 ms, 5000 ms, and 15 000 ms, respectively. The previous default timeout values for these parameters have been reduced,\nallowing the /health endpoint to respond faster. Temporary unavailability of the SOLR server or WCF services no longer causes monitoring tool timeouts or unnecessary module restarts.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fad313b2a3eb27e4fc12773ab311234437695f5b95c7fe0597bd9ca8d1c9fd3c",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    18,
+    19
+  ]
+}

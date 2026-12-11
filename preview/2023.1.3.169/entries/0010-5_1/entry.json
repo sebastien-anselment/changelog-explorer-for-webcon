@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    70
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0010-5_1",
+  "title": "It is no longer possible to enter Polish characters in BPS_ID for group/users (they are converted to invariant after saving). The change affects the following areas: Designer…",
+  "plainTextOriginal": "• It is no longer possible to enter Polish characters in BPS_ID for group/users (they are converted to invariant after saving). The change affects the following areas: Designer Studio, Admin Panel, API, all BPS users and groups actions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0c613229f08b7fa1450d352f982998109e293cfc349515d3289677f23c07fb66",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

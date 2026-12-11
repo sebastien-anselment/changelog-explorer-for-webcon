@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.4",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    209
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0040-4_4",
+  "title": "Standardized the search behavior for the Assigned to field with the Multiple lines of text form field in Reports based on SearchIndex SOLR sources. In Starts mode, the search is…",
+  "plainTextOriginal": "• Standardized the search behavior for the Assigned to field with the Multiple lines of text form field in Reports based on SearchIndex SOLR sources. In Starts mode, the search is now case-insensitive, while in Contains mode, case sensitivity is still applied.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "607e49e4a919727a2ef96a3db79b9afc989c6b9f4c85cd87cc2673438e8edb88",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

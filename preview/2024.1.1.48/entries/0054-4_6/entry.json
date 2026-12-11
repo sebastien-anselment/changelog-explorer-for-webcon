@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "4.6",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    129
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0054-4_6",
+  "title": "When editing a PDF file from the attachment context menu, the default application associated with PDF files will always be used. The window that asks the user to \"Select an app…",
+  "plainTextOriginal": "• When editing a PDF file from the attachment context menu, the default application associated with PDF files will always be used. The window that asks the user to \"Select an app to open this .pdf file\" will be skipped.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "48c6ad91ceda8fe3d3f4059448177c84a254217d292cad4e4828aa0fc52560c9",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

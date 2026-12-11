@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.289",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    28
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0023-5_4",
+  "title": "Improved creation of a content database and Unicode attachments from the Installer to streamline the OCR AI recognition action.",
+  "plainTextOriginal": "• Improved creation of a content database and Unicode attachments from the Installer to streamline the OCR AI recognition action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e2a219b509350a5d40fd30b43231c6d11446b4e6c07cc5cbb3d4dd4aa54fefc2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

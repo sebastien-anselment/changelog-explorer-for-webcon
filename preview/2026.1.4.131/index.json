@@ -1,0 +1,133 @@
+{
+  "build": "2026.1.4.131",
+  "source": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 6,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To upgrade to 2026 R1, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+      "category": "Before upgrading WEBCON",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        154
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/413?q=aafb61d",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        154
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/413?q=aafb61d",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "The following component has been updated: - patch-package do wersji: 8.0.1, due to the vulnerability patch: - [https://security.snyk.io/vuln/SNYK-JS-TMP-11501554] in tmp@0.0.33…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        155
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/413?q=aafb61d",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-3_1",
+      "title": "In the Synchronization configuration of users from an LDAP Server, added a checkbox for trusting the server certificate - this is analogous to an identical checkbox in the…",
+      "category": "New features",
+      "component": "Designer Studio",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        156
+      ],
+      "imageCount": 1,
+      "html": "entries/0004-3_1/content.html",
+      "json": "entries/0004-3_1/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/413?q=aafb61d",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-3_1",
+      "title": "Added the capability to configure a connection to AI Proxy Self-Hosted. It is now possible to add a .pem (containing a private key) or .pfx certificate (in the latter case, a…",
+      "category": "New features",
+      "component": "Designer Studio",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        156
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-3_1/content.html",
+      "json": "entries/0005-3_1/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/413?q=aafb61d",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0006-4_1",
+      "title": "Resolved issue with Form rules on shared items, to which the user had no direct access.",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        157
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-4_1/content.html",
+      "json": "entries/0006-4_1/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/413?q=aafb61d",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2026-02-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/413?q=aafb61d",
+  "changelogUrlType": "original"
+}

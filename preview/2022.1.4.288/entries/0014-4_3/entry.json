@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.288",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    64
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0014-4_3",
+  "title": "Improved the refreshing of values in Item list columns that use a data source. Filters defined on these data sources that make use of other values entered on the form will…",
+  "plainTextOriginal": "• Improved the refreshing of values in Item list columns that use a data source. Filters defined on these data sources that make use of other values entered on the form will correctly filter available values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "46299b5fdf8fce36c13b4d980783080a09eb31e79f5d4b62b9d4358d4f6026c2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

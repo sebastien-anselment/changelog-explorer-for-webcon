@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.160",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "2.3",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    46
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0006-2_3",
+  "title": "Fixed an issue with creating Service temporary folders for databases whose acronym contained invalid characters or matched a name reserved by Windows. The issue could prevent…",
+  "plainTextOriginal": "• Fixed an issue with creating Service temporary folders for databases whose acronym contained invalid characters or matched a name reserved by Windows. The issue could prevent HotMailBox from downloading and processing messages.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1aa3efe899c9625ae19f54ee858159ad29f53241bd824e130fa315a501fa255f",
+  "releaseDate": "2026-08-26",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/459?q=5da3bad",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

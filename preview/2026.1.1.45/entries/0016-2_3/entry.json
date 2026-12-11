@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.3",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    203
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0016-2_3",
+  "title": "The SkiaSharp component has been updated to version 3.119.1 due to the vulnerability patches: CVE-2023-5129, CVE-2023-4863, CWE-122 –…",
+  "plainTextOriginal": "• The SkiaSharp component has been updated to version 3.119.1 due to the vulnerability patches: CVE-2023-5129, CVE-2023-4863, CWE-122 – https://security.snyk.io/vuln/SNYK-DOTNET-SKIASHARP-5922114.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5a71c1d79b247ebc2c332459c07d993a9415b5e37beaf7bfdf34bcadc9482d89",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

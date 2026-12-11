@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.311",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "2.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    49
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.4",
+  "entryKey": "0014-2_4",
+  "title": "Improved the way that privileges are granted to edit/read files on OneDrive. Only properly authorized users will now be able to edit such files.",
+  "plainTextOriginal": "• Improved the way that privileges are granted to edit/read files on OneDrive. Only properly authorized users will now be able to edit such files.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "36e4f23bd0c8c5820cb5c4ec8263040a9a85d6e2c15115b1b392760a16683668",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

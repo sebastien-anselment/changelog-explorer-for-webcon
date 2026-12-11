@@ -1,0 +1,31 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    102,
+    103
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0202-6_3",
+  "title": "Fixed an issue where the system could ignore the default Activity mode of a form field group configured for a specific step. As a result, the group could remain",
+  "plainTextOriginal": "• Fixed an issue where the system could ignore the default Activity mode of a form field group configured for a specific step. As a result, the group could remain\nexpanded even when set to “Collapsed by default”. The Activity mode configured for the group on the step is now correctly applied.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ff4408dd40ab5531fc2bc1225edf6375362f91f6a0fb08df372265fd23a4fe31",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    32,
+    33
+  ]
+}

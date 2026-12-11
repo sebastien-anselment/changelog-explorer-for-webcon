@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    342
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0404-6_10",
+  "title": "Fixed an issue that cause service modules to be activated multiple times – this would cause e.g. the same e-mail to be sent more than once.",
+  "plainTextOriginal": "• Fixed an issue that cause service modules to be activated multiple times – this would cause e.g. the same e-mail to be sent more than once.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8eca7b2583f9883d8418f8682f47fd7945b6ada1bd62d964c625e93b497dcf0b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

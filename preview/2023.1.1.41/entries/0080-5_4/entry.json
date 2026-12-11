@@ -1,0 +1,81 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Public access to a workflow instance",
+  "section": "5.4",
+  "sectionTitle": "Public access to a workflow instance",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    281,
+    282,
+    283,
+    284,
+    285
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0080-5_4",
+  "title": "Added the ability to share an instance or a task with users outside the company. Sharing is done by generating a link to an instance or a task for any specified e- mail address.…",
+  "plainTextOriginal": "Added the ability to share an instance or a task with users outside the company. Sharing is done by generating a link to an instance or a task for any specified e- mail address. An instance can be shared in edit or read-only mode. The functionality allows users with access to an instance to view the status of an instance, edit it, add attachments, etc., and/or execute an assigned task.\nNote: the functionality is available in the perpetual and subscription-based licensing model without additional limitations.\nWEBCON reserves the right to change that approach. In future, the access to the functionality will require purchasing a dedicated subscription-based license and will not be available in the perpetual licensing model.\nNew section in process configuration\nA new section Sharing is added in the process configuration window in Designer Studio. The section includes a button Enable task and instance sharing for people outside the organization that activates the sharing functionality. Selecting the button makes sharing actions available in process global and on- step/on-path automations, as well as action templates. Additionally, after checking the button it is possible to specify the time after which the sharing expires in the Default sharing expiration time (in days).\nNew actions\nThree new actions that automate sharing management are added to the system. Instances or tasks can be shared with multiple persons by entering e-mail addresses in the action configuration window. A separate link to an instance or a task is generated for each specified e-mail address.\nShare workflow instance – the action allows users to share selected workflow instance in the BPS system to read or edit for a specific, defined time (though it is possible to end sharing before that time).\nShare task – the action allows users to generate and share a task directly with a person from outside the company. Once a task is executed, the sharing instance is deactivated. There is no time limit in this case for task sharing.\nStop sharing – the action ends sharing of a specified instance for all users. The action also ends sharing of tasks, yet tasks themselves (depending on their status) remain in the process workflow.\nNew form button\nA new Share button is added to a form as an alternative to sharing through actions. The button enables users to share an instance manually directly from the form.\nThe button (located next to the Admin button) allows users to share a respective instance to edit or read-only. You can manage the availability of the button by means of a form rule or field matrix. The button opens a sharing window where you can enter at least one e-mail address of a person who will obtain access to the shared instance. Once all data are filled out, a unique link to an instance is generated. The link can be copied or sent to the specified e-mail address.\nNote: in all cases (sharing through actions or a form button) sharing the same task again results in overwriting the current sharing and resending e-mail notification. When an instance is shared again, the previous sharing is closed and a new sharing is created. The person receiving the new sharing is informed via a resend e-mail notification.\nWhen sharing an instance, the system checks if there is an active shared task on that instance for all the specified e-mail addresses. If an active shared task already exists for one of the specified e-mail addresses, a message is displayed that informs an instance cannot be shared as there is already an active task shared. For actions, an error is displayed with the same message.\nAdministrator privileges\nWhen working in administrator mode, the instance administrator can press the Share button to display all users with whom the instance is shared directly on the form. From there, they can modify the sharing settings (such as changing the expiration date or authorizations) and disable sharing if needed.\nIn addition, the aforementioned information on sharing is available in the admin mode in the workflow instance privileges window. The section also allows administrator to view information on task sharing.\nOn-path transition\nOn-path transition or task execution ends sharing of a respective task for each user. This sharing is then recorded in the historical data table of the content database, and a new instance sharing is generated with read-only privileges and a 1-year expiration period for all respective users.\nSimilarly, transiting a path in the case of instances shared with edition rights ends such sharing. A respective entry in the historical data table is then made, and the instance is shared with read-only rights and the same expiration period for the same users.\nArchiving\nWhen a shared instance is archived or deleted, the sharing is ended and a historical record is created in the HistorySharedInstances table in the content database. The relevant entry is also deleted from the SharedInstances table which contains information about shared instances.\nNew context variables\nNew elements are added to the business rule editor. A new expression: Is instance shared? is added to the Information group in the System fields node. In addition, a new group: Form display modes is added to the Context variables node. The group includes a new expression: Is share mode active? and two expressions taken from other groups, i.e. Is admin mode active? and Is this a mobile device?",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 281,
+      "bbox": [
+        104.55000305175781,
+        432.9599914550781,
+        526.3400268554688,
+        716.949951171875
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 282,
+      "bbox": [
+        104.55000305175781,
+        220.83001708984375,
+        534.75,
+        488.42999267578125
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 283,
+      "bbox": [
+        104.9000015258789,
+        251.8499755859375,
+        532.1000366210938,
+        540.449951171875
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 284,
+      "bbox": [
+        104.55000305175781,
+        170.39996337890625,
+        501.45001220703125,
+        454.6899719238281
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 285,
+      "bbox": [
+        104.55000305175781,
+        76.79998779296875,
+        529.0,
+        358.28997802734375
+      ]
+    }
+  ],
+  "imageCount": 5,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4940902745406d9351d0de62cbc417f208d63b868ac21e82b7c0f1a8b636a998",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

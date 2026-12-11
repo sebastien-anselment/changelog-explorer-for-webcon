@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.231",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.7",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    53
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0043-5_7",
+  "title": "Changes have been made to the ExchangeSynchroTimeStar parameter in the WebCon.ExchangesRates.Utils library so that its values are properly formatted, enabling correct exchange…",
+  "plainTextOriginal": "• Changes have been made to the ExchangeSynchroTimeStar parameter in the WebCon.ExchangesRates.Utils library so that its values are properly formatted, enabling correct exchange rate synchronization.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "980e08e6014b5ce0f11f092919412c5e859932667e9e8406d03796e44796e9f1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

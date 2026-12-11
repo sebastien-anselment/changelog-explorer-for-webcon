@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.248",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "2.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    75
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0005-2_2",
+  "title": "Rows on the Item list that are unavailable due to their Acceptance configuration will not be validated, i.e. the system will not check the requiredness conditions, RegEx, the…",
+  "plainTextOriginal": "• Rows on the Item list that are unavailable due to their Acceptance configuration will not be validated, i.e. the system will not check the requiredness conditions, RegEx, the correctness of data in choice columns, or the correctness of addresses in e-mail columns.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4c1af497c27cff486b61a7264fc09c7c95d86efba121ad41cab1847013f99bea",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

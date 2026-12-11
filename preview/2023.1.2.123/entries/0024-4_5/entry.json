@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.123",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    177
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0024-4_5",
+  "title": "Fixed a bug that, despite granting appropriate privileges to the BPS group, blocked the ability of members of that group to edit a file placed on OneDrive with the Start editing…",
+  "plainTextOriginal": "• Fixed a bug that, despite granting appropriate privileges to the BPS group, blocked the ability of members of that group to edit a file placed on OneDrive with the Start editing a file using OneDrive action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "71bbc7f05de7d68cbf92bca9fc71c5e546b46fb129449c00869f812832804098",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

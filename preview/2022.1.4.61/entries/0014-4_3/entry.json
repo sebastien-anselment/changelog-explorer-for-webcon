@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.61",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    146
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0014-4_3",
+  "title": "Unified rounding of column summaries of Item lists and the form fields to which its value is copied. Rounding will behave everywhere like in Excel - rounding up from (and…",
+  "plainTextOriginal": "• Unified rounding of column summaries of Item lists and the form fields to which its value is copied. Rounding will behave everywhere like in Excel - rounding up from (and including) 5.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "76ac66709ec9bcab487f382cb08dc68b6131512e6bc2a52f51b5dcc2870d7aee",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

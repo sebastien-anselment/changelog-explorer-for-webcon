@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "4.11",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    281
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.11",
+  "entryKey": "0058-4_11",
+  "title": "The rules for sending email notifications in Deployment mode have changed. If a notification is sent in multiple languages, each recipient of such a notification will receive it…",
+  "plainTextOriginal": "• The rules for sending email notifications in Deployment mode have changed. If a notification is sent in multiple languages, each recipient of such a notification will receive it in all language versions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ca662473eba161ed220ceb71a6ba41c999d3cb8d6c7c4c1f34bbb65956568017",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

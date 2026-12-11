@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.340",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    63
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0013-4_3",
+  "title": "Fixed a bug that caused Date and time form field values to shift by several hours, and by one day for fields without a time component. The issue affected historical dates from…",
+  "plainTextOriginal": "• Fixed a bug that caused Date and time form field values to shift by several hours, and by one day for fields without a time component. The issue affected historical dates from periods when the time zone of the end user’s geographic location differed from the current Windows system time zone.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "95467c1209c252c35a4fae2083470d856a6c74b0f53c341fd595eaa5be20cf16",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

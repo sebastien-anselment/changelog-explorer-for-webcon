@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 50,
+  "pages": [
+    330
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0237-6_3",
+  "title": "Fixed an issue resulting in displaying the message Invalid Checksum. The problem occurred after adding a new row in the Item list and selecting a value from the Autocomplete…",
+  "plainTextOriginal": "• Fixed an issue resulting in displaying the message Invalid Checksum. The problem occurred after adding a new row in the Item list and selecting a value from the Autocomplete column.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5086924e502b28d28846a42756034d24c79f7250f618992f127fccb1261e6e9a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,37 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Service",
+  "section": "5.24",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    319
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.24",
+  "entryKey": "0103-5_24",
+  "title": "Added the ability to define a list of all error codes that will interrupt the user synchronization. All other error codes will not interrupt the user synchronization – it will be…",
+  "plainTextOriginal": "• Added the ability to define a list of all error codes that will interrupt the user synchronization. All other error codes will not interrupt the user synchronization – it will be completed, albeit with errors (information about them will be included in the log). Full list of error codes can be found here: https://learn.microsoft.com/en- US/windows/win32/debug/system-error-codes--8200-8999-",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 319,
+      "bbox": [
+        131.25,
+        449.9649658203125,
+        521.25,
+        749.2149658203125
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "125dc517359309b2ca53c7f27f4b70383f716822caaa346c351cef57aaa7dc90",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

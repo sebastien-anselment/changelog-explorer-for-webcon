@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    260
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0342-6_5",
+  "title": "Fixed the mechanism for transferring values between the Choice list form fields. Previously, when using the Change value of single field action to transfer responses from one…",
+  "plainTextOriginal": "• Fixed the mechanism for transferring values between the Choice list form fields. Previously, when using the Change value of single field action to transfer responses from one form field to another, values for the ID + Name tag were transferred incorrectly. Now, values are transferred correctly regardless of how the data is entered.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6c76b587c094bcb6224067565c24aef747f3fa469ee51e5947af1386c67c2b2c",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    63
+  ]
+}

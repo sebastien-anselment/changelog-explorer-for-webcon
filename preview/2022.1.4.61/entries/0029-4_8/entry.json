@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.61",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "4.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    148
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.8",
+  "entryKey": "0029-4_8",
+  "title": "Fixed incorrect attachment processing during full Solr indexing. The problem derived from an external component running in the same process as the service, which resulted in the…",
+  "plainTextOriginal": "• Fixed incorrect attachment processing during full Solr indexing. The problem derived from an external component running in the same process as the service, which resulted in the crash of the whole process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "78e471c6db7d7da19736204816e03faa5ca2da36e6729f25613e7c29b32a43f6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

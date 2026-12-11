@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    108
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0268-6_5",
+  "title": "Fixed the Disable timer actions option in Designer Studio process settings — after changes related to the local timer, the query didn’t take this checkbox into account, causing…",
+  "plainTextOriginal": "• Fixed the Disable timer actions option in Designer Studio process settings — after changes related to the local timer, the query didn’t take this checkbox into account, causing timers to run despite being enabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4868832d29a1871aa85becc6c034411fa4e2285dd35b9e57e10a33fe5c9df2fc",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

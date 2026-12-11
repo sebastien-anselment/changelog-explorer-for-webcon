@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Rules",
+  "section": "2.4",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    251
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.4",
+  "entryKey": "0017-2_4",
+  "title": "Optimized memory consumption in WEBCON BPS Designer Studio when using Business rules and Form rules.",
+  "plainTextOriginal": "• Optimized memory consumption in WEBCON BPS Designer Studio when using Business rules and Form rules.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9b814ecb326deb2a14aaba33292da5a9ac2e6f1d7040fb02fbd19db48969fa51",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

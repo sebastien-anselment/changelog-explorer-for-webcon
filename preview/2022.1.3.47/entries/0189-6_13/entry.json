@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API",
+  "section": "6.13",
+  "sectionTitle": "API",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    236
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.13",
+  "entryKey": "0189-6_13",
+  "title": "The size of SDK configuration windows will correctly scale to DPI - for high DPI the window was too small.",
+  "plainTextOriginal": "• The size of SDK configuration windows will correctly scale to DPI - for high DPI the window was too small.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "642fafcb916a769749660da0049aa57a2153ace82b2972e9851177736679a3f6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

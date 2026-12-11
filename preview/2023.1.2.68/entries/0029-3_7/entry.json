@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.68",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "3.7",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    193
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.7",
+  "entryKey": "0029-3_7",
+  "title": "Fixed a bug in the DocumentManager class constructor which can be employed by the cyclical Run an SDK action actions. The bug produced an exception when constructing an object.",
+  "plainTextOriginal": "• Fixed a bug in the DocumentManager class constructor which can be employed by the cyclical Run an SDK action actions. The bug produced an exception when constructing an object.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "69e08bb4db4b84ae2503efe72fb9abf900b994f55771081d6214c8808d8be6fd",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Rules",
+  "section": "4.17",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.17",
+  "entryKey": "0024-4_17",
+  "title": "Added a new TEXT business rule. This rule allows you to define a text with translations in the languages configured in the WEBCON BPS system settings.",
+  "plainTextOriginal": "• Added a new TEXT business rule. This rule allows you to define a text with translations in the languages configured in the WEBCON BPS system settings.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ea50e7aa7f9be3330096c382272c5804e773e611dae21f166e6263c889bfa0ea",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

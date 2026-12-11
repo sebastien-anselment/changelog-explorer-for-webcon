@@ -1,0 +1,1 @@
+<p>Fixed an issue in the application import mechanism by securing the log list against multi-threaded access. A lock was added to prevent concurrent read and write operations, and an additional safeguard was introduced to ensure that, in case of a problem, the import process switches to the standard error handling path.</p>

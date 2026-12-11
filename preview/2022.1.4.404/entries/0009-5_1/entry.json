@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.404",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    23
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0009-5_1",
+  "title": "Fixed a bug that was preventing the system from updating to the newest version due to a failure to migrate an e-mail. Currently, after identifying incorrect e-mail configurations…",
+  "plainTextOriginal": "• Fixed a bug that was preventing the system from updating to the newest version due to a failure to migrate an e-mail. Currently, after identifying incorrect e-mail configurations that hinder credential decryption, such e-mails are skipped, allowing the update to proceed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "77d06dafd5b76da5f69c8d0d203ce3bb1e2f970abb8db781c8b4a97b00a4ac14",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

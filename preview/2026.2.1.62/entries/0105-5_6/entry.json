@@ -1,0 +1,52 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Migration of the “Start workflow (SQL)” and “Move workflow (SQL)” action configuration",
+  "section": "5.6",
+  "sectionTitle": "Migration of the “Start workflow (SQL)” and “Move workflow (SQL)” action configuration",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    91,
+    92
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0105-5_6",
+  "title": "A standard connection and data source selection control has been introduced in the configuration of the Start workflow (SQL) and Move workflow (SQL) actions. This change aims to…",
+  "plainTextOriginal": "A standard connection and data source selection control has been introduced in the configuration of the Start workflow (SQL) and Move workflow (SQL) actions. This change aims to unify the configuration approach with other areas of the system where similar values are defined. As a result, queries in these actions will now use the selected data source directly (including its query definition), instead of relying solely on the connection as before. To maintain backward compatibility, additional data sources may be automatically created during the update. Newly created sources will have the _Clone suffix.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 92,
+      "bbox": [
+        207.0749969482422,
+        76.74998474121094,
+        433.574951171875,
+        330.375732421875
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 92,
+      "bbox": [
+        202.34999084472656,
+        336.24700927734375,
+        438.34259033203125,
+        545.2469482421875
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6a1d2a6e93c0935b1a27e15e226c1177b9e9c95679f2fbdd28d6c7bce9167184",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    21,
+    22
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    73
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0051-5_8",
+  "title": "Fixed a deserialization error that arose while synchronizing photos with AAD. Added logging for responses from Microsoft Graph pertaining to the download of photos and their…",
+  "plainTextOriginal": "• Fixed a deserialization error that arose while synchronizing photos with AAD. Added logging for responses from Microsoft Graph pertaining to the download of photos and their metadata during synchronization.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3e4a81c5cb4db931f92855ba2cb39e01ac8c431b6a681cb6be1baabe7af8b3b5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

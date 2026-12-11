@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "6.8",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0379-6_8",
+  "title": "Fixed field generation for Data row field columns in document templates created via the WEBCON BPS Word Add-In. Previously, fields were generated with an incorrect prefix (ID…",
+  "plainTextOriginal": "• Fixed field generation for Data row field columns in document templates created via the WEBCON BPS Word Add-In. Previously, fields were generated with an incorrect prefix (ID instead of GUID), leading to data replacement issues in documents.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fd80b24ebdf4f3da87aeada3e272fb8d522fc6f71e22bf8e0c12fecf1f05540e",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    67
+  ]
+}

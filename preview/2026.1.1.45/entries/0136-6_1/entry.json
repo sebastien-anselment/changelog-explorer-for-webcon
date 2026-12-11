@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 16,
+  "pages": [
+    240
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0136-6_1",
+  "title": "Fixed incorrect behavior of the BPS group member management mechanism. In the event of a user, part of a BPS group and having a BPS ID with mixed-case characters, such as…",
+  "plainTextOriginal": "• Fixed incorrect behavior of the BPS group member management mechanism. In the event of a user, part of a BPS group and having a BPS ID with mixed-case characters, such as user.test@SPOT.LOC, being added to another group, this resulted in the removal of some users from the target group.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5c7497c7919ca2b7b9b19724dfa23ab90f50e50e3e44ed80772629abfcfa6b77",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43
+  ]
+}

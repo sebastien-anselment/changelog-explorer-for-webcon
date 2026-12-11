@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Mobile app",
+  "section": "4.10",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    214
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.10",
+  "entryKey": "0077-4_10",
+  "title": "Moved the application selection menu to the expandable \"Bottom sheet\".",
+  "plainTextOriginal": "• Moved the application selection menu to the expandable \"Bottom sheet\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "569d4ce84046c432080c34e612af268694eae46dcc66915ee9686d26bd6ec67b",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    17
+  ]
+}

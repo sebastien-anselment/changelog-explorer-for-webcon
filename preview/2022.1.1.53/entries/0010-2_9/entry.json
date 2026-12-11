@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "2.9",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    279
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.9",
+  "entryKey": "0010-2_9",
+  "title": "During the update to the latest system version, the “Send a custom e-mail” action will be moved to the end of the automation. It will not change the previous operation of the…",
+  "plainTextOriginal": "• During the update to the latest system version, the “Send a custom e-mail” action will be moved to the end of the automation. It will not change the previous operation of the entire sequence of action execution (actions of sending e-mails were executed at the end of the transaction). The purpose of the modification is to better represent the actual behavior of the system. From version 2022, the “Send a custom e-mail” action with the “Send immediately” option set – will result in sending an e-mail exactly when the action is triggered. • Support for the following actions has been ended:\n- Choose path (list) - Choose path (SQL) - Clear synchronization - Add AdHoc task - Cancel tasks - Execute tasks - Add subtask - Cancel subtasks - Execute subtasks - Remind of tasks update - Remind of subtasks update During the update, a prerequisite will appear to check if any of the above\nactions are defined. If so, the user will see a message about the need to change the configuration so that further update is possible.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fae6e0d988fee856f0a67b0269f59f06619f1b81f0513ace1912ab2011c139a1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

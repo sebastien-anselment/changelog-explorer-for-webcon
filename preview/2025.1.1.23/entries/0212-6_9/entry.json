@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.9",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    314
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0212-6_9",
+  "title": "A few issues with PUSH notifications were fixed in the mobile app and certain small visual problems were resolved. PUSH notifications will work correctly for long path names and…",
+  "plainTextOriginal": "• A few issues with PUSH notifications were fixed in the mobile app and certain small visual problems were resolved. PUSH notifications will work correctly for long path names and will correctly redirect to instances. An overlapping input has been fixed in the PIN configuration window and the way new connections are added has been improved – the app will no longer redirect to a login window if the user is already logged in.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3abe3fc0169c8f4e78aa836d777de1e6f74d06e95f77e233e032a2f8120575e5",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Mobile app",
+  "section": "4.10",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    214
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.10",
+  "entryKey": "0075-4_10",
+  "title": "Moved standard Portal elements, such as Favorites, Frequently used applications, Starts, and Suggested dashboards and reports, to the expandable \"Bottom sheet.\"",
+  "plainTextOriginal": "• Moved standard Portal elements, such as Favorites, Frequently used applications, Starts, and Suggested dashboards and reports, to the expandable \"Bottom sheet.\"",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 214,
+      "bbox": [
+        322.0199890136719,
+        261.8499755859375,
+        505.7699890136719,
+        551.3499755859375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 214,
+      "bbox": [
+        143.52000427246094,
+        262.5999755859375,
+        322.02001953125,
+        551.3499755859375
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7dbe562cac6ee9b06f836babee134bd3c5c24f3944fc293e0de898bbc2cce8bf",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    17
+  ]
+}

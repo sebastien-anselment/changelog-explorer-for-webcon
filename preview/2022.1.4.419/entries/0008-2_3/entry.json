@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.419",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "2.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    15
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0008-2_3",
+  "title": "Fixed a bug that occurred when creating a Business rule based on a Condition operator defined in the Automation configuration.",
+  "plainTextOriginal": "• Fixed a bug that occurred when creating a Business rule based on a Condition operator defined in the Automation configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f0f3d289016bdd3c70b0662026d07a1a073869fc492d76776e135a84295c584a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

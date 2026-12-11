@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.340",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    63
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0012-4_3",
+  "title": "Fixed an issue where, after deleting a row from an Item list, a validation message about exceeding the maximum number of characters in a Single line of text column could still be…",
+  "plainTextOriginal": "• Fixed an issue where, after deleting a row from an Item list, a validation message about exceeding the maximum number of characters in a Single line of text column could still be displayed and block saving the form or following a path. Validation messages are no longer displayed below the Item list, but directly below the invalid cells and in a window when attempting to save the form or follow a path.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c3aa9e650bab4fe25cb6ae5a8191e869fc26f08f2e82721add7de7b0859dd824",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/425?q=45c4ad8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

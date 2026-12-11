@@ -1,0 +1,74 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "AI translations",
+  "section": "5.2",
+  "sectionTitle": "AI translations",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    176,
+    177,
+    178
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0043-5_2",
+  "title": "WEBCON BPS has been enhanced with functionality for automatic translation of application configuration elements and presentation layer (reports and dashboards) using artificial…",
+  "plainTextOriginal": "WEBCON BPS has been enhanced with functionality for automatic translation of application configuration elements and presentation layer (reports and dashboards) using artificial intelligence.\nNote: the functionality is based on an external AI model and requires an additional license. It is also worth remembering that the automatic generation of translations may affect their content and accuracy. For more information, see the \"Rules for using AI functionalities\" section.\nTranslations of applications and processes\nIn the user menu, in the Translations section (visible on the application page, after entering the Edit mode), an AI translation option has been added.\nAfter selecting it, the Translation with AI window opens, where two options are available:\n• Automatically translate the entire application – the configuration elements of the application are automatically translated into the selected language (the list of available languages is determined by the Translation languages defined in the System settings in WEBCON BPS Designer Studio).\n• Create a process translation file – after selecting this option, specifying the process and the translation language, and confirming with the Translate with AI button, a file with the process configuration elements is created, in which a column with their translations in the selected language is automatically added. If the process configuration elements already had translations in the selected language, they will not be overwritten by the automatic translations. In addition, AI-translated values in the file are highlighted in blue. The file prepared in this way can then be loaded using the standard translation import function.\nTranslations of multilingual fields\nIn Portal, it is now also possible to use AI to translate individual text fields related to process configuration elements, such as the names of form fields, steps, and paths in the Process design, as well as the names of reports, their columns and views, and the\nnames of dashboards and their widgets. This means that the functionality can be used for all fields marked with the translations icon in Portal.\nA Use AI slider has been added to the Translations window, which can be opened by clicking on this icon. Its activation is equivalent to activating the checkboxes added next to the fields with language codes. Checking one of these boxes will activate a new Translate button. When it is pressed, the original text of the field is automatically translated by the artificial intelligence into the selected languages. By clicking Apply, the user can approve the translation suggestions for the original name of the configuration element.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 177,
+      "bbox": [
+        159.29998779296875,
+        76.75,
+        481.39501953125,
+        240.25
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 177,
+      "bbox": [
+        170.60000610351562,
+        481.9219970703125,
+        424.71661376953125,
+        658.177978515625
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 177,
+      "bbox": [
+        486.79998779296875,
+        774.7639770507812,
+        507.3476257324219,
+        793.219970703125
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 178,
+      "bbox": [
+        168.64999389648438,
+        240.21002197265625,
+        426.63031005859375,
+        471.09344482421875
+      ]
+    }
+  ],
+  "imageCount": 4,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2318c2f1e8f579d9089b577fad46ea40175a9c239df7d6a38196288fc5653a14",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13,
+    14,
+    15
+  ]
+}

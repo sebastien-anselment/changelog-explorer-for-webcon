@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 49,
+  "pages": [
+    245
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0186-6_2",
+  "title": "Fixed an issue that occurred when switching to a different Report view and rapidly clicking the target view’s name multiple times before it finished loading. As a result, the…",
+  "plainTextOriginal": "• Fixed an issue that occurred when switching to a different Report view and rapidly clicking the target view’s name multiple times before it finished loading. As a result, the opened view would display without any data.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "115a68e0cd45a64ad5185b62f07329a3e96ded1c392df98d9445cae1fd79fb3a",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

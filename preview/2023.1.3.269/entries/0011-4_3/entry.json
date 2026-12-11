@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.269",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Desk",
+  "section": "4.3",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    34
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0011-4_3",
+  "title": "Added the new option Encode dangerous HTML tags which allows users to specify whether dangerous HTML tags are to be deleted or are permitted. The new option is available and…",
+  "plainTextOriginal": "• Added the new option Encode dangerous HTML tags which allows users to specify whether dangerous HTML tags are to be deleted or are permitted. The new option is available and selected by default for the form fields Data row and Data table whose Advanced configuration now includes respective column with checkboxes. Additionally, the option is available for the Item list columns Data row and Calculated text value in the form of respective checkbox in their Advanced configuration which selected by default. NOTE: after updating the existing installations to the newest version, the Encode dangerous HTML tags option is by default selected for all columns of the Data row and Data table form fields. For the Item list columns Data row and Calculated text values, the respective checkbox remains unchecked after updating the installation to the newest version.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c764ac7d89a2647d5297cc36a9cc36f15b41e781485880875e1145d0f9020724",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

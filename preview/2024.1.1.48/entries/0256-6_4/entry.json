@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 23,
+  "pages": [
+    176
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0256-6_4",
+  "title": "Improved the DeleteSubelementRows JavaScript function so that rows are not deleted if no parameter is provided. The function will delete all rows if the Item List ID is specified…",
+  "plainTextOriginal": "• Improved the DeleteSubelementRows JavaScript function so that rows are not deleted if no parameter is provided. The function will delete all rows if the Item List ID is specified as a parameter (without specifying the rows).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e02005dd710f18869cb2576457da86642d98d50fcf07e7160a2f1bd56392f6bd",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    63
+  ]
+}

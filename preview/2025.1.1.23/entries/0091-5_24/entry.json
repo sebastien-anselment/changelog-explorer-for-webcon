@@ -1,0 +1,40 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Rules",
+  "section": "5.24",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    303
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.24",
+  "entryKey": "0091-5_24",
+  "title": "Added ALL TRUE and ANY TRUE logic operators to the rule editor. These operators aim to replace multi-layered conditions built from many AND or OR operators nested in each other.",
+  "plainTextOriginal": "• Added ALL TRUE and ANY TRUE logic operators to the rule editor. These operators aim to replace multi-layered conditions built from many AND or OR operators nested in each other.\nALL TRUE returns TRUE when all conditions are met – used to replace layered AND operators. ANY TRUE returns TRUE if any condition is met – used to replace layered OR operators. The ALL TRUE and ANY TRUE operators can be freely switched between one another from the context menu. An AND operator can be changed into ALL TRUE, while an OR operator can be changed into ANY TRUE.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 303,
+      "bbox": [
+        140.15000915527344,
+        450.56103515625,
+        527.1500244140625,
+        592.31103515625
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fd0fc8a4676c2d5709dda9a748efddfc417c54edd35192344e3739a150817068",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

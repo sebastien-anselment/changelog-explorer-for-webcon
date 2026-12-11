@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 29,
+  "pages": [
+    107
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0250-6_4",
+  "title": "Fixed the display of the attachment modification date in the Document templates report for environments using the UTC format in the database. Due to this issue, the date could be…",
+  "plainTextOriginal": "• Fixed the display of the attachment modification date in the Document templates report for environments using the UTC format in the database. Due to this issue, the date could be shown with an incorrect offset relative to the user’s time zone.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0c3b22ca8bc064d70baf4b5934da06a2212ab315b655fbc3262784d3832a0048",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    37
+  ]
+}

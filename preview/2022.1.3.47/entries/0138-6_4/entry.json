@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 23,
+  "pages": [
+    232
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0138-6_4",
+  "title": "Fixed an error that prevented the deletion of a Workflow even if it was being used in the configuration of a BPS Internal view data source.",
+  "plainTextOriginal": "• Fixed an error that prevented the deletion of a Workflow even if it was being used in the configuration of a BPS Internal view data source.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9e99b5e289ee48d09d2851ce7410a2328a67ad02c6ba594a5000472adbcd4150",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

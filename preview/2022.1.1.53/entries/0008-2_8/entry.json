@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "2.8",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    278
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.8",
+  "entryKey": "0008-2_8",
+  "title": "The colors of the task counters displayed on the WEBCON BPS Portal home page and in application tiles have been unified. • The default number of lines in the substitute list has…",
+  "plainTextOriginal": "• The colors of the task counters displayed on the WEBCON BPS Portal home page and in application tiles have been unified. • The default number of lines in the substitute list has been increased up to 20. • The maximum number of results in the \"substitute/substituted person\" choice field has been changed from 20 to 50. • The behavior of the “Floating-point number” type of columns on the item list in SDK has been changed. The values will be automatically rounded up to the number of decimal places defined in the form field configuration - as for standard “Floating-point number” form fields. • SOLR - the service will remove activities older than 6 or 12 months once a day. The aim is to prevent the Activities index from becoming bloated. ActivityType between 1-5 will be removed after 12 months: StartElem_PathTransition (1), MoveElem_PathTransition (2), FinishElem_PathTransition (3), EditSaveElem (4), MarkTaskAsRead (5). ActivityType between 100-106 will be removed after 6 months: OpenApp (100), OpenReport (101), OpenView (102), OpenDashboard (103), OpenElement (104), OpenMyTask (105), OpenStart (106). • Changed the SOLR behavior - change of the global privileges (\"Business administrators\" and \"Workflow data read-only access\") does not require re- indexing the element to make it available to the user in SOLR search results. • Changed the default installation path from C:\\Program Files (x86) to C:\\Program Files for the following components: WEBCON BPS Designer Studio, WEBCON BPS Portal, Workflow Service. • A change has been made to the method of prompting the website account when installing additional WEBCON BPS Workflow Service on application servers. Currently, the WEBCON BPS system installer includes the configuration saved in the database, prompting the account parameters on this basis.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "42a2555ff44104154d706052f2ec0446004abe1f50f2dc45040e6c40d150426f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

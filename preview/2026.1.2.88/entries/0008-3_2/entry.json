@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.2.88",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "3.2",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    189
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0008-3_2",
+  "title": "Modified behavior in the application export mechanism. The system now indicates invalid child elements of the system dashboard (Application home) with a red \"X\" icon displayed…",
+  "plainTextOriginal": "• Modified behavior in the application export mechanism. The system now indicates invalid child elements of the system dashboard (Application home) with a red \"X\" icon displayed directly at the application node level.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "af954b20da883a09c7d57644fa92a5b6f09ea609c2294f13854ae7eff8de5d3e",
+  "releaseDate": "2025-12-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/389?q=18b1aa1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

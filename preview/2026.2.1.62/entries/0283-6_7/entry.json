@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    110
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0283-6_7",
+  "title": "Fixed handling of edge cases related to invalid date values read from the database. The service logs now include an exception with information about the incorrect date, making…",
+  "plainTextOriginal": "• Fixed handling of edge cases related to invalid date values read from the database. The service logs now include an exception with information about the incorrect date, making the issue easier to diagnose.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bd2dceecabfa378c13cbe1cfa5d7d7513cd1d165af2d74f062b5286fbcae7b45",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

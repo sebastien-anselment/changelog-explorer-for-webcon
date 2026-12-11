@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 44,
+  "pages": [
+    173
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0230-6_3",
+  "title": "When adding an attachment, the target category selection window shows the Empty element display name defined in the Attachment details configuration (instead of the None option…",
+  "plainTextOriginal": "• When adding an attachment, the target category selection window shows the Empty element display name defined in the Attachment details configuration (instead of the None option as before).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f574e948c8fd941dbba37ce1567b661c7eb35f273f59d7ca9229a3705784341e",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    60
+  ]
+}

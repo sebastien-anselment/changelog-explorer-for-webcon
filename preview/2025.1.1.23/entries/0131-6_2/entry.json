@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 25,
+  "pages": [
+    307
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0131-6_2",
+  "title": "Fixed a bug that caused a message informing on the possibility to force a workflow instance check out to be displayed every 10 seconds. After the change, this message is…",
+  "plainTextOriginal": "• Fixed a bug that caused a message informing on the possibility to force a workflow instance check out to be displayed every 10 seconds. After the change, this message is displayed 10 minutes after another user checks out the workflow instance.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3989721dec5a8bae8019e57595e8b67e931a50ff5d7d5620c422d3ffb8080b4d",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

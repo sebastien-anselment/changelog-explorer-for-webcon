@@ -1,0 +1,37 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Date of data update in analytical indicators",
+  "section": "5.5",
+  "sectionTitle": "Date of data update in analytical indicators",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    208
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0041-5_5",
+  "title": "The views available under Analytics in Portal have been extended with the option Date from which allows users to check the date of the last update of analytical data.",
+  "plainTextOriginal": "The views available under Analytics in Portal have been extended with the option Date from which allows users to check the date of the last update of analytical data.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 208,
+      "bbox": [
+        104.9000015258789,
+        156.78997802734375,
+        531.6500244140625,
+        365.27996826171875
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "71d849cf904cbfa3800aa366275ee42a8d6a97aa54e57c878983dda1cca1b968",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

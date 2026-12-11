@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "3.34",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    329
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.34",
+  "entryKey": "0048-3_34",
+  "title": "Added the ability to check GUID for global constants, business rules, and global forms. • Added validation of the \"Floating-point number\" form field - the maximum length is 15…",
+  "plainTextOriginal": "• Added the ability to check GUID for global constants, business rules, and global forms. • Added validation of the \"Floating-point number\" form field - the maximum length is 15 digits (for integer and fractional parts together). • Increased the number of configurable \"Yes/No\" form fields from 20 to 40 • The author of a Designer Desk project can now assign privileges to allow others to view and edit the project • Basic support for a screen reader in the form and reports in WEBCON BPS Portal for the visually impaired has been introduced.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "97b6c3f533dd5db5842aac8229efe5ff45343365a92701f8422867a6629a1d92",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    132
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0034-5_6",
+  "title": "Improved the display of OAuth2 tokens in form rules used in the OAuth2 Authentication field type. Previously, in some cases, the Token variable used in form rules returned an…",
+  "plainTextOriginal": "• Improved the display of OAuth2 tokens in form rules used in the OAuth2 Authentication field type. Previously, in some cases, the Token variable used in form rules returned an empty string. Now, the Token format is unavailable in the form rule editor. The Token format remains available in business rules and JavaScript rules.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c13d19e17d54a473babf42c36c2a0641231a761bff203318f0c52f7590c07814",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=3d7cea9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

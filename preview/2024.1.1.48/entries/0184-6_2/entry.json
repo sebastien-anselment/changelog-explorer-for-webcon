@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 67,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0184-6_2",
+  "title": "Optimized the performance of user-defined functions (UDFs), ClearWFElemIDAdv and ClearWFElemAdv, for the \"null\" value.",
+  "plainTextOriginal": "• Optimized the performance of user-defined functions (UDFs), ClearWFElemIDAdv and ClearWFElemAdv, for the \"null\" value.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "112edf03a256d221771009ae2450af0fc8b9a9dd7cbc540f75a288bdd8bbdb57",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    56
+  ]
+}

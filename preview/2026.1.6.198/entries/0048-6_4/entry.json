@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    131
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0048-6_4",
+  "title": "Fixed an issue that occurred when changing the order of form fields in the Global form template tab. The problem appeared when, in the database, the order value of one form field…",
+  "plainTextOriginal": "• Fixed an issue that occurred when changing the order of form fields in the Global form template tab. The problem appeared when, in the database, the order value of one form field group was lower than the order value of the last form field belonging to the preceding group.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8e1fcbf2e07b41c9c92a7c7d0bc4a98213cd45e53467e5761b8f988d316c2142",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=6501d3e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

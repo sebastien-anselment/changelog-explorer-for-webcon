@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 39,
+  "pages": [
+    212
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0201-6_4",
+  "title": "Fixed an issue with importing application presentation elements, which caused the order of folders in the navigation to be lost. The problem occurred when importing only the…",
+  "plainTextOriginal": "• Fixed an issue with importing application presentation elements, which caused the order of folders in the navigation to be lost. The problem occurred when importing only the presentation structure (bypassing the application), which resulted in the lack of import of information about the order of folders in the navigation menu.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ebcce5a8c12d79f60a08156c9c72e10f882ac3d7e1e7a445e4c5e7dde92c4cf9",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

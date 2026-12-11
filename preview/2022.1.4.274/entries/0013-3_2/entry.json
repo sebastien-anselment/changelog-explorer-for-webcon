@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.274",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "3.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    70
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0013-3_2",
+  "title": "Fixed a bug that occurred when executing the Change value of single field action which erased values from the Single line of text form field configured as Image field.",
+  "plainTextOriginal": "• Fixed a bug that occurred when executing the Change value of single field action which erased values from the Single line of text form field configured as Image field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "26acfb06353cd90ef4215bf68b9ecfea89cd4d1f57ef0b53176a07b2c4a28f22",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

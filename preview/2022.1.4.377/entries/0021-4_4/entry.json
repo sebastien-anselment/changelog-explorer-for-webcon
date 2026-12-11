@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.377",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    31
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0021-4_4",
+  "title": "Fixed a bug where logos added by users to a Portal theme were not loading in mass notifications. The issue occurred specifically in mass notifications sent via Microsoft Graph to…",
+  "plainTextOriginal": "• Fixed a bug where logos added by users to a Portal theme were not loading in mass notifications. The issue occurred specifically in mass notifications sent via Microsoft Graph to email addresses within the Gmail domain.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "be5b41c3dc23c0d1643ee71bf7d7d040a6e5669b8909f72fb28883f3d75c80ef",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

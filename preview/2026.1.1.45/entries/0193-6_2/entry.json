@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 56,
+  "pages": [
+    245
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0193-6_2",
+  "title": "Fixed incorrect attribution of editing time in analytical reports. The update resolves an issue where the time spent editing a form was being assigned to users from the previous…",
+  "plainTextOriginal": "• Fixed incorrect attribution of editing time in analytical reports. The update resolves an issue where the time spent editing a form was being assigned to users from the previous step instead of those currently assigned to the task. Now, the times are correctly attributed to the users involved in the given step.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "23f115e5d67d4d3450861d799e2b65ee33f30186f557291844be752435da794e",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Form",
+  "section": "5.8",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    207
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0044-5_8",
+  "title": "Added functionality of automatically expanding/collapsing the list of attachment categories. By default, the list with available categories will be collapsed except when:",
+  "plainTextOriginal": "• Added functionality of automatically expanding/collapsing the list of attachment categories. By default, the list with available categories will be collapsed except when:\n• there are less than 4 attachments on the list\n• the Expand default category option in the attachment configuration is selected.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7d694556f849df73adc3d8c1987ccc82fd7907d9b87ac2e582ad0452e15ec71a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 35,
+  "pages": [
+    338
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0352-6_5",
+  "title": "Improved handling of image generation (i.e. 2D codes) in Generate/Update a Word file and Convert Word to PDF actions.",
+  "plainTextOriginal": "• Improved handling of image generation (i.e. 2D codes) in Generate/Update a Word file and Convert Word to PDF actions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0400b3ca0f6a0d1926e73edf0113bb0bf24be0b68ed6f1d9514867cd171ac6f6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 29,
+  "pages": [
+    157
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0085-6_2",
+  "title": "Fixed a user synchronization error when configuring an application with API access in the Admin Panel. After the change, the user's data are retrieved from the Default content…",
+  "plainTextOriginal": "• Fixed a user synchronization error when configuring an application with API access in the Admin Panel. After the change, the user's data are retrieved from the Default content database, not the application database.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4c1df1a01f674161aba574223a0d691725ce473ba717af883e540c29f5113158",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

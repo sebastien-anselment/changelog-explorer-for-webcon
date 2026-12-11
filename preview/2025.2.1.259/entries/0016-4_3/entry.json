@@ -1,0 +1,31 @@
+{
+  "build": "2025.2.1.259",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    102,
+    103
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0016-4_3",
+  "title": "Fixed an issue that prevented the default value of the Yes/No choice column on the Item list from being set when it was hidden in the previous step. The column",
+  "plainTextOriginal": "• Fixed an issue that prevented the default value of the Yes/No choice column on the Item list from being set when it was hidden in the previous step. The column\nnow correctly accepts the default value, and a hidden column is no longer overwritten when passing through the workflow path.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7abd63bfefc1a939a1740598f33db2f70da4f6836528e5f3b79b13344cf4a12d",
+  "releaseDate": "2025-11-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/352?q=6120957",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6,
+    7
+  ]
+}

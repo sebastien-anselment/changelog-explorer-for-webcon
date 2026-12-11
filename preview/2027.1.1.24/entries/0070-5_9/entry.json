@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "5.9",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    21
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0070-5_9",
+  "title": "A new AI Configuration node has been added in Legacy Designer Studio (System settings › Global parameters). The node consolidates AI-related settings in the WEBCON platform…",
+  "plainTextOriginal": "• A new AI Configuration node has been added in Legacy Designer Studio (System settings › Global parameters). The node consolidates AI-related settings in the WEBCON platform, previously available in different locations under Global parameters, into dedicated sections: AI Engine, AI Assistant in Designer Desk, AI Translations, and AI Concierge in Portal.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6330fa48576b2c2f3c81c1c3cf0501e84bdb7cca4e1d326ae8851899f87e91ae",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    21
+  ]
+}

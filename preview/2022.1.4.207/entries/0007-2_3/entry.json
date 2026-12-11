@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.207",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "2.3",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    88
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0007-2_3",
+  "title": "Fixed an error on the form caused by Form rules being incorrectly interrupted during their execution. The error occurred when rapidly switching browser tabs.",
+  "plainTextOriginal": "• Fixed an error on the form caused by Form rules being incorrectly interrupted during their execution. The error occurred when rapidly switching browser tabs.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7e0cfcb989da3a3d5fa2788b01a3db8290acc8a08ea0b68c273a8c96d3d670f6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

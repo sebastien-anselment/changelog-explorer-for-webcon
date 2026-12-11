@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    261
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0028-6_2",
+  "title": "Fixed an error that prevented exporting an application if one of its elements was a Table report for which Quick paths were configured. The error was caused by the presence of an…",
+  "plainTextOriginal": "• Fixed an error that prevented exporting an application if one of its elements was a Table report for which Quick paths were configured. The error was caused by the presence of an invalid tag retrieving the path ID in the Quick paths configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9c32766848000239e29c3e2d03c9c1c9041b0ae5a1141ede17051a358ad1c52f",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

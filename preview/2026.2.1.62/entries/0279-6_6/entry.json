@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    109
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0279-6_6",
+  "title": "Fixed incorrect behavior in Form rules containing the ROUND function. Due to a bug, the function incorrectly rounded down certain numeric values. Form rules now behave…",
+  "plainTextOriginal": "• Fixed incorrect behavior in Form rules containing the ROUND function. Due to a bug, the function incorrectly rounded down certain numeric values. Form rules now behave consistently with Business rules that also use the aforementioned function.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f408606f9430c4df66c4aa02ab256be356cd49fae594659beadef16ed123d129",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    39
+  ]
+}

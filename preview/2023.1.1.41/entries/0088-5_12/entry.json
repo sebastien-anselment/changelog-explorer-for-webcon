@@ -1,0 +1,48 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Global Automations",
+  "section": "5.12",
+  "sectionTitle": "Global Automations",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    301,
+    302
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0088-5_12",
+  "title": "Added the ability to create Automations in the System settings that can be used in multiple processes.",
+  "plainTextOriginal": "Added the ability to create Automations in the System settings that can be used in multiple processes.\nFrom the process configuration level, the global Automation configuration cannot be modified. However, automation parameters can be used to map specific values from the process (e.g. values of form fields) to parameters used by actions of the automation.\nThe global automation cannot use process constants/rules.\nThe Change items list values action is unavailable.\nThe For each operator may not refer to item lists.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 301,
+      "bbox": [
+        104.9000015258789,
+        129.27999877929688,
+        528.5800170898438,
+        441.42999267578125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 302,
+      "bbox": [
+        104.9000015258789,
+        76.79998779296875,
+        437.3299865722656,
+        427.3999938964844
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0eb78f5ed7ade444203a9b3d027238a145cfa598d229ea269caa4fbf7188970d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    253
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0024-3_1",
+  "title": "Changed the operation of on-behalf substitutions. Currently, the system verifies the license of the substituting person, not the substituted user. As a result, the administrator…",
+  "plainTextOriginal": "• Changed the operation of on-behalf substitutions. Currently, the system verifies the license of the substituting person, not the substituted user. As a result, the administrator is now tasked with verifying whether the substituting person has the privileges required to execute the tasks of the substituted user.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9717033209cd1c2ad42ad33dad120092204ace1a86e7256ac032544ae729bb57",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

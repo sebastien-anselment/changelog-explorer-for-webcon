@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    249
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0235-6_3",
+  "title": "Fixed the bug where the sum from the Item list column was copied to the form field, despite that column or the entire Item list field being set as not visible in the Field matrix.",
+  "plainTextOriginal": "• Fixed the bug where the sum from the Item list column was copied to the form field, despite that column or the entire Item list field being set as not visible in the Field matrix.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "046856c43a96581a1e7a03f3cc5e5145d0964e7ffae7520fbc3f2d6d1f0d074a",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    52
+  ]
+}

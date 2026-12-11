@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.346",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    38
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0009-4_3",
+  "title": "Improved changing the value of the Floating-point number form field and Item list column to EMPTY using a Form rule.",
+  "plainTextOriginal": "• Improved changing the value of the Floating-point number form field and Item list column to EMPTY using a Form rule.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "150cd49d26f98cfa2fe8b3f476e888f647a7221bc82a195aafc8d8981ebe5b53",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

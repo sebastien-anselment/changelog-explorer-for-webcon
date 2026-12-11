@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.20",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    317
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.20",
+  "entryKey": "0096-5_20",
+  "title": "A solution supporting the OpenTelemetry standard has been introduced, which greatly facilitates monitoring and diagnostics of the system (WEBCON BPS Portal and WEBCON BPS…",
+  "plainTextOriginal": "• A solution supporting the OpenTelemetry standard has been introduced, which greatly facilitates monitoring and diagnostics of the system (WEBCON BPS Portal and WEBCON BPS Workflow Service).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a8a84cb1ed4b1ab75025c417742dd85c387a130640b3c6904b8813efb1c7f8be",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

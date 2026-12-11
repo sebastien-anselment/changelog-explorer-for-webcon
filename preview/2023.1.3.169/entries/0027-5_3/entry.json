@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    71
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0027-5_3",
+  "title": "Fixed a bug that prevented sharing a link to a workflow instance to the same email address but containing uppercase letters. In addition, a message indicating that the email…",
+  "plainTextOriginal": "• Fixed a bug that prevented sharing a link to a workflow instance to the same email address but containing uppercase letters. In addition, a message indicating that the email address field must be filled in is displayed when attempting to share a link and the field is empty, instead of immediately upon entering the configuration window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4c9b6cb3fa11504d4fc61c865788d0cd299058c1b6c9b3e842c5fd88339e4f00",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

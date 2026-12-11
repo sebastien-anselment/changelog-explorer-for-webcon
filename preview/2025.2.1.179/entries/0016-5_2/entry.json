@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    130
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0016-5_2",
+  "title": "Improved task filtering in the Active list under the My tasks view. Removed an unnecessary filter that previously limited the view to tasks assigned directly to the user. Tasks…",
+  "plainTextOriginal": "• Improved task filtering in the Active list under the My tasks view. Removed an unnecessary filter that previously limited the view to tasks assigned directly to the user. Tasks assigned to user groups are now also displayed correctly, in line with the task counter.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "80264b4509355f755d76a309c540d7544a7c77faa45bbdcd60061ebda8b908ce",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=3d7cea9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

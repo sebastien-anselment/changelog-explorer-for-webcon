@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 62,
+  "pages": [
+    246
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0199-6_2",
+  "title": "Fixed a bug where setting the Active tasks option in the Assignment filter field caused additional instances with historical tasks – not located in the final workflow step – to…",
+  "plainTextOriginal": "• Fixed a bug where setting the Active tasks option in the Assignment filter field caused additional instances with historical tasks – not located in the final workflow step – to be incorrectly displayed on reports. The bug occurred only in reports based on the SearchIndex source.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2b32ca3149a72ca810081ffe98e8ab2c36a8fe6ea663efee1d1da57d0de81997",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 29,
+  "pages": [
+    338
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0346-6_5",
+  "title": "Fixed an issue with checking if the target folder for the Add an attachment to a list action exists – checking the folder names will not be case sensitive.",
+  "plainTextOriginal": "• Fixed an issue with checking if the target folder for the Add an attachment to a list action exists – checking the folder names will not be case sensitive.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1cd39cff599f2a10f3a9ad8002cedfd822b5dfb793f0272c9dca266c9dc1be94",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

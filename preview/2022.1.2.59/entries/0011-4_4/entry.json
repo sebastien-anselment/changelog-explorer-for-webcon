@@ -1,0 +1,68 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Quick Paths column on Reports",
+  "section": "4.4",
+  "sectionTitle": "Quick Paths column on Reports",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    250,
+    251
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0011-4_4",
+  "title": "In the configuration of views on a report, it is now possible to add a column for displaying quick path buttons.",
+  "plainTextOriginal": "In the configuration of views on a report, it is now possible to add a column for displaying quick path buttons.\nThe buttons that will be available in the column can be configured by clicking on the Style icon.\nIn the configuration of the column style, it is possible to set its Header, Width, and choose whether the buttons will display an icon or name.\nEach button has to be configured individually by choosing the Path that will be activated on button press, as well as the button’s Font and Background. Additionally, configure the Name and/or Icon that will be shown on the button (depending on the option chosen above). If the buttons show icons and the name was also configured, the name will be shown in the tooltip.\nColoring mode is used to change the colors of the button based on Conditions, or apply Advanced coloring with JSON (the schema is available in under the contextual information “i” icon).",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 250,
+      "bbox": [
+        104.9000015258789,
+        497.3999938964844,
+        527.2000122070312,
+        623.1400146484375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 250,
+      "bbox": [
+        104.9000015258789,
+        683.8900146484375,
+        391.17999267578125,
+        701.6900024414062
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 251,
+      "bbox": [
+        102.0999984741211,
+        177.5500030517578,
+        535.75,
+        316.5
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 251,
+      "bbox": [
+        104.9000015258789,
+        376.6899719238281,
+        532.4000244140625,
+        521.68994140625
+      ]
+    }
+  ],
+  "imageCount": 4,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "feaa2f8ee1c0e8408aa2b94b6f647f5a2d82e97fda0b3e84d6fe63db83c14416",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

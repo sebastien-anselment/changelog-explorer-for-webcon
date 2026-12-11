@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.65",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "3.3",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    182
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0010-3_3",
+  "title": "Fixed an error that prevented duplicate Actions from being deleted from an Automation.",
+  "plainTextOriginal": "• Fixed an error that prevented duplicate Actions from being deleted from an Automation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ad0644a0095074e50074da25f1f0b3ae279dcf18a818666ec07814e0175c6043",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

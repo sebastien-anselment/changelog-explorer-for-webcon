@@ -1,0 +1,96 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Workflow phases and actors",
+  "section": "5.6",
+  "sectionTitle": "Workflow phases and actors",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    289,
+    290,
+    291,
+    292
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0065-5_6",
+  "title": "Two new functionalities have been added to WEBCON BPS: Workflow phases and Workflow actors. The main purpose of these new features is to provide a visual representation of the…",
+  "plainTextOriginal": "Two new functionalities have been added to WEBCON BPS: Workflow phases and Workflow actors. The main purpose of these new features is to provide a visual representation of the steps and related tasks, divided according to the stages of execution (phases) and the people responsible for their completion (actors), respectively. Together, these features provide another layer of workflow visualization.\nDesigner Studio\nFunctionalities can be enabled in WEBCON BPS Designer Studio by activating the corresponding checkboxes in the Workflow settings section of the General tab in the workflow configuration window.\nThree phases appear in the Workflow designer: Start, Execution, and Finish, as well as two actors: Actor 1 and Actor 2. By default, the entire workflow is placed in the Execution phase and/or at the Actor 1 level. Users can drag steps to any phase/actor field, as well as add and remove phases and actors using the menu available by clicking on their names.\nSelecting the Edit button (pencil icon) in this menu opens the Properties window, where it is possible to change the name, description and documentation of the phase/actor and their translations. Directly on the diagram, it is also possible to change the size of individual phase/actor blocks, with a minimum size of 400 px.\nEnabling Workflow phases is equivalent to activating the grouping and sorting of steps by defined phases in the Workflow steps section (General tab). At the same time, new steps can no longer be added here.\nFor newly created applications, standard processes and their workflows, the Workflow phases functionality is automatically enabled – the start step is assigned to the Start phase and the end step to the Finish phase.\nInformation on defined phases and actors is also available in dedicated chapters of the documentation generated for a given process.\nForm\nEnabling Workflow phases also makes changes to the Global form template in Designer Studio, where the Workflow phases option appears in the System areas section. Its function on the form is to inform the user which of the defined phases the workflow instance is currently in. Clicking on this option in the configuration window brings up the Properties node, where users can select one of two area Display types:\nAxis or Blocks. For newly created workflows, the Workflow phases area is automatically added to the top panel of the form.\nThe division of steps into phases is also visible in the Field matrix. In addition, enabling the functionality determines the content of its Standard areas tab. In this case, the Steps row is replaced by the Phases and steps row, and steps are displayed by phase in the form's Info panel.\nThe Steps option in the Area visibility section (Forms tab of the step edit window) is updated in the same way.\nDesigner Desk and Project designer\nSimilar changes have been made in WEBCON BPS Designer Desk and in the Process design section of Portal.\nIn Designer Desk it is possible to enable and disable the Workflow phases and Workflow actors functionalities, assign steps to them, edit the number, names and descriptions of phases and actors, present information on Workflow phases in the form and Field matrix as well as include data on phases and actors in the generated prototype documentation.\nThe Process design section in Portal displays the settings of phases and actors entered in Designer Studio, and users can change their metadata (names, descriptions, documentation and translations).",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 289,
+      "bbox": [
+        246.4499969482422,
+        522.5560302734375,
+        394.1999816894531,
+        570.7354125976562
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 290,
+      "bbox": [
+        134.75,
+        76.75,
+        505.9400634765625,
+        339.8062438964844
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 290,
+      "bbox": [
+        160.5,
+        459.62200927734375,
+        480.17999267578125,
+        552.5020141601562
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 291,
+      "bbox": [
+        174.8249969482422,
+        105.84199523925781,
+        465.5250244140625,
+        348.412841796875
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 291,
+      "bbox": [
+        138.4499969482422,
+        421.0259704589844,
+        502.04998779296875,
+        661.5059814453125
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 292,
+      "bbox": [
+        248.6999969482422,
+        209.11798095703125,
+        391.95001220703125,
+        304.420654296875
+      ]
+    }
+  ],
+  "imageCount": 6,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d097c7bac2d86d46d76cdec6c67eb324ecda479eddde58beb43fe11c3734b409",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    24,
+    25,
+    26,
+    27
+  ]
+}

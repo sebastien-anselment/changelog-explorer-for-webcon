@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    252
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0021-3_1",
+  "title": "Changed the SQL view name from V_WFElementTasks to WFElementTasks. The view gathers all system tasks (active and historical).",
+  "plainTextOriginal": "• Changed the SQL view name from V_WFElementTasks to WFElementTasks. The view gathers all system tasks (active and historical).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9bbf8e77c5f011f198d4ac38dd18f55b5e52daba7c90dcb140976dd9de7bf274",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

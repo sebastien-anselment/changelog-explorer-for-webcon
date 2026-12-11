@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "3.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0013-3_2",
+  "title": "Due to certain components being marked as Deprecated or Obsolete, the following changes have been made: - Microsoft.AspNetCore.Mvc.Versioning has been replaced with…",
+  "plainTextOriginal": "• Due to certain components being marked as Deprecated or Obsolete, the following changes have been made: - Microsoft.AspNetCore.Mvc.Versioning has been replaced with Asp.Versioning.Mvc - Microsoft.AspNetCore.WebUtilities version 2.2.0 has been updated to version 2.3.0 - Microsoft.Net.Http.Headers version 2.2.0 has been updated to version 2.3.0 - Microsoft.AspNetCore.Http version 2.2.2 has been updated to version 2.3.0 - System.Data.SqlClient 4.6.1 has been replaced with Microsoft.Data.SqlClient",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d61dc769a9f0edab26d925077cd1f63f2f355cfe2f87267539d2faaab8503387",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

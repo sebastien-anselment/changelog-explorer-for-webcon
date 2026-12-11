@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.118",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    93
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0042-6_5",
+  "title": "Fixed a bug that occurred when defining a Run an SDK action on a path and retrieving the Connection ID via a Business rule in the action configuration.",
+  "plainTextOriginal": "• Fixed a bug that occurred when defining a Run an SDK action on a path and retrieving the Connection ID via a Business rule in the action configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "271070ee080b8adbd7dcc31dcb507a28f0e49e0b2b714014f35e05406dfcf11a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Information",
+  "componentOriginal": "API & SDK",
+  "section": "2.2",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    127
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0004-2_2",
+  "title": "The UDA configuration has been re-located from the Instance Data tab to the Access to workflow instance tab. Backward compatibility has been maintained, with the previous…",
+  "plainTextOriginal": "• The UDA configuration has been re-located from the Instance Data tab to the Access to workflow instance tab. Backward compatibility has been maintained, with the previous functionality remaining as an available option within the new tab.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ec4d9d737d37beac3fa5b736b3c58907cc9871d48dc851952b641d51c061af37",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=3d7cea9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

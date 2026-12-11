@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0015-5_1",
+  "title": "Corrected the Import-Export mechanism error, which caused incorrect values for archive and attachment databases to be inserted when importing applications.",
+  "plainTextOriginal": "• Corrected the Import-Export mechanism error, which caused incorrect values for archive and attachment databases to be inserted when importing applications.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "af4a3af94786b14c5f8c23537ec1c88be62e3c838053841bc72886772be572e0",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    21
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0024-5_4",
+  "title": "Fixed an issue with the Select all and Deselect all options in the application export wizard that could cause an incorrect Navigation menu state to be saved in the export…",
+  "plainTextOriginal": "• Fixed an issue with the Select all and Deselect all options in the application export wizard that could cause an incorrect Navigation menu state to be saved in the export package, resulting in validation errors during import.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b453b179e8e7327f4d96c38cb2efe24f78be2180efda40af2eedc4fd8a3e4355",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=8ba438b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2022.1.4.471",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    6
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0016-3_3",
+  "title": "Designer Studio is now signed with a certificate so that Microsoft Defender Antivirus will not detect it as a threat.",
+  "plainTextOriginal": "• Designer Studio is now signed with a certificate so that Microsoft Defender Antivirus will not detect it as a threat.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8c80f48d21d2cb75038240ed7cef448bde515929c6efc20f4c72de10067e5a17",
+  "releaseDate": "2024-08-02",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=f97a21a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

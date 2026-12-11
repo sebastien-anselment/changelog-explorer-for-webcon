@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    112
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0050-6_8",
+  "title": "Fixed a bug that occurred during the execution of a query containing the Get_WIth_Body request in the course of a cyclical action.",
+  "plainTextOriginal": "• Fixed a bug that occurred during the execution of a query containing the Get_WIth_Body request in the course of a cyclical action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a85e9fbff4b6664224e09f9f5ef5d2693255a0dcaa0ca2644a4f6412a2a1c3cc",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

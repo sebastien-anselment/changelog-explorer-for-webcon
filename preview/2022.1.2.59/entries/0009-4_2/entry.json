@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "An option to remember the expanding state of automation schema",
+  "section": "4.2",
+  "sectionTitle": "An option to remember the expanding state of automation schema",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    248
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0009-4_2",
+  "title": "In WEBCON BPS Designer Studio, an option to remember the expanding state of automation schema has been added when switching between automation and path.",
+  "plainTextOriginal": "In WEBCON BPS Designer Studio, an option to remember the expanding state of automation schema has been added when switching between automation and path.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 248,
+      "bbox": [
+        106.4000015258789,
+        406.3699951171875,
+        525.6500244140625,
+        711.6199951171875
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e63801b5603878f4ba7519836053f8cf7b73b8cee4660d7622f6485002842a40",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

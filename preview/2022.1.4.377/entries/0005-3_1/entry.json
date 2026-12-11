@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.377",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    29
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0005-3_1",
+  "title": "Changed the logic regulating the availability of the Act on behalf widget on the application page in Portal. Now, for the widget to be accessible, substitutions on behalf of…",
+  "plainTextOriginal": "• Changed the logic regulating the availability of the Act on behalf widget on the application page in Portal. Now, for the widget to be accessible, substitutions on behalf of another user must be enabled in at least one application process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2ef591f068d8c8f07a56f262f2fc986dcd47effe2050531c799bd550cc7a94be",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 26,
+  "pages": [
+    251
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0251-6_3",
+  "title": "Fixed an issue where information about privileges to an instance was missing when assigning substitutions. The \"SEC_UpdatedBy\", \"SEC_CreatedBy\", and \"TSK_UpdatedBy\" columns are…",
+  "plainTextOriginal": "• Fixed an issue where information about privileges to an instance was missing when assigning substitutions. The \"SEC_UpdatedBy\", \"SEC_CreatedBy\", and \"TSK_UpdatedBy\" columns are now filled correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e6cc050256e67016d33ce5b3204121ce687220c1731ed1323ba293047c484aac",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    54
+  ]
+}

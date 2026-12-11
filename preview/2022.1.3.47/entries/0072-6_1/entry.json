@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    227
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0072-6_1",
+  "title": "Fixed an error that occurred when starting a sub-workflow using the Start a subworkflow or Start a subworkflow (SQL) action if the SDK control was configured in the workflow. The…",
+  "plainTextOriginal": "• Fixed an error that occurred when starting a sub-workflow using the Start a subworkflow or Start a subworkflow (SQL) action if the SDK control was configured in the workflow. The error resulted from unnecessary validation of the SDK control in the start step - the error occurred when the control was visible on the form only in the next steps, and in the start step it was not visible on the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f5a3050e67fb37fdad805bb6a8a3748abc9ca2a3ae7103aa043335b2c24fb47c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

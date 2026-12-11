@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 32,
+  "pages": [
+    225
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0135-6_3",
+  "title": "Added the ability to search for the values of Choice field (Popup search window) configured on the BPS internal view data source by translations of step, process, workflow, and…",
+  "plainTextOriginal": "• Added the ability to search for the values of Choice field (Popup search window) configured on the BPS internal view data source by translations of step, process, workflow, and form type names.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b260a598972c481435ddb7897d72acba1124163969bf94337983eee4f77a3d1f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

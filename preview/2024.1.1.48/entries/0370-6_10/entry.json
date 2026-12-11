@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 16,
+  "pages": [
+    185
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0370-6_10",
+  "title": "Fixed a bug that caused WEBCON WorkFlow Service to hang during restart. Extended the scope of information registered in the event log to address such situations.",
+  "plainTextOriginal": "• Fixed a bug that caused WEBCON WorkFlow Service to hang during restart. Extended the scope of information registered in the event log to address such situations.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "51093731b026f5111f376fcddf1ee07f6730704f48995f9034c2239228538805",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    72
+  ]
+}

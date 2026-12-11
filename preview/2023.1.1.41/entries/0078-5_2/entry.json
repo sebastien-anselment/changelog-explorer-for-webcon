@@ -1,0 +1,153 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Edit mode in Portal",
+  "section": "5.2",
+  "sectionTitle": "Edit mode in Portal",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0078-5_2",
+  "title": "Users are now able to view and partially change the process configuration from WEBCON BPS Portal. The new feature allows for editing the names of form fields, steps, as well as…",
+  "plainTextOriginal": "Users are now able to view and partially change the process configuration from WEBCON BPS Portal. The new feature allows for editing the names of form fields, steps, as well as the content of translations and descriptions of paths and steps directly in Portal. Additionally, it is possible to view the configuration of workflows, automations, and rules from there.\nNote that if a process is checked out or has been modified via the export-import mechanism, its configuration in Portal will always open in read-only mode. The user will be informed about this with a relevant message.\nEnabling the edit mode\nAfter enabling edit mode, privileged users can modify process configuration to a certain extent, and the changes they make do not require additional validation or publication by admin. To enable edit mode, they should click on the icon right next to their profile picture and select Enable edit mode.\nThe Process Design node will then appear on the left-hand panel where all processes within or related to the current application are available – users can edit them based on their privileges.\nThe following are authorized to edit a process:\n• global system admin, • application admin, and • users who have been granted the privilege Designer Desk edit in Portal directly in process configuration. By expanding the node of a given process users can display its workflows. After selecting a workflow, a component with the following three tabs appears: Workflow designer, Form designer, Field matrix.\nThe appearance of all these designers is similar to those available in WEBCON BPS Designer Desk. In case a user does not have Designer Desk licenses, all designers will open in read-only mode and the user will be prompted accordingly.\nThe last privilege level mentioned above, Designer Desk edit in Portal, is also a novelty and can be assigned to users and groups when configuring a process in WEBCON BPS Designer Studio.\nForm designer\nForm designer is a component that allows users to preview the layout and configuration of form fields. Additionally, authorized users can edit basic form field data, i.e. change the contents of the Name, Description, and Documentation fields.\nWhen a user clicks on the desired form field, a characteristic frame appears around it, with a pencil icon above. After clicking on this icon, the Properties window is displayed with an option to edit the relevant data.\nWhat is more, by selecting the Advanced settings button, users will see an additional Field details window consisting of two tabs: General and Field rules, where they can view any configured default value rules, rules executed when the value is changed, as well as visibility, editability, and requiredness rules. The content of this window varies depending on the type of form field / Item list column, and the information therein is available in read-only mode.\nThe user should click Save in the top menu, just below the profile picture, so as not to lose their settings. All changes made will be immediately visible in the production environment.\nTranslations of form field and column names\nIn addition to editing their Properties, it is also possible to enter translations of the names of form fields and item list columns in languages defined in the system configuration.\nSelecting the Form designer language in the top menu allows users to edit the names of form fields and columns in the selected language directly from the designer.\nTranslations of a form field name can also be edited in the Translations window displayed by clicking the dedicated icon in the form field properties.\nEditing names and reordering global action buttons\nWith Form designer, users can also edit the names and change the order of global action buttons, if defined. Renaming a button is analogous to renaming form fields. However, setting the buttons in a different order than the default requires clicking the desired button and dragging it to the appropriate place in the menu. Such a change is made only at one level – it is not possible to create groups and place buttons in them.\nWorkflow designer\nWorkflow designer is one of the tabs available in the process edit mode. After navigating to this tab, a graphic diagram of the workflow is displayed. By clicking on the selected path or step, users can edit the names and descriptions of steps and paths in the dedicated Properties window.\nUsing the dedicated icons in this window, the user can also enter translations for all editable text fields.\nIf an automation or a business rule is configured for the selected workflow, the designer allows users to preview it – all they need to do is click on the cogwheel icon on the step or near the path.\nIn addition, users can view the detailed configuration of a path by selecting Advanced settings in the path properties. This will bring up the Path details window which is divided into two tabs: General and Task creation.\nThe window contains information about assigned tasks as well as business rules and automations configured on paths. As in the case of form fields, all this information is available in read-only mode, but users can add/edit task name and description.\nField matrix\nWhen the edit mode is enabled and a workflow selected, authorized users can also view the Field matrix. This tab contains information on the visibility of form fields at each step of the workflow, but in Portal it is available in read-only-mode. If user attempts to change it, a message will appear informing them that modifications to the Field matrix are only possible for WEBCON BPS Designer Studio users.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 271,
+      "bbox": [
+        243.27000427246094,
+        367.3999938964844,
+        396.989990234375,
+        484.54998779296875
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 272,
+      "bbox": [
+        108.56999969482422,
+        76.79998779296875,
+        531.7100219726562,
+        341.04998779296875
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 272,
+      "bbox": [
+        127.31999969482422,
+        499.14898681640625,
+        513.3200073242188,
+        759.2890014648438
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 273,
+      "bbox": [
+        110.9000015258789,
+        228.82998657226562,
+        528.75,
+        588.0599975585938
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 274,
+      "bbox": [
+        143.52000427246094,
+        76.79998779296875,
+        496.69000244140625,
+        250.39996337890625
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 274,
+      "bbox": [
+        260.8999938964844,
+        479.3800048828125,
+        379.3800048828125,
+        633.5299682617188
+      ]
+    },
+    {
+      "file": "images/image-007.png",
+      "page": 275,
+      "bbox": [
+        172.77000427246094,
+        76.79998779296875,
+        467.47998046875,
+        308.79998779296875
+      ]
+    },
+    {
+      "file": "images/image-008.png",
+      "page": 275,
+      "bbox": [
+        242.14999389648438,
+        483.3499755859375,
+        397.75,
+        592.739990234375
+      ]
+    },
+    {
+      "file": "images/image-009.png",
+      "page": 276,
+      "bbox": [
+        106.4000015258789,
+        76.79998779296875,
+        533.6000366210938,
+        314.5
+      ]
+    },
+    {
+      "file": "images/image-010.png",
+      "page": 276,
+      "bbox": [
+        143.14999389648438,
+        430.07000732421875,
+        497.1099853515625,
+        699.77001953125
+      ]
+    },
+    {
+      "file": "images/image-011.png",
+      "page": 277,
+      "bbox": [
+        184.92999267578125,
+        76.79998779296875,
+        455.3800048828125,
+        276.20001220703125
+      ]
+    },
+    {
+      "file": "images/image-012.png",
+      "page": 277,
+      "bbox": [
+        122.06999969482422,
+        516.3900146484375,
+        518.2000122070312,
+        760.5399780273438
+      ]
+    }
+  ],
+  "imageCount": 12,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8d2c4e7ed21322e5f6512f5c63d5c4e854c5a240d65db243429234c8652d98c9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

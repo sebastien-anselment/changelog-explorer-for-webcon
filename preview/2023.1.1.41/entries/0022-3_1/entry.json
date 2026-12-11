@@ -1,0 +1,38 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    252,
+    253
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0022-3_1",
+  "title": "The step for configuring user list synchronization has been removed from the installation wizard of the new WEBCON BPS environment. This configuration should be done from WEBCON…",
+  "plainTextOriginal": "• The step for configuring user list synchronization has been removed from the installation wizard of the new WEBCON BPS environment. This configuration should be done from WEBCON BPS Designer Studio (System settings → Global parameters → Users and groups synchronization → Synchronization configuration) after all components have been properly installed and after logging in to Designer Studio using the built-in Admin Access administrator account.\nConfiguration of user list synchronization can still be done using the System management tools available in the system installer.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 253,
+      "bbox": [
+        131.25,
+        76.79998779296875,
+        404.9200134277344,
+        298.3499755859375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5f1a4d5725b4c07e2c2266418f825c09baa482bb91a8630c23402a49ed7ddd36",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

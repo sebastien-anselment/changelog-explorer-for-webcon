@@ -1,0 +1,31 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.8",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    93,
+    94
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0118-5_8",
+  "title": "In the Admin Panel, added support for new license types in the Subscription model.",
+  "plainTextOriginal": "• In the Admin Panel, added support for new license types in the Subscription model.\nFor details, please see the pricing page: https://webcon.com/pricing/",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "52f0b04dc02f69b962ceeb3879f213a450dd54448cfba64c6c3751ea75fcebf9",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    23,
+    24
+  ]
+}

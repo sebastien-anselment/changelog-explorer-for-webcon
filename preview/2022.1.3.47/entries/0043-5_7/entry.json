@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Protection against leaving the form without saving changes",
+  "section": "5.7",
+  "sectionTitle": "Protection against leaving the form without saving changes",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    206
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0043-5_7",
+  "title": "A new mechanism has been added to WEBCON BPS Portal to prevent the user from leaving the form with unsaved changes. The user will be informed that unsaved changes will be lost.",
+  "plainTextOriginal": "A new mechanism has been added to WEBCON BPS Portal to prevent the user from leaving the form with unsaved changes. The user will be informed that unsaved changes will be lost.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 206,
+      "bbox": [
+        104.9000015258789,
+        630.5899658203125,
+        517.0900268554688,
+        749.2899780273438
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e549c0e41e6106fa2a3e4b70c4799b4add2791dcdd80b01c994f92def57cb15f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

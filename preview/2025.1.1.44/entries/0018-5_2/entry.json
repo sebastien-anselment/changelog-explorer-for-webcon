@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    260
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0018-5_2",
+  "title": "Added a tooltip that displays the full name of the report embedded in the Dashboard. The tooltip appears when hovering over the shortened report name within the widget.",
+  "plainTextOriginal": "• Added a tooltip that displays the full name of the report embedded in the Dashboard. The tooltip appears when hovering over the shortened report name within the widget.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "23e838628f0e9d2a7a390060a23d705c37ffd3399619a472ea2d39afda10f183",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

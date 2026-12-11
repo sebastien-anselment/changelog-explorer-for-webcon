@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    7
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0011-2_2",
+  "title": "The following component has been updated: - shell-quote to version 1.9.0, due to the vulnerability patch: - CVE-2026-13311, CWE-407 - https://security.snyk.io/vuln/SNYK-JS…",
+  "plainTextOriginal": "• The following component has been updated: - shell-quote to version 1.9.0, due to the vulnerability patch: - CVE-2026-13311, CWE-407 - https://security.snyk.io/vuln/SNYK-JS- SHELLQUOTE-17457810.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "53b3b872cb4c39fca301dd9c378faa86b416ed38fd2d9f979a073e05166eab0c",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

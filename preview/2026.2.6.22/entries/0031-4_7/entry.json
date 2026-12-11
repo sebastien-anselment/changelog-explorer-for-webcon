@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "4.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0031-4_7",
+  "title": "Fixed an error when testing a REST Web Service data source in Designer Studio that occurred if the last workflow instance registered in the database had been registered in…",
+  "plainTextOriginal": "• Fixed an error when testing a REST Web Service data source in Designer Studio that occurred if the last workflow instance registered in the database had been registered in Designer Desk.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bc0a26db7f9b4bf795209d1f050c12a2f101cf8c0d564b29caa8c01deacdd40b",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=992644e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

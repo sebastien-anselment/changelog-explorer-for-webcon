@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    163
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0146-6_4",
+  "title": "Fixed a bug that caused the Form rule editor window to close in JavaScript mode when the \"Enter\" key was pressed in the function search area.",
+  "plainTextOriginal": "• Fixed a bug that caused the Form rule editor window to close in JavaScript mode when the \"Enter\" key was pressed in the function search area.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ac604bb505e5ef84c339307bf3dee543b96ea2fca58c6adc61f97e9de301c4e5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

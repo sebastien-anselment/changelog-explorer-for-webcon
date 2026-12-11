@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "4.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0073-4_2",
+  "title": "Updated component NuGet.CommandLine to version 6.3.1 due to CVE- 2022-41032 – https://security.snyk.io/vuln/SNYK-DOTNET- NUGETCOMMANDLINE-3043007",
+  "plainTextOriginal": "• Updated component NuGet.CommandLine to version 6.3.1 due to CVE- 2022-41032 – https://security.snyk.io/vuln/SNYK-DOTNET- NUGETCOMMANDLINE-3043007",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "af929b35086d494c02b2a244b69c3addef00f026891588866a47c79f84ff2661",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

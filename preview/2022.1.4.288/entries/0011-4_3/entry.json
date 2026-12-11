@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.288",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    64
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0011-4_3",
+  "title": "Fixed an issue where a Form rule invoked after callback defined on an Item list would not be invoked by an Autocomplete choice column if it had a Target field defined.",
+  "plainTextOriginal": "• Fixed an issue where a Form rule invoked after callback defined on an Item list would not be invoked by an Autocomplete choice column if it had a Target field defined.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "84574e50a951c46dc6a9a9015adb3acd27f76439392922a927396439293c540e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

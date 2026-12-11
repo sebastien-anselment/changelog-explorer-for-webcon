@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    67
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0023-5_2",
+  "title": "Portal views have been updated (except for the unsupported application view and global error views, including the 404 error page) to use the logo from the default theme and the…",
+  "plainTextOriginal": "• Portal views have been updated (except for the unsupported application view and global error views, including the 404 error page) to use the logo from the default theme and the Portal name specified in the system configuration instead of a hardcoded WEBCON logo and Portal name. As a result, these views are now consistent with the branding configured by the customer.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fb8d25a614dbc3c2b412d3fb9c3fe525966d20423ee250aa95ab4d2a577585e6",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

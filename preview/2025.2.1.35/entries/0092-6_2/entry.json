@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    203
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0092-6_2",
+  "title": "Improved the performance of reports when using additional filters Step and Form type. Improved how SQL queries are constructed when filtering using indexed WFD_STPID and…",
+  "plainTextOriginal": "• Improved the performance of reports when using additional filters Step and Form type. Improved how SQL queries are constructed when filtering using indexed WFD_STPID and WFD_DTYPEID columns.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fb5906e086b349ce44e0d999951544537fc0a2f78c30e37943503d9dca8a806d",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

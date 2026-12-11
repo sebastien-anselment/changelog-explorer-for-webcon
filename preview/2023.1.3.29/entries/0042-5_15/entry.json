@@ -1,0 +1,27 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.15",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    151,
+    152
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.15",
+  "entryKey": "0042-5_15",
+  "title": "Added information in the main form field matrix on breaking settings inheritance in a respective step. Similarly to compact forms where this feature is already",
+  "plainTextOriginal": "• Added information in the main form field matrix on breaking settings inheritance in a respective step. Similarly to compact forms where this feature is already\navailable, the information is displayed after placing the pointer over the step column heading displayed in red italics.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8f39514b91110d03d3670ef129604f711bffda25a00493f1f6b039eeca701f98",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

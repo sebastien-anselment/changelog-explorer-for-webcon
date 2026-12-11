@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.61",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    146
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0016-4_3",
+  "title": "Form validation will be disabled in Read-Only mode and when viewing archived instances - there is no point in showing the user errors concerning data they cannot change anyway.",
+  "plainTextOriginal": "• Form validation will be disabled in Read-Only mode and when viewing archived instances - there is no point in showing the user errors concerning data they cannot change anyway.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8159b1bf9a092045a960e8e8e21e121aafaa0280bb458a9b8bf8ea05de8a13f3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

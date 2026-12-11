@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.84",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    137
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0010-5_3",
+  "title": "Fixed an issue that occurred when entering from an OCR project a value to a form field, which is a number greater than or equal to 1,000,000.00 and whose thousands separator is a…",
+  "plainTextOriginal": "• Fixed an issue that occurred when entering from an OCR project a value to a form field, which is a number greater than or equal to 1,000,000.00 and whose thousands separator is a period.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "98f9be79e19db71560a5a36f02acc3d362bee74efae6ddd33f9a2ea336121308",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

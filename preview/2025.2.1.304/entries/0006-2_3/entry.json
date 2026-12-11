@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.304",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "2.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    74
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0006-2_3",
+  "title": "Fixed a bug that occurred when synchronizing a single user from Entra ID in DEBUG mode.",
+  "plainTextOriginal": "• Fixed a bug that occurred when synchronizing a single user from Entra ID in DEBUG mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "13e58f10a26d966138bb9692f30f20ab357b215fb5bdef508c71f65cf1543c21",
+  "releaseDate": "2026-02-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/411?q=146afaa",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

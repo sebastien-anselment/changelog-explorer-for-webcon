@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "General",
+  "section": "2.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "Fixed a bug where the security system, designed to protect against Cross-Site Request Forgery (CSRF) attacks, failed to start despite the correct configuration.",
+  "plainTextOriginal": "• Fixed a bug where the security system, designed to protect against Cross-Site Request Forgery (CSRF) attacks, failed to start despite the correct configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "226501f90a8eb637e9f2f00168be4856d439aecde2f7500ddd21080736230f1e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

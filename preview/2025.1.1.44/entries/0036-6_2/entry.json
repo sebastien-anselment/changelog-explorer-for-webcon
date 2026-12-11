@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    262
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0036-6_2",
+  "title": "Improved the display of the Navigation button and the Navigation menu. After the change, these options are displayed alternately depending on the set browser's window width. The…",
+  "plainTextOriginal": "• Improved the display of the Navigation button and the Navigation menu. After the change, these options are displayed alternately depending on the set browser's window width. The position of the active Navigation button is adjusted so that changing the window width does not reduce its visibility.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6740bc4c5e0148319fd1cad7d16a48a9a5e4d9fa9b024b23987ad91972b0b974",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

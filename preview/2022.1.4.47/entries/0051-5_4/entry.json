@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.4",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0051-5_4",
+  "title": "Fixed an issue causing incorrect comment validation in API. The problem occurred when transiting a path with marked Comment required checkbox.",
+  "plainTextOriginal": "• Fixed an issue causing incorrect comment validation in API. The problem occurred when transiting a path with marked Comment required checkbox.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b95a44f5d5b1b0abeff99ec742bb009d3e7f237bc76ecf67b7a0720744ae7ac4",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

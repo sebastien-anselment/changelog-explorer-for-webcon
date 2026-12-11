@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.11",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    233
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.11",
+  "entryKey": "0095-5_11",
+  "title": "Added support for communication with Google via Vertex AI API instead of the previous Gemini API. Introduced the ability to configure the Google Cloud region and project ID, with…",
+  "plainTextOriginal": "• Added support for communication with Google via Vertex AI API instead of the previous Gemini API. Introduced the ability to configure the Google Cloud region and project ID, with their values stored and retrieved directly from Azure Key Vault. Existing API keys for the models remain unchanged.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5b37e04210ab97aef002cc2e43c28fd502e16c9bf2c9e132d89154c3b4ff88f7",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    36
+  ]
+}

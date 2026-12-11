@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 50,
+  "pages": [
+    168
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0167-6_2",
+  "title": "Improved the filtering options available on the global search page. After this change, it will be possible to filter search results by Global form fields.",
+  "plainTextOriginal": "• Improved the filtering options available on the global search page. After this change, it will be possible to filter search results by Global form fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3e5a4345bbf91b59a97dcaa46992de51fe50c0daefdaec6774bf407c7195f5ed",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New actions in Designer Desk",
+  "section": "5.3",
+  "sectionTitle": "New actions in Designer Desk",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    206,
+    207
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0039-5_3",
+  "title": "Extended the list of actions available in Workflow designer of WEBCON BPS Designer Desk.",
+  "plainTextOriginal": "Extended the list of actions available in Workflow designer of WEBCON BPS Designer Desk.\nUsers will now be able to prototype a workflow with the following actions:\nActive Directory\nManage groups Add user to a group Manage users\nDigital signatures and certificates\nSign an attachment with CoSign\nExcel, Word and PDF\nConvert Word to PDF Generate an Excel file Generate a PDF file\nSubstitutions\nAdd a substitution Remove a substitution\nNotifications\nSend standard email\nExchange\nExchange events\nExchange tasks Out of office autoreply\nIntegration\nRun an SDK action Invoke REST Web service\nReports and printouts\nGenerate an HTML printout\nOCR and scanning\nAdd a text layer\nPrivileges and public access\nShare task Share workflow instance Stop sharing\nSharePoint content\nEdit a list element\nOneDrive\nStart editing a file using OneDrive Cancel editing a file using OneDrive Finish editing a file using OneDrive\nPerformance indicators\nStart performance indicator Stop performance indicator Cancel performance indicator",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 206,
+      "bbox": [
+        104.9000015258789,
+        141.27996826171875,
+        532.5499877929688,
+        435.9999694824219
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "374ab7394aa397922259ff80037574a00f5fa8bed14ed8b1a45e0d4754bb86e0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

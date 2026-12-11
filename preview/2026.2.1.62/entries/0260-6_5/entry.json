@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    108
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0260-6_5",
+  "title": "Fixed error logging for OneDrive-related actions. If an action or connection test fails, the logs now include more detailed information, making it easier to diagnose connection…",
+  "plainTextOriginal": "• Fixed error logging for OneDrive-related actions. If an action or connection test fails, the logs now include more detailed information, making it easier to diagnose connection configuration issues.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cd9f6d1b344a7370636c4a6fecef48e2fb867626cea64ab5d0b3743e9cfc19b1",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

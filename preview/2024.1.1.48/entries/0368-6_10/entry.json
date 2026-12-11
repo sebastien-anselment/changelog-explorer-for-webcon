@@ -1,0 +1,31 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    184,
+    185
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0368-6_10",
+  "title": "Changes have been made so that in WEBCON Workflow Service, the log \"Empty content databases for running services\" is only available if there is no",
+  "plainTextOriginal": "• Changes have been made so that in WEBCON Workflow Service, the log \"Empty content databases for running services\" is only available if there is no\nconnection to the database during restart, failover or reloading of the service configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "89ee0656eec3df2b5ce7ba26c372628d689c4169240448558952501e1f9770d6",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    71,
+    72
+  ]
+}

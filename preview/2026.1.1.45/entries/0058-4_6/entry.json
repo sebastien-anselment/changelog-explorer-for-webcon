@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.6",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    211
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0058-4_6",
+  "title": "Changed the behavior where, if the user's email address was missing in Active Directory, the E-mail form field on the form returned the value {USERMAIL} instead of an empty value.",
+  "plainTextOriginal": "• Changed the behavior where, if the user's email address was missing in Active Directory, the E-mail form field on the form returned the value {USERMAIL} instead of an empty value.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "77a6ce97fcca499dc24cadb6bd7d6873c63221b60b2489b78062289556e7e5a9",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

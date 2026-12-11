@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.321",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    21
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "The following component has been updated: - lodash do wersji (4.17.23), due to the vulnerability patch: - CVE-2025-13465, CWE-1321 - https://security.snyk.io/vuln/SNYK-JS-LODASH…",
+  "plainTextOriginal": "• The following component has been updated: - lodash do wersji (4.17.23), due to the vulnerability patch: - CVE-2025-13465, CWE-1321 - https://security.snyk.io/vuln/SNYK-JS-LODASH- 15053838.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d49acadb99046152ce7e822167c9a74b5fdef9c470846ac07ba76eb916d4f063",
+  "releaseDate": "2026-02-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/399?q=ebbb1f9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

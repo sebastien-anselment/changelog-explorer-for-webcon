@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    32
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0012-4_4",
+  "title": "Improved the performance of the OLAP analytics procedures. The changes significantly reduce analytics recalculation time and the risk of timeouts, particularly in environments…",
+  "plainTextOriginal": "• Improved the performance of the OLAP analytics procedures. The changes significantly reduce analytics recalculation time and the risk of timeouts, particularly in environments with extensive instance histories.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "003fc390316cbc0fed2c23190112c9b7977b166b095e408a3847439441971a6e",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=e4e4eeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

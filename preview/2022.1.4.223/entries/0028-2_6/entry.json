@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.223",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "2.6",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    83
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.6",
+  "entryKey": "0028-2_6",
+  "title": "Fixed an issue caused by using a column alias containing a space in Oracle database data source definitions. In such cases, the alias containing a space will be placed in…",
+  "plainTextOriginal": "• Fixed an issue caused by using a column alias containing a space in Oracle database data source definitions. In such cases, the alias containing a space will be placed in quotation marks in the final query (similarly as with MSSQL databases where they are placed in square brackets).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4ab00b656607b6f24a4d95fb23e7f26d2fcfe8e73c7a5f493488bf97c418b109",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "5.9",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    122
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0050-5_9",
+  "title": "Fixed the bug that displayed values in incorrect columns in the Data table form field. This issue occurred after modifying values in an existing Data table, saving the new…",
+  "plainTextOriginal": "• Fixed the bug that displayed values in incorrect columns in the Data table form field. This issue occurred after modifying values in an existing Data table, saving the new configuration, and launching the prototype form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1e2090334f867a8d641901057aaa9af2396a142c295b8bd61a04fe68f76b98cb",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

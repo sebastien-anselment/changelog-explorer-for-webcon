@@ -1,0 +1,42 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Authentication provider SAML2",
+  "section": "5.4",
+  "sectionTitle": "Authentication provider SAML2",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    89,
+    90
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0103-5_4",
+  "title": "Added support for user authentication using the SAML 2.0 standard in the System settings › Authentication providers node, enabling integration of WEBCON with external identity…",
+  "plainTextOriginal": "Added support for user authentication using the SAML 2.0 standard in the System settings › Authentication providers node, enabling integration of WEBCON with external identity providers (e.g. Microsoft Entra ID) using the Single Sign-On mechanism. The configuration includes the ability to define the Reply URL (ACS URL).\nIt is also possible to provide a certificate manually; when specified, it is used to validate the response instead of the certificate retrieved from metadata, ensuring proper operation in environments with restricted network access. Additionally, the configuration can be loaded from the modulesettings.AuthenticationProviders.Production.json file, which should be created manually based on the modulesettings.AuthenticationProviders.json file available in the Portal installation directory.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 90,
+      "bbox": [
+        108.64999389648438,
+        201.11801147460938,
+        532.041015625,
+        485.11798095703125
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d9294fcb80c6fc6ec4fb6bdb6ee421da77346e130f0af6c2daf2c5a67d94b9d9",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    19,
+    20
+  ]
+}

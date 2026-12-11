@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    312
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0189-6_5",
+  "title": "Fixed a bug where, after archiving an instance using the Archive workflow instances action, the instance still appeared in the Recent activities section of Portal. The bug was…",
+  "plainTextOriginal": "• Fixed a bug where, after archiving an instance using the Archive workflow instances action, the instance still appeared in the Recent activities section of Portal. The bug was caused by incorrect queuing of operations in the archiving process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c1468151bf3ff6103726a4f68b4c92e2030d175d99e96bf413edb3d825060c5b",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    47
+  ]
+}

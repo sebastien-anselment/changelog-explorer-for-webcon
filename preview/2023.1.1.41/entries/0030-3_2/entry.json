@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "3.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    254
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0030-3_2",
+  "title": "Changed the arrangement of names of process, form type, and document workflow when they are longer than single line of text. Currently, all lines of text are aligned with the…",
+  "plainTextOriginal": "• Changed the arrangement of names of process, form type, and document workflow when they are longer than single line of text. Currently, all lines of text are aligned with the first line.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a8e964e4bda05e7f05808a320367121601464c071ed34deea34b37de9e26521a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

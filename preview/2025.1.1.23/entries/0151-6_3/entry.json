@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    309
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0151-6_3",
+  "title": "The Edge browser suggested previously entered values. This has been disabled – browsers should not suggest values in form fields.",
+  "plainTextOriginal": "• The Edge browser suggested previously entered values. This has been disabled – browsers should not suggest values in form fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "48b990aa6f28a7850f38d83783c505c200cf8629930367cd245d7ac26dc814ca",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    44
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "3.2",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    260
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0053-3_2",
+  "title": "The Manage BPS user licenses action can now also be used in on-prem installations that use the subscription licensing model.",
+  "plainTextOriginal": "• The Manage BPS user licenses action can now also be used in on-prem installations that use the subscription licensing model.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "802c57d805fed3ac68003d6dd16eef358e9dede4beddad7d02aa0acf09c3b79b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

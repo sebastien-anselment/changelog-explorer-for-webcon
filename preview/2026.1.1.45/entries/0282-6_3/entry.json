@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 57,
+  "pages": [
+    254
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0282-6_3",
+  "title": "Fixed an issue that prevented the deletion of selected values in a Choice field in Popup search window mode with the Allow multiple values option enabled.",
+  "plainTextOriginal": "• Fixed an issue that prevented the deletion of selected values in a Choice field in Popup search window mode with the Allow multiple values option enabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e23f4f17878b19d586494a053b594a0df03f9a6b601330265e546e65354bfcba",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    57
+  ]
+}

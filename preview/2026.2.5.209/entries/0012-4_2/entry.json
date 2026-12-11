@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.2",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    19
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0012-4_2",
+  "title": "Added the Disable SOLR indexing for this process option to the process configuration. It allows indexing of instances and activities for a given process in SOLR to be disabled.…",
+  "plainTextOriginal": "• Added the Disable SOLR indexing for this process option to the process configuration. It allows indexing of instances and activities for a given process in SOLR to be disabled. When enabled, indexing tasks for that process are not added to the queue.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "61747978c3007d8710d3375e7fb9d9340f50950aae16eb9fd5de7416c3a35110",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=8ba438b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

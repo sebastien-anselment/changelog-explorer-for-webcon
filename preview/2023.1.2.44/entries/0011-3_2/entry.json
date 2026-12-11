@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "3.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    199
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0011-3_2",
+  "title": "In the Substitutions window of Portal, the name of a content database is no longer displayed next to a company's name in the In business entity field when there is only one…",
+  "plainTextOriginal": "• In the Substitutions window of Portal, the name of a content database is no longer displayed next to a company's name in the In business entity field when there is only one content database available for that company.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "701cb1d3415afc1099aa2327c9572e477b007f3f8c0210d2b7dfcd189da35b79",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

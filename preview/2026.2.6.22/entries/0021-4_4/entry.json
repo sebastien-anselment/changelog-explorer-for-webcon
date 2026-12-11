@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0021-4_4",
+  "title": "Fixed an error that occurred when executing the Change form type action if the custom signature of the target form type contained the instance ID tag {WFD_ID}.",
+  "plainTextOriginal": "• Fixed an error that occurred when executing the Change form type action if the custom signature of the target form type contained the instance ID tag {WFD_ID}.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ec7a2483f5440b60bea8901edf90a5154aca985ac06b27139c39d86b9f9d8596",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=992644e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

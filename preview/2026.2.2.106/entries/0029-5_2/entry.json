@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    68
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0029-5_2",
+  "title": "Fixed an issue that prevented JavaScript code defined in links from being executed in Data row and Data table form fields, as well as Data row column when the Encode dangerous…",
+  "plainTextOriginal": "• Fixed an issue that prevented JavaScript code defined in links from being executed in Data row and Data table form fields, as well as Data row column when the Encode dangerous HTML tags option was disabled in their configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "54f18fabdc0989083cdf6456b022bb09974ba1438d387acdbef4321684fda501",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=92041b6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

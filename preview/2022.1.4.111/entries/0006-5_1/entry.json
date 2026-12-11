@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.4.111",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Data sources",
+  "section": "5.1",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    127
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0006-5_1",
+  "title": "A new option named Validate Connection was added for Oracle database connections.",
+  "plainTextOriginal": "• A new option named Validate Connection was added for Oracle database connections.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 127,
+      "bbox": [
+        131.25,
+        180.01499938964844,
+        237.75,
+        198.76499938964844
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "46f1b5cc4859996b7a25f4a3466d156fae280fcf190b1fc820718106c7c13348",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.5.164",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    150
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0023-6_1",
+  "title": "Fixed application import to preserve custom folder visibility privileges so they are not removed during application transfer.",
+  "plainTextOriginal": "• Fixed application import to preserve custom folder visibility privileges so they are not removed during application transfer.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "96f1b3d7ba72456abf207454cdc5e5d7454457b46bda122028a55f03fd81b2b0",
+  "releaseDate": "2026-03-12",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/415?q=14023d0",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

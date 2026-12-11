@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.61",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "3.2",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    145
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0005-3_2",
+  "title": "The Manage BPS user licenses action (which was previously only available in Cloud installations) can now also be used in on-prem installations that use the subscription licensing…",
+  "plainTextOriginal": "• The Manage BPS user licenses action (which was previously only available in Cloud installations) can now also be used in on-prem installations that use the subscription licensing model.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a725e7594a94feb28eb32ab4cd549b70c6825e53fd5cbad9127d2d1b7e912af6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

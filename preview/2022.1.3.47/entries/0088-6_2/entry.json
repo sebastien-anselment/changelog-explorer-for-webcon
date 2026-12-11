@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    228
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0088-6_2",
+  "title": "In Chart type report views, fixed an issue that prevented users from navigating from a chart level into a Detailed data table level if the selected label column (X-axis) was a…",
+  "plainTextOriginal": "• In Chart type report views, fixed an issue that prevented users from navigating from a chart level into a Detailed data table level if the selected label column (X-axis) was a date.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1dce322fb2cd8f74e362aeb84dee6671dec190e6c8e0816bb186666963c6cc32",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

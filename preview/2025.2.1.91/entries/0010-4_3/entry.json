@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    150
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0010-4_3",
+  "title": "It is now possible to overwrite attachments in workflows where the Attachments security level is set to High. In such cases, users can overwrite an attachment as long as the form…",
+  "plainTextOriginal": "• It is now possible to overwrite attachments in workflows where the Attachments security level is set to High. In such cases, users can overwrite an attachment as long as the form settings have the Edit file and Add and delete options enabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9e49696aa1c1d135001348927a6276a4b05f813b70c9887f52d985d6090121cd",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=612d3b8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

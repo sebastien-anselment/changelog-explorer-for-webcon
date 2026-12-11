@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.68",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    192
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0021-3_4",
+  "title": "Fixed a bug that occurred when importing an application with form rules containing regular expressions (regex) with values in curly brackets \"{ }\". When the application was…",
+  "plainTextOriginal": "• Fixed a bug that occurred when importing an application with form rules containing regular expressions (regex) with values in curly brackets \"{ }\". When the application was imported, the values in the brackets were replaced with \"0\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "27eeceea6d1b6813e25718a7bf39367cd170d3b33de686916383c73180e6fb36",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

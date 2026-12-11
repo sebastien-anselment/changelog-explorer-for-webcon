@@ -1,0 +1,101 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New mass e-mail notifications",
+  "section": "3.3",
+  "sectionTitle": "New mass e-mail notifications",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    292,
+    293,
+    294,
+    295,
+    296
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0017-3_3",
+  "title": "The existing functionality of mass e-mail notifications has been replaced by a new and revamped mass notifications feature.",
+  "plainTextOriginal": "The existing functionality of mass e-mail notifications has been replaced by a new and revamped mass notifications feature.\nMass notifications are e-mail notifications sent to system users. They contain collective information about active tasks that the user has to perform in individual application processes.\nNew mass e-mail notifications introduce new configuration options, unavailable in the previous versions of the system.\nConfiguration\nNew e-mail notifications can be set in WEBCON BPS Designer Studio in System parameters -> Global parameters -> E-mail notifications -> Mass notifications.\nIt is possible to create multiple mass notifications for different groups of processes. Configuration allows to select specific processes for which a common task summary will be sent. At this point, it is also possible to use the All option that is used for sending a notification for all processes in which the user has active tasks.\nPossibility of creating a mass e-mail notification for a specific situation\nThe Use custom send rules for user notifications option allows for defining complex conditions determining circumstances of sending notifications.\nBy using the \"+\" button, the administrator can select the appropriate rule for sending the notification and in the \"condition\" table specify the criteria for sending it. In other words, the administrator can define whether the notification will be sent, e.g. for new, active or overdue tasks.\nEach defined notification is sent independently. That is to say, one e-mail will be sent for the process group specified in the notification settings, other e-mail will be sent for a different group of processes specified in the another mass notification settings.\nEditing the mass e-mail notification template\nAlong with the system, there is a built-in \"Modern\" template for mass e-mail notifications that displays information on active tasks of selected processes.\nThe template layout can be changed to some extent and can be adapted to the user’s specific needs.\nThe template consists of predefined sections filled with content when a specific e-mail message is generated.\n[|Header|]\nA message header consists of a logo (downloaded from the default WEBCON BPS Portal theme) and a message name.\n[|TotalCounters|]\nThis section contains a counter of all tasks in the system with the possibility of switching to the WEBCON BPS Portal task view.\n[|TaskDetailsTiles:4|]\nThe section holds details of specific tasks in the processes for which notifications have been configured. The number given when defining this section determines the maximum number of tasks sent in the notification. The notification holds the latest tasks. This section also contains information about the process name and process task counters.\n[|TaskDetailsTable:4|]\n[|TaskDetailsTiles:4|] section represents the tile view of task details. When [|TaskDetailsTable:4|] shows tasks in a table. Also in this case one may define the maximum number of tasks to be sent in the notification. The information about the process name and process task counters is analogical as in [|TaskDetailsTiles:4|].\n[|CompanyLogo|]\nIt is a variable that represents a company logo configurated in the default WEBCON BPS Portal theme. The company logo is a part of the [|Header|] section but it can be set in the notification independently when editing the template.\nThe template can be edited in a basic or advanced mode (HTML template editing). When editing in the advanced mode, the user who carries out the configuration has full control over the content and layout of the notification.\nOptions of sending and receiving mass e-mail notifications\nBy configuring the Schedule function, the administrator can specify precisely the day and time of sending the notification and its frequency.\nBy using the Do not send on days off option, with the support of the WEBCON BPS working day calendar configuration, the administrator can schedule the mass e- mail notifications to not be delivered on non-working days.\nThe administrator has also the option to determine whether users will be able to opt out from mass e-mail notifications. Such option is available in the global notification settings.\nEach user will have control over the received mass e-mail notifications available in his WEBCON BPS Portal user profile. By using the I want to receive collective notifications about my tasks option, the user can activate or deactivate e-mail notifications to their e-mail inbox.\nNotification report\nIn the tab Reports -> Basic reports -> Mass notification sending report, a report presenting information on sent notifications has been added. The “Details” column of this report provides additional diagnostic information about the time taken to prepare the data for sending and the number of e-mail notifications sent.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 292,
+      "bbox": [
+        104.9000015258789,
+        328.3699951171875,
+        531.25,
+        615.969970703125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 293,
+      "bbox": [
+        104.9000015258789,
+        76.79998779296875,
+        529.3900146484375,
+        180.45001220703125
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 293,
+      "bbox": [
+        104.9000015258789,
+        342.54998779296875,
+        532.0800170898438,
+        466.8499755859375
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 294,
+      "bbox": [
+        207.82000732421875,
+        76.79998779296875,
+        432.6199951171875,
+        377.1299743652344
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 295,
+      "bbox": [
+        135.5,
+        512.9840087890625,
+        505.1400146484375,
+        762.2340087890625
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 296,
+      "bbox": [
+        180.75,
+        146.87994384765625,
+        459.8900146484375,
+        335.9399719238281
+      ]
+    },
+    {
+      "file": "images/image-007.png",
+      "page": 296,
+      "bbox": [
+        162.82000732421875,
+        548.6389770507812,
+        477.510009765625,
+        760.7689819335938
+      ]
+    }
+  ],
+  "imageCount": 7,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "97fcd62b63f1d62b0badefbcddd8f1235139dbead8e0d52d2f2eb3f832790c58",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

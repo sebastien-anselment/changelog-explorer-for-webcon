@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0050-6_5",
+  "title": "Fixed an error that prevented correct execution of an action (e.g. Replace item list) created on the basis of an action of another type with configured filtering of Data source…",
+  "plainTextOriginal": "• Fixed an error that prevented correct execution of an action (e.g. Replace item list) created on the basis of an action of another type with configured filtering of Data source values based on a Business rule.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a15be731f25d22559e39715e98512fcf25e79aae9f80e193e7ac7b896394ee20",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=b4b4adb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.231",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    52
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0025-5_2",
+  "title": "Fixed incorrect loading of values from a Person or group field. If the e-mail address of the superior of the chosen person was entered into a target field – that e-mail address…",
+  "plainTextOriginal": "• Fixed incorrect loading of values from a Person or group field. If the e-mail address of the superior of the chosen person was entered into a target field – that e-mail address was incorrect.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d4b26a2d6d13549d797db11f077bd5457fefcb77bdabf50d459dc8339127a877",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

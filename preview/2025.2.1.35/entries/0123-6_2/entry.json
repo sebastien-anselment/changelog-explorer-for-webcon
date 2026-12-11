@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 49,
+  "pages": [
+    205
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0123-6_2",
+  "title": "Fixed a bug that occurred after adding a second data series to a Chart report. The issue appeared after saving the new configuration and refreshing the report view (the…",
+  "plainTextOriginal": "• Fixed a bug that occurred after adding a second data series to a Chart report. The issue appeared after saving the new configuration and refreshing the report view (the configuration and report view windows were opened simultaneously in two browser tabs).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a507500082457ef7afb845445b2ac3cdf037f3592adae894f02e046ac418efb6",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

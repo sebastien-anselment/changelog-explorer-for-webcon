@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.19",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    153
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.19",
+  "entryKey": "0047-5_19",
+  "title": "New methods have been added to the SDK, enabling the removal of values from the Multiple lines of text form field in Append mode, as well as values entered in the comment field.",
+  "plainTextOriginal": "• New methods have been added to the SDK, enabling the removal of values from the Multiple lines of text form field in Append mode, as well as values entered in the comment field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "24c08773c723854a6e8e3c4d4b29caa4b1728c04aff7991b44c79a2bc309453d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

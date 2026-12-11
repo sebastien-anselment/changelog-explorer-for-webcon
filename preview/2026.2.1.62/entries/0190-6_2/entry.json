@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 43,
+  "pages": [
+    101
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0190-6_2",
+  "title": "Fixed a bug that caused HTML tags to be displayed in the body of the error message informing about a missing active AI Token license.",
+  "plainTextOriginal": "• Fixed a bug that caused HTML tags to be displayed in the body of the error message informing about a missing active AI Token license.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b42b0c0dfdc7f632b3674428518234f2e5eafdb6ae2f7eebf80fdcc5a34ffc49",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    31
+  ]
+}

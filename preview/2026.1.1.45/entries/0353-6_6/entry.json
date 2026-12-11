@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    261
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0353-6_6",
+  "title": "Fixed a bug where deleting a Business rule did not trigger the removal of the translation of its parameter name from the content database. As a result, it was not possible to…",
+  "plainTextOriginal": "• Fixed a bug where deleting a Business rule did not trigger the removal of the translation of its parameter name from the content database. As a result, it was not possible to delete or import a process that had previously contained such a rule.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "96e2451912a6a0d4ba0c708ddd1e7ccb195b9d781a9e1c964a163fc39b37ec93",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    64
+  ]
+}

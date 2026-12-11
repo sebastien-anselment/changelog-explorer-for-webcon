@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 22,
+  "pages": [
+    203
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0096-6_2",
+  "title": "Fixed a bug where the aggregation value was offset in relation to the respective column of a tabular report. The bug occurred when the report contained archived instances.",
+  "plainTextOriginal": "• Fixed a bug where the aggregation value was offset in relation to the respective column of a tabular report. The bug occurred when the report contained archived instances.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "42cedb5c67aa487d707bb64a1a7a71a1f41b81f71828393435f58c3514e783e8",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

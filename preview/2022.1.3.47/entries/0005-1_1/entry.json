@@ -1,0 +1,27 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Before upgrading WEBCON BPS",
+  "section": "1.1",
+  "sectionTitle": "Before upgrading WEBCON BPS",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    186,
+    187
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0005-1_1",
+  "title": "If the upgraded environment uses connections to SharePoint Server 2013, SharePoint Server 2016, or SharePoint Server 2019, before starting the upgrade, the SharePoint Server…",
+  "plainTextOriginal": "• If the upgraded environment uses connections to SharePoint Server 2013, SharePoint Server 2016, or SharePoint Server 2019, before starting the upgrade, the SharePoint Server Client Components SDK compatible with the corresponding SharePoint Server version must be installed on the server where WEBCON Workflow Service is installed. Connections to SharePoint online do not require installation of additional components. To ensure the correctness and continuity of actions and data sources based on connections to SharePoint Server, WEBCON Workflow Service must be able to communicate with SharePoint Server using the SharePoint Client Object Modal (CSOM) component. During the upgrade, the installer will verify that connections to SharePoint\nServer have been defined in WEBCON BPS and that the correct version of the SharePoint Server Client Components SDK is installed. Starting with WEBCON BPS 2022 R3, SDK add-ins must be compiled to .NET Standard 2.0.2.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6e8952064de97b7d54f39d1c6b430c27de45bf539ec90294a287d862f97aca13",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

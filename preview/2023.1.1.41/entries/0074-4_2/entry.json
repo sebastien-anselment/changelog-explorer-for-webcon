@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "4.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0074-4_2",
+  "title": "Updated dependencies in the Active.Directory.Utils project in relation to CVE-2022-34716 https://security.snyk.io/vuln/SNYK-DOTNET- SYSTEMSECURITYCRYPTOGRAPHYXML-2977914",
+  "plainTextOriginal": "• Updated dependencies in the Active.Directory.Utils project in relation to CVE-2022-34716 https://security.snyk.io/vuln/SNYK-DOTNET- SYSTEMSECURITYCRYPTOGRAPHYXML-2977914",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d851ec04009b4fb772268786279cb3eab3cb966a14e997b1d09a9482626e9ffe",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

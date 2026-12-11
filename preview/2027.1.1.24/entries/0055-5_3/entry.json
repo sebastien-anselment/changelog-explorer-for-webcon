@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.3",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    19
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0055-5_3",
+  "title": "Introduced basic mechanisms for handling conversational agents based on language models. The new solution provides a common foundation for features that use agent communication…",
+  "plainTextOriginal": "• Introduced basic mechanisms for handling conversational agents based on language models. The new solution provides a common foundation for features that use agent communication, including conversation handling, sessions, prompts, and integration with tools and WEBCON AI Proxy.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3fbf440583a9a0860a9a5cfaf3ffd0db584b54bbf151458fc61c86e81092d12f",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    19
+  ]
+}

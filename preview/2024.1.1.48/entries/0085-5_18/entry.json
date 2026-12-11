@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Form",
+  "section": "5.18",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    158
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.18",
+  "entryKey": "0085-5_18",
+  "title": "Added the option Wrap fields in horizontal arrangement to the group settings. The option allows users to change the way in which form fields are displayed in horizontal…",
+  "plainTextOriginal": "• Added the option Wrap fields in horizontal arrangement to the group settings. The option allows users to change the way in which form fields are displayed in horizontal arrangement. Selecting it results in placing the form fields one below the other where the screen width does not allow for displaying them next to each other. If the option remains unchecked, the form fields are always displayed next to each other. Additionally, if the screen is narrow, a horizontal scrollbar appears which enables you to scroll the form fields within the group.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8fb75862bdd4b40ddb82100da22dd6ad3ce1dcc9bb299f28feea19eb0cea2a0b",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    45
+  ]
+}

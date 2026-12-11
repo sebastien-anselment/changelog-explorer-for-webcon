@@ -1,0 +1,38 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Save progress window in WEBCON BPS Designer Studio",
+  "section": "3.27",
+  "sectionTitle": "Save progress window in WEBCON BPS Designer Studio",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    324,
+    325
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.27",
+  "entryKey": "0041-3_27",
+  "title": "A window showing the progress of saving the process has been added to WEBCON BPS Designer Studio so that a user knows at what stage the saving is.",
+  "plainTextOriginal": "A window showing the progress of saving the process has been added to WEBCON BPS Designer Studio so that a user knows at what stage the saving is.\nThe following steps are reported:\n• Verification of the changes and creating a transport package • Publication of changes on the server\n• Configuration change history record • Rebuilding the cache on the server • Serialization, compression and cache download from the server • Reconstruction of the object relation graph in Designer Studio • Recreating the cache package in Designer Studio • Refreshing the application and process data model",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 324,
+      "bbox": [
+        106.4000015258789,
+        484.94000244140625,
+        535.8500366210938,
+        683.239990234375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bf6104319ce4ae2574c520aa53dcdcba3ca2bc2a8f97947e0debf5b2c255b690",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

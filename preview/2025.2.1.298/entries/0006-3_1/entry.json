@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.298",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    79
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0006-3_1",
+  "title": "Updated SearchIndex (SOLR) to the 9.10.1 version across all supported versions (2024 and later), ensuring compatibility with newer JDK versions. Additionally, in the 2026 R2…",
+  "plainTextOriginal": "• Updated SearchIndex (SOLR) to the 9.10.1 version across all supported versions (2024 and later), ensuring compatibility with newer JDK versions. Additionally, in the 2026 R2 version, the installer no longer offers Java installation; only Java presence verification remains.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c9a7d1b74c0becdff61eb8e292346fbc5f1336712da4279ebced941afd4fe74c",
+  "releaseDate": "2026-02-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/401?q=8d0aac1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

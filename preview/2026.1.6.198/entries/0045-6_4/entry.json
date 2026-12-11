@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    131
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0045-6_4",
+  "title": "Improved validation and messaging when sending a test email in MailApproval, so that an invalid or incomplete configuration now shows a clear error instead of an exception.",
+  "plainTextOriginal": "• Improved validation and messaging when sending a test email in MailApproval, so that an invalid or incomplete configuration now shows a clear error instead of an exception.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "87c96fb025c2e8bf55fb8244593313942ae0bf460e5b623363c18a64fb5404c5",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=6501d3e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

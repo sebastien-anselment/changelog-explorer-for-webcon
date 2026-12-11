@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.118",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    92
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0029-6_3",
+  "title": "The date format for the Multiple lines of text form field saved in Append mode has been updated to match the date format of the Comment system field. The new format is…",
+  "plainTextOriginal": "• The date format for the Multiple lines of text form field saved in Append mode has been updated to match the date format of the Comment system field. The new format is YYYY-MM-DDTHH:SS (without milliseconds).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "27b9c7c57528382235c7066b7430cc67e278dc15344b1a6c66e04ba3e1a5cc5c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

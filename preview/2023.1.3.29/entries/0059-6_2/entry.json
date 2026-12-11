@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    155
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0059-6_2",
+  "title": "Fixed an issue with displaying Stacked charts in Reports. Grouping did not work correctly – the bars overlapped each other and had the wrong width.",
+  "plainTextOriginal": "• Fixed an issue with displaying Stacked charts in Reports. Grouping did not work correctly – the bars overlapped each other and had the wrong width.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fb9bf0db9a374a7d8bf126bba0a30a0085b532ed9ec5a1d4322e395da515f497",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

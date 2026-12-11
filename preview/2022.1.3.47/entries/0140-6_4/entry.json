@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 25,
+  "pages": [
+    232
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0140-6_4",
+  "title": "Fixed an issue with saving Global fields. Additionally, when saving global fields, the progress window shown will be the same one as in the Application tab.",
+  "plainTextOriginal": "• Fixed an issue with saving Global fields. Additionally, when saving global fields, the progress window shown will be the same one as in the Application tab.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "996e0a08fd9c63e56b23c1a65cea78618b53a76f03c4a79208d836aa21998ac1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.3",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0006-2_3",
+  "title": "The following components have been updated: - Azure.Identity to version 1.10.3, - Azure.Core to version 1.35.0 due to a vulnerability patch: CVE-2023-36414, CWE-94 –…",
+  "plainTextOriginal": "• The following components have been updated: - Azure.Identity to version 1.10.3, - Azure.Core to version 1.35.0 due to a vulnerability patch: CVE-2023-36414, CWE-94 – https://security.snyk.io/vuln/SNYK-DOTNET- AZUREIDENTITY-6009155.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dce941cfb26d890b118393a9afd972e563ac2ef0ffec3376aa4f6af4a7dd4117",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

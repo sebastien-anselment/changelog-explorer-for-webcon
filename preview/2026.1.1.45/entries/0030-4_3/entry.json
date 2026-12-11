@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.3",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    208
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0030-4_3",
+  "title": "The actions Start a subworkflow and Start a subworkflow (SQL) have been renamed to Start workflow and Start workflow (SQL), respectively. The configuration and operation of the…",
+  "plainTextOriginal": "• The actions Start a subworkflow and Start a subworkflow (SQL) have been renamed to Start workflow and Start workflow (SQL), respectively. The configuration and operation of the actions remain unchanged.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "03e1f2a5ca03001e2c4afbde3809d1b0df3a352347a3aae5368fbde28d9bc2bb",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

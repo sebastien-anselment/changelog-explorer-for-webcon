@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.4",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0053-5_4",
+  "title": "Fixed an issue that resulted in displaying the message Cannot read properties of undefined (reading 'operationid'). The problem appeared when a Choice field was filled out with a…",
+  "plainTextOriginal": "• Fixed an issue that resulted in displaying the message Cannot read properties of undefined (reading 'operationid'). The problem appeared when a Choice field was filled out with a default value.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3cd7ef0d39e336b20b62ad441971e22daeeb9fcc70d0a00e6ebe146440f16a48",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

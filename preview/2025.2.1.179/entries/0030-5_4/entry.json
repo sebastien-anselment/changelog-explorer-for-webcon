@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    132
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0030-5_4",
+  "title": "Fixed a bug that allowed unauthorized changes to the data source type in the Report form field. This resulted in an error when attempting to navigate to the Advanced…",
+  "plainTextOriginal": "• Fixed a bug that allowed unauthorized changes to the data source type in the Report form field. This resulted in an error when attempting to navigate to the Advanced configuration window for the form field after changing the source type.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d272dadd564946bbd4ce539fe7ce4c78d84a588d2a2aaf2d8353f8e2afb0766d",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=3d7cea9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

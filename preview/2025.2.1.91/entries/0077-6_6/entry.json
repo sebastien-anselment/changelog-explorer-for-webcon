@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    158
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0077-6_6",
+  "title": "Fixed an issue with loading the creation date of a workflow instance in the Business Rules editor. Previously, the variable returned the current date; now, it correctly returns…",
+  "plainTextOriginal": "• Fixed an issue with loading the creation date of a workflow instance in the Business Rules editor. Previously, the variable returned the current date; now, it correctly returns the instance creation date.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "efc219c5f0b69c3b43e8ed1013bc9efbff7924d7e7392cb6e2a421c9e1435dd2",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=612d3b8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

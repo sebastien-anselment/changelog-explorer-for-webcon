@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    179
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0295-6_5",
+  "title": "Resolved an issue that caused the instance History to display the information about no changes of a calendar entry despite its modification via the Exchange calendar action.",
+  "plainTextOriginal": "• Resolved an issue that caused the instance History to display the information about no changes of a calendar entry despite its modification via the Exchange calendar action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "69a63eebeeca12c01952e89bee4dd65d0bc1765fb220b3b8ca62e53a8e3630c6",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    66
+  ]
+}

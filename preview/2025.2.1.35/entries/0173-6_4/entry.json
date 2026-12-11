@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    209
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0173-6_4",
+  "title": "Corrected descriptions of tags (variables) that refer to the names of steps, Workflow phases, and Workflow actors, available after switching the Variable editor to advanced mode.…",
+  "plainTextOriginal": "• Corrected descriptions of tags (variables) that refer to the names of steps, Workflow phases, and Workflow actors, available after switching the Variable editor to advanced mode. In addition, the values of such variables in expressions are treated as database columns instead of strings.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7f0374d16afa0fe9d6416700d91f8653652d11b307e19d1c338d72b210bdb9f3",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

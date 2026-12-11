@@ -1,0 +1,27 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.12",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    216,
+    217
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0050-5_12",
+  "title": "It is now possible to define an email address to which responses obtained through the commands available in the MailApproval functionality can be",
+  "plainTextOriginal": "• It is now possible to define an email address to which responses obtained through the commands available in the MailApproval functionality can be\ndelivered. The target address is specified in the Inbox parameters section of the MailApproval configuration window, under the Account field for the Exchange Online - Microsoft Graph server type. The address configured there is used for emails sent by the Service (exclusively through the MailApproval engine), as well as for standard system notifications, task notifications, and instance notifications delivered by the Share task and Share workflow instance actions. Additionally, for emails sent through the SMTP protocol, the email address at which the MailApproval message is served is retrieved, provided the MailApproval functionality has been properly configured. This modification does not apply to the Send a custom email action for which the inbox is configured in the action's configuration field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8cf1c57318cf36bff525ee266135428610976d5e3ffe4a9510e62d65896f3288",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

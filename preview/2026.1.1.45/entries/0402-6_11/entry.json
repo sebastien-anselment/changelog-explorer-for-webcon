@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "6.11",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    266
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0402-6_11",
+  "title": "Fixed the bug that displayed values in incorrect columns in the Data table form field. This issue occurred after modifying values in an existing Data table, saving the new…",
+  "plainTextOriginal": "• Fixed the bug that displayed values in incorrect columns in the Data table form field. This issue occurred after modifying values in an existing Data table, saving the new configuration, and launching the prototype form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1e2090334f867a8d641901057aaa9af2396a142c295b8bd61a04fe68f76b98cb",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    69
+  ]
+}

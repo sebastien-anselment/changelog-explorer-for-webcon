@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    220
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0069-6_2",
+  "title": "Fixed a bug where the preview of a workflow instance was displayed in the context of the process's parent application instead of the application from which it was actually opened.",
+  "plainTextOriginal": "• Fixed a bug where the preview of a workflow instance was displayed in the context of the process's parent application instead of the application from which it was actually opened.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "11abf76f00b2d4e35b7d31db91a010884b2a8a2be691080c9085372cb17e1183",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

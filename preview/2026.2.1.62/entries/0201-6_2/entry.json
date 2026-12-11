@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 54,
+  "pages": [
+    102
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0201-6_2",
+  "title": "Fixed an issue that prevented users from signing in to Portal using any available authentication method. The issue occurred when Windows Authentication was disabled for the…",
+  "plainTextOriginal": "• Fixed an issue that prevented users from signing in to Portal using any available authentication method. The issue occurred when Windows Authentication was disabled for the Portal site in the IIS server configuration..",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "93ef36285e6f29a332557a92d0064e25706ead59e0ab75691653582dd9d5f122",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    32
+  ]
+}

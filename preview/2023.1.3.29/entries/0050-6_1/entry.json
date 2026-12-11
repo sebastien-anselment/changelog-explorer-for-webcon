@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    155
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0050-6_1",
+  "title": "Improved the script that adds the AutomationSessionExecutions table when migrating to a production environment. After the change, the migration will run correctly regardless of…",
+  "plainTextOriginal": "• Improved the script that adds the AutomationSessionExecutions table when migrating to a production environment. After the change, the migration will run correctly regardless of the installation size.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "20537dedcf676f6c20a12183d8b2daff6752821e064930c06641643e49414663",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

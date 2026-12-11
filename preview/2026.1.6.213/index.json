@@ -1,0 +1,135 @@
+{
+  "build": "2026.1.6.213",
+  "source": "2026.1.6.213.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 6,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To upgrade to 2026 R1, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+      "category": "Before upgrading WEBCON",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        3
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2026-06-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/443?q=b55302a",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        3
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": "2026-06-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/443?q=b55302a",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "The MimeKit component has been updated to version 4.16.0 due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-DOTNET-MIMEKIT-15468175.",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        4
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2026-06-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/443?q=b55302a",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-3_1",
+      "title": "Fixed an issue that prevented users from signing in to Portal using any available authentication method. The issue occurred in IIS environments where Windows Authentication was…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        5
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-3_1/content.html",
+      "json": "entries/0004-3_1/entry.json",
+      "releaseDate": "2026-06-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/443?q=b55302a",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-3_1",
+      "title": "Fixed an issue where filters could remain inactive after opening a dashboard or application page in Portal.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        5
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-3_1/content.html",
+      "json": "entries/0005-3_1/entry.json",
+      "releaseDate": "2026-06-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/443?q=b55302a",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0006-3_2",
+      "title": "Fixed an issue that caused excessive memory consumption when generating barcodes in documents. The optimized barcode insertion functionality reduces server load and improves…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        5
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-3_2/content.html",
+      "json": "entries/0006-3_2/entry.json",
+      "releaseDate": "2026-06-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/443?q=b55302a",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "historicalChangelogUrl": "https://community.webcon.com/download/changelog/443?q=328475b",
+  "changelogSource": "historical",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/443?q=b55302a",
+  "changelogUrlType": "original"
+}

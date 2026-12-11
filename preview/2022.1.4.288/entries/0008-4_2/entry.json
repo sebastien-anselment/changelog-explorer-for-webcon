@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.288",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    64
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0008-4_2",
+  "title": "Fixed an issue related to the unavailability of the SOLR server which resulted in displaying the ServiceLocationProvider must be set error while working in Portal.",
+  "plainTextOriginal": "• Fixed an issue related to the unavailability of the SOLR server which resulted in displaying the ServiceLocationProvider must be set error while working in Portal.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6fa8d450e95b54c8c4d3eb32e9654d1ca0d9a69474524b13b536fbe16240932b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 25,
+  "pages": [
+    337
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0342-6_5",
+  "title": "Corrected the way of reading the Generate a PDF file action configuration – it previously caused an error in executing the action after updating the system to version 2022.1.4.84.",
+  "plainTextOriginal": "• Corrected the way of reading the Generate a PDF file action configuration – it previously caused an error in executing the action after updating the system to version 2022.1.4.84.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dfc80609fbc65d8a5785677921cd4559a7355d00215f26b4be913d62f41126b3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

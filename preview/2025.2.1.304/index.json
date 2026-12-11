@@ -1,0 +1,193 @@
+{
+  "build": "2025.2.1.304",
+  "source": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 9,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To upgrade to 2025 R2, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        73
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/411?q=146afaa",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        73
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/411?q=146afaa",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "In cloud installations (WEBCONAPPS-SaaS), a fix was implemented for large table updates, specifically WFHistoryElements.",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        74
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/411?q=146afaa",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-2_1",
+      "title": "Fixed incorrect attachment names in diagnostic data tables, related to form attachment retrieval.",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        74
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-2_1/content.html",
+      "json": "entries/0004-2_1/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/411?q=146afaa",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-2_2",
+      "title": "Improved a scenario where it was unintentionally possible to call the Public API or User-defined API in the context of the substituted person. Requests are now executed…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        74
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-2_2/content.html",
+      "json": "entries/0005-2_2/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/411?q=146afaa",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0006-2_3",
+      "title": "Fixed a bug that occurred when synchronizing a single user from Entra ID in DEBUG mode.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "2.3",
+      "categoryNumber": "2",
+      "sectionNumber": "2.3",
+      "categoryOrder": 2,
+      "pages": [
+        74
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-2_3/content.html",
+      "json": "entries/0006-2_3/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/411?q=146afaa",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0007-2_4",
+      "title": "Optimized the waiting time for barcode reading when the Number of starting pages to look for barcode parameter (in the Read a barcode action) was set to a value greater than 1.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "2.4",
+      "categoryNumber": "2",
+      "sectionNumber": "2.4",
+      "categoryOrder": 2,
+      "pages": [
+        74
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-2_4/content.html",
+      "json": "entries/0007-2_4/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/411?q=146afaa",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0008-2_4",
+      "title": "Fixed an issue occurring when executing the Invoke REST Web Service action from a Service process to retrieve binary data into an attachment. The issue affected scenarios where…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "2.4",
+      "categoryNumber": "2",
+      "sectionNumber": "2.4",
+      "categoryOrder": 2,
+      "pages": [
+        74
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-2_4/content.html",
+      "json": "entries/0008-2_4/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/411?q=146afaa",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0009-2_5",
+      "title": "Resolved issue with Form rules on shared items, to which the user had no direct access.",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "2.5",
+      "categoryNumber": "2",
+      "sectionNumber": "2.5",
+      "categoryOrder": 2,
+      "pages": [
+        74
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-2_5/content.html",
+      "json": "entries/0009-2_5/entry.json",
+      "releaseDate": "2026-02-19",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/411?q=146afaa",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2026-02-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/411?q=146afaa",
+  "changelogUrlType": "original"
+}

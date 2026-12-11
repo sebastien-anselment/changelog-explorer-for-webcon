@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    98
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0150-6_2",
+  "title": "Fixed an issue that occurred when sending a message to AI Concierge after a prolonged period of inactivity and changing the visibility configuration of form fields.",
+  "plainTextOriginal": "• Fixed an issue that occurred when sending a message to AI Concierge after a prolonged period of inactivity and changing the visibility configuration of form fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3164a395cef960ec054f13aaefe6f06637ef851dd7a1f96942bf7c850362ccf4",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    28
+  ]
+}

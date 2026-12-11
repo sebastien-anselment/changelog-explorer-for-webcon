@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.311",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "2.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    49
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0007-2_2",
+  "title": "Fixed a bug that prevented the correct validation of form fields in case of their large number on the form, which was supported by the message \"Error during saga execution\".",
+  "plainTextOriginal": "• Fixed a bug that prevented the correct validation of form fields in case of their large number on the form, which was supported by the message \"Error during saga execution\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a6f1f6ba5f6dd12956dd6b1f6114e01da9760532822e3bead73a5b8ec14bab33",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 42,
+  "pages": [
+    335
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0304-6_4",
+  "title": "Fixed an authentication bug that occurred on opening the Response tab in the Invoke REST Web Service action configuration.",
+  "plainTextOriginal": "• Fixed an authentication bug that occurred on opening the Response tab in the Invoke REST Web Service action configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9d9f5e502cd81952fc5fa893d72b71a8ac84d4e3de61557eea56ff3611d0867b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

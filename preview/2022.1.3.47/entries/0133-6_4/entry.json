@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    232
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0133-6_4",
+  "title": "Fixed an error where the process could not be exported. The error was related to incorrect handling of translations of text fields whose values were left blank.",
+  "plainTextOriginal": "• Fixed an error where the process could not be exported. The error was related to incorrect handling of translations of text fields whose values were left blank.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "83b1ca3b5f8a7463c95eca6b2c1bb2e8ae70520c7cf8a8c435760f20ef7af98d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    157
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0065-6_5",
+  "title": "Fixed an issue preventing the addition of a BPS user with a profile picture in an attachment using a cyclical Add BPS User action.",
+  "plainTextOriginal": "• Fixed an issue preventing the addition of a BPS user with a profile picture in an attachment using a cyclical Add BPS User action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9d74ac5f83bc6cee2eb260aaba1a3737a32f2c7cb52092f40eb0f3fdf5e7b5a1",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=612d3b8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

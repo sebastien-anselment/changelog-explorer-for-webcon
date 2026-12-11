@@ -1,0 +1,293 @@
+{
+  "build": "2025.2.1.321",
+  "source": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 14,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To upgrade to 2025 R2, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+      "category": "Before upgrading WEBCON",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        67
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2026-03-18",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        67
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": "2026-03-18",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "The ajv component has been updated to version 8.18.0 due to the vulnerability patch: CVE-2025-69873, CWE-1333 - https://security.snyk.io/vuln/SNYK-JS-AJV- 15274295.",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        68
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2026-03-18",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-2_1",
+      "title": "The lodash component has been updated to version 4.17.23 in the WEBCON add- in for Word due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-JS-LODASH-15053838.",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        68
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-2_1/content.html",
+      "json": "entries/0004-2_1/entry.json",
+      "releaseDate": "2026-03-18",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-2_1",
+      "title": "Removed source map files from the production version of the web application. As a result, code published to production environments no longer includes additional maps that could…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        68
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-2_1/content.html",
+      "json": "entries/0005-2_1/entry.json",
+      "releaseDate": "2026-03-18",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0006-2_1",
+      "title": "The immutable component has been updated to version 4.3.8 due to the vulnerability patches: CVE-2026-29063, CWE-1321 - https://security.snyk.io/vuln/SNYK-JS- IMMUTABLE-15423650.",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        68
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-2_1/content.html",
+      "json": "entries/0006-2_1/entry.json",
+      "releaseDate": "2026-03-18",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0007-2_1",
+      "title": "The dompurify component has been updated to version 3.3.3 due to the vulnerability patches: CVE-2026-0540, CWE-79 - https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY- 15371376…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        68
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-2_1/content.html",
+      "json": "entries/0007-2_1/entry.json",
+      "releaseDate": "2026-03-18",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0008-3_1",
+      "title": "Implemented a feature that makes it possible to bypass Microsoft Entra ID groups during user synchronization. A new checkbox was added to the advanced configuration that can be…",
+      "category": "New features",
+      "component": "General",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        69
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-3_1/content.html",
+      "json": "entries/0008-3_1/entry.json",
+      "releaseDate": "2026-03-18",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0009-4_1",
+      "title": "Fixed application import to preserve custom folder visibility privileges so they are not removed during application transfer.",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-4_1/content.html",
+      "json": "entries/0009-4_1/entry.json",
+      "releaseDate": "2026-03-18",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0010-4_2",
+      "title": "Fixed absence display on the Absence chart for the history source so that ongoing absences (covering the current date) are also visible, not only fully completed ones.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-4_2/content.html",
+      "json": "entries/0010-4_2/entry.json",
+      "releaseDate": "2026-03-18",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0011-4_3",
+      "title": "Fixed a bug that caused Date and time form field values to shift by several hours, and by one day for fields without a time component. The issue affected historical dates from…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "4.3",
+      "categoryNumber": "4",
+      "sectionNumber": "4.3",
+      "categoryOrder": 4,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0011-4_3/content.html",
+      "json": "entries/0011-4_3/entry.json",
+      "releaseDate": "2026-03-18",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0012-4_4",
+      "title": "Fixed an issue that occurred when importing an application into the target environment and prevented the application from being imported. The issue was caused by a report…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0012-4_4/content.html",
+      "json": "entries/0012-4_4/entry.json",
+      "releaseDate": "2026-03-18",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0013-4_5",
+      "title": "Fixed incorrect behavior in Form rules containing the ROUND function. Due to a bug, the function incorrectly rounded down certain numeric values. Form rules now behave…",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "4.5",
+      "categoryNumber": "4",
+      "sectionNumber": "4.5",
+      "categoryOrder": 4,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0013-4_5/content.html",
+      "json": "entries/0013-4_5/entry.json",
+      "releaseDate": "2026-03-18",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0014-4_6",
+      "title": "Fixed a bug that occurred when using the ANY TRUE or ALL TRUE logic operations in a filter defined on a data source. The issue appeared when these functions were used in…",
+      "category": "Bug fixes",
+      "component": "Data sources",
+      "section": "4.6",
+      "categoryNumber": "4",
+      "sectionNumber": "4.6",
+      "categoryOrder": 4,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0014-4_6/content.html",
+      "json": "entries/0014-4_6/entry.json",
+      "releaseDate": "2026-03-18",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2026-03-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/419?q=2b84155",
+  "changelogUrlType": "original"
+}

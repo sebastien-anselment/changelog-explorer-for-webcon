@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "5.8",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0084-5_8",
+  "title": "Standardized how Rest Web Service data sources work. A response that returns null or \"\" will pass DBNull.Value to the result. Fields that are not returned in the response will…",
+  "plainTextOriginal": "• Standardized how Rest Web Service data sources work. A response that returns null or \"\" will pass DBNull.Value to the result. Fields that are not returned in the response will not be included in the result.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f4beca26685bcaec6179e90efe49fccd59e5796c6d049fb8511c4081bb9c2248",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

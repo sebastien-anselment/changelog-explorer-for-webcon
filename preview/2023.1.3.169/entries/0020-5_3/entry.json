@@ -1,0 +1,27 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    70,
+    71
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0020-5_3",
+  "title": "Fixed an error that occurred when editing .pdf files through the WebDAV mechanism with the Require identity verification (security code sent via email)",
+  "plainTextOriginal": "• Fixed an error that occurred when editing .pdf files through the WebDAV mechanism with the Require identity verification (security code sent via email)\noption enabled under Public access in the process settings.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6edfad43829d9a741ed6c27816fefccf5a113e77d70b030a98014018359dc540",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

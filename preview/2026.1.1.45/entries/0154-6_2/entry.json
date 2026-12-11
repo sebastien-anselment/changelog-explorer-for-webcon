@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    242
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0154-6_2",
+  "title": "Fixed incorrect Step name display in the Info panel. As a result, Step names were truncated using an ellipsis, when names did not fit within a single line. Now, the Step name is…",
+  "plainTextOriginal": "• Fixed incorrect Step name display in the Info panel. As a result, Step names were truncated using an ellipsis, when names did not fit within a single line. Now, the Step name is presented in two lines under such conditions. (If the name still exceeds two lines, an ellipsis is added at the end of the second line).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "da580631bcefad887359df950cb08dbff68922d5e2e6d5be4df16f04ce0c8b23",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    45
+  ]
+}

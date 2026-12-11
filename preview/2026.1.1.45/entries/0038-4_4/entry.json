@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.4",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    209
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0038-4_4",
+  "title": "Improved the visual presentation of the Camera and Voice memo windows. Among other updates, these changes include a revised view of camera access permissions and replacing old…",
+  "plainTextOriginal": "• Improved the visual presentation of the Camera and Voice memo windows. Among other updates, these changes include a revised view of camera access permissions and replacing old buttons with new ones in the Camera window, as well as adding a new microphone icon, and updating the font and button layout in the Voice memo window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ea5c35789c6985455a27e53c58ab93f0b147120b78d29d8457af8098856a5afa",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

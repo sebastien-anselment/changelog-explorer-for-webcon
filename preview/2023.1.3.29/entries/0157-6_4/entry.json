@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 31,
+  "pages": [
+    164
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0157-6_4",
+  "title": "Fixed an error that prevented tags from being replaced with corresponding form field values in the Send custom email action template after importing an application from another…",
+  "plainTextOriginal": "• Fixed an error that prevented tags from being replaced with corresponding form field values in the Send custom email action template after importing an application from another environment and when the form field ID was negative. The same error occurred when this action was embedded in Global automation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "35e968aa1f70c9100519edcda933c4667bcbebb874047b738d9d2601f6db36d3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

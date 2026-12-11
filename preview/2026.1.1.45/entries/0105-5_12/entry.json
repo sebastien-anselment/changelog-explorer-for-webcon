@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.12",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    235
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0105-5_12",
+  "title": "Added report access authorization session continuity. Upon returning to a previously authorized report, the authorization session timer continues from the initial authorization…",
+  "plainTextOriginal": "• Added report access authorization session continuity. Upon returning to a previously authorized report, the authorization session timer continues from the initial authorization time.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "42a508a234e27dcd4370e5be543eccab6792c675dcf02d19340576954a764532",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

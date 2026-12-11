@@ -1,0 +1,59 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "The possibility of sending large attachments has been added",
+  "section": "3.15",
+  "sectionTitle": "The possibility of sending large attachments has been added",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    311,
+    312,
+    313
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.15",
+  "entryKey": "0029-3_15",
+  "title": "WEBCON BPS Portal 2022 offers the possibility of sending large attachments, i.e., exceeding 128 MB.",
+  "plainTextOriginal": "WEBCON BPS Portal 2022 offers the possibility of sending large attachments, i.e., exceeding 128 MB.\nThe user can add an attachment by clicking the \"+\" button, the progress bar, in turn, will inform him about the upload status. When during the attachment uploading, the user decides to cancel uploading, he can do so by using the icon that is set on the right side of the form, just above the progress bar.\nDuring large attachment uploads, the item list column on the form is also equipped with a progress bar and an additional control.\nBy adding an attachment, the user can also select a group to which the given attachment is to be sent. As in the example above, when loading the attachment, the group name is not available yet (apart from the information about the attachment loading). The group name will be displayed above the progress bar as soon as the attachment is loaded.\nIn the case below, it is a „Business” group.\nMoreover, by adding a larger number of attachments, using the slide bar on the right side of the form, the user can view the full list of added attachments.\nThe attachment size limit can be configured by the user both at the global and process level.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 312,
+      "bbox": [
+        104.9000015258789,
+        76.79998779296875,
+        523.239990234375,
+        261.5
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 312,
+      "bbox": [
+        104.9000015258789,
+        427.1999816894531,
+        523.239990234375,
+        609.6599731445312
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 313,
+      "bbox": [
+        104.9000015258789,
+        76.79998779296875,
+        528.0499877929688,
+        304.53997802734375
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2eebd96d1821d3f2fe25ce0df46ba88351125df991b140bcbc27fbc8b8f6cdbc",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

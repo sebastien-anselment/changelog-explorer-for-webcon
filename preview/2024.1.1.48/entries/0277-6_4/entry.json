@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 44,
+  "pages": [
+    177
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0277-6_4",
+  "title": "Resolved the issue of generating documentation when the form field in the process uses a connection to the REST Web Service with the authentication type set to Basic.",
+  "plainTextOriginal": "• Resolved the issue of generating documentation when the form field in the process uses a connection to the REST Web Service with the authentication type set to Basic.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "053776ba1b01191b16046a063d8439d6f3701bc6c571887a55a03936c419369b",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    64
+  ]
+}

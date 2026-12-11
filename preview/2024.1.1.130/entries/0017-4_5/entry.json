@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.130",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    91
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0017-4_5",
+  "title": "The Generate/Update a Word file action has been enhanced so that the text generated based on the form fields and rules in the template contains only characters that will not…",
+  "plainTextOriginal": "• The Generate/Update a Word file action has been enhanced so that the text generated based on the form fields and rules in the template contains only characters that will not cause changes to the text layout and will display correctly in the header, footer, and main area of the document print preview.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "54ea549515104009222bd0406a1fbd14626e0b1406506c68ba4aee65c05984ad",
+  "releaseDate": "2024-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/291?q=d59a353",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

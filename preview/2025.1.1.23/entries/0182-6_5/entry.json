@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    311
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0182-6_5",
+  "title": "Fixed a bug that prevented the insertion of values recognized through the OCR AI recognition action into the E-mail form field, as well as global form fields like Single line of…",
+  "plainTextOriginal": "• Fixed a bug that prevented the insertion of values recognized through the OCR AI recognition action into the E-mail form field, as well as global form fields like Single line of text, Choice field, and Date and time.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e3bab32821e9ac6d532936200f9d7bc798f7c1027db27076460ae14efbdaf554",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

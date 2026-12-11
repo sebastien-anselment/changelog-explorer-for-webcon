@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "4.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    86
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.9",
+  "entryKey": "0098-4_9",
+  "title": "Improved handling of CustomField in custom OCR AI projects by preventing their editing in Studio so that saving changes no longer overwrites the XML configuration. Adjusted the…",
+  "plainTextOriginal": "• Improved handling of CustomField in custom OCR AI projects by preventing their editing in Studio so that saving changes no longer overwrites the XML configuration. Adjusted the order of learning steps shown in logs without affecting functionality.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a1d281b61b78df96c58b048a627436f192df46833458b8b70bc93f7396134bcc",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

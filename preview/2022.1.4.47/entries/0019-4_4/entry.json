@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    160
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0019-4_4",
+  "title": "Added Usages tab for Item list column like the one already available for form fields. It allows users to determine where a column is used.",
+  "plainTextOriginal": "• Added Usages tab for Item list column like the one already available for form fields. It allows users to determine where a column is used.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 160,
+      "bbox": [
+        131.25,
+        350.5240478515625,
+        508.5,
+        570.2740478515625
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "71d7c475db3340b4ac5c972f2aa5341eea9fbcaee45e3e6624d846b2eb27a05d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

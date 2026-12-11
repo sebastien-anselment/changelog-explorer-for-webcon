@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    163
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0113-6_1",
+  "title": "WEBCON BPS Portal can now use dynamic compression when the new Dynamic content compression option is enabled in the IIS configuration.",
+  "plainTextOriginal": "• WEBCON BPS Portal can now use dynamic compression when the new Dynamic content compression option is enabled in the IIS configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ded85cd972f38e531787e8e55fa093d5d46d6c6c5fab8aba0e346f4118197abf",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}

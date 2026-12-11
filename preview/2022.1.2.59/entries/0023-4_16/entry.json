@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.16",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.16",
+  "entryKey": "0023-4_16",
+  "title": "Added the ability to zoom in/zoom out of the diagram in the automation editor using the +/- buttons or Ctrl + scroll. • The change history preview functionality has been added…",
+  "plainTextOriginal": "• Added the ability to zoom in/zoom out of the diagram in the automation editor using the +/- buttons or Ctrl + scroll. • The change history preview functionality has been added for the global mass notifications node and global template of mass notifications template.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "81fc54d32764fe29078415bd780901bacfcf9a3292cd4ff234caf875dd9db2e8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

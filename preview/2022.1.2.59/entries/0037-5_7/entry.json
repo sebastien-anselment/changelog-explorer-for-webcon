@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.7",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0037-5_7",
+  "title": "Fixed how the SOAP action handles a configuration that does not specify a form field to store the response. In such a case, the value from the response will be ignored. • Fixed…",
+  "plainTextOriginal": "• Fixed how the SOAP action handles a configuration that does not specify a form field to store the response. In such a case, the value from the response will be ignored. • Fixed logging of errors when starting workflows. The log will contain information in which process, automation, and action the error occurred. • Fixed an error when using the \"Change form type\" action. Improved completion of tasks when changing the form type. • Fixed an incorrect method of saving a connection in the configuration of the \"Exchange tasks\" action. The error was that the selected connections were written in the numeric way: <ConnectionID>12</ConnectionID> instead of <ConnectionID>#WFC:12#</ConnectionID>. • Fixed an incorrect display of the Date form field on the item list in e-mail notifications (the \"Send a custom e-mail action). If the notification was sent in different languages, the Date form field remained in the same format and was not consistent with other dates on the form. After the correction, the form field will have the same format as that configured in the settings of the \"Send a custom email\" action. • Fixed the \"Hyperlink\" action defined on a path when using substitutions \"On Behalf\". • Improved how executed actions are displayed in the instance history when the workflow contains flow control steps.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4f26d13fb847da63b1cdaf345e68f5b9cecfec156112afe96135ea14b4b9fb58",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

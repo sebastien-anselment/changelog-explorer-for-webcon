@@ -1,0 +1,76 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New graphical user interface in Portal",
+  "section": "5.1",
+  "sectionTitle": "New graphical user interface in Portal",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    282,
+    283,
+    284,
+    285
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0060-5_1",
+  "title": "The latest version of WEBCON BPS features a new graphical interface for Portal, now based on the Fluent 2 design system. As a result of the introduced modifications, both Portal…",
+  "plainTextOriginal": "The latest version of WEBCON BPS features a new graphical interface for Portal, now based on the Fluent 2 design system. As a result of the introduced modifications, both Portal pages and their elements, such as the User menu and toolbars, now feature a coherent, minimalist design that enhances the user's focus on key interface elements. Most elements, such as tiles and buttons, now feature rounded corners and subtle shading, making them easier for users to notice on the page and enhancing the overall aesthetic appeal. Additionally, the font size has been increased from 13 px to 14 px to improve the clarity of Portal pages.\nApart from the changes related to the new graphical interface, some Portal components have been rearranged or had their behavior modified.\nNew application page\nThe appearance of the application page has been modified, and it now functions as a standard dashboard. The page’s elements have been preserved, but now feature a different design. For example, an application icon is now displayed next to the application name, which can be selected by the application designer in Designer Studio. It is worth noting that both the page design and its elements can now be modified after enabling the edit mode (the Restore default configuration button allows users to revert to the standard appearance of the page).\nNOTE: After updating to the 2025 R1 version, the system dashboard – i.e., the dashboard set as the Application Home – will no longer appear in the navigation menu under the Dashboards folder. It will only be accessible via the Application Home button.\nNew design and functionality of the Navigation menu\nThe Navigation menu in the new platform version has not only been given a fresh appearance, but also been reorganized and enhanced with new functionality: folder creation. In the first case, an administrator can now hide certain menu elements (e.g., My tasks or Searching structures) and manage items such as reports, dashboards, or Start buttons by clicking the reversed ellipsis button located on their right side. These items can also be assigned to folders created by the administrator, which are designed to facilitate navigation (the administrator can define the folder's name, icon, and visibility).\nChanges within the User menu\nThe appearance of the User menu has been changed and reorganized to include the Edit mode button, allowing administrators to activate edit mode, as well as two options previously grouped under the button in the upper bar (Translations and Embed).\nColor themes\nThe configuration options for color themes have been expanded. Users can now apply a selected theme in one of the three available types: Light, Dark, or Contrast. Additionally, it is now possible to define a Brand color. After specifying this color, system automatically generates a palette with corresponding shades (individual palette colors can be overwritten with custom colors). Additionally, users can define custom CSS styles to be applied to the Portal page after selecting a specific theme.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 282,
+      "bbox": [
+        127.42499542236328,
+        256.5499572753906,
+        513.2610473632812,
+        515.2999267578125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 283,
+      "bbox": [
+        136.9250030517578,
+        76.75001525878906,
+        503.405029296875,
+        322.27001953125
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 284,
+      "bbox": [
+        258.29998779296875,
+        76.75,
+        382.03070068359375,
+        350.0983581542969
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 284,
+      "bbox": [
+        226.39999389648438,
+        438.1309814453125,
+        413.78350830078125,
+        713.3809814453125
+      ]
+    }
+  ],
+  "imageCount": 4,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8e9e137f2735fe8bbe81419c48eacd58f099957a0fdc1c8e4c2a33c6c0c4e383",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    17,
+    18,
+    19,
+    20
+  ]
+}

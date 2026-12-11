@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Changing the operation of date type filters",
+  "section": "2.7",
+  "sectionTitle": "Changing the operation of date type filters",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    276
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.7",
+  "entryKey": "0006-2_7",
+  "title": "The operation of date filters has been changed. For the “This week” and “Last week” filters, the beginning of the week depends on the language culture (interface language) set…",
+  "plainTextOriginal": "The operation of date filters has been changed. For the “This week” and “Last week” filters, the beginning of the week depends on the language culture (interface language) set for the application (e.g. Poland – Monday, the USA – Sunday). Displaying dates have also been changed to include the user’s time zone.\nThe operation of filters and the display of dates have been standardized between SOLR and SQL reports modes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0a3ffcfe1a4b3445cf5071aa2c88bc1e3e8013b899db85c5c9bdb00474e49cb6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

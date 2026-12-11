@@ -1,0 +1,89 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Substitutions management in WEBCON BPS Portal",
+  "section": "3.4",
+  "sectionTitle": "Substitutions management in WEBCON BPS Portal",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    297,
+    298,
+    299
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0018-3_4",
+  "title": "New configuration options have been added to manage substitutions in WEBCON BPS Portal. It is possible to define a list of users who can create a substitution in the system.",
+  "plainTextOriginal": "New configuration options have been added to manage substitutions in WEBCON BPS Portal. It is possible to define a list of users who can create a substitution in the system.\nPossible subordinates in defining substitution by a user\nA user substitution refers to the case where a standard system user creates a substitute for them.\nThe ability to define (configure) the list of alternates has been introduced when defining a substitution by a user. A new “Substitute list” parameter has been added with two options:\n• Any user – any user can become a substitute (excluding a person creating the substitution) • Team members - a member of the team to which the person who creates the substitution belongs can become a substitute. If this option is selected, the list of substitutes will include:\n- direct subordinates of the substituted person - a direct superior of the substituted person - direct subordinates of the substituted person’s superior\nCreating a substitution by a substitution administrator\nThe configuration of creating a substitution for another person has been extended. New options have been added to the “Setting substitution for other users” parameter:\n• System administrators for anyone – the ability to create substitutions for anyone • Superior for subordinates – the ability to create substitutions only for your subordinates • Specified users for anyone – a list of users (you can also select a group) who can create substitutions for anyone. They will be called Substitution administrators.\nThe System administrator and substitution administrator can add a substitution for a non-existent user. The option allows you to enable work (e.g. end tasks) in a situation when a given person is not available on the BPS users list (they have changed their job and are not active in Active Directory).\nAfter entering the mode of adding any user, the system allows you to add any user login and create a substitution for them). The list of available users depends on the privileges of the user creating the substitution and the configuration.\nThe option to filter data on substitution reports has also been extended. The filter is available for all report views. After entering text in the search field, instances that contain the entered phrase will be returned – search in the Person and Substitute columns.\nA new view has been added to the substitution report – Active in which I substitute. The view presents all active substitutions in which the user is a substitute.\nThe report contains information about the substituted user, substitute, start and end substitutions date, substitution type, and application. Only the System administrator and Substitution administrator can edit a substitution in this view.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 297,
+      "bbox": [
+        147.07000732421875,
+        148.79998779296875,
+        493.57000732421875,
+        434.5899963378906
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 297,
+      "bbox": [
+        121.2300033569336,
+        715.9580078125,
+        519.4299926757812,
+        761.0579833984375
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 298,
+      "bbox": [
+        106.56999969482422,
+        292.8699951171875,
+        533.7999877929688,
+        435.5699768066406
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 298,
+      "bbox": [
+        173.82000732421875,
+        597.1799926757812,
+        466.7200012207031,
+        657.4299926757812
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 299,
+      "bbox": [
+        104.9000015258789,
+        76.79998779296875,
+        532.989990234375,
+        135.5
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 299,
+      "bbox": [
+        104.9000015258789,
+        301.198974609375,
+        529.25,
+        398.80999755859375
+      ]
+    }
+  ],
+  "imageCount": 6,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ed31dfbff0ec3e69c556bf49bd3aa08a1b989765fac8888951e93420450ad298",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

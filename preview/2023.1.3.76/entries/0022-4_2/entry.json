@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.76",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    102
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0022-4_2",
+  "title": "Fixed the operation of the My Tasks list. Currently, if a user opens a link to a task within an application context for which they do not have permission, the My Tasks list will…",
+  "plainTextOriginal": "• Fixed the operation of the My Tasks list. Currently, if a user opens a link to a task within an application context for which they do not have permission, the My Tasks list will display tasks without the application context.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d0a848c30915f682abe8803e360d0d9a6dc707b112f796ce2dfc84d0d0b0c13f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

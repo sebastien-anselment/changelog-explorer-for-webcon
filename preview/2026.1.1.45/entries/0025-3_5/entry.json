@@ -1,0 +1,31 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Information",
+  "componentOriginal": "API & SDK",
+  "section": "3.5",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    204,
+    205
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0025-3_5",
+  "title": "The UDA configuration has been relocated from the Instance Data tab to the Access to workflow instance tab. Backward compatibility has been",
+  "plainTextOriginal": "• The UDA configuration has been relocated from the Instance Data tab to the Access to workflow instance tab. Backward compatibility has been\nmaintained, with the previous functionality remaining as an available option within the new tab.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fae9b0e953db74d40eca815e1a63a55a8b9a8621b1e3da8c9b662cdf456c4282",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7,
+    8
+  ]
+}

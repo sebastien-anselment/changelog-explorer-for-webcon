@@ -1,0 +1,52 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Preview of Excel files",
+  "section": "5.20",
+  "sectionTitle": "Preview of Excel files",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    299,
+    300
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.20",
+  "entryKey": "0079-5_20",
+  "title": "Added an option to preview Microsoft Excel files that are attached to a form (also in the mobile app), in History and Template reports.",
+  "plainTextOriginal": "Added an option to preview Microsoft Excel files that are attached to a form (also in the mobile app), in History and Template reports.\nThe option can be configured in the Main form Properties in WEBCON BPS Designer Studio.\nIf checked, spreadsheets can be displayed as .pdf files directly in Portal.\nThe option is unchecked by default. In this case, clicking the Excel file in Portal will download it to the local disk as before.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 299,
+      "bbox": [
+        149.22499084472656,
+        432.1820068359375,
+        491.46832275390625,
+        668.3994750976562
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 300,
+      "bbox": [
+        155.3249969482422,
+        76.75,
+        485.08502197265625,
+        261.07000732421875
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "824a09fe716e7a030453ac295ff8d8b90a110122dea117ee75e7f6e0b643f8dd",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    34,
+    35
+  ]
+}

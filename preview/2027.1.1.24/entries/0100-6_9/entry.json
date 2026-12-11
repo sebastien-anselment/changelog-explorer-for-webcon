@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    25
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0100-6_9",
+  "title": "Fixed an issue causing an imprecise error message to be displayed in administrative notifications when an operation performed by WEBCON Workflow Service was canceled. The message…",
+  "plainTextOriginal": "• Fixed an issue causing an imprecise error message to be displayed in administrative notifications when an operation performed by WEBCON Workflow Service was canceled. The message now indicates whether the operation was interrupted because the timeout was exceeded or because it was canceled by an administrator, a configuration change, or service failover.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9c80932155c87ff5c93304dc99f3e8c997a6f2cc0497dd93b386f02f153c2ddf",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    25
+  ]
+}

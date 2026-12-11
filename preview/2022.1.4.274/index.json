@@ -1,0 +1,613 @@
+{
+  "build": "2022.1.4.274",
+  "source": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 30,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To avoid interruptions in the system operation, make sure that WEBCON BPS licenses are up to date. To do this, verify the availability of the WEBCON BPS Server 2022 license in…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        68
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        68
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0003-1_2",
+      "title": "Please remember that WEBCON BPS Authorization Service (auth.webconbps.com) will be retired by the end of 2023. Users that have WEBCON BPS Authorization Service configured in…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "General",
+      "section": "1.2",
+      "categoryNumber": "1",
+      "sectionNumber": "1.2",
+      "categoryOrder": 1,
+      "pages": [
+        68
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-1_2/content.html",
+      "json": "entries/0003-1_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0004-2_1",
+      "title": "Added scrolling functionality in the search panel on reports with a large number of fields.",
+      "category": "Changes to existing features",
+      "component": "Form",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        69
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-2_1/content.html",
+      "json": "entries/0004-2_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0005-2_2",
+      "title": "It is now possible in the Add a substitution action to define substitutions for people who do not have an active account in the system.",
+      "category": "Changes to existing features",
+      "component": "Actions",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        69
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-2_2/content.html",
+      "json": "entries/0005-2_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0006-3_1",
+      "title": "Fixed an error where the hint window displayed after clicking on the search bar in WEBCON BPS Portal was missing translations of suggested values according to the user's language.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-3_1/content.html",
+      "json": "entries/0006-3_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0007-3_1",
+      "title": "Fixed grouping by date columns on Reports.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-3_1/content.html",
+      "json": "entries/0007-3_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0008-3_1",
+      "title": "Extended the timeout for opening the attachment editing application from 2 to 4 seconds.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-3_1/content.html",
+      "json": "entries/0008-3_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0009-3_1",
+      "title": "Fixed an SQL query error in the Add a substitution action generated from the configured Absence process.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-3_1/content.html",
+      "json": "entries/0009-3_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0010-3_1",
+      "title": "Fixed incorrect comparison of user logins in the Absence process when using a custom company structure. As a result, the Vacation schedule did not display the current vacation…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-3_1/content.html",
+      "json": "entries/0010-3_1/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0011-3_2",
+      "title": "Fixed an issue with scaling and the scroll bar in the status panel on the form.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0011-3_2/content.html",
+      "json": "entries/0011-3_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0012-3_2",
+      "title": "Fixed an issue where translations weren't displayed correctly for values in a Choice field in dropdown mode.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0012-3_2/content.html",
+      "json": "entries/0012-3_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0013-3_2",
+      "title": "Fixed a bug that occurred when executing the Change value of single field action which erased values from the Single line of text form field configured as Image field.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0013-3_2/content.html",
+      "json": "entries/0013-3_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0014-3_2",
+      "title": "Fixed a bug due to which a value filter in the SearchIndex report column was case-sensitive. Currently – in contrast to the Contains mode – the Starts filter mode is…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0014-3_2/content.html",
+      "json": "entries/0014-3_2/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0015-3_3",
+      "title": "Introduced additional validation of the package created during application export – if the attempt to generate it fails, the export will be aborted.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0015-3_3/content.html",
+      "json": "entries/0015-3_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0016-3_3",
+      "title": "Fixed a bug due to which the system did not retrieve last value from the Multiple lines of text form field in Append mode.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0016-3_3/content.html",
+      "json": "entries/0016-3_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0017-3_3",
+      "title": "Fixed a bug that occurred when substituting values provided by a variable in the JsonGrid control while invoking the Rest Web Service data source.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0017-3_3/content.html",
+      "json": "entries/0017-3_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0018-3_3",
+      "title": "Fixed an issue with connecting to Exchange (invalid certificate) occurring during HotMailBox configuration.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        70
+      ],
+      "imageCount": 0,
+      "html": "entries/0018-3_3/content.html",
+      "json": "entries/0018-3_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0019-3_3",
+      "title": "Fixed a bug due to which the NOW and TODAY functions did not work when the advanced coloring mode had been configured for a report.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        71
+      ],
+      "imageCount": 0,
+      "html": "entries/0019-3_3/content.html",
+      "json": "entries/0019-3_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0020-3_3",
+      "title": "Fixed an error stating that the elements of a report View used on the Dashboard were not translated when the View had already been deleted. The error message appeared when trying…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        71
+      ],
+      "imageCount": 0,
+      "html": "entries/0020-3_3/content.html",
+      "json": "entries/0020-3_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0021-3_3",
+      "title": "Fixed an error that prevented the configuration of HotFolders and HotMailBoxes.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        71
+      ],
+      "imageCount": 0,
+      "html": "entries/0021-3_3/content.html",
+      "json": "entries/0021-3_3/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0022-3_4",
+      "title": "Fixed an issue in the Generate an RS report action that prevented it from working with https.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "3.4",
+      "categoryNumber": "3",
+      "sectionNumber": "3.4",
+      "categoryOrder": 3,
+      "pages": [
+        71
+      ],
+      "imageCount": 0,
+      "html": "entries/0022-3_4/content.html",
+      "json": "entries/0022-3_4/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0023-3_5",
+      "title": "Fixed a bug where the TEXT TO DECIMAL function used in the Form rule returned an error when no value was entered in the associated Choice field.",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "3.5",
+      "categoryNumber": "3",
+      "sectionNumber": "3.5",
+      "categoryOrder": 3,
+      "pages": [
+        71
+      ],
+      "imageCount": 0,
+      "html": "entries/0023-3_5/content.html",
+      "json": "entries/0023-3_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0024-3_5",
+      "title": "Fixed a bug pertaining to multiplying, dividing and comparing numbers in form rules in the asynchronous mode and to executing the FOR EACH ROW and multiline rules in this mode.",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "3.5",
+      "categoryNumber": "3",
+      "sectionNumber": "3.5",
+      "categoryOrder": 3,
+      "pages": [
+        71
+      ],
+      "imageCount": 0,
+      "html": "entries/0024-3_5/content.html",
+      "json": "entries/0024-3_5/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0025-3_6",
+      "title": "Information on the REST connection authentication types has been included in the contect-sensitive help.",
+      "category": "Bug fixes",
+      "component": "Data sources",
+      "section": "3.6",
+      "categoryNumber": "3",
+      "sectionNumber": "3.6",
+      "categoryOrder": 3,
+      "pages": [
+        71
+      ],
+      "imageCount": 0,
+      "html": "entries/0025-3_6/content.html",
+      "json": "entries/0025-3_6/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0026-3_6",
+      "title": "Fixed an issue with filtering data sources by a date column.",
+      "category": "Bug fixes",
+      "component": "Data sources",
+      "section": "3.6",
+      "categoryNumber": "3",
+      "sectionNumber": "3.6",
+      "categoryOrder": 3,
+      "pages": [
+        71
+      ],
+      "imageCount": 0,
+      "html": "entries/0026-3_6/content.html",
+      "json": "entries/0026-3_6/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0027-3_6",
+      "title": "Fixed a bug that occurred when searching for phrases containing square brackets \"[ ]\" among the values of a Choice field (Autocomplete) configured based on a REST Web Service…",
+      "category": "Bug fixes",
+      "component": "Data sources",
+      "section": "3.6",
+      "categoryNumber": "3",
+      "sectionNumber": "3.6",
+      "categoryOrder": 3,
+      "pages": [
+        71
+      ],
+      "imageCount": 0,
+      "html": "entries/0027-3_6/content.html",
+      "json": "entries/0027-3_6/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0028-3_7",
+      "title": "Fixed the logging of the HotMailBox module in the Service by enhancing the handling of errors related to retrieving attachments to e-mails sent from the HotMailBox module.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "3.7",
+      "categoryNumber": "3",
+      "sectionNumber": "3.7",
+      "categoryOrder": 3,
+      "pages": [
+        71
+      ],
+      "imageCount": 0,
+      "html": "entries/0028-3_7/content.html",
+      "json": "entries/0028-3_7/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0029-3_7",
+      "title": "Fixed an incremental synchronization error when adding a new user whose AD group (or any parent group thereof) was defined as belonging to a BPS group.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "3.7",
+      "categoryNumber": "3",
+      "sectionNumber": "3.7",
+      "categoryOrder": 3,
+      "pages": [
+        71
+      ],
+      "imageCount": 0,
+      "html": "entries/0029-3_7/content.html",
+      "json": "entries/0029-3_7/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    },
+    {
+      "entryKey": "0030-3_8",
+      "title": "Added the option to load native DLL when importing a plugin package. The plugin manifest has been expanded to include a new dllLoading field, which can assume the following…",
+      "category": "Bug fixes",
+      "component": "API & SDK",
+      "section": "3.8",
+      "categoryNumber": "3",
+      "sectionNumber": "3.8",
+      "categoryOrder": 3,
+      "pages": [
+        71
+      ],
+      "imageCount": 0,
+      "html": "entries/0030-3_8/content.html",
+      "json": "entries/0030-3_8/entry.json",
+      "releaseDate": null,
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "changelogUrlType": "cumulative"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

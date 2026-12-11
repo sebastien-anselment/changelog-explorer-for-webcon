@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 45,
+  "pages": [
+    173
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0231-6_3",
+  "title": "Fixed a form error that occurred when calculating the value of the Data row column of the Item list when the displayed Source column had a date format. After the change, the date…",
+  "plainTextOriginal": "• Fixed a form error that occurred when calculating the value of the Data row column of the Item list when the displayed Source column had a date format. After the change, the date is displayed correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "200fc7f02eee8271344b6bfd6565e1f6cd8dff25068da70170489aca969ac931",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    60
+  ]
+}

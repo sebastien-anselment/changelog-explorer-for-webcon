@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.105",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    234
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0012-3_4",
+  "title": "Fixed a bug that prevented application import due to incompatible IDs of navigation menu items in the source and target environments.",
+  "plainTextOriginal": "• Fixed a bug that prevented application import due to incompatible IDs of navigation menu items in the source and target environments.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "42b91344d2de964474d581bcfbdf8911a97123f5c6254a2d11ed95357e781c06",
+  "releaseDate": "2025-02-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    148
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "The Microsoft.Extensions.Caching.Memory component has been updated to version 6.0.3 due to the vulnerability patch: CVE-2024-43483, CWE-400…",
+  "plainTextOriginal": "• The Microsoft.Extensions.Caching.Memory component has been updated to version 6.0.3 due to the vulnerability patch: CVE-2024-43483, CWE-400 - https://security.snyk.io/vuln/SNYK-DOTNET- MICROSOFTEXTENSIONSCACHINGMEMORY-9712660",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a4cf6e50a136acb80b23817209128da851f75102ba0a5af2e1d80fc41fd3b2be",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=612d3b8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

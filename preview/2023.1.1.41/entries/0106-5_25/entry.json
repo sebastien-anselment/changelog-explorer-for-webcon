@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Desk",
+  "section": "5.25",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    320
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.25",
+  "entryKey": "0106-5_25",
+  "title": "Menu button actions in Designer Desk can now be dragged and dropped between button groups.",
+  "plainTextOriginal": "• Menu button actions in Designer Desk can now be dragged and dropped between button groups.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f3438fb04eb48f45bc68a0d7b8b5398860ed1e543b44ad6ff9a500edfc9d57de",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

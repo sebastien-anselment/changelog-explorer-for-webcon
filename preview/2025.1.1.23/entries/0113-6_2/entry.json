@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    306
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0113-6_2",
+  "title": "Increased the efficiency of reports by optimizing indexes related to user tasks. In the ActiveTasks table, Instead of IX_ActiveTasks_User index, the following one will be…",
+  "plainTextOriginal": "• Increased the efficiency of reports by optimizing indexes related to user tasks. In the ActiveTasks table, Instead of IX_ActiveTasks_User index, the following one will be created: IX_ActiveTasks_User_IsDeleted_IsFinished_TSK_WFHID_Incl_WFDID_STPID_A ssignTypeID_ElementWasDisplayed_Flag_Overdue.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3be09f9961fec0081d09a7f269df9d5d10693f5d740338e82d1fb417dccad7e9",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

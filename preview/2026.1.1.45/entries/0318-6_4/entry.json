@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 35,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0318-6_4",
+  "title": "Fixed an issue with exporting a translation package from a specific process when any action was incorrectly configured.",
+  "plainTextOriginal": "• Fixed an issue with exporting a translation package from a specific process when any action was incorrectly configured.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "91c2500563ad7f98fb947f7e74b1906cc66d05aca47834a7203fd11b4f2e0518",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    60
+  ]
+}

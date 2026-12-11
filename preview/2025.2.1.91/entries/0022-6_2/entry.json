@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    153
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0022-6_2",
+  "title": "Resolved a display issue with a Vacation schedule added to the Dashboard using the Add existing report or report tile button. Due to the bug, the schedule would not appear after…",
+  "plainTextOriginal": "• Resolved a display issue with a Vacation schedule added to the Dashboard using the Add existing report or report tile button. Due to the bug, the schedule would not appear after exiting edit mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5756101935bb45b33e34f6a1c7d649e202f93f0a2a9b0a35ee4d495b15f48683",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=612d3b8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

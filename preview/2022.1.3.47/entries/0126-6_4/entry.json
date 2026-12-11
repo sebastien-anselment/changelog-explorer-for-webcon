@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    231
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0126-6_4",
+  "title": "HotMailBox - updated the description of the Attachments to be processed configuration option. Improved the notification received when incorrectly mapping the sender system field…",
+  "plainTextOriginal": "• HotMailBox - updated the description of the Attachments to be processed configuration option. Improved the notification received when incorrectly mapping the sender system field value in the Restriction of supported email sender list configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "83387c0d47dbc35f5cc982b86f5007ec86461dbdfb64eb4e26446416340fa48a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

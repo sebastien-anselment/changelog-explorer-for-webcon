@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "2.13",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    280
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.13",
+  "entryKey": "0014-2_13",
+  "title": "From version 2022, the default operation mode is Web Service communication mode. To start WEBCON BPS Designer Studio in the mode of direct connection to the database – enter SQL…",
+  "plainTextOriginal": "• From version 2022, the default operation mode is Web Service communication mode. To start WEBCON BPS Designer Studio in the mode of direct connection to the database – enter SQL as a parameter. • Changed the name of the “Read-only” privilege on “Access to the Application” in the “User privileges” tab in WEBCON BPS Designer Studio. • Web Service communication mode - the way of handling error exceptions in the system has been changed. Previously, WEBCON BPS users were displayed the \"Failed with unknown exception\" message when encountering an unexpected error. Currently, the message will contain the text of the error and its GUID which will make it easier to find the error in the system.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2ffa34df384e0339d431262c78bb13e83165ae7d262c20419bdb6bc4936e4d7f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

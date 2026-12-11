@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    72
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0038-5_5",
+  "title": "Improved the performance of the Add a substitution action configured Based on SQL query. Now, when using the CompanyID parameter, both the business entity name and its ID are…",
+  "plainTextOriginal": "• Improved the performance of the Add a substitution action configured Based on SQL query. Now, when using the CompanyID parameter, both the business entity name and its ID are retrieved correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d06221dc8e0f49d9b8db9aa160a9fdfb0ae288ac8341eb6b7f897509446a4c59",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

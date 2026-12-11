@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 65,
+  "pages": [
+    331
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0252-6_3",
+  "title": "Fixed an issue involving data not being saved on the form. The issue occurred when the form was first opened in read-only mode, then switched to edit mode, and was left open in…",
+  "plainTextOriginal": "• Fixed an issue involving data not being saved on the form. The issue occurred when the form was first opened in read-only mode, then switched to edit mode, and was left open in the browser for ~10 minutes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1aaa11e7dc5cad1eaeaaefe96e0abc34465fe083b583076c56af2ed1f01a3be8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

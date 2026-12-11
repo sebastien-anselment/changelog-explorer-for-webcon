@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.4",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0047-5_4",
+  "title": "Fixed an issue with the visibility restriction rule for Item lists not working under specific conditions - the problem occurred when the form fields on which the rule was based…",
+  "plainTextOriginal": "• Fixed an issue with the visibility restriction rule for Item lists not working under specific conditions - the problem occurred when the form fields on which the rule was based were arranged in certain ways (e.g. when one form field was placed above and another below the Item list).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f5695b1d080fea56e2160f041e682fda1f0ee9ae7151537251b916536f0a456f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

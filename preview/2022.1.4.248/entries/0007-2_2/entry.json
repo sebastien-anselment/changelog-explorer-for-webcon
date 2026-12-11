@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.248",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "2.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    75
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0007-2_2",
+  "title": "All data of the archived form will be visible in Admin mode, regardless of the visibility settings in the Field matrix. If the form is outside the archive, any defined visibility…",
+  "plainTextOriginal": "• All data of the archived form will be visible in Admin mode, regardless of the visibility settings in the Field matrix. If the form is outside the archive, any defined visibility restrictions on elements (also for admin) will apply.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ce5adcd7b9cac4979788814c2965ba14d8c4f7a511004c1ad43784ece5f33aca",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

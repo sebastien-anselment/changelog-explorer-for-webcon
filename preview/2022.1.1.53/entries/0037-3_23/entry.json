@@ -1,0 +1,27 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Styles for the entire column of item lists",
+  "section": "3.23",
+  "sectionTitle": "Styles for the entire column of item lists",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    319,
+    320
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.23",
+  "entryKey": "0037-3_23",
+  "title": "The ability to style all cells in the item list has been added without the need to use the FOR EACH ROW operator.",
+  "plainTextOriginal": "The ability to style all cells in the item list has been added without the need to use the FOR EACH ROW operator.\nUntil now, rules changing the item list appearance could work within a cell. To use them regarding the entire column – you should use e.g. looped the FOR EACH ROW function.\nThe change affects the following functions:\n• SET CELL FONT COLOR • SET CELL BACKGROUND\n• SET CELL DECORATION • SET CELL FONT SIZE • SET CELL FONT FAMILY • SET CELL STYLE\nIf the function is activated “on value change” or “page load”, the style will be set for all cells in the column of a given item list.\nIf several item lists are defined on the form, then an error message will be displayed when the rule “on value change” in one of the item list will refer to another item list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d456e56560745e0471affe5cd9443af561bd3dd69f7f1755f73aa0df821836ee",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "WEBCON BPS as an OpenID Connect authentication provider",
+  "section": "4.8",
+  "sectionTitle": "WEBCON BPS as an OpenID Connect authentication provider",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    253
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.8",
+  "entryKey": "0015-4_8",
+  "title": "The ability to use WEBCON BPS as the authentication provider in the OpenID Connect standard has been introduced.",
+  "plainTextOriginal": "The ability to use WEBCON BPS as the authentication provider in the OpenID Connect standard has been introduced.\nThis functionality is available after the appropriate configuration of the API application operating in a user’s context. For this type of API application, a new scope of permissions - Identity scopes have been added. This scope allows you to implement various integration scenarios.\nIn the API configuration, you should also enter the appropriate redirect URL (Authorized redirect URLs) on which, the identity token will be returned, after correct authentication.\nWEBCON BPS supports the standard well-known endpoint (https://server.com/ /.well-known/openid-configuration) providing full OpenID Connect configuration.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 253,
+      "bbox": [
+        104.9000015258789,
+        224.8800048828125,
+        452.1399841308594,
+        594.0299682617188
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0934ff8ec5334c3486a84513d434e8844db1ad2c020286a9bbe12eb5474e63ff",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

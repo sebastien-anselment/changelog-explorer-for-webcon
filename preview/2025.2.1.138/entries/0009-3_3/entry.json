@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Rules",
+  "section": "3.3",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    138
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0009-3_3",
+  "title": "Improved handling of parameters passed from Form rules to Business rules. Values entered on the form are now interpreted according to the parameter type defined in the business…",
+  "plainTextOriginal": "• Improved handling of parameters passed from Form rules to Business rules. Values entered on the form are now interpreted according to the parameter type defined in the business rule. For example, text that looks like a date will no longer be automatically converted to a date if the parameter type is set to Text.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "25a5e6a3aa534beecda5438cf6c0dcb1dc2177b24a5a055a131116c43ddc0d49",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=530b013",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

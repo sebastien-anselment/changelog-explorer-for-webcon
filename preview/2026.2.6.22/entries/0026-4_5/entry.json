@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0026-4_5",
+  "title": "Fixed an issue with the Merge attachments into a Word/PDF file action that caused incorrect validation of digital signatures in merged PDF files. When an additional signature was…",
+  "plainTextOriginal": "• Fixed an issue with the Merge attachments into a Word/PDF file action that caused incorrect validation of digital signatures in merged PDF files. When an additional signature was applied, e.g. using the Szafir application, previously added signatures were marked as invalid. The PDF generation method has been changed to allow multiple signatures without invalidating earlier ones.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "078909c0a0989e80d765e0cef7b480d4803302873b4dcec74fb6c21292ad7465",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=992644e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

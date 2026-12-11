@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0243-6_3",
+  "title": "Fixed an issue with the chart loading icon. When reloading a chart, an incorrect icon was shown instead of the loading animation.",
+  "plainTextOriginal": "• Fixed an issue with the chart loading icon. When reloading a chart, an incorrect icon was shown instead of the loading animation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0d55d8ad8658a7ac7ac70a447a5261d44f51aab7138d4607193a3fe7ab8999e4",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

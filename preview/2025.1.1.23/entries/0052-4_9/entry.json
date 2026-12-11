@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "4.9",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    281
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.9",
+  "entryKey": "0052-4_9",
+  "title": "Modified the behavior of the actions Add a barcode and Print a barcode label with respect to the 1D codes. Currently, when the number of instances in the system approaches 10…",
+  "plainTextOriginal": "• Modified the behavior of the actions Add a barcode and Print a barcode label with respect to the 1D codes. Currently, when the number of instances in the system approaches 10 million, the Event Viewer tool and the instance History display a warning about reaching the limit for generating 1D codes and indicate the need to switch to 2D codes. If the limit is exceeded, the execution of these actions will result in an error. It is then necessary to select the 2D option in the configuration to go through the path if the Linear (1D) option is selected. Alternatively, if both Linear (1D) and 2D option is selected, the action will be stopped, but the path transition will still be possible.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "df1742071f84a7671e89ec57912715e743ef2b753006b6482699cca851601fc6",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

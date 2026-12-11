@@ -1,0 +1,58 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Instance ID changes",
+  "section": "3.1",
+  "sectionTitle": "Instance ID changes",
+  "kind": "narrative",
+  "ordinal": 9,
+  "pages": [
+    259,
+    260
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0050-3_1",
+  "title": "Instance ID has been removed from the list of system form fields. This identifier is now available among the Standard areas of the form. User can decide whether instance ID will…",
+  "plainTextOriginal": "Instance ID has been removed from the list of system form fields. This identifier is now available among the Standard areas of the form. User can decide whether instance ID will be visible on the form by checking the box assigned to it on the Field matrix:\nor, when editing a step, in the Area visibility section of the Forms tab:\nIf the user has chosen that Instance ID will be visible on the form, then in WEBCON BPS Portal it will no longer be displayed in the Information section, but in a separate, dedicated section of the info panel.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 259,
+      "bbox": [
+        135.82000732421875,
+        172.29998779296875,
+        504.07000732421875,
+        404.04998779296875
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 259,
+      "bbox": [
+        144.07000732421875,
+        457.8399658203125,
+        496.57000732421875,
+        736.8399658203125
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 260,
+      "bbox": [
+        245.32000732421875,
+        135.27996826171875,
+        395.32000732421875,
+        382.77996826171875
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bdf960e07762aec684aea9ef6f69249d46c9f6eac81f58add926ef9d96dc94a1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

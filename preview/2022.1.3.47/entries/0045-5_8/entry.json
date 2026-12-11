@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Form",
+  "section": "5.8",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    207
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0045-5_8",
+  "title": "Introduced an alternate coloring of the item list rows for user-defined configuration of the item list appearance in the For whole row mode. Currently, based on the user-defined…",
+  "plainTextOriginal": "• Introduced an alternate coloring of the item list rows for user-defined configuration of the item list appearance in the For whole row mode. Currently, based on the user-defined color, the system will lighten or darken the color of every second row of the item list on the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "703b7bd1f90951273ec2b58e7612e9c8b7194326a6da66646353eaa3793f4c03",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

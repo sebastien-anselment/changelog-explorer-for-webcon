@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Security fixes",
+  "section": "4.1",
+  "sectionTitle": "Security fixes",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    197
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0034-4_1",
+  "title": "The new Security node in System settings of WEBCON BPS Designer Studio houses the configuration of protection against CSRF attacks (Cross Site Request Forgery, XSRF), and the…",
+  "plainTextOriginal": "• The new Security node in System settings of WEBCON BPS Designer Studio houses the configuration of protection against CSRF attacks (Cross Site Request Forgery, XSRF), and the option of setting up a list of exception endpoints (i.e. trusted domains) that will not be checked for CSRF vulnerabilities. Other security-related settings that were previously found in the main Global parameters node have also been moved to this new Security node.\nProtection against CSRF works by checking the Origin and Referrer headers in POST invocations from the user’s browser. A correct configuration will protect all endpoints where a user is authenticated based on cookies provided by the browser. Checking these headers will be omitted for endpoints relying on token authentication. The list of exceptions will contain such endpoints.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 197,
+      "bbox": [
+        131.25,
+        216.34002685546875,
+        514.4500122070312,
+        431.55999755859375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "18b1f1dd3f6de07853424949bb5ebb27c3245f230dd9dad6b02473014d05d58b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

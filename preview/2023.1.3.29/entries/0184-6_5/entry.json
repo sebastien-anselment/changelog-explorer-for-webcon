@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 23,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0184-6_5",
+  "title": "The layout of the controls in the Convert Word to PDF action configuration window has been changed to be on the same line as the PDF/A file checkbox.",
+  "plainTextOriginal": "• The layout of the controls in the Convert Word to PDF action configuration window has been changed to be on the same line as the PDF/A file checkbox.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b5325b3195ddcb201bf4af970ba86aa8089a3e7b0c49679caafbc699cf3e63b5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

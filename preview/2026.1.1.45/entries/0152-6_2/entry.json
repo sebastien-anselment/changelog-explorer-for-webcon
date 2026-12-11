@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    242
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0152-6_2",
+  "title": "Fixed a bug that caused incorrect display of Item list column names in search results when using the Search everywhere… field. Instead of showing the column display name, the…",
+  "plainTextOriginal": "• Fixed a bug that caused incorrect display of Item list column names in search results when using the Search everywhere… field. Instead of showing the column display name, the system showed the database column name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "346d6e3b29d5ece41917c61752d1f1247f46f3964bb5ed9bb9d3bc0845feabaf",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    45
+  ]
+}

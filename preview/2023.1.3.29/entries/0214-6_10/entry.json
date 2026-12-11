@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "6.10",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0214-6_10",
+  "title": "Fixed a bug that allowed a new prototype element (e.g. start button, report) to be added even though the prototype was opened in read-only mode.",
+  "plainTextOriginal": "• Fixed a bug that allowed a new prototype element (e.g. start button, report) to be added even though the prototype was opened in read-only mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "695a041634b74cda510822ea2b0e65565d9a971cf4d42c138bd5ef98d0334bfa",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

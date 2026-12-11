@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.288",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    64
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0012-4_3",
+  "title": "Fixed the Target field mechanism in Choice fields for setting the values in Item lists that have grouping enabled. When a column value had been set that altered the order of…",
+  "plainTextOriginal": "• Fixed the Target field mechanism in Choice fields for setting the values in Item lists that have grouping enabled. When a column value had been set that altered the order of rows, further values would not have been set correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ee74038db362b5864841acc10582808863dbad857c7d33761000918c95586922",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.94",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "2.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    239
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0008-2_3",
+  "title": "Fixed an issue with logging user synchronization in scenarios where a user was removed from Microsoft Entra ID.",
+  "plainTextOriginal": "• Fixed an issue with logging user synchronization in scenarios where a user was removed from Microsoft Entra ID.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f322e1366968bc3efe8218706df2e0a2b93a8dd2ee9c8615fb272df992843048",
+  "releaseDate": "2025-02-13",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/319?q=79d11b1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

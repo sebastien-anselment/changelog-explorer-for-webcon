@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.56",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    244
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0016-3_4",
+  "title": "Improved the contextual help in the REST Web Service and SOAP Web Service data source configuration windows by removing unnecessary HTML tags.",
+  "plainTextOriginal": "• Improved the contextual help in the REST Web Service and SOAP Web Service data source configuration windows by removing unnecessary HTML tags.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "387a236e66dc221f69ee266389fa02a767577c2d49114f9bfe53a28bd5b9685d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

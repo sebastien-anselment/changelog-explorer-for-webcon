@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 32,
+  "pages": [
+    180
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0317-6_5",
+  "title": "Fixed a bug that caused the Hyperlink action to incorrectly decode special characters entered in the form fields, e.g., the \"plus\" character was replaced by space.",
+  "plainTextOriginal": "• Fixed a bug that caused the Hyperlink action to incorrectly decode special characters entered in the form fields, e.g., the \"plus\" character was replaced by space.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "45d2a797e4048fbb6c039f053058f3dddfaff777d9443e1d50bc083156ffea57",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    67
+  ]
+}

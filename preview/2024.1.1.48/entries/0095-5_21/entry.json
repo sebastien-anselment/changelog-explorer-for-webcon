@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Rules",
+  "section": "5.21",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    160
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.21",
+  "entryKey": "0095-5_21",
+  "title": "It is now possible to use the functions SET CELL FONT COLOR, SET CELL BACKGROUND, SET CELL FONT DECORATION, SET CELL FONT SIZE, SET CELL FONT FAMILY, SET CELL STYLE, as well as…",
+  "plainTextOriginal": "• It is now possible to use the functions SET CELL FONT COLOR, SET CELL BACKGROUND, SET CELL FONT DECORATION, SET CELL FONT SIZE, SET CELL FONT FAMILY, SET CELL STYLE, as well as MARK REQUIRED and MARK NOT REQUIRED inside the FOR EACH ROW operation in case the Item list to which the style is applied is different from the one for which the Form rule is executed. In this case, the style is changed in the rows of the Item list specified in FOR EACH ROW. Additionally, if the operation is not defined with the FOR EACH ROW function, it is performed in the context of the entire column of the Item list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7929e641956d3c50d73e8a533cee4cfae7ec9c7ae0e238ac5fae1e44e7ee3c37",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    47
+  ]
+}

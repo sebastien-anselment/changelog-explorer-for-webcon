@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    242
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0157-6_2",
+  "title": "Fixed a bug that caused the email delivery action date in the instance History to be displayed in an incorrect format (MM.DD.YYYY) when the configuration database language…",
+  "plainTextOriginal": "• Fixed a bug that caused the email delivery action date in the instance History to be displayed in an incorrect format (MM.DD.YYYY) when the configuration database language differed from the content database language.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1b1e37afa0ea765af1a1bbef91448e4437668e260f505ca6e077f0a807ed812a",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    45
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.20",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    317
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.20",
+  "entryKey": "0097-5_20",
+  "title": "Added a report for managing WEBCON BPS licenses. It is available in the System settings under License allocation and from Portal level in the Admin panel under Users and licenses.",
+  "plainTextOriginal": "• Added a report for managing WEBCON BPS licenses. It is available in the System settings under License allocation and from Portal level in the Admin panel under Users and licenses.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 317,
+      "bbox": [
+        131.25,
+        453.9599914550781,
+        516.75,
+        544.7099609375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9311d8d86c882beae5d3d310871583f0fc40d6f7ab1f42bbb9588448e0dfa6d4",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

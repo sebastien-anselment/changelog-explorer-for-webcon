@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 61,
+  "pages": [
+    246
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0198-6_2",
+  "title": "Improved filtering performance based on the Value filter in Report columns containing multilingual Choice fields by optimizing the SQL query, what prevents timeout errors during…",
+  "plainTextOriginal": "• Improved filtering performance based on the Value filter in Report columns containing multilingual Choice fields by optimizing the SQL query, what prevents timeout errors during search.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "421cf681b79df88f669e69f344587a4a550afc0177d78555347ab0216d8832c8",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

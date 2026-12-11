@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "4.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    202
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0035-4_2",
+  "title": "Removed unused component NuGet.CommandLine due to CVE-2023- 29337 and CWE-94: https://security.snyk.io/vuln/SNYK-DOTNET- NUGETCOMMANDLINE-5709250.",
+  "plainTextOriginal": "• Removed unused component NuGet.CommandLine due to CVE-2023- 29337 and CWE-94: https://security.snyk.io/vuln/SNYK-DOTNET- NUGETCOMMANDLINE-5709250.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "80202f1f7ba5d52531da0742161afd6e3e86acf52d7ea3b06f7bfbfbf5ccdaa5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

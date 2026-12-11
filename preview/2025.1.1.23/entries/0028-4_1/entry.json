@@ -1,0 +1,31 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Important information",
+  "section": "4.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    274,
+    275
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0028-4_1",
+  "title": "The Users and groups synchronization mechanism has been changed significantly. The change overhauls the handling of accounts loaded from external sources that do not have…",
+  "plainTextOriginal": "• The Users and groups synchronization mechanism has been changed significantly. The change overhauls the handling of accounts loaded from external sources that do not have mandatory attributes required by the synchronization mechanism (the attributes considered mandatory are listed at the bottom). Handling user accounts with missing mandatory attributes. Until now, accounts that were missing attributes were synchronized anyway and marked for later correction. After a period of time defined by the HoursToKeepFaultySyncObjects global parameter, if the missing info was not added, the user was automatically deleted during the next incremental synchronization. From now on, only users with all mandatory attributes will be synchronized to the database. New accounts with missing data will not be synchronized. Accounts that lose mandatory attributes will be deleted from the database during synchronization. Deleting user accounts as a result of OU connection error during incremental synchronization with the AD. Until now, when running an incremental synchronization, if the system failed to read data from the defined OU, its users that were already synchronized would remain unchanged. From now on, a failed connection to the OU will result in its users being removed. The users from the OU will be treated as if they no longer exist (not found in the synchronization source), and will therefore be removed from the database. Note: This change may affect the integrity of the user synchronization structure. Therefore, it is recommended to use the Interrupt synchronization on any Active Directory error option in Designer Studio (System settings -> Global parameters -> Users and groups synchronization -> Configuration -> Advanced). With this configuration, an OU connection error will cause the synchronization to fail, and the user structure will remain the same as before the synchronization. List of mandatory attributes. If any of the following attributes are missing during the synchronization, the affected object (user or group) will be skipped during synchronization. Such an object will not be found in the BPS users list or will be deleted from it. AAD: - UPN (UPN may not contain # characters) - Azure ID\nAD: - distinguishedname\n- samaccountname - objectclass - UserPrincipalName (for users) - useraccountcontrol (for users) - samaccounttype - objectsid (for groups)\nLDAP: - objectclass - useruniqueidentifier (for users) - groupuniqueidentifier (for groups)",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e946b80362ba7fcd377aa81c329301054ea97c8566495643f9e2f14f9e74da06",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9,
+    10
+  ]
+}

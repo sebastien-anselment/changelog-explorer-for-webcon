@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "3.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    199
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0012-3_2",
+  "title": "In the configuration of Mass actions on Reports, it is no longer possible to use choice fields whose value is filtered by the business entity. Such fields will no longer be…",
+  "plainTextOriginal": "• In the configuration of Mass actions on Reports, it is no longer possible to use choice fields whose value is filtered by the business entity. Such fields will no longer be displayed in the pop-up form of Mass actions. In existing Mass action configurations, a warning will be displayed when a form field containing a variable referencing a business entity is used.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "38872eb3018ab42ce30e35fcf8e97676ba13c4d0fcfd54b04c6787cabe44d5f0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

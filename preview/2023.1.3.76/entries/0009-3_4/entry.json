@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.76",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "3.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    100
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0009-3_4",
+  "title": "Modified the behavior of the Remove attachment action operating in the Remove attachment and all binary data and Remove only history of binary data. Currently, the action also…",
+  "plainTextOriginal": "• Modified the behavior of the Remove attachment action operating in the Remove attachment and all binary data and Remove only history of binary data. Currently, the action also removes data from the following database columns: ATF_AttachmentImage, ATF_AttributesMapping, ATF_FlexiData, and ATF_FRData.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0537e5d06f3752941807b0f4e24c678810e495196c54ef6201b2706a390fe566",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

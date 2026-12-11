@@ -1,0 +1,37 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "3.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    254
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0028-3_2",
+  "title": "Changed the appearance of the tab panel available after going to Profile settings.",
+  "plainTextOriginal": "• Changed the appearance of the tab panel available after going to Profile settings.\nThe introduction of new features entailed a change in the appearance of the main menu as well. The operation of features available in previous versions remains as before.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 254,
+      "bbox": [
+        131.25,
+        199.80999755859375,
+        381.1300048828125,
+        370.5099792480469
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a65c76fd904cbfe3f80ec39dcb078b357bdb194adc2e632c2b20a8cc9dc61332",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

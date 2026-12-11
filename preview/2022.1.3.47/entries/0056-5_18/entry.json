@@ -1,0 +1,59 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Automations – ease of configuration",
+  "section": "5.18",
+  "sectionTitle": "Automations – ease of configuration",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    215,
+    216,
+    217
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.18",
+  "entryKey": "0056-5_18",
+  "title": "Added a series of improvements to the configuration of automations.",
+  "plainTextOriginal": "Added a series of improvements to the configuration of automations.\n• Create process automation – a button analogous to the one for business and form rules, it transforms the automation configured within a workflow into a process automation.\n• Copying automations – used to copy an entire automation definition and paste it to a different trigger.\nAutomations can only be copied within the same process.\n• Create action template – directly from the automation, found in the context menu of an action block.\n• Cloning within an automation – the clocks that comprise an automation (i.e. actions, conditions, loops, action templates, and other automations) can now be cloned from their context menu.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 216,
+      "bbox": [
+        104.9000015258789,
+        76.79998779296875,
+        527.8699951171875,
+        353.7499694824219
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 216,
+      "bbox": [
+        104.9000015258789,
+        436.32000732421875,
+        529.3200073242188,
+        696.3099975585938
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 217,
+      "bbox": [
+        174.82000732421875,
+        76.79998779296875,
+        465.82000732421875,
+        395.4999694824219
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "647eb4fbb5b608200f92a7c4e39b2271e4ac400ece3eb61d19bb1d554b59e6aa",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

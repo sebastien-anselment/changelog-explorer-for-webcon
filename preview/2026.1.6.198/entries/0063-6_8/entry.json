@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.8",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    133
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0063-6_8",
+  "title": "Resolved an issue with infinite loading of reports in the Portal's mobile application, which occurred, for instance, after accessing a specific report immediately following…",
+  "plainTextOriginal": "• Resolved an issue with infinite loading of reports in the Portal's mobile application, which occurred, for instance, after accessing a specific report immediately following login. Users were shown a loader instead of the expected data.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b336f6a616775bf9a5c8581e72b52118f92ee27981c8c4670ddd92536d0797c3",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=6501d3e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

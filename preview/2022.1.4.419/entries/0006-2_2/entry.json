@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.419",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "2.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    15
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0006-2_2",
+  "title": "Fixed an error that occurred when the Add OPTION clause to query and aggregation on a column was simultaneously configured on a Report.",
+  "plainTextOriginal": "• Fixed an error that occurred when the Add OPTION clause to query and aggregation on a column was simultaneously configured on a Report.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cb83ed788bdc8a61e28db9b7a7294340863271696260aece396d5b769879c515",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

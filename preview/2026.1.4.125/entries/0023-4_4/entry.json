@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.4.125",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "4.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    163
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0023-4_4",
+  "title": "Added support for new license types within the Manage BPS user licenses action. Further information regarding changes to licensing can be found in the following article…",
+  "plainTextOriginal": "• Added support for new license types within the Manage BPS user licenses action. Further information regarding changes to licensing can be found in the following article: https://community.webcon.com/posts/post/licenses-2026/598/3",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bd0c3592125e8146c6c9e706c8b3db84e981bb59c8d4577eb01ae0dfee67f8ff",
+  "releaseDate": "2026-02-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/403?q=cd665ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

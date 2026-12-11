@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 24,
+  "pages": [
+    221
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0089-6_2",
+  "title": "Improved the clarity of applying filters on Reports. After applying the filter and reopening the filter menu, active filters should always be pinned at the top of the list.",
+  "plainTextOriginal": "• Improved the clarity of applying filters on Reports. After applying the filter and reopening the filter menu, active filters should always be pinned at the top of the list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "254ee1c41f56f90c9fd9453bc3a4b9ee0f32ddd22b3e521cc09bde851a8b5e1b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

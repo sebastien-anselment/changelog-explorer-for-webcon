@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.3",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    208
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0029-4_3",
+  "title": "Changed the default log table from AdminWfEventLogs to Infrastructure.Logs in the configuration database. This table is optional, and users now have full control over the logging…",
+  "plainTextOriginal": "• Changed the default log table from AdminWfEventLogs to Infrastructure.Logs in the configuration database. This table is optional, and users now have full control over the logging setup in the appsettings.json file, including the option to configure logging without using the mentioned table.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "872c45bc2f4ea5590baa21f09b0fb4e854a8a735c7b23599f2174e4c9853ceca",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

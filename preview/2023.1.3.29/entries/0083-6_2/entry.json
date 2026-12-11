@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 27,
+  "pages": [
+    157
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0083-6_2",
+  "title": "Fixed an issue that occurred when adding attachments for a group of languages (such as Swedish, Finnish, Croatian, Norwegian, Lithuanian) where the default negative sign was…",
+  "plainTextOriginal": "• Fixed an issue that occurred when adding attachments for a group of languages (such as Swedish, Finnish, Croatian, Norwegian, Lithuanian) where the default negative sign was minus (U+2212) instead of the standard hyphen-minus (U+002D).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "089ce5aa5f73e1c93cd63610a29355f1d47c9f103677212afe237d8342648386",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

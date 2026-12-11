@@ -1,0 +1,40 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New role: Auditor",
+  "section": "5.14",
+  "sectionTitle": "New role: Auditor",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    194
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.14",
+  "entryKey": "0055-5_14",
+  "title": "Introduced a new type of privileges: Auditor, which replaced the previous type Workflow data read-only access. Unlike the replaced privileges, the Auditor role provides access in…",
+  "plainTextOriginal": "Introduced a new type of privileges: Auditor, which replaced the previous type Workflow data read-only access. Unlike the replaced privileges, the Auditor role provides access in read-only mode to all applications published in a specific environment, including to dashboards, reports, and entered data. At the same time, an individual holding these privileges cannot start new workflow instance and access Start buttons.\nAny WEBCON BPS user can be granted the Auditor privileges in the Global privileges window (Global parameters → System settings).",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 194,
+      "bbox": [
+        104.89999389648438,
+        240.36599731445312,
+        507.7532653808594,
+        586.1160278320312
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e3451aa47d91371aa8c22288158ad07a2b8343d6bd9014c089cfd4e952b660c8",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    31
+  ]
+}

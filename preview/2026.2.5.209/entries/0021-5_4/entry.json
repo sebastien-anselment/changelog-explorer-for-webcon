@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    20
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0021-5_4",
+  "title": "Fixed an Installer issue that prevented a direct WEBCON update from version 2023 to 2026. The problem was caused by a missing reference to the System.ValueTuple.dll library…",
+  "plainTextOriginal": "• Fixed an Installer issue that prevented a direct WEBCON update from version 2023 to 2026. The problem was caused by a missing reference to the System.ValueTuple.dll library required when backing up user activities.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e7dc5cc8fbd1eefd79979c294c516ab1e21f3bf135053d180a8db3ba0990258f",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=8ba438b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

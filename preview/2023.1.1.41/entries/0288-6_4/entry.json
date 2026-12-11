@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 26,
+  "pages": [
+    334
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0288-6_4",
+  "title": "It is now possible to edit MailApproval help commands in Designer Studio. The names of the help commands will be translated into the installation language of the database.",
+  "plainTextOriginal": "• It is now possible to edit MailApproval help commands in Designer Studio. The names of the help commands will be translated into the installation language of the database.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "47e47e02d9a4e4513dfe3ffd8887ef80ff8a642ad30625171bd4d3c86cdf99b8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

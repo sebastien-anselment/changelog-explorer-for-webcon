@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.242",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    110
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0025-3_3",
+  "title": "Fixed a bug that prevented the delivery of mass notifications when the notification configuration used the SQL COMMAND function to exclude specified users from the recipients.",
+  "plainTextOriginal": "• Fixed a bug that prevented the delivery of mass notifications when the notification configuration used the SQL COMMAND function to exclude specified users from the recipients.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c482c1cfaeab3b8dda1a5b99f73c3e91c2f1263a6d563aa7948b12f04700b134",
+  "releaseDate": "2025-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/348?q=0d6789f",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

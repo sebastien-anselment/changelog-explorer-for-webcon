@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 27,
+  "pages": [
+    334
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0289-6_4",
+  "title": "Fixed an issue with mapping parameters in Designer Studio for Rules, REST actions and data sources, as well as HTML and SDK form fields.",
+  "plainTextOriginal": "• Fixed an issue with mapping parameters in Designer Studio for Rules, REST actions and data sources, as well as HTML and SDK form fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b8f375466a1f22313a673dcbb77e70b9639d55eb8868cfb169b885012a1eac9d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

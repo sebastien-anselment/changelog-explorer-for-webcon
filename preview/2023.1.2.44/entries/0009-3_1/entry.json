@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    199
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0009-3_1",
+  "title": "Maintenance work has been done on the database indexes. Unused indexes have been removed and new indexes have been added to increase the performance of SQL queries in some cases.…",
+  "plainTextOriginal": "• Maintenance work has been done on the database indexes. Unused indexes have been removed and new indexes have been added to increase the performance of SQL queries in some cases. Unused IsDeleted columns have also been removed from some of the tables.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7ce251d523574f8eea22c24cb5f4a5d450384462a4f39ce051e08adbb667a830",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

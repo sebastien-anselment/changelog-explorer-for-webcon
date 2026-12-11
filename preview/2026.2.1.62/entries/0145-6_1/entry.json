@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    98
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0145-6_1",
+  "title": "Fixed an issue where activating a license package removed Single-use Access licenses previously assigned to users.",
+  "plainTextOriginal": "• Fixed an issue where activating a license package removed Single-use Access licenses previously assigned to users.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "61aa41ee77857cc946f70f1246728243889451f2709b7cf46aba4d478c41ab82",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    28
+  ]
+}

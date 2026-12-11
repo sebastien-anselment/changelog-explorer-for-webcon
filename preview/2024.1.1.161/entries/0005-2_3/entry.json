@@ -1,0 +1,40 @@
+{
+  "build": "2024.1.1.161",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "2.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    79
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0005-2_3",
+  "title": "In the System fields -> Connected business entities node of the Variables editor, a REGON variable ({COM_REGON}, Polish State Statistical Number) has been added to be used when…",
+  "plainTextOriginal": "• In the System fields -> Connected business entities node of the Variables editor, a REGON variable ({COM_REGON}, Polish State Statistical Number) has been added to be used when creating Business rules.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 79,
+      "bbox": [
+        131.25,
+        415.6480407714844,
+        359.971435546875,
+        716.3604736328125
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "264713eae4f375849211566cca26d5b6d09a79ad401d55ea54d3db9e3a5c1d77",
+  "releaseDate": "2024-12-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/305?q=c2722ab",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.11",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    216
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.11",
+  "entryKey": "0048-5_11",
+  "title": "Hovering the mouse cursor over a data series on a Chart type form field or a view of the Report will cause all other data series to become translucent.",
+  "plainTextOriginal": "• Hovering the mouse cursor over a data series on a Chart type form field or a view of the Report will cause all other data series to become translucent.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 216,
+      "bbox": [
+        131.25,
+        273.8499755859375,
+        506.25,
+        625.5999755859375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "626977fc44e7413bcdd183815cf765dab29dbf3639072162aed6b0be0b999f48",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

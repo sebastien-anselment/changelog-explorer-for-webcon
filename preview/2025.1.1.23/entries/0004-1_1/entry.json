@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    269
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0004-1_1",
+  "title": "Changed the way of defining and the range of variables that can be set for Color themes in Portal. In connection with this change, all custom color themes have been disabled and…",
+  "plainTextOriginal": "• Changed the way of defining and the range of variables that can be set for Color themes in Portal. In connection with this change, all custom color themes have been disabled and using them requires their reconfiguration. The predefined WEBCON White color theme has been removed. If users utilize the removed or disabled color theme, the default theme in which Portal will be displayed after the upgrade will be WEBCON Light.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "df8f1f3afba6dffc7c4da84ec13906907826705f1bfaf07045726d522c9693fe",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

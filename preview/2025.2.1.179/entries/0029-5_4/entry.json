@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    131
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0029-5_4",
+  "title": "Fixed the bug encountered when selecting Select all / Deselect all (column header Import › right-click) during the process selection phase in the application import window. The…",
+  "plainTextOriginal": "• Fixed the bug encountered when selecting Select all / Deselect all (column header Import › right-click) during the process selection phase in the application import window. The bug occurred if a system Dashboard with invalid process instances references was included in the imported package.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fe53c5260428a4aaeb826c353fb716fc1fae9a0093c7ad63f228ae69b3a5b6cd",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=3d7cea9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

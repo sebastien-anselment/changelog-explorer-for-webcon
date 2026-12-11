@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Global template of e-mail notifications",
+  "section": "4.10",
+  "sectionTitle": "Global template of e-mail notifications",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    255
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.10",
+  "entryKey": "0017-4_10",
+  "title": "In the configuration of mass e-mail notifications, the ability to preview the global e-mail notification template has been added, even without being overwritten. Until now, if in…",
+  "plainTextOriginal": "In the configuration of mass e-mail notifications, the ability to preview the global e-mail notification template has been added, even without being overwritten. Until now, if in the notification template the “Overwrite global template” option is unchecked, the “Preview” tab was empty. After the change, if the global template is not overwritten – the global notification template will appear in this tab so that a user can see what the standard notification looks like.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 255,
+      "bbox": [
+        106.4000015258789,
+        216.32997131347656,
+        524.1400146484375,
+        466.77996826171875
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fae7f702ad55e192389ac789dd2ae364db52b616700cfca179351225b4d9ff4e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "6.11",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    26
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0112-6_11",
+  "title": "Fixed an issue that prevented a WEBCON group created via API from being synchronized automatically when the provided BPS ID contained Polish diacritical characters. The…",
+  "plainTextOriginal": "• Fixed an issue that prevented a WEBCON group created via API from being synchronized automatically when the provided BPS ID contained Polish diacritical characters. The identifier assigned to the newly created group is now used during synchronization.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0469b3407a9ee9e07f30bc7f96a897908af434c85194169ec696f5c431ce63d9",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    26
+  ]
+}

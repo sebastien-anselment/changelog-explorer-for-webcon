@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Changes within the Verify attachment’s signature action",
+  "section": "4.4",
+  "sectionTitle": "Changes within the Verify attachment’s signature action",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    278
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0033-4_4",
+  "title": "Modified the names of some parameters in the configuration window of the Verify attachment's signature action to better reflect their function. Additionaly, refined the…",
+  "plainTextOriginal": "Modified the names of some parameters in the configuration window of the Verify attachment's signature action to better reflect their function. Additionaly, refined the description in the hint (the \"i\" button) for the Regular expression option.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9db46724f6298b86f5f60520297dc146c6e1a931fb7c1eaa267354d7f37155c9",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

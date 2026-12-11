@@ -1,0 +1,50 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New authentication type – SDK",
+  "section": "5.1",
+  "sectionTitle": "New authentication type – SDK",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    259
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0017-5_1",
+  "title": "A new authentication type, SDK, has been added in the configuration of REST Web Service, MSSQL database, and Oracle database connections. After selecting it, authentication to a…",
+  "plainTextOriginal": "A new authentication type, SDK, has been added in the configuration of REST Web Service, MSSQL database, and Oracle database connections. After selecting it, authentication to a given server can be performed with the previously configured SDK plugin.\nThis solution will allow users to set custom authentication parameters for the REST Web Service data sources and Invoke REST Web Service actions used in the system, and also to define connection strings for MSSQL database and Oracle database data sources and connections, accordingly.\nMoreover, due to the above update of Oracle database connections, the corresponding http methods: GET, POST, and PATCH have been changed in API beta.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 259,
+      "bbox": [
+        104.55000305175781,
+        202.36599731445312,
+        550.5499877929688,
+        509.8659973144531
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 259,
+      "bbox": [
+        236.15000915527344,
+        627.0390014648438,
+        403.6500244140625,
+        703.5390014648438
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "949041179635e9666c87bfb105067a5cdb82cbc6ea31e4c9c4d2741b4e802060",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

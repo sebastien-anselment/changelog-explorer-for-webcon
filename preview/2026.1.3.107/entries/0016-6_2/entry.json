@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.3.107",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    179
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0016-6_2",
+  "title": "Fixed a bug where the visibility of the Administration button (Settings menu) did not update after granting or revoking BPS group admin privileges. The button is now correctly…",
+  "plainTextOriginal": "• Fixed a bug where the visibility of the Administration button (Settings menu) did not update after granting or revoking BPS group admin privileges. The button is now correctly shown or hidden when these privileges are granted or revoked, respectively.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "20b13b22209f3e19cfef940b5325cd84d60968da76b0be84742bbab45a2c3a6f",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/393?q=34eba1e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    160
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0114-6_3",
+  "title": "Fixed a bug that prevented the correct display of the instance History. The bug occurred when the instance had an Item list whose number of rows changed between workflow steps.",
+  "plainTextOriginal": "• Fixed a bug that prevented the correct display of the instance History. The bug occurred when the instance had an Item list whose number of rows changed between workflow steps.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "69f1d8842967570eb7a68b3b1a9328e2133fc0016a33cb5ad24d1525a7d34f97",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "API & SDK",
+  "section": "4.7",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    117
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0023-4_7",
+  "title": "Modified operation of the API endpoint used to initialize the Item list form field in the beta version. Now, after calling the endpoint, it verifies if the initialization has…",
+  "plainTextOriginal": "• Modified operation of the API endpoint used to initialize the Item list form field in the beta version. Now, after calling the endpoint, it verifies if the initialization has been activated in the Item list configuration. If the initialization is disabled, a validation error is displayed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bea7b545d85429433fbe2be1a03d4d65fd7d115c1c551ae77fd48621c03ad56c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

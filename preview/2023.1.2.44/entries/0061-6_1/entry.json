@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    219
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0061-6_1",
+  "title": "Added Attachment migration tool to the Migration Tools directory of the installer which enables downloading attachments created in version 8.1 or earlier, which do not have the…",
+  "plainTextOriginal": "• Added Attachment migration tool to the Migration Tools directory of the installer which enables downloading attachments created in version 8.1 or earlier, which do not have the file length information saved in the database.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "107a947bf4caefb251c265f2b4d2d55e73cc7058d7a8f5cd9c4d09485b61fda9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

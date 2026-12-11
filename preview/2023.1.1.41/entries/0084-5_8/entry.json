@@ -1,0 +1,99 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Export and import of translations to/from MS Excel file",
+  "section": "5.8",
+  "sectionTitle": "Export and import of translations to/from MS Excel file",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    292,
+    293,
+    294
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0084-5_8",
+  "title": "New options have been introduced to export translated names of application elements, created by the person responsible for configuring the application, and then to import the…",
+  "plainTextOriginal": "New options have been introduced to export translated names of application elements, created by the person responsible for configuring the application, and then to import the completed translation document into the system. Translations can be imported/exported within one environment and one main version of WEBCON BPS.\nWEBCON BPS Designer Studio\nTo export a translation file in Designer Studio, right-click on a process and select Export translations from the context menu.\nAfter a while, a window will appear where you can indicate the Content language and the destination for downloading the .xlsx file with translations.\nThe export covers translations for the selected process and the presentation layer of the application to which the process belongs.\nOnce the translations have been successfully exported, you can edit the downloaded file and add missing translations to it. Changes should only be made in the target language column, e.g. \"de-DE\". Changing data in other columns may prevent the import of translations into the system.\nTo import a file with translations, select Import translations from the process context menu, indicate the location of the MS Excel file, and click Load. A message will then be displayed that the translations have been successfully imported. If you click on the dedicated control next to the item for which the translation was entered in the Excel spreadsheet, you can see that the translation has been correctly added in the system.\nWEBCON BPS Portal\nAdministrator of an application can also export its translations from Portal. This can be done by clicking on the icon right next to the profile picture and selecting Translations and then Export from the drop-down menu.\nThe Translations window will then appear, and after confirming the export, an .xlsx file with translations will be saved to the default location on disk.\nYou can import the file with completed translations by selecting Translations → Import from the menu and choosing the relevant MS Excel document.\nAfter successfully importing the file and changing the language of Portal, you can see that the item names have been changed according to the translations you entered.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 292,
+      "bbox": [
+        197.32000732421875,
+        281.3599853515625,
+        443.2200012207031,
+        544.5699462890625
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 292,
+      "bbox": [
+        155.6999969482422,
+        632.6690063476562,
+        484.82000732421875,
+        748.4190063476562
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 293,
+      "bbox": [
+        187.1999969482422,
+        298.8699645996094,
+        453.3800048828125,
+        483.219970703125
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 293,
+      "bbox": [
+        185.6999969482422,
+        610.93994140625,
+        454.91998291015625,
+        731.8399658203125
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 294,
+      "bbox": [
+        153.82000732421875,
+        119.77001953125,
+        486.1700134277344,
+        264.510009765625
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 294,
+      "bbox": [
+        154.57000732421875,
+        341.0699768066406,
+        485.7400207519531,
+        451.219970703125
+      ]
+    },
+    {
+      "file": "images/image-007.png",
+      "page": 294,
+      "bbox": [
+        263.32000732421875,
+        535.2799682617188,
+        377.25,
+        595.4299926757812
+      ]
+    }
+  ],
+  "imageCount": 7,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1c72fd2878e708cfbedb83058946ed35cbd582454ab0faadc44fae210d55c22f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

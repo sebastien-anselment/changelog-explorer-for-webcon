@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    78
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0027-2_5",
+  "title": "The following components have been updated: - @webcon/ui-controls to version 4.23.0; - @webcon/workflow-designer to version 0.0.5; - @trivago/prettier-plugin-sort-imports to…",
+  "plainTextOriginal": "• The following components have been updated: - @webcon/ui-controls to version 4.23.0; - @webcon/workflow-designer to version 0.0.5; - @trivago/prettier-plugin-sort-imports to version 6.0.2; due to the vulnerability patches: - https://security.snyk.io/vuln/SNYK-JS-LODASH-15053838; - https://security.snyk.io/vuln/SNYK-JS-LODASHES-15053836; - https://security.snyk.io/vuln/SNYK-JS-MARKDOWNIT-10666750.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cfde06bb2e0f71a6736958c92565dbfd8d4779099580c07d384be6dbf243a26a",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

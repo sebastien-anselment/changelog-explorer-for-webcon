@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "4.15",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.15",
+  "entryKey": "0022-4_15",
+  "title": "Added support for HTML tags in the message that appears to the user after executing the Validate form action. • Added security that prevents editing, reordering, and deleting of…",
+  "plainTextOriginal": "• Added support for HTML tags in the message that appears to the user after executing the Validate form action. • Added security that prevents editing, reordering, and deleting of other users' favorite elements. The logged in user will be able to modify only their favorite elements.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9cf9680ea592c5a49a507072bd4a56e81893be489611e1cb9f6a35704132355f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

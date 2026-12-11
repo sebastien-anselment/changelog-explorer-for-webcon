@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    226
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0069-6_1",
+  "title": "The BPSID (user identifier) may not contain ; or # characters. Improved BPSID validation in WEBCON BPS Designer Studio, WEBCON BPS Portal, and public REST API to ensure that the…",
+  "plainTextOriginal": "• The BPSID (user identifier) may not contain ; or # characters. Improved BPSID validation in WEBCON BPS Designer Studio, WEBCON BPS Portal, and public REST API to ensure that the BPSID of a newly added user does not contain forbidden characters.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "006453f74e4ea97dda78f51bb75504934bfa923233369e87adc17b01fa55266c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

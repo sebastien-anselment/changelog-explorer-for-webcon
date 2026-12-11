@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0035-6_4",
+  "title": "Fixed a bug that displayed a blank message when importing elements from an Excel sheet took too long. Now, an error message is shown when the allowed import time is exceeded.",
+  "plainTextOriginal": "• Fixed a bug that displayed a blank message when importing elements from an Excel sheet took too long. Now, an error message is shown when the allowed import time is exceeded.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ce7edc49827699cee0308ed0e0ecef02e502f7501298120377318af3867ccfe0",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

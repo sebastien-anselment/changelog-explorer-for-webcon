@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "5.3",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0043-5_3",
+  "title": "Fixed an issue resulting in long user synchronization time. The endpoint returning incorrect user synchronization status was fixed in API 3.0 and 4.0.",
+  "plainTextOriginal": "• Fixed an issue resulting in long user synchronization time. The endpoint returning incorrect user synchronization status was fixed in API 3.0 and 4.0.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b2367754aef490577d8d8bda56b041ea88e8307b10212bd000d069cd693efe3f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

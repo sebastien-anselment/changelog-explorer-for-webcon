@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.370",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    44
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "The following packages have been updated: - Microsoft.Extensions.Primitives, - System.Threading.Tasks.Extensions, - Microsoft.Bcl.AsyncInterfaces…",
+  "plainTextOriginal": "• The following packages have been updated: - Microsoft.Extensions.Primitives, - System.Threading.Tasks.Extensions, - Microsoft.Bcl.AsyncInterfaces, - OpenTelemetry.Exporter.OpenTelemetryProtocol, due to the vulnerability patch: - https://security.snyk.io/vuln/SNYK-DOTNET- OPENTELEMETRYEXPORTEROPENTELEMETRYPROTOCOL-16345356 v25.2.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2611015dd0663d25cf5b4ae910e3c4bf5561596cf8465198079f44078e3a9124",
+  "releaseDate": "2026-05-29",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/436?q=6218ea1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

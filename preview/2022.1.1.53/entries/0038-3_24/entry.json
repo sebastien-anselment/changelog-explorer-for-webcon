@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Actions of generating documents – the ability to select a template",
+  "section": "3.24",
+  "sectionTitle": "Actions of generating documents – the ability to select a template",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    320
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.24",
+  "entryKey": "0038-3_24",
+  "title": "When configuring actions of generating documents, the option to select a specific document template process and a template included in it has been added.",
+  "plainTextOriginal": "When configuring actions of generating documents, the option to select a specific document template process and a template included in it has been added.\nChanges apply to the following actions:\n• Generate/Update a Word file • Generate a PDF file • Generate an Excel file • Generate an HTML printout\nThanks to this change, the user can select a template from the list instead of entering a link to a given template. It is also possible to specify the template identifier as a dynamic value.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 320,
+      "bbox": [
+        124.56999969482422,
+        495.47698974609375,
+        515.8200073242188,
+        759.4569702148438
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "65b034b84464143f4c9a7c227a386eac644593a0fa95bbab9b2c3511960ed4c1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

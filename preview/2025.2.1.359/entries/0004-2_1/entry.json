@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.359",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    50
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "The dompurify component has been updated to version 3.4.1 due to the vulnerability patch: CVE-2026-41240, CWE-783 - https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY-16078387.",
+  "plainTextOriginal": "• The dompurify component has been updated to version 3.4.1 due to the vulnerability patch: CVE-2026-41240, CWE-783 - https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY-16078387.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b97b3067c87ecdd96ef3ed8fd7eeb48e5df53292fb1a84b94512821f117b9049",
+  "releaseDate": "2026-05-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/431?q=d43bb75",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

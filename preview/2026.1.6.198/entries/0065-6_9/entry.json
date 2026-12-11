@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    133
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0065-6_9",
+  "title": "Fixed token retrieval from AI Proxy during a Service call when downloading a license package from LAS. This issue could cause an error when downloading the license package.",
+  "plainTextOriginal": "• Fixed token retrieval from AI Proxy during a Service call when downloading a license package from LAS. This issue could cause an error when downloading the license package.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e4b91cbb47e26c4a9782192f8885e58eecba4f8342d7698257249570e6c0aea7",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=6501d3e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

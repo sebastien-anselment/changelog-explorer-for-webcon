@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 21,
+  "pages": [
+    307
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0127-6_2",
+  "title": "The message: \"Workflow instance does not exist\" will be displayed when trying to manually change the URL of a Designer Desk instance to that of a Portal instance in the address…",
+  "plainTextOriginal": "• The message: \"Workflow instance does not exist\" will be displayed when trying to manually change the URL of a Designer Desk instance to that of a Portal instance in the address bar.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "471a934a3a14900ded871c09212819b8b77ae937c8d5d9632cbb94ff59a46204",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

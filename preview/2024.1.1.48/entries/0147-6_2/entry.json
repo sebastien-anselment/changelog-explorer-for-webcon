@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 30,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0147-6_2",
+  "title": "Fixed a bug that caused the Start element window to appear every time the start button was pressed, even if none of the window's fields were editable. In addition, the…",
+  "plainTextOriginal": "• Fixed a bug that caused the Start element window to appear every time the start button was pressed, even if none of the window's fields were editable. In addition, the availability of the start button for a user is now correctly conditioned on the user's privileges in the company.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f85c0dc8b6773431290336d4469378724abba4f7d2123f3de8d3918beb5a16db",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

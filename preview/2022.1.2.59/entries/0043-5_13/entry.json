@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.13",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.13",
+  "entryKey": "0043-5_13",
+  "title": "Manual re-indexing of instances in the SOLR database (from the “SOLR indexer queue” report in WEBCON BPS Designer Studio) will not consolidate the re-indexation tasks. Each…",
+  "plainTextOriginal": "• Manual re-indexing of instances in the SOLR database (from the “SOLR indexer queue” report in WEBCON BPS Designer Studio) will not consolidate the re-indexation tasks. Each re-indexation task started by an administrator will be executed independently. Until now, tasks of the same type have been combined into one and executed as one re-indexation task. • The following changes have been made to the synchronization of BPS users:\n- Fixed an error where deleting a user and synchronizing a single user\nin AD would remove group membership of their subordinates - Fixed an error where changing the user's NetBios login in AD and user\nincremental synchronization in BPS resulted in duplicate users in the system - Changed the order of incremental synchronization and single user\nsteps in AD and ADD • Added the ability to start workflow instance from HotMailBox for an e-mail with a .msg attachment type. Such attachments will be converted by the system to the .eml format. • Added stack trace to the logs - to diagnose the problem with processing e- mails in hotmailboxes. • Fixed an error in HotMailBoxes where e-mail messages added as attachments were not saved correctly and were not possible to preview them. Additionally, an error has been fixed that prevents setting other form fields with tags from e-mail messages.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "732ccd4a21543eb2fd4d5bfda1b7efb84bb227de4a94d327ad312377521b00fd",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,31 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 33,
+  "pages": [
+    79,
+    80
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0042-2_5",
+  "title": "The following components have been updated: protobufjs to version 7.5.8, @protobufjs/codegen to version 2.0.5, @protobufjs/utf8 to version 1.1.1, fast-xml-builder to version…",
+  "plainTextOriginal": "• The following components have been updated: protobufjs to version 7.5.8, @protobufjs/codegen to version 2.0.5, @protobufjs/utf8 to version 1.1.1, fast-xml-builder to version 1.1.7, postcss to version 8.5.10,\ndue to the vulnerabilities identified in: protobufjs in version 7.5.5, @protobufjs/codegen in version 2.0.4, @protobufjs/utf8 in version 1.1.0, fast-xml-builder in version 1.1.5, postcss in version 8.4.49.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a9166e6946cf0742e70480aed8a1a4568a62509beae7bf08167b0b7f1a5a5dcf",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9,
+    10
+  ]
+}

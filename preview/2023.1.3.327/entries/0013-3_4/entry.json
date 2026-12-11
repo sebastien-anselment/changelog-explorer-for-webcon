@@ -1,0 +1,27 @@
+{
+  "build": "2023.1.3.327",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "3.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    11,
+    12
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0013-3_4",
+  "title": "Improved creation of the Unicode content and attachment databases from the Installer. During the version upgrade, the corresponding columns of the content/attachment database are…",
+  "plainTextOriginal": "• Improved creation of the Unicode content and attachment databases from the Installer. During the version upgrade, the corresponding columns of the content/attachment database are now automatically updated. This allowed to optimize the OCR AI recognition action so that the recognition of logos and non- Latin characters on invoices no longer generates errors.\nNOTE: if the size of the ATF_FRData column of the attachment database exceeds 3 GB, automatic database update is not possible. In this case, the Installer will display a message informing the user that a manual update is required, with instructions on how to proceed. For more information, see the article: https://community.webcon.com/posts/post/manual-database-update-prerequisites- and-procedure/515/3.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dd0b5b2aa56838ff86a32cf39a2e0b84b821484d0f8eaa81d786809db9656fef",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

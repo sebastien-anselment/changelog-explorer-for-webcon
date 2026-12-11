@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.155",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0017-3_3",
+  "title": "Fixed a bug that occurred when adding attachments bigger than 4 MB to the column Local attachments in the Item list form field. As a result, an attachment was added to the…",
+  "plainTextOriginal": "• Fixed a bug that occurred when adding attachments bigger than 4 MB to the column Local attachments in the Item list form field. As a result, an attachment was added to the Attachments field, but the item list included information that it was deleted.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1175277ea80e9f1fca0c9f7c8427c7ad772557cadb75eabb47d0b06ffb12ef47",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    23
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0084-6_2",
+  "title": "Fixed an issue with saving Color themes when using images uploaded from disk. Validation of image-related fields has also been improved so that invalid configuration is clearly…",
+  "plainTextOriginal": "• Fixed an issue with saving Color themes when using images uploaded from disk. Validation of image-related fields has also been improved so that invalid configuration is clearly indicated before saving.\nNOTE: Before updating to the new version, make sure that all required Color theme configuration fields are completed correctly, including when using images uploaded from disk.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5dc348b0ce3b76bd74f793fc9ddc1bbe7dcbc11ee24041c57e20f95a7ee51b07",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    23
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0021-2_2",
+  "title": "The following component has been updated: - @xmldom/xmldom to version 0.9.12, due to the vulnerability patches: - CWE-91 - https://snyk.io/vuln/SNYK-JS-XMLDOMXMLDOM-19498556…",
+  "plainTextOriginal": "• The following component has been updated: - @xmldom/xmldom to version 0.9.12, due to the vulnerability patches: - CWE-91 - https://snyk.io/vuln/SNYK-JS-XMLDOMXMLDOM-19498556, - CWE-91 - https://snyk.io/vuln/SNYK-JS-XMLDOMXMLDOM-19499081, - CWE-91 - https://snyk.io/vuln/SNYK-JS-XMLDOMXMLDOM-19499070, - CWE-91 - https://snyk.io/vuln/SNYK-JS-XMLDOMXMLDOM-19499075, - CWE-1333 - https://snyk.io/vuln/SNYK-JS-XMLDOMXMLDOM-19498558, - CWE-1333 - https://snyk.io/vuln/SNYK-JS-XMLDOMXMLDOM-19498551, - CWE-770 - https://snyk.io/vuln/SNYK-JS-XMLDOMXMLDOM-19499076, - CWE-770 - https://snyk.io/vuln/SNYK-JS-XMLDOMXMLDOM-19499069, - CWE-407 - https://snyk.io/vuln/SNYK-JS-XMLDOMXMLDOM-19499072, - CWE-116 - https://snyk.io/vuln/SNYK-JS-XMLDOMXMLDOM-19499074, - CWE-1286 - https://snyk.io/vuln/SNYK-JS-XMLDOMXMLDOM-19498557.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "69be6873a7846e7f6776744d225600a4d4d8280509a39944e58b019b180c79a6",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

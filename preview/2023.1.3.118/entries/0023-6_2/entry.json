@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.118",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    92
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0023-6_2",
+  "title": "Resolved an issue where the Portal's fixed elements were not displaying correctly in Czech, despite importing the relevant translation package into the WEBCON BPS Translator.",
+  "plainTextOriginal": "• Resolved an issue where the Portal's fixed elements were not displaying correctly in Czech, despite importing the relevant translation package into the WEBCON BPS Translator.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fb380aebeadbc779167af23bc5635cdf27564f57ff57e8442199a564ad2af13f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

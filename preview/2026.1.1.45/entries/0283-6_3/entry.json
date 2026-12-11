@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 58,
+  "pages": [
+    254
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0283-6_3",
+  "title": "Fixed a bug that occurred in the OCR verification step when attempting to save or proceed to the next step. The bug appeared when the respective process was modified and saved…",
+  "plainTextOriginal": "• Fixed a bug that occurred in the OCR verification step when attempting to save or proceed to the next step. The bug appeared when the respective process was modified and saved while working on the form. Currently, a standard notification regarding process configuration changes is displayed in such scenarios.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "aaf75c000f7cc83d8e61332ca65ce3c280aa1cad5402bc171d57d990b0cc932e",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    57
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 53,
+  "pages": [
+    168
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0170-6_2",
+  "title": "Fixed a bug that occurred when refreshing the Archive report. Now, refreshing the report correctly updates the number of instances in a given group on the list.",
+  "plainTextOriginal": "• Fixed a bug that occurred when refreshing the Archive report. Now, refreshing the report correctly updates the number of instances in a given group on the list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7f4c2d9e755e8e837a76b5c877df6c1e1cd4e7a3055eed8d4b9ba1cec679823b",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

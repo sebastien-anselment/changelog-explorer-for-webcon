@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Rules",
+  "section": "5.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    20
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0061-5_6",
+  "title": "Extended the GET ATTACHMENTS business rule to support selecting an attachment from a Document templates process. The new Document template option allows users to select a…",
+  "plainTextOriginal": "• Extended the GET ATTACHMENTS business rule to support selecting an attachment from a Document templates process. The new Document template option allows users to select a template source and template or specify a dynamically calculated path, without using an SQL query.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c4d7dd24db4cd224ad7c1c9385d78aba4485e44152f96de6ad2f04bfb7beb609",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    20
+  ]
+}

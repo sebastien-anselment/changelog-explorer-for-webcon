@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Important information",
+  "section": "3.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    81
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0048-3_1",
+  "title": "Our platform is gaining a fresher and more consistent identity. We are removing the BPS element, making the name simpler, clearer, and easier to remember. From now on, the…",
+  "plainTextOriginal": "• Our platform is gaining a fresher and more consistent identity. We are removing the BPS element, making the name simpler, clearer, and easier to remember. From now on, the platform will operate under one recognizable name: WEBCON. This change has been applied, among others, to the installer, Designer Studio, Portal, Designer Desk, and MS Office Add-ins. As a result, selected names of data sources, user and group lists, actions, options, welcome texts, descriptions, and default names created during installation have been updated. To maintain compatibility, some technical names remain unchanged, including service names, installation directories, the admin@system.bps account, and the BPS_ID identifier.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "74220595c0095d68c0f80a219ec8b5c28d1e0d8617e4da40b23e4660b982d5c2",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

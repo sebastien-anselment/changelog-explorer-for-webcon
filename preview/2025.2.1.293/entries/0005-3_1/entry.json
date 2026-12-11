@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.293",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    85
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0005-3_1",
+  "title": "Fixed a bug preventing data from loading in Chart-type reports embedded on a dashboard. The issue occurred when the dashboard also included a Filter panel with a defined filter…",
+  "plainTextOriginal": "• Fixed a bug preventing data from loading in Chart-type reports embedded on a dashboard. The issue occurred when the dashboard also included a Filter panel with a defined filter that restricted the displayed data by form type.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4335c68703f145c534930d1c0aa27092e820d52ec1fea141c3bf1557978046c4",
+  "releaseDate": "2026-01-26",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/394?q=57101f1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

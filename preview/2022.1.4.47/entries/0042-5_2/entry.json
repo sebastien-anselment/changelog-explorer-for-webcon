@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0042-5_2",
+  "title": "Added message „Element was modified on another workstation. Refresh browser window.” displayed when trying to save an element modified on a different workstation. The message is…",
+  "plainTextOriginal": "• Added message „Element was modified on another workstation. Refresh browser window.” displayed when trying to save an element modified on a different workstation. The message is displayed in a modal window that requires pressing the OK button.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d8ca6e6da31c13316ba343e785746a65638bfa0631a55ca2e900300a9956d0a7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

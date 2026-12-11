@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    231
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0127-6_4",
+  "title": "In the process documentation generated from WEBCON BPS Designer Studio, advanced filters of data sources were not included correctly - after this fix, variables will be…",
+  "plainTextOriginal": "• In the process documentation generated from WEBCON BPS Designer Studio, advanced filters of data sources were not included correctly - after this fix, variables will be substituted and colored as intended.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ab43b986b56c99ceead81e3cba6d25dc1e9d49feb259ce801adfc905472b78f9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

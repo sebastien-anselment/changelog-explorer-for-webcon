@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    21
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0029-5_5",
+  "title": "Fixed an issue where the Title property of the generated PDF document was changed after the Convert Word to PDF action had been executed. The property defined in the source Word…",
+  "plainTextOriginal": "• Fixed an issue where the Title property of the generated PDF document was changed after the Convert Word to PDF action had been executed. The property defined in the source Word file is now preserved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ac39edeeb9c8082ecef8753822b945d58c1530682426ac75f93539cead6c68f4",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=8ba438b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

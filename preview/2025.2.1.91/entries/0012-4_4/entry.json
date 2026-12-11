@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Rules",
+  "section": "4.4",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    150
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0012-4_4",
+  "title": "Modified the column sorting mechanism behavior of the Item list after invoking a rule on a callback. Previously, when a callback only changed the requiredness of a form field…",
+  "plainTextOriginal": "• Modified the column sorting mechanism behavior of the Item list after invoking a rule on a callback. Previously, when a callback only changed the requiredness of a form field, user-defined sorting was overridden by ID sorting. Furthermore, the user-defined sorting arrow was still displayed in the column header, even though the sorting was no longer applied. Now, the user sorting is not reset after a callback rule invocation, ensuring the view accurately reflects the current list state.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8c85bd306ad3e43813bbe4690dce094699554b1034eb3616c830d19989b59dc0",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=612d3b8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

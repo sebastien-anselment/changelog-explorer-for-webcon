@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.289",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    27
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0015-5_2",
+  "title": "Fixed a bug that prevented an instance from being found in a report with SearchIndex source. The issue occurred when the instance was accessible to a group with an \"&\" character…",
+  "plainTextOriginal": "• Fixed a bug that prevented an instance from being found in a report with SearchIndex source. The issue occurred when the instance was accessible to a group with an \"&\" character in its name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8957036f981c112ef0556b1df875f62ab2236f2c2dcf77908c2532123bce52b8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

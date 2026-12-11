@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    154
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0027-6_2",
+  "title": "Fixed an error encountered when displaying the task counter in an embedded element. Previously, attempting to open a link within this element returned a 404 error.",
+  "plainTextOriginal": "• Fixed an error encountered when displaying the task counter in an embedded element. Previously, attempting to open a link within this element returned a 404 error.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7e0d1ead016781359ad14563eda0057f53ba7c7b57cdfc5f28a74ed992d6de25",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=612d3b8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

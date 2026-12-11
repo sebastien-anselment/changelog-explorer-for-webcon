@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.274",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    47
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0007-4_2",
+  "title": "Fixed an issue with handling special characters when searching instances.",
+  "plainTextOriginal": "• Fixed an issue with handling special characters when searching instances.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "58c5cdb30da1a55fbcfc4a6696cf58aa5e6cf401b55764a4b20265d270a9f587",
+  "releaseDate": "2025-06-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/335?q=efde6f7",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

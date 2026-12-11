@@ -1,0 +1,31 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New functions and a new group dedicated to the Item list in Form rules",
+  "section": "5.8",
+  "sectionTitle": "New functions and a new group dedicated to the Item list in Form rules",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    293,
+    294
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0067-5_8",
+  "title": "The form rules have been expanded by including new functions dedicated to the Item list form field and a new function group named Item list styling.",
+  "plainTextOriginal": "The form rules have been expanded by including new functions dedicated to the Item list form field and a new function group named Item list styling.\nNew functions\nAdded four new functions that control the visibility of the buttons within the Item list group (the Functions node in the variables editor selection tree). The functions are: – HIDE ITEM LIST ROW BUTTON – hides a selected action button in the Item list row (Delete, Clone, or Edit), – SHOW ITEM LIST ROW BUTTON – displays a selected action button in the Item list row (Delete, Clone, or Edit), – HIDE ITEM LIST BUTTON – hides a selected action button for the whole Item list (Add, Edit all, Restore defaults, Remove all, Export, or Import from Excel file), – SHOW ITEM LIST BUTTON – displays a selected action button for the whole Item list (Add, Edit all, Restore defaults, Remove all, Export, or Import from Excel file). Additionally, the Item list group now includes a new function named IS NEW ROW which returns information whether a given row has been already saved in the data base.\nNew functions in the element dictionary in JavaScript mode\nThe functions Item list button and Item list row button, whose operation is analogous to the above-described functions available in the Form rule mode, have been added to the JavaScript functions node in the variables editor element dictionary. The functions are available in the Show and Hide groups after expanding the Item list form field node, allowing users to select a specific button to show or hide either within the Item list row or in the context of the entire Item list.\nNew group Item list styling and modified name of the Styling group\nAdded a new group named Item list styling to the Functions node. As a result, all functions associated with modifying the Item list style have been moved to this group, namely: – SET CELL FONT COLOR, – SET CELL BACKGROUND, – SET CELL FONT DECORATION, – SET CELL FONT SIZE, – SET CELL FONT FAMILY, – SET CELL STYLE. Additionally, the previous name of the group Style has been changed to Filed styling. The group includes only functions associated with modifying form field appearance.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c0d2724a29c06fe7fca7b12dbf2be9894c378f97800213c510f565f951a75ccc",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    28,
+    29
+  ]
+}

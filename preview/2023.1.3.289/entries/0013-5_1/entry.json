@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.289",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    27
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0013-5_1",
+  "title": "Improved the SQL query that triggered a timeout during the execution of migration scripts while updating the WEBCON BPS platform.",
+  "plainTextOriginal": "• Improved the SQL query that triggered a timeout during the execution of migration scripts while updating the WEBCON BPS platform.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ebed1cd686abb0a5db3fe955c98cb0d9096e3ee0caa4c6ba43d758aa96648b59",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,40 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "New features",
+  "componentOriginal": "AI Concierge - Portal navigation",
+  "section": "5.1",
+  "sectionTitle": "AI Concierge - Portal navigation",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    127
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0020-5_1",
+  "title": "Extended AI Concierge to the entire Portal, allowing AI assistance to be used and actions to be automated from any location.",
+  "plainTextOriginal": "Extended AI Concierge to the entire Portal, allowing AI assistance to be used and actions to be automated from any location.\nAdded the ability to navigate to selected applications, reports, dashboards, start buttons with a defined process, workflow and form type, as well as favorite instances. Based on the content of the query, AI Concierge can suggest redirecting the user in the form of an action button, as shown in the screenshot below.\nWhen redirecting the user, AI Concierge takes into account both the user’s privileges and the settings of the selected instance. Navigation takes place without reloading the page and with the conversation history remaining visible. The actual transition occurs only after the button in the chat is clicked. If the command also includes filling in a form, AI Concierge starts completing it immediately after the redirection.\nAdded the /goto command, which allows navigation mode to be triggered immediately.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 127,
+      "bbox": [
+        219.79998779296875,
+        231.45797729492188,
+        420.890380859375,
+        565.6580200195312
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c738012249e5f8c94819cd552bf2c4917ea48ccdb0d38614219692c007ccf0c1",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=6501d3e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

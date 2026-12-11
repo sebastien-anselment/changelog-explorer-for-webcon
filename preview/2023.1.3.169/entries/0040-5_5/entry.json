@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.169",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    72
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0040-5_5",
+  "title": "Fixed a bug in the execution of the Update item list values action when Acceptance was configured for the Item list with an option to hide rows with values that were to be…",
+  "plainTextOriginal": "• Fixed a bug in the execution of the Update item list values action when Acceptance was configured for the Item list with an option to hide rows with values that were to be updated by the action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f7491323d4d6971f66d8156daaa2d25773681db4f2a92b314c77b262eeeca0b7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

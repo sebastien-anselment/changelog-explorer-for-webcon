@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    340
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0371-6_7",
+  "title": "Fixed a bug that prevented the selection in WEBCON BPS Designer Studio in the Data source filter of a column of this source that contained a colon ( : ) or a hash (#) in its name.",
+  "plainTextOriginal": "• Fixed a bug that prevented the selection in WEBCON BPS Designer Studio in the Data source filter of a column of this source that contained a colon ( : ) or a hash (#) in its name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6840e5bb8b4e804269c6228e9f42bea45e686bd8b8c3fdbe931a5b6836fb13ae",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 28,
+  "pages": [
+    334
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0290-6_4",
+  "title": "Fixed an issue that caused the proc_GrantLowPrivileges procedure to skip the CacheOrganizationStructureGroupRelations table.",
+  "plainTextOriginal": "• Fixed an issue that caused the proc_GrantLowPrivileges procedure to skip the CacheOrganizationStructureGroupRelations table.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "981eeb2c861a17fbd9e4b15663dfc81aa683525fc9aa497fcd7563871dbaf4a0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

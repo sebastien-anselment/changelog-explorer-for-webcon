@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    341
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0379-6_7",
+  "title": "Fixed a migration issue with the XML configuration of the Data table type form field. The issue occurred for data source columns whose names consisted only of spaces.",
+  "plainTextOriginal": "• Fixed a migration issue with the XML configuration of the Data table type form field. The issue occurred for data source columns whose names consisted only of spaces.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7866e20d0e698be6a47bf1a8ab3f9e5157a016792d5fb3b07d0ecdc242c9a712",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

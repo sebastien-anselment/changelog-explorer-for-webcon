@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.217",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.7",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    67
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0034-6_7",
+  "title": "Improved behavior of the WEBCON BPS Workflow Service in case of HotMailBoxes failure. After the change, attachment files saved as a result of such a malfunction are automatically…",
+  "plainTextOriginal": "• Improved behavior of the WEBCON BPS Workflow Service in case of HotMailBoxes failure. After the change, attachment files saved as a result of such a malfunction are automatically deleted from the temporary files directory of the service.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "61c70615fd86e9162c8a984b8550c344837be074fcb10990fcdf71bb517994f1",
+  "releaseDate": "2025-02-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/323?q=54ddb54",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

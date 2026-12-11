@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    20
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0018-5_3",
+  "title": "Fixed an issue with previewing actions executed on a path in the instance History. The action list can once again be opened and closed by clicking and remains visible after…",
+  "plainTextOriginal": "• Fixed an issue with previewing actions executed on a path in the instance History. The action list can once again be opened and closed by clicking and remains visible after closing the action log window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5124961a8b9017f092b0289f026b92bdfc62ce47bca8cae479e2c6192e189803",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=8ba438b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

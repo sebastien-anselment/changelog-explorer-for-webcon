@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Data sources",
+  "section": "4.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    86
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0090-4_7",
+  "title": "Extended the scope of application data available for read-only access to a database user with limited privileges. Currently, this access includes the following tables…",
+  "plainTextOriginal": "• Extended the scope of application data available for read-only access to a database user with limited privileges. Currently, this access includes the following tables: AppDashboardFilters, AppDashboards, AppReports, AppReportViews, AppStarts, and AppSuggestions. This makes it possible to reference report, dashboard, and application element data using GUIDs, which facilitates moving configurations between environments.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7e6ec6834f106254ae512125388d4b8ed8744d0856fbf1eb37958936e70e10b9",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

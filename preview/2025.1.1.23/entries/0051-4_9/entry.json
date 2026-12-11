@@ -1,0 +1,31 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "4.9",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    280,
+    281
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.9",
+  "entryKey": "0051-4_9",
+  "title": "In the Generate/Update a Word file action, if the output file has a configured dynamically-set category, but the process does not have an attachment category",
+  "plainTextOriginal": "• In the Generate/Update a Word file action, if the output file has a configured dynamically-set category, but the process does not have an attachment category\nsource defined, the category of the attachment will be saved in the database anyway – in ID#Name format. Previously, if no defined categories existed, the attachment was saved with an empty category.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "80e0fe85f000b50c045b461ec7aefe0330fcd838b535426dab0857045ade8971",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15,
+    16
+  ]
+}

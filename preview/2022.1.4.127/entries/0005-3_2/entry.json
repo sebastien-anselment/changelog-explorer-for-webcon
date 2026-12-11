@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.127",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "3.2",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    117
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0005-3_2",
+  "title": "Unified how saving attachments to custom categories works using Download an attachment from a list and Generate a PDF file actions. The action will be able to match a category…",
+  "plainTextOriginal": "• Unified how saving attachments to custom categories works using Download an attachment from a list and Generate a PDF file actions. The action will be able to match a category from a data source based on a given phrase in ID or ID#Name format. If no match is found, the attachment will be added to a new custom category with the entered phrase as its name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "185c9248b2d6410b9d652824bd68b0c4e405899d47dbf2f52f0238f55434bfff",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

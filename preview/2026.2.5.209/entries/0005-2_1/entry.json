@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    17
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0005-2_1",
+  "title": "The following package has been removed: - OpenTelemetry.AutoInstrumentation, and the following package has been updated: - OpenTelemetry to version 1.18 in Portal, due to the…",
+  "plainTextOriginal": "• The following package has been removed: - OpenTelemetry.AutoInstrumentation, and the following package has been updated: - OpenTelemetry to version 1.18 in Portal, due to the vulnerability patch: - CVE-2026-81192, CWE-426 - https://security.snyk.io/vuln/SNYK-DOTNET- OPENTELEMETRYRESOURCESHOST-19651704.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c70c29d42d925a43f2d85351507aad70dfde3ded3af928282423d1ec3e9b3ab4",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=8ba438b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0057-5_5",
+  "title": "Fixed an issue causing problems with refreshing the form field list in sub-workflow settings. If a process included two workflows, the issue occurred after adding a new step…",
+  "plainTextOriginal": "• Fixed an issue causing problems with refreshing the form field list in sub-workflow settings. If a process included two workflows, the issue occurred after adding a new step following the transition from one workflow to the other.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d44ec8133aeff762c01c86fe519a1eabf5e0ff48782e93cdf277cbaa6e56f0c1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

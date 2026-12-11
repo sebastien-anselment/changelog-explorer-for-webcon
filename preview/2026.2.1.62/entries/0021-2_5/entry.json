@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    77
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0021-2_5",
+  "title": "Fixed a security vulnerability (HTML Injection) that allowed the injection of HTML code in the report coloring definitions and other report configuration areas.",
+  "plainTextOriginal": "• Fixed a security vulnerability (HTML Injection) that allowed the injection of HTML code in the report coloring definitions and other report configuration areas.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "78d76c2e8aa1252e614c70a7298644c187551d76d06b47ea59d5d1062aff0ba8",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

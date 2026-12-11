@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.3.107",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.6",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    180
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0029-6_6",
+  "title": "Corrected the generation of connection strings for Oracle data sources in the SDK by using the OracleConnectionStringProvider instead of the generic SQL Server logic, which…",
+  "plainTextOriginal": "• Corrected the generation of connection strings for Oracle data sources in the SDK by using the OracleConnectionStringProvider instead of the generic SQL Server logic, which removed the passing of the unsupported Integrated Security parameter to Oracle.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a2185e75911b4abdb5ec9a48ee9ff994df03c852019f6e263dab867efd4972cd",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/393?q=34eba1e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.404",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Important information",
+  "section": "3.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    21
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0006-3_1",
+  "title": "How currency exchange rates are loaded from NBP (National Bank of Poland) has been changed. The exchange rates table will no longer be loaded based on the file interface but via…",
+  "plainTextOriginal": "• How currency exchange rates are loaded from NBP (National Bank of Poland) has been changed. The exchange rates table will no longer be loaded based on the file interface but via REST API https://api.nbp.pl/en.html. The exchange rates will still be stored in the database in the same format and will maintain backward compatibility. Because not all tables are published every single day (each type has its own schedule), information about a certain table not being published on the given day will be logged when loading the exchange rates (this will not result in an error).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9a9aecc6008fd72b756c3912aef734aec914d4f8de97ebc7ccde9c14253d4a7c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.2",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    53
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0016-4_2",
+  "title": "Added the ability to select the AI model used by the Process Builder feature (AI- assisted process design) available in Designer Desk. The model can be selected using the AI…",
+  "plainTextOriginal": "• Added the ability to select the AI model used by the Process Builder feature (AI- assisted process design) available in Designer Desk. The model can be selected using the AI Process Builder Model list (System settings › Global parameters › AI Models Configuration). The options for selecting the model used by AI Concierge (AI Concierge Model) and the model used for interface translations (AI Translation Model) have also been moved to the AI Models Configuration window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8d17fa81bec35c2a05e4d41ecdd0385476f65109782eb5590223cc5d1c3a8438",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=ff8a2d0",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

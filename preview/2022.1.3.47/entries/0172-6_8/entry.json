@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.8",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    234
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0172-6_8",
+  "title": "An error occurred in BPS internal view data sources that required the user to save the configuration to resolve it - these problematic data sources will now have an asterisk next…",
+  "plainTextOriginal": "• An error occurred in BPS internal view data sources that required the user to save the configuration to resolve it - these problematic data sources will now have an asterisk next to them to prompt the user to save them.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "04364622603267fc6d7919800d069dd741404c2e004358e5f76f50ce61dcfec3",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

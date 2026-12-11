@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0037-6_4",
+  "title": "Fixed a bug that prevented the transfer of filter values between environments using the export/import mechanism. The bug was caused by the incorrect saving of filter…",
+  "plainTextOriginal": "• Fixed a bug that prevented the transfer of filter values between environments using the export/import mechanism. The bug was caused by the incorrect saving of filter configurations, where tags were omitted.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f0064d5dea3335a1933d1f7f8e0bf183a7aec27a647b606671f87bbfc863030e",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

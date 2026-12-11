@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.7",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    93
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0114-5_7",
+  "title": "Updated the integration with the License Activation Service when retrieving a token from AIProxy to use a new POST endpoint, and added sending information about the current token…",
+  "plainTextOriginal": "• Updated the integration with the License Activation Service when retrieving a token from AIProxy to use a new POST endpoint, and added sending information about the current token usage.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "760c33640cd515fe086a05bd62fbec64461f4c32dc4ae170003844a5b43b5bab",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    23
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.231",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    52
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0027-5_2",
+  "title": "Fixed a bug that, during OCR verification, allowed changing the value of a form field whose editing was blocked by a Form rule with DISABLE function.",
+  "plainTextOriginal": "• Fixed a bug that, during OCR verification, allowed changing the value of a form field whose editing was blocked by a Form rule with DISABLE function.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "300f13ab8fbc0785eaed0c3a9a8d59fde72491b4a196459554e666544f9c03b2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

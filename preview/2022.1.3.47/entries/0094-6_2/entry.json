@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    228
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0094-6_2",
+  "title": "Fixed an issue in the Search Structure report when the Choice field type form field was used in the structure definition. The total number of elements at the selected structure…",
+  "plainTextOriginal": "• Fixed an issue in the Search Structure report when the Choice field type form field was used in the structure definition. The total number of elements at the selected structure level and the total number of available pages are now correctly returned.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "12855ced39cd9cfaee5912f866fd75275e76dc7955d5a9adc38824578806e654",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

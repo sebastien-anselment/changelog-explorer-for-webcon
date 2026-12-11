@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    340
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0375-6_7",
+  "title": "Fixed an error that occurred when changing the data source type for a Choice field. The problem was due to the failure to change the form field settings in Advanced…",
+  "plainTextOriginal": "• Fixed an error that occurred when changing the data source type for a Choice field. The problem was due to the failure to change the form field settings in Advanced configuration, as required for the new type of data source. The following changes have been made: - added a mechanism to check whether the columns of the new cache data source are consistent with the form field configuration. If they are not, the user will receive a message: \"The chosen data source contains a different set of columns than those configured in the form field. Please reconfigure the form field to use the updated data source.\" - disabled the option to save a Choice field with the above incompatibility. When attempting to save such a form field, the user will receive a message as above, additionally preceded by the phrase: \"Required configuration of the form field: [Form field name]\" This validation mechanism will work only for sources whose columns are available in the cache. Otherwise, validation will not occur.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f2b8af1e91001fd1c0ac64f0aaf981a475475b4a77ce258d2b672edf57f23ab9",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

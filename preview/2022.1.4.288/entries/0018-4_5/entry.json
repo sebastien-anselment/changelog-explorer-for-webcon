@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.288",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    65
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0018-4_5",
+  "title": "The configuration of Invoke SOAP Web service actions will now display parameters that are an enum within a table of complex types. Additionally, unsupported parameter types (i.e.…",
+  "plainTextOriginal": "• The configuration of Invoke SOAP Web service actions will now display parameters that are an enum within a table of complex types. Additionally, unsupported parameter types (i.e. table of tables or complex types within a table of complex types) will be shown in the configuration if they have configured mapping.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2cf7cc371112005481c0426799eb3fa65cb1ccf0ac9df7110557ddbbb3510870",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

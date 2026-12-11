@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.5",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    210
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0052-4_5",
+  "title": "Changed the behavior of the system step Waiting for sub-workflows. The path transition in the parent workflow, after all sub-workflows are completed, is now executed…",
+  "plainTextOriginal": "• Changed the behavior of the system step Waiting for sub-workflows. The path transition in the parent workflow, after all sub-workflows are completed, is now executed asynchronously by the system account (using a mechanism analogous to a Timer) on the Service account with a retry mechanism (5 attempts). It is no longer performed by the user completing the sub-workflow. As a result, no license check is carried out, and the modifying user is recorded as the system account. This eliminates the issue of blocked transitions when the user who moved the parent workflow into the waiting step does not have a license or sufficient permissions. The parent workflow path transition by the user completing sub-workflows can alternatively be reproduced using the workflow move action. Additionally, the license error message has been extended to include the user’s login, making error diagnosis easier.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "29435da8b0c5218bec387e740d6b9dda5e8796c2f43251c6fa22774f12c771ad",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

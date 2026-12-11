@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    265
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0392-6_10",
+  "title": "Fixed an issue that caused inconsistent search results in reports based on the SearchIndex (Solr) data source. The error occurred when searching the report using text fields…",
+  "plainTextOriginal": "• Fixed an issue that caused inconsistent search results in reports based on the SearchIndex (Solr) data source. The error occurred when searching the report using text fields (Search panel → Search options → Text field) and the query included a space character.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1ba9687f2e6489c0ce0bf1b3bf58fd7aacd075efba7dd4900711d0e4ddbc230a",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    68
+  ]
+}

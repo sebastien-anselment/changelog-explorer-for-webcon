@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    265
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.12",
+  "entryKey": "0071-6_12",
+  "title": "Fixed an issue with the API endpoint, /api/data/{ver}/admin/groups. It will no longer require additional permissions for the API account. Each of the required scopes will suffice…",
+  "plainTextOriginal": "• Fixed an issue with the API endpoint, /api/data/{ver}/admin/groups. It will no longer require additional permissions for the API account. Each of the required scopes will suffice to load all groups.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c7d6e84e5f6001952c30e6747461339d4c4fc59b15e7d48b21132e44c3bc8e57",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.131",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    79
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0014-4_2",
+  "title": "Changed the behavior of the Selected person and their subordinates in the vacation schedule. After the change, selecting a person and their subordinates in the configuration is…",
+  "plainTextOriginal": "• Changed the behavior of the Selected person and their subordinates in the vacation schedule. After the change, selecting a person and their subordinates in the configuration is similar to selecting only the person. The list of subordinates is expanded by clicking the \"+\" button. To view only selected subordinates, use the Selected persons option.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "72b98a7a67ba23b3f05de73cde44810f61320eac3a6983eb474ca305a726bed2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

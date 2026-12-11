@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    193
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0021-3_3",
+  "title": "The functioning of Item list columns was brought in line with other form fields. The Target field option in Item list choice columns will work identically to the Target field…",
+  "plainTextOriginal": "• The functioning of Item list columns was brought in line with other form fields. The Target field option in Item list choice columns will work identically to the Target field option found in regular choice fields. Additionally, the order in which Default values are set will now follow the order of the form fields on the form - in older versions, item list default values were set at the end.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7bc3495aefda91397b860b0dde41b4ecc205de5cbb88fac895e8b92da0483164",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

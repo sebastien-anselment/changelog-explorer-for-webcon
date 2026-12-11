@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 16,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0019-2_2",
+  "title": "Removed the READ_EXTERNAL_STORAGE and WRITE_EXTERNAL_STORAGE permissions from the mobile application for Android devices.",
+  "plainTextOriginal": "• Removed the READ_EXTERNAL_STORAGE and WRITE_EXTERNAL_STORAGE permissions from the mobile application for Android devices.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a1cd1cb1b60973913bb8e41f550b2c09593a6d5c1735e183a4f8cce88db857a9",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=c1de8ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

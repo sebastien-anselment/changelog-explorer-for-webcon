@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0041-3_3",
+  "title": "Disabled the preview of MS Excel files directly on a form. Currently, when attempting to preview the contents of a file (clicking on the file icon), it will be downloaded locally…",
+  "plainTextOriginal": "• Disabled the preview of MS Excel files directly on a form. Currently, when attempting to preview the contents of a file (clicking on the file icon), it will be downloaded locally to disk.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "05fb06ae7b3d809ca88b71b4cf9e0d5f834e337440d54af9e57a4a4f030e7596",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

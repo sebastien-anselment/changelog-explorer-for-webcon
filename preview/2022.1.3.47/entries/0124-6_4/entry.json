@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    231
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0124-6_4",
+  "title": "Optimized the query for getting the instance ID in the process context for WEBCON BPS Designer Studio. The query is used when e.g. editing a rule or expression.",
+  "plainTextOriginal": "• Optimized the query for getting the instance ID in the process context for WEBCON BPS Designer Studio. The query is used when e.g. editing a rule or expression.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "636198335a07123f3b729af62cbdbb9f0df57dc80ab4603daf3f25d2dd1b9123",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

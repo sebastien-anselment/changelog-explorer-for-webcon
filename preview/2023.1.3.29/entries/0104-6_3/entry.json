@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    159
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0104-6_3",
+  "title": "Fixed a bug that caused an error message to be displayed when trying to edit a workflow instance attachment in Mozilla Firefox.",
+  "plainTextOriginal": "• Fixed a bug that caused an error message to be displayed when trying to edit a workflow instance attachment in Mozilla Firefox.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ee454c883a2012839a58c79af1e0c130128f505c276c0d645ede93fe4de1cfd4",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

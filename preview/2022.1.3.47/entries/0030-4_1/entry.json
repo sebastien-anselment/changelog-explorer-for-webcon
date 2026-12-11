@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Security fixes",
+  "section": "4.1",
+  "sectionTitle": "Security fixes",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    196
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0030-4_1",
+  "title": "Upgrade of System.Text.RegularExpressions to version (4.3.1) due to vulnerabilities: CVE-2019-0820 and CWE-400 https://snyk.io/vuln/SNYK-DOTNET-SYSTEMTEXTREGULAREXPRESSIONS-174708",
+  "plainTextOriginal": "• Upgrade of System.Text.RegularExpressions to version (4.3.1) due to vulnerabilities: CVE-2019-0820 and CWE-400 https://snyk.io/vuln/SNYK-DOTNET-SYSTEMTEXTREGULAREXPRESSIONS-174708",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b462c58b48846fccb4048d6578637e5c20c99e94155b11114c241483916dea22",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

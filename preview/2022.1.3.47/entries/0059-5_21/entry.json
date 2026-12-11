@@ -1,0 +1,47 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Actions on a step in the workflow designer of Designer Desk",
+  "section": "5.21",
+  "sectionTitle": "Actions on a step in the workflow designer of Designer Desk",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    222
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.21",
+  "entryKey": "0059-5_21",
+  "title": "WEBCON BPS Designer Desk has been enhanced with a new feature related to workflow design. It is now possible in the Designer tab to add actions on the input and output of a step…",
+  "plainTextOriginal": "WEBCON BPS Designer Desk has been enhanced with a new feature related to workflow design. It is now possible in the Designer tab to add actions on the input and output of a step, regardless of its type.\nTo add an Action, drag and drop it onto the selected step from the right or left side.\nOnce the action has been added, a cogwheel icon appears on the step and the Properties window automatically opens, which needs to be filled out.\nAction configuration information will be available in the documentation generated for the prototype.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 222,
+      "bbox": [
+        129.82000732421875,
+        189.84002685546875,
+        510.6199951171875,
+        449.30999755859375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 222,
+      "bbox": [
+        129.67999267578125,
+        509.8599853515625,
+        510.9599914550781,
+        727.1099853515625
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "47cb67bc2414db79ea18240c3654e15ad1c1b2a32676dc358c7f0e8916df8d8a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,42 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New Business rule functions",
+  "section": "5.7",
+  "sectionTitle": "New Business rule functions",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    292,
+    293
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0066-5_7",
+  "title": "Two new items have been added to the list of functions for Business rules: PICTURE and GET PHOTO GEOLOCATION. The functions are available in the expression editor in the Files…",
+  "plainTextOriginal": "Two new items have been added to the list of functions for Business rules: PICTURE and GET PHOTO GEOLOCATION. The functions are available in the expression editor in the Files group (previously known as Attachments).\nPICTURE\nThe function is used to load images (in .png, .jpg, .jpeg format, among others) and save them, for example, as Business rule defaults. The maximum size of a single file is 512 KB and it is saved in Base64 format after loading.\nGET PHOTO GEOLOCATION\nThe function is used to retrieve a geographic location based on the metadata of an image file. The data is retrieved by specifying an attachment ID (or multiple IDs separated by semicolons) or by using the GET ATTACHMENTS or PICTURE functions. The GET PHOTO GEOLOCATION function returns a text value containing latitude and longitude separated by a comma. If there are multiple values, the pairs of values are separated by semicolons. If none of the images contain geographic location metadata, an EMPTY value is returned.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 292,
+      "bbox": [
+        235.97500610351562,
+        471.6419677734375,
+        404.32501220703125,
+        725.5560302734375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "87212357082649da609b68ad47b2c5f177b79b82f8ad11dc5c44d6aeb07e986b",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    27,
+    28
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 27,
+  "pages": [
+    243
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0164-6_2",
+  "title": "Fixed an issue where the clickable area of the Start button extended below the button itself. As a result, clicking below the button would start the workflow instance but would…",
+  "plainTextOriginal": "• Fixed an issue where the clickable area of the Start button extended below the button itself. As a result, clicking below the button would start the workflow instance but would not close the Start instance window containing the button.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9048fc51ad9a9ba947bcedf36d958ad6ab3feabb777eaa0ac13f03f6028270c9",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

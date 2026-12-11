@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.12",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    234
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0101-5_12",
+  "title": "The application selection menu now allows simultaneous searching by text and navigation through the application list via arrow keys. Previously, when the cursor was focused in…",
+  "plainTextOriginal": "• The application selection menu now allows simultaneous searching by text and navigation through the application list via arrow keys. Previously, when the cursor was focused in the \"Search applications...\" search field, the Tab key was required to enable arrow key navigation; now, simultaneous typing and arrow key navigation are possible.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3d1dfa1560325e479649d72b2be4c5d0ad83d00d892872496993d4633c93bb11",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    37
+  ]
+}

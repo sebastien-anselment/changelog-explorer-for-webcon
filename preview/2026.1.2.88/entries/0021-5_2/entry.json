@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.2.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    192
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0021-5_2",
+  "title": "Fixed a bug that occurred when attempting to change the value of a Choice field operating in Dropdown mode within an instance belonging to a parent workflow using the Change…",
+  "plainTextOriginal": "• Fixed a bug that occurred when attempting to change the value of a Choice field operating in Dropdown mode within an instance belonging to a parent workflow using the Change value of single field action. The bug occurred only when the action was triggered by a Timer.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ab958eca756d0f679d1485824e1ae74bbb97456b9a2856cbe5012691c90d7c4e",
+  "releaseDate": "2025-12-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/389?q=18b1aa1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

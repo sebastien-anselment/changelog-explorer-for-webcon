@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "2.5",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    244
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0005-2_5",
+  "title": "Extended the logged information range when a file in HotFolder is blocked by another process. Currently, the log will contain the path to the file as well as the name and PID of…",
+  "plainTextOriginal": "• Extended the logged information range when a file in HotFolder is blocked by another process. Currently, the log will contain the path to the file as well as the name and PID of the process blocking the file. • Changed the frequency of calculating and marking overdue tasks by the WebCon Workflow Service. Currently, overdue tasks are checked cyclically every 30 minutes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3de4b8c258a580f34d29a0ed894c1881ca6d286deebd9ccb01bf81abec9307ff",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.223",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "2.7",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    84
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.7",
+  "entryKey": "0030-2_7",
+  "title": "Unified the Keyboard type on mobile devices with iOS and Android – the text keyboard with a space key will now appear on both systems when filling in text fields.",
+  "plainTextOriginal": "• Unified the Keyboard type on mobile devices with iOS and Android – the text keyboard with a space key will now appear on both systems when filling in text fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2efaa66aef61672882844c7fbc4a7e0dbd870acc9ce51ddc14407a80a74834b0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

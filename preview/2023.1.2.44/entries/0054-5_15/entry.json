@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Service",
+  "section": "5.15",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    218
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.15",
+  "entryKey": "0054-5_15",
+  "title": "In the configuration of HotMailBoxes, in the Additional attachments section, it is now possible to match attachments using MS-DOS search. This searching mode has also been added…",
+  "plainTextOriginal": "• In the configuration of HotMailBoxes, in the Additional attachments section, it is now possible to match attachments using MS-DOS search. This searching mode has also been added to the configuration of HotFolders. ? replaces any single character * replaces any string of characters | works as \"or\", matching the expression before or after the character, e.g. *.pdf | *.docx.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "91c6e4df0faac286e90236c5e4135bb6ba06376793609c133a0aa2c9c7a53cc5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.404",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    23
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0015-5_4",
+  "title": "Fixed a bug that prevented saving the MailApproval configuration if only the BPS Service value was changed. If other parameters in the configuration were modified, saving was…",
+  "plainTextOriginal": "• Fixed a bug that prevented saving the MailApproval configuration if only the BPS Service value was changed. If other parameters in the configuration were modified, saving was always successful.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b12eb8a29f326356137050b8c3cd6ed4a2267c3dd7648a9cd36c57beb2001741",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

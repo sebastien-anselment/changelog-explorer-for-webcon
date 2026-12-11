@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    252
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0018-3_1",
+  "title": "To ensure greater efficiency, two separate data tables are introduced to store active and historical tasks. Only historical tasks are now stored in the former WFElementTasks…",
+  "plainTextOriginal": "• To ensure greater efficiency, two separate data tables are introduced to store active and historical tasks. Only historical tasks are now stored in the former WFElementTasks table (that used to store all tasks) and its name is changed to HistoryTasks. Active tasks are transferred to a newly created ActiveTasks table.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6ce21e0351f12112e7d43ee1a5399df43f02c6b984709a9b314e7ac60dcb4550",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

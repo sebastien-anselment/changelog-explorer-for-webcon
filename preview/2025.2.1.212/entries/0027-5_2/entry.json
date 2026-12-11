@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    120
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0027-5_2",
+  "title": "Fixed a bug occurring when clicking the New button within the Dictionaries report context. The bug appeared when the report configuration lacked required parameters. Currently…",
+  "plainTextOriginal": "• Fixed a bug occurring when clicking the New button within the Dictionaries report context. The bug appeared when the report configuration lacked required parameters. Currently, previous system behavior was restrored. As a result, it is no longer required to specify individual elements, such as Process, Form type, or Workflow, in the Instance strat buttons section (the View tab of the report configuration window). Now, when such an element is missing in the configuration, a window is displayed on clicking the New button which allows users to select it.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "344e646b7f116d64d961caef4ef32f0308d392cc95709d67606e5d20ea0bac29",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "3.5",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    51
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0011-3_5",
+  "title": "Enhanced the Kestrel port configuration during new installation and environment upgrade. A Kestrel node with a randomly selected port is now added to the Portal appsettings file…",
+  "plainTextOriginal": "• Enhanced the Kestrel port configuration during new installation and environment upgrade. A Kestrel node with a randomly selected port is now added to the Portal appsettings file, preventing conflicts with other services using the same port.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fd2863cdda12aa73256918c091d1e4f2a62f9ec30024bc932486d0e07e781327",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=ff8a2d0",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

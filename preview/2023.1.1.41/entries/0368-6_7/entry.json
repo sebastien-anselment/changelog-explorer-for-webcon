@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    339
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0368-6_7",
+  "title": "Fixed an issue caused by using a column alias containing a space in Oracle database data source definitions. In such cases, the alias containing a space will be placed in…",
+  "plainTextOriginal": "• Fixed an issue caused by using a column alias containing a space in Oracle database data source definitions. In such cases, the alias containing a space will be placed in quotation marks in the final query (similarly as with MSSQL databases where they are placed in square brackets).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4ab00b656607b6f24a4d95fb23e7f26d2fcfe8e73c7a5f493488bf97c418b109",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    174
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0240-6_4",
+  "title": "Improved the performance of the SQL COMMAND function when the Return values from all rows option is selected and the Returned value type is Date, Decimal, Boolean (Yes/No). After…",
+  "plainTextOriginal": "• Improved the performance of the SQL COMMAND function when the Return values from all rows option is selected and the Returned value type is Date, Decimal, Boolean (Yes/No). After the fix, the values of all database rows are returned, not only the first one.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a21fbecf50a32ab3233ed963582dbc21a341f89b1c123d4a37c24d150ce8ffd7",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    61
+  ]
+}

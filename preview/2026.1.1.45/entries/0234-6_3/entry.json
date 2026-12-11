@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    249
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0234-6_3",
+  "title": "Fixed incorrect display of views in the Report form field. Previously, the displayed views could originate from another report in the application. These changes ensure that the…",
+  "plainTextOriginal": "• Fixed incorrect display of views in the Report form field. Previously, the displayed views could originate from another report in the application. These changes ensure that the list of views is now correctly retrieved according to the configuration of the given form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "36a9503e288c0b4917f61da8d6c9b215563dec1d8a2aab25b8f418a6c15d6188",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    52
+  ]
+}

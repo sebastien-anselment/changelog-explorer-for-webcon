@@ -1,0 +1,59 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New actions on the Item list",
+  "section": "5.10",
+  "sectionTitle": "New actions on the Item list",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    144,
+    145,
+    146
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.10",
+  "entryKey": "0033-5_10",
+  "title": "New actions have been added to the list of actions that allow users to perform additional operations on the Item list. As part of this modification, the Change item list values…",
+  "plainTextOriginal": "New actions have been added to the list of actions that allow users to perform additional operations on the Item list. As part of this modification, the Change item list values action has also been updated. All of the actions listed below are available in the Form group and can be triggered:\n On entry,  On exit,  On timeout,  On browser opening (except for the Update item list value action),  Under a Menu button,  On path,  Upon instance saving.\nUpdate item list values\nThis is an updated version of the previous Change item list values action that allows users to more clearly and flexibly specify the type of change to values in the Item list. The action configuration window in Designer Studio has been modified – the Change type section now contains the following three options to choose from:\n Update existing rows – updates values in the Item list rows whose data source and Item list identifiers provided in the Unique value mapping field are matching.\n Add new rows from the data source – adds rows to Item list that exist in the data source, but are not available in the Item list. The rows to be added are identified on the basis of unique values provided in the Unique value mapping field.\n Remove rows that don’t exist in the data source – removes the rows that are not found in the data source from the Item list. The rows are identified on the basis of unique values specified in the Unique value mapping field.\nAt least one of the above options must be selected for the action to be executed. Depending on the type of changes made to the item list, the action log displays data on the number of rows updated, added, or removed.\nReplace item list\nThis action works in the same way as the previous Change item list values action in the Replace values mode. This means that executing this action will result in removing all rows of the Item list and replacing them with new ones with the specified values in the selected columns. Unlike the Update item list values action, the configuration window for this action does not have a section dedicated to Unique value mapping. The action log displays information about the number of rows added or removed.\nClear item list\nThis action removes all rows from the Item list that the user has specified in the configuration. The action also removes rows that are not visible to the user in approval mode. This action is not available from the global automation level.\nRemove an item list row\nThe action, as the only one described here, is available only in the context of the For each operator, where the defined Collection type is Item list. The action's operation is limited to removing the current Item list row, so there is no configuration window available for it. It is possible to create action patterns based on it. The action log in Admin mode shows exactly which Item list row has been removed.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 145,
+      "bbox": [
+        118.27799987792969,
+        76.75,
+        525.0780029296875,
+        357.5500183105469
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 145,
+      "bbox": [
+        116.1500015258789,
+        489.26898193359375,
+        523.6700439453125,
+        712.468994140625
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 146,
+      "bbox": [
+        177.60000610351562,
+        132.38800048828125,
+        462.7200012207031,
+        197.9080047607422
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "abff5e03707850c528885322de53cd2c476d2d9976226739c56a032e2610dc06",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

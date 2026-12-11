@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    316
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.12",
+  "entryKey": "0233-6_12",
+  "title": "Fixed a bug that occurred when attempting to retrieve data through the OData protocol. The issue arose when the process included configured performance indicators.",
+  "plainTextOriginal": "• Fixed a bug that occurred when attempting to retrieve data through the OData protocol. The issue arose when the process included configured performance indicators.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4a20cfd5dc77bffd1f04301c6d0c0c67eb39a59934aa53510aced09bc499b1f1",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    51
+  ]
+}

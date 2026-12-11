@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    130
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0031-6_1",
+  "title": "Fixed a script bug that caused the WEBCON platform update to stop. The issue occurred when none of the languages in the TranslateLanguages table was assigned to the default…",
+  "plainTextOriginal": "• Fixed a script bug that caused the WEBCON platform update to stop. The issue occurred when none of the languages in the TranslateLanguages table was assigned to the default supported language codes (EN, DE, ES, FR, IT, PL, RO, RU).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6b6930eb77998b9e7acb2dff8fedaea225fbc15df7feb20a2b2e67d04ef1d2c5",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=6501d3e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

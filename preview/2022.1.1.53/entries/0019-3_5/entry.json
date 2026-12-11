@@ -1,0 +1,48 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "The ability to choose the substitution type",
+  "section": "3.5",
+  "sectionTitle": "The ability to choose the substitution type",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    299,
+    300
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0019-3_5",
+  "title": "When creating a new substitution, you can choose the substitution type:",
+  "plainTextOriginal": "When creating a new substitution, you can choose the substitution type:\n• Task delegation substitution (auto task delegation mode) – selecting this option causes that a task for the substitute is also generated for each task of the replaced person. This is the default option. The functionality of the task delegation substitutions has not been changed in relation to the functionality of the previous versions of the system. • Working on behalf of substituted person with full access – selecting this option gives the substitute full privileges to the indicated applications/processes.\nThe ability to choose multiple applications and processes when creating a substitution\nDepending on the substitution type, a list will show processes with the “Allow to work on behalf of another user” / ”Use automatic task delegation” option selected.\nA user can indicate all or selected applications/processes for which the substitution is to be created.\nThe “Selected” option:\n• Selecting an application, all child processes will be selected • Selecting one process does not select an application (access to the process without access to the application) • Deselecting all processes in an application deselects parent application • If the same process is available in several applications – selecting/deselecting this process will take place in all applications where the process is visible",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 299,
+      "bbox": [
+        135.07000732421875,
+        646.5609741210938,
+        505.07000732421875,
+        760.4110107421875
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 300,
+      "bbox": [
+        137.1999969482422,
+        382.41998291015625,
+        503.45001220703125,
+        621.5699462890625
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1180d2f3bdd27a9fad6e788a971b93d7616239948fd6f89ef251aee0c8fae1f1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

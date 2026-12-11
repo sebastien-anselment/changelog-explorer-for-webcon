@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    121
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0040-5_4",
+  "title": "Fixed an issue preventing access to Item list column variables within the Expression editor variable library. The problem occurred when opening the editor from the Acceptance tab…",
+  "plainTextOriginal": "• Fixed an issue preventing access to Item list column variables within the Expression editor variable library. The problem occurred when opening the editor from the Acceptance tab (configuration window for the step › Forms › Main Form › Item list button in form view).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "aca655634c5d0cbd68ba920fccf322ab2cfb61f5965e97373ea07e40184a4f37",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=9386b96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

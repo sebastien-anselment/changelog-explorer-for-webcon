@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.155",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "3.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    112
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.9",
+  "entryKey": "0033-3_9",
+  "title": "Fixed an issue with BPS user synchronization in cases where the installation was carried out on a local user. Defining the user in the context of which the synchronization should…",
+  "plainTextOriginal": "• Fixed an issue with BPS user synchronization in cases where the installation was carried out on a local user. Defining the user in the context of which the synchronization should be carried out after the installation caused an error.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d493b799013ad21f22e2a1ae5418d4ad9a707959983986b8142d2b36c89b45da",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

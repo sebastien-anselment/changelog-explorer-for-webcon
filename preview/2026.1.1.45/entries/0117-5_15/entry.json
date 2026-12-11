@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Mobile app",
+  "section": "5.15",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    237
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.15",
+  "entryKey": "0117-5_15",
+  "title": "The dialog window for the camera and QR code scanning in the mobile app will now be unified with the browser's window.",
+  "plainTextOriginal": "• The dialog window for the camera and QR code scanning in the mobile app will now be unified with the browser's window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7433be0f926070f40d9a551c72a8e049235d1ee520320c8e22e875ec46e570c4",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

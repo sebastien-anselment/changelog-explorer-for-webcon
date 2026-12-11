@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 41,
+  "pages": [
+    329
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0228-6_3",
+  "title": "Fixed an issue with the Multiple lines of text form field – the Rich Mode would sometime not activate when moving between the My Tasks view and the fullscreen form.",
+  "plainTextOriginal": "• Fixed an issue with the Multiple lines of text form field – the Rich Mode would sometime not activate when moving between the My Tasks view and the fullscreen form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ccea8d6f1fbaa97b7109728f6982c2462dfcff028e55c9730de65e16fe694864",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

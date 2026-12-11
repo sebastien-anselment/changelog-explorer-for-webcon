@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    168
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0206-6_7",
+  "title": "Optimized data retrieval from the BPS internal view data source narrowed down to Selected workflows and steps of the process when this data source is used in the Choice field…",
+  "plainTextOriginal": "• Optimized data retrieval from the BPS internal view data source narrowed down to Selected workflows and steps of the process when this data source is used in the Choice field configuration with a defined filter query.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4d9b127d258693d3c9fee34588bc7093bfd762dd3305540e3f056cd23d495484",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

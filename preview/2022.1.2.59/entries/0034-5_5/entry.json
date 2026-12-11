@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form fields",
+  "section": "5.5",
+  "sectionTitle": "Form fields",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    262
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0034-5_5",
+  "title": "For the HTML value, the encoding of test values retrieved from global constants has been improved. • Fixed an error when copying and pasting form fields in groups. • Fixed the…",
+  "plainTextOriginal": "• For the HTML value, the encoding of test values retrieved from global constants has been improved. • Fixed an error when copying and pasting form fields in groups. • Fixed the sorting in \"Data table\" form fields that contained a column defined as a hyperlink. In such cases, attempting to sort by any column other than the hyperlink would cause an error. • Fixed the vertical alignment of values in an item list - values in calculated columns and summary rows were displayed too high in relation to the rest of the item list row. • Fixed an error with data import from an Excel file to the item list. The error was that after importing data from the file, the default values of the columns were not set. After the change, default values in the item list columns will be recalculated after import. • Fixed an error with export values from the item list to an Excel file. When exporting text columns containing values with the \"#\" sign, these values were not exported. • For the \"Local attachments\" column of the Item list form field, the content of error messages when the related file is unavailable or deleted has been unified. • Fixed an incorrect cell coloring on the item list in the mode of coloring alternative rows. The error appeared when modifying cells - adding, deleting, and cloning. • Fixed an error when trying to create new rows on the item list on the form in preview mode (from the WEBCON BPS Designer Desk level - Field matrix). Until now, a user could add a row to the item list - for example, to test the operation of the rules. However, they received an error while trying to add more rows or perform an operation (such as cloning). After the change, the user will be able to add subsequent rows with the possibility of performing basic operations on them, such as deleting, cloning, and applying rules.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "81f76582d5d228b3e26b17a40acf2e080154d313ea4ff0c15cc287879b1db3e2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

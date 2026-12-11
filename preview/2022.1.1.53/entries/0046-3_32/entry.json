@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "REST API",
+  "section": "3.32",
+  "sectionTitle": "REST API",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    329
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.32",
+  "entryKey": "0046-3_32",
+  "title": "REST API version v4.0 has been added. Version v1.0 has been removed. Version 2.0 has been marked as obsolete. • The management of API accounts in the administration panel has…",
+  "plainTextOriginal": "• REST API version v4.0 has been added. Version v1.0 has been removed. Version 2.0 has been marked as obsolete. • The management of API accounts in the administration panel has been extended and organized. It is now possible to define settings related to OAuth2 authentication that can be used to connect to the public API. • The HttpMethodOverride parameter has been introduced. When set to 1 allows the X-HTTP-Method-Override header to be used in the REST API. The parameter is available in the GlobalParameters table of the system configuration database. • A new method /api/data/beta/db/{dbid}/elements/{id}/attachments/{attid}/stream has been added that allows to download an attachment as a stream. The method is available in REST API beta. • The REST API has been extended to manage substitutions. The following endpoints have been added for creating a substitution, getting substitutions, getting a specific substitution, updating a substitution, and deleting a substitution.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5dc1fafb90434b7cb5bace1df0ffe92aed3fb0455db7ec5a5b8cfc6faf6b2653",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

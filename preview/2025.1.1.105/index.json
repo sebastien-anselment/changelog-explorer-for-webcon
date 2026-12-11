@@ -1,0 +1,373 @@
+{
+  "build": "2025.1.1.105",
+  "source": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 18,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To upgrade to 2025 R1, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        232
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        232
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "A security feature has been introduced to prevent users without administrator privileges from performing the Generate an HTML printout action.",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        233
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-3_1",
+      "title": "Fixed a bug that occurred when updating environments from version 2023, which in some cases caused the update script to fail (7335). The problem was related to, among other…",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        234
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-3_1/content.html",
+      "json": "entries/0004-3_1/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-3_2",
+      "title": "Improved the display of Navigation menu elements when searching for and opening a workflow instance in an application for which the user does not have privileges.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        234
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-3_2/content.html",
+      "json": "entries/0005-3_2/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0006-3_2",
+      "title": "Fixed a bug where selecting additional Form types in the configuration of a dashboard-embedded report resulted in deleting its Calculated columns and clearing the applied filters.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        234
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-3_2/content.html",
+      "json": "entries/0006-3_2/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0007-3_3",
+      "title": "Fixed a bug where after renaming an attachment and trying to add another attachment with the same name as the first attachment before the change, a message would appear stating…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        234
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-3_3/content.html",
+      "json": "entries/0007-3_3/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0008-3_3",
+      "title": "Fixed an error that allowed attachments to be overwritten even when the Allow attachment editing option was disabled in the workflow configuration.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        234
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-3_3/content.html",
+      "json": "entries/0008-3_3/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0009-3_3",
+      "title": "Fixed a bug that resulted in incorrect coloring of a Chart form field if the Use data series color option was selected for the chart color in WEBCON BPS Designer Studio and…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        234
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-3_3/content.html",
+      "json": "entries/0009-3_3/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0010-3_4",
+      "title": "The scaling of the Exchange server connection test window in the HotMailBoxes configuration has been improved so that the Account field is always visible regardless of the screen…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.4",
+      "categoryNumber": "3",
+      "sectionNumber": "3.4",
+      "categoryOrder": 3,
+      "pages": [
+        234
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-3_4/content.html",
+      "json": "entries/0010-3_4/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0011-3_4",
+      "title": "Fixed an issue with Proxy connection handling to Exchange Online – Microsoft Graph.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.4",
+      "categoryNumber": "3",
+      "sectionNumber": "3.4",
+      "categoryOrder": 3,
+      "pages": [
+        234
+      ],
+      "imageCount": 0,
+      "html": "entries/0011-3_4/content.html",
+      "json": "entries/0011-3_4/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0012-3_4",
+      "title": "Fixed a bug that prevented application import due to incompatible IDs of navigation menu items in the source and target environments.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.4",
+      "categoryNumber": "3",
+      "sectionNumber": "3.4",
+      "categoryOrder": 3,
+      "pages": [
+        234
+      ],
+      "imageCount": 0,
+      "html": "entries/0012-3_4/content.html",
+      "json": "entries/0012-3_4/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0013-3_4",
+      "title": "Fixed a bug that prevented the generation of process documentation if the process contained a Choice list that was previously configured as a Choice field (Popup search window).",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.4",
+      "categoryNumber": "3",
+      "sectionNumber": "3.4",
+      "categoryOrder": 3,
+      "pages": [
+        234
+      ],
+      "imageCount": 0,
+      "html": "entries/0013-3_4/content.html",
+      "json": "entries/0013-3_4/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0014-3_5",
+      "title": "Improved Global automations to save defaults for actions that do not require user configuration (e.g. Send standard email, Finish editing a file using OneDrive).",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "3.5",
+      "categoryNumber": "3",
+      "sectionNumber": "3.5",
+      "categoryOrder": 3,
+      "pages": [
+        235
+      ],
+      "imageCount": 0,
+      "html": "entries/0014-3_5/content.html",
+      "json": "entries/0014-3_5/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0015-3_5",
+      "title": "Fixed a bug that prevented the Add attachment to another workflow instance action from being configured within Global automation.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "3.5",
+      "categoryNumber": "3",
+      "sectionNumber": "3.5",
+      "categoryOrder": 3,
+      "pages": [
+        235
+      ],
+      "imageCount": 0,
+      "html": "entries/0015-3_5/content.html",
+      "json": "entries/0015-3_5/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0016-3_6",
+      "title": "Updated the barcode recognition component to a version that supports operation within Docker containers. Fixed the bug-handling mechanism in the barcode recognition component.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "3.6",
+      "categoryNumber": "3",
+      "sectionNumber": "3.6",
+      "categoryOrder": 3,
+      "pages": [
+        235
+      ],
+      "imageCount": 0,
+      "html": "entries/0016-3_6/content.html",
+      "json": "entries/0016-3_6/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0017-3_6",
+      "title": "Optimized the memory usage of the WebCon Workflow Service when executing the Teach OCR AI action. Improved handling of memory shortage situations while the service is running.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "3.6",
+      "categoryNumber": "3",
+      "sectionNumber": "3.6",
+      "categoryOrder": 3,
+      "pages": [
+        235
+      ],
+      "imageCount": 0,
+      "html": "entries/0017-3_6/content.html",
+      "json": "entries/0017-3_6/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0018-3_6",
+      "title": "Improved behavior of the WEBCON BPS Workflow Service in case of HotMailBoxes failure. After the change, attachment files saved as a result of such a malfunction are automatically…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "3.6",
+      "categoryNumber": "3",
+      "sectionNumber": "3.6",
+      "categoryOrder": 3,
+      "pages": [
+        235
+      ],
+      "imageCount": 0,
+      "html": "entries/0018-3_6/content.html",
+      "json": "entries/0018-3_6/entry.json",
+      "releaseDate": "2025-02-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2025-02-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e1d9fe",
+  "changelogUrlType": "original"
+}

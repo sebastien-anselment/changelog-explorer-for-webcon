@@ -1,0 +1,47 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Changing the width of Item list and Data table columns",
+  "section": "5.11",
+  "sectionTitle": "Changing the width of Item list and Data table columns",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    300
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.11",
+  "entryKey": "0087-5_11",
+  "title": "Users can now dynamically change the width of Item list and Data table columns. To do so for a selected column, place the mouse cursor on the right side of its header – a…",
+  "plainTextOriginal": "Users can now dynamically change the width of Item list and Data table columns. To do so for a selected column, place the mouse cursor on the right side of its header – a vertical dash will appear there, which can be dragged to the left or right, decreasing or increasing, respectively, the column width.\nChanging the width of the selected column affects the width of all columns to the right of it – they are proportionally narrowed or widened. The width of the remaining columns (on the left) is effectively blocked, i.e. it is fixed.\nIf the change in width is significant and there is not enough space on the form, a horizontal scroll bar appears below Item list or Data table.\nThis feature is only available for non-mobile devices and works in both edit and read-only modes, but width changes made are not saved and reset when the form or browser window is refreshed.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 300,
+      "bbox": [
+        105.4000015258789,
+        318.3399658203125,
+        534.9500122070312,
+        368.28997802734375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 300,
+      "bbox": [
+        104.9000015258789,
+        475.8599853515625,
+        535.1099853515625,
+        530.9099731445312
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a115025af17393453fdfb54ca34d2ff1b9a4860504cf4988b34d375a161abd67",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

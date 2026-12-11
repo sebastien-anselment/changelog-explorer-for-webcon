@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    245
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0007-3_1",
+  "title": "The DEF_WFDynamicMode column has been removed from the WFDefinitions table. • Implemented a mechanism in the system installer that verifies the correctness of data stored in the…",
+  "plainTextOriginal": "• The DEF_WFDynamicMode column has been removed from the WFDefinitions table. • Implemented a mechanism in the system installer that verifies the correctness of data stored in the SEC_USERGUID column of the WFSecurities table. An update script has also been added to fix possible data inconsistencies. Values in the SEC_USERGUID column may be incorrect due to a system error. In some cases, this data state can cause the system to become unstable. When updating the system to the latest version, data will be verified. If data is inconsistent, the installer will display appropriate information with a proposal to run a repair script.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "42e6ccb6c5f1908923a4215d0cc171f27a352d516ded6880728fb277f8b5904e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

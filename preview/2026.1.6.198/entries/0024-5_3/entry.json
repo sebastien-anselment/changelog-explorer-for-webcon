@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    129
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0024-5_3",
+  "title": "Added the ability to configure a SharePoint Online connection in the SharePoint Site Collection settings window using OAuth 2.0 authentication (the Credentials field).…",
+  "plainTextOriginal": "• Added the ability to configure a SharePoint Online connection in the SharePoint Site Collection settings window using OAuth 2.0 authentication (the Credentials field). Configuring this authentication method requires specifying the tenant identifier (the Tenant ID field) and client identifier (the Client ID field), uploading a certificate from disk (the Certificate field), and then providing its password (the Certificate password field).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3c562a9c6d98fed5b6da82c76661732a51f5e7cb21345080fdb6f8a147076b31",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=6501d3e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

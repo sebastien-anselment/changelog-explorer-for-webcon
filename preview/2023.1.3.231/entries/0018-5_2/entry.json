@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.231",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    51
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0018-5_2",
+  "title": "Corrected the behavior of the Item list when changing the default value in one of its cells, which caused the entire list to be updated instead of the specified dependent fields.",
+  "plainTextOriginal": "• Corrected the behavior of the Item list when changing the default value in one of its cells, which caused the entire list to be updated instead of the specified dependent fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "96b382b5f16fd12db363fe84e0fcab4fa1b74663cfa546067373384c8a00b1fe",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

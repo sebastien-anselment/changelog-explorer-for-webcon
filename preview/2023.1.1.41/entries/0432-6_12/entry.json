@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    344
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.12",
+  "entryKey": "0432-6_12",
+  "title": "Fixed a bug where SDK plugin reference files were being skipped when exporting an application that used the plugin.",
+  "plainTextOriginal": "• Fixed a bug where SDK plugin reference files were being skipped when exporting an application that used the plugin.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "77bb41bc16350fef459c5e8b024694c83c2bf21898ccd248f37d75bc493d3627",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

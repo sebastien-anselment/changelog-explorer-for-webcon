@@ -1,0 +1,47 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New text editor in the “Multiple lines of text” form field",
+  "section": "3.13",
+  "sectionTitle": "New text editor in the “Multiple lines of text” form field",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    310
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.13",
+  "entryKey": "0027-3_13",
+  "title": "A new text editor has been added to the “Multiple lines of text” form field – the change applies to the “Formatted” mode. The new “Additional” option enables a number of extra…",
+  "plainTextOriginal": "A new text editor has been added to the “Multiple lines of text” form field – the change applies to the “Formatted” mode. The new “Additional” option enables a number of extra features for the form field control in rich mode such as creating tables, printing content, full-screen preview, and text search.\nThese additional features enhance the capabilities of the form field but should be treated as experimental. WEBCON reserves the right to change or disable these features without notice.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 310,
+      "bbox": [
+        104.9000015258789,
+        189.8399658203125,
+        512.8800048828125,
+        470.2599792480469
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 310,
+      "bbox": [
+        106.4000015258789,
+        567.3800048828125,
+        535.1099853515625,
+        633.9299926757812
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "30a7958855b60afa366721cd87bb7074d6deebca29b7a890303d666469c45f49",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

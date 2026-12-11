@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    110
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0027-6_2",
+  "title": "Fixed an issue with filtering on Reports when the data is filtered according to users. Sorting will be automatically enabled after selecting a person. After selecting multiple…",
+  "plainTextOriginal": "• Fixed an issue with filtering on Reports when the data is filtered according to users. Sorting will be automatically enabled after selecting a person. After selecting multiple people and deselecting them, they will not be displayed in an incorrect order, multiple times, or falsely selected.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b5cea1548b55360a3c9c2aa205d398d733a506ff2747cf01d8f21b1cfce8a68e",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

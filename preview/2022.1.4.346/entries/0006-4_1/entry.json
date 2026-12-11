@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.346",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    38
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0006-4_1",
+  "title": "Improved the script that adds the AutomationSessionExecutions table when migrating to a production environment. After the change, the migration will run correctly regardless of…",
+  "plainTextOriginal": "• Improved the script that adds the AutomationSessionExecutions table when migrating to a production environment. After the change, the migration will run correctly regardless of the installation size.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "20537dedcf676f6c20a12183d8b2daff6752821e064930c06641643e49414663",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

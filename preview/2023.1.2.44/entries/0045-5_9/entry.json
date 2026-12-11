@@ -1,0 +1,69 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Security code for public links",
+  "section": "5.9",
+  "sectionTitle": "Security code for public links",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    213,
+    214,
+    215
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0045-5_9",
+  "title": "Introduced securing public links with single-use security codes sent to the link recipient’s e-mail address. After opening a secured link to a shared instance, the user is…",
+  "plainTextOriginal": "Introduced securing public links with single-use security codes sent to the link recipient’s e-mail address. After opening a secured link to a shared instance, the user is required to confirm their identity by entering the aforementioned code in the field specified in the window. The code prevents unauthorized access to the shared instance by individuals who accidentally received the link to an instance or a task.\nEnabling the functionality in Designer Studio\nThe Public access section of the Settings tab (process configuration window) contains now a new checkbox Require identity verification (security code sent via email). Selecting the checkbox results in enabling the mechanism responsible for verifying identity of a recipient of a shared instance link.\nAuthorization mechanism operation\nOnce a secured link is opened, the system redirects the user to the Portal’s website and displays information about obligatory confirmation of identity by means of a single-use authorization code. The code is generated after hitting the Send an authorization code button and sent to the link recipient’s e-mail address. (The e-mail messages are sent in the language in which the window for entering authorization code in Portal was displayed.) A separate 6-digit code is generated for each shared instance and it remains valid for 5 minutes.\nThe limit of failed attempts\nIntroduced a limit for a number of unsuccessful attempts to enter an authorization code. After 20 failed attempts, the public link becomes inactive and the system displays information about its expiration. An administrator or the link creator can reactivate the link, which involves generation of a new authorization code. After entering the code and confirming the identity, the link is reactivated.\nIdentity verification interval\nAdded the section Security codes configuration for sharing workflow instances publicly (System settings → Global parameters → Security) which includes the User identity verification interval option. The option enables users to define the time after which the system requires again entering a newly generated authorization code. By default, this time is one hour.\nParallel operation\nA user can work simultaneously in several Internet browsers by entering separate authorization codes. They can work independently in browsers for an hour since entering the code.\nNew column in the active shares list\nThe list available in the Active shares node in the Admin panel has been expanded to include a new column Protection which shows the type of share. For shares that require authorization code, a key symbol is displayed. When the access is blocked, the key icon is replaced with a general prohibition symbol icon.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 213,
+      "bbox": [
+        164.32000732421875,
+        335.8900146484375,
+        476.32000732421875,
+        527.8900146484375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 214,
+      "bbox": [
+        151.57000732421875,
+        76.79998779296875,
+        489.07000732421875,
+        344.4999694824219
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 214,
+      "bbox": [
+        152.32000732421875,
+        522.8609619140625,
+        487.57000732421875,
+        756.1109619140625
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 215,
+      "bbox": [
+        104.9000015258789,
+        474.9599914550781,
+        519.6000366210938,
+        676.5799560546875
+      ]
+    }
+  ],
+  "imageCount": 4,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f5b437835f4d226ab2db8051c3f2eec86166909ca770316494dad2bc441f17b8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

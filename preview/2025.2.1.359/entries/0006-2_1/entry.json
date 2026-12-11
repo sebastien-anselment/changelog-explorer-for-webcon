@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.359",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    50
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0006-2_1",
+  "title": "The following components have been updated: - @xmldom/xmldom to version 0.8.13; - lodash to version 4.18.1; - uuid to version 14.0.0; due to the vulnerability patches…",
+  "plainTextOriginal": "• The following components have been updated: - @xmldom/xmldom to version 0.8.13; - lodash to version 4.18.1; - uuid to version 14.0.0; due to the vulnerability patches: - SNYK-JS-XMLDOMXMLDOM › @xmldom/xmldom@0.8.10; - SNYK-JS-LODASH › lodash@4.17.23 SNYK-JS-UUID › uuid@8.3.2.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "636a135af463c69c4cc769bad067e39c8b3ab408bdbe0de2b47a9ed64248379d",
+  "releaseDate": "2026-05-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/431?q=d43bb75",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

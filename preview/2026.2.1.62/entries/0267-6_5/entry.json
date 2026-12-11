@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    108
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0267-6_5",
+  "title": "Optimized the waiting time for barcode reading when the Number of starting pages to look for barcode parameter (in the Read a barcode action) was set to a value greater than 1.",
+  "plainTextOriginal": "• Optimized the waiting time for barcode reading when the Number of starting pages to look for barcode parameter (in the Read a barcode action) was set to a value greater than 1.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7b30a8deeeca3bb5dfbc973c8876a894025146b638a725bfc03d8adc863eb40c",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

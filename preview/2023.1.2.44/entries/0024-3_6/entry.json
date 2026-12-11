@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Rules",
+  "section": "3.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    200
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.6",
+  "entryKey": "0024-3_6",
+  "title": "Unified the handling of errors in Form rules in cases where they are used on form fields hidden with Business rules (the Visibility tab) or through the Field matrix. - For GET…",
+  "plainTextOriginal": "• Unified the handling of errors in Form rules in cases where they are used on form fields hidden with Business rules (the Visibility tab) or through the Field matrix. - For GET and SELECT VALUES functions, invisible fields will return \"EMPTY\". - For HAS ANY ROWS functions, invisible fields will return \"FALSE\". - For ITEM LIST COUNT functions, invisible fields will return \"0\". For each scenario mentioned above, a warning will be logged in the console, informing about the attempt to read values from a field that is not visible.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9257323ace1b7775f63597fb96c9a3d5280db5ea9cc4f9ac39ac28abf0c63d12",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

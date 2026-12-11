@@ -1,0 +1,31 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "4.7",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    212,
+    213
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0066-4_7",
+  "title": "Changed the behavior of the Invoke REST Web service action with a FORM – url-encoded request payload so that variable tags {{…}} are correctly",
+  "plainTextOriginal": "• Changed the behavior of the Invoke REST Web service action with a FORM – url-encoded request payload so that variable tags {{…}} are correctly\napplied in the mapping of both field names and their values. Previously, tags in field names were not properly resolved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a28091fea916c3a4ceddd34db4d7b3e33da83d8331a49964f050ec676786ecad",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15,
+    16
+  ]
+}

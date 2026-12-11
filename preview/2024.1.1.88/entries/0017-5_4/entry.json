@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Service",
+  "section": "5.4",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    109
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0017-5_4",
+  "title": "Implemented a mechanism to cancel long-running path transitions executed by the service. Currently, if the time limit specified in the Service operations timeout in seconds field…",
+  "plainTextOriginal": "• Implemented a mechanism to cancel long-running path transitions executed by the service. Currently, if the time limit specified in the Service operations timeout in seconds field (found in the Configuration tab of the service settings window) is exceeded, the path transition executed by the service is canceled. This operation also results in the cancellation of any actions that have been executed on the path or were scheduled to be executed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "480763a9cf298f3e97d383cee711561fbbe307b23151c57d0ff509aab2e07939",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

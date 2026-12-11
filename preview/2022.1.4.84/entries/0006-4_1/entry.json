@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.4.84",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Service",
+  "section": "4.1",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    136
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0006-4_1",
+  "title": "Added the ability to define a list of all error codes that will interrupt the user synchronization. All other error codes will not interrupt the user synchronization – it will be…",
+  "plainTextOriginal": "• Added the ability to define a list of all error codes that will interrupt the user synchronization. All other error codes will not interrupt the user synchronization – it will be completed, albeit with errors (information about them will be included in the log). Full list of error codes can be found here: https://learn.microsoft.com/en- US/windows/win32/debug/system-error-codes--8200-8999-",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 136,
+      "bbox": [
+        131.25,
+        257.291015625,
+        521.25,
+        556.541015625
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "125dc517359309b2ca53c7f27f4b70383f716822caaa346c351cef57aaa7dc90",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

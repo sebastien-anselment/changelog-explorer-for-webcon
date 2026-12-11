@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    314
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0217-6_10",
+  "title": "Fixed a bug that caused the execution of tasks assigned to the service modules to stop. The issue was due to missing information on the activity of the service thread for the…",
+  "plainTextOriginal": "• Fixed a bug that caused the execution of tasks assigned to the service modules to stop. The issue was due to missing information on the activity of the service thread for the \"Heartbeat\" mechanism in the service log table within the database.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f571cef5f2b659308eb53570b4ae6775a60037d49092291fe0a78f1ee8c8de71",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

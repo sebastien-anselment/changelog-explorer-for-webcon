@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.269",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "5.9",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    37
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0039-5_9",
+  "title": "Fixed a bug that caused incorrect tag replacement in the context of an Item list row. This issue affected tags transferred within the SDK add-in source configuration.",
+  "plainTextOriginal": "• Fixed a bug that caused incorrect tag replacement in the context of an Item list row. This issue affected tags transferred within the SDK add-in source configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8b476d87bf1e4681c8c5b0a1c3f1735804e677344a62491b0b96fe014a85f7ca",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

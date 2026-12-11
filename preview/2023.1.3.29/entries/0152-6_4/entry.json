@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 26,
+  "pages": [
+    163
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0152-6_4",
+  "title": "Fixed an error that occurred during application import and caused the following exception: \"Message=Input string was not in a correct format\". This error was caused by a…",
+  "plainTextOriginal": "• Fixed an error that occurred during application import and caused the following exception: \"Message=Input string was not in a correct format\". This error was caused by a forbidden special character in the default German translation. This translation has been fixed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e0f4792450118783c4054df2563f27c4ba006c859a0ac86688e7914abc592afd",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 73,
+  "pages": [
+    247
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0210-6_2",
+  "title": "Fixed an issue that caused the navigation panel in Portal to disappear after importing applications containing configured Start buttons.",
+  "plainTextOriginal": "• Fixed an issue that caused the navigation panel in Portal to disappear after importing applications containing configured Start buttons.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a330b080a95c25d9a4ecb9d02d109232b7f73deb5ef0c814f00bf02cac5bbde7",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 35,
+  "pages": [
+    181
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0320-6_5",
+  "title": "Modified the behavior of the Remove attachment action operating in the Remove attachment and all binary data and Remove only history of binary data. Currently, the action also…",
+  "plainTextOriginal": "• Modified the behavior of the Remove attachment action operating in the Remove attachment and all binary data and Remove only history of binary data. Currently, the action also deletes data dedicated to OCR verification view.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0138903e7278fb4979554fa2111d95303923689e6e07bd53e21572eb99b66cfb",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    68
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    337
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0336-6_5",
+  "title": "In actions that generate files, if the correct file extension is not included in the output file name, it will be added at the end of the file name. This behavior will take place…",
+  "plainTextOriginal": "• In actions that generate files, if the correct file extension is not included in the output file name, it will be added at the end of the file name. This behavior will take place even when the file name has dots in it, e.g. \"first.file\" will become \"first.file.docx\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "11b27700371c0c4867bb3a74ae1a5b2245dd17ac9374682d063203b638e9cc84",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.202",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    61
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0026-5_6",
+  "title": "Fixed a bug that prevented the update of information in the Usage tab of the Global business rule when it was used in a Condition of a Global automation.",
+  "plainTextOriginal": "• Fixed a bug that prevented the update of information in the Usage tab of the Global business rule when it was used in a Condition of a Global automation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cbaf795ecaa12a0922681982f760d5219deb5b15b47898feeb3f529cae97bc39",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

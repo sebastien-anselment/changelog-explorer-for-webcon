@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    344
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.12",
+  "entryKey": "0429-6_12",
+  "title": "Fixed an issue causing incorrect comment validation in API. The problem occurred when using a path with the Comment required checkbox marked.",
+  "plainTextOriginal": "• Fixed an issue causing incorrect comment validation in API. The problem occurred when using a path with the Comment required checkbox marked.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0886ac16ccc0cdb389551fcdae287f014d19fe7b2c0331c355d33087858bfe2a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

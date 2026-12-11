@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.26",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    321
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.26",
+  "entryKey": "0117-5_26",
+  "title": "REST API has been extended with the SDK mode – a new group of scopes and endpoints has been added, the so-called \"HighTrust\", allowing to perform operations on elements with full…",
+  "plainTextOriginal": "• REST API has been extended with the SDK mode – a new group of scopes and endpoints has been added, the so-called \"HighTrust\", allowing to perform operations on elements with full privileges. This will make it possible, for example, to edit invisible fields and set the Picker field to a value from outside the data source. SDK mode will only work in \"app context\" applications.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "45764d389e406a2b035709ac743b7670a61d5a6e5c3b9023e53b2f709b9f7962",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

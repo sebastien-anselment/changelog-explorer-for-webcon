@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.16",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    218
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.16",
+  "entryKey": "0057-5_16",
+  "title": "Added two new methods in the SDK: TryGetDocumentByIdAsync and TryGetDocumentByInstanceNumberAsync. Both methods contain parameters \"isExists\" (with \"TRUE\"/\"FALSE\" values) and…",
+  "plainTextOriginal": "• Added two new methods in the SDK: TryGetDocumentByIdAsync and TryGetDocumentByInstanceNumberAsync. Both methods contain parameters \"isExists\" (with \"TRUE\"/\"FALSE\" values) and \"documentData\", an \"ExistingDocumentData\" class object.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bef78e428dd4886b37b7a990accbdecebc501d8d10d212a784f5090f50c51008",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

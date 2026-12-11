@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    328
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0207-6_3",
+  "title": "Unified rounding of column summaries of Item lists and the form fields to which its value is copied. Rounding will behave everywhere like in Excel – rounding up from (and…",
+  "plainTextOriginal": "• Unified rounding of column summaries of Item lists and the form fields to which its value is copied. Rounding will behave everywhere like in Excel – rounding up from (and including) 5.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dfa3f84e17d1800a35811c8c754b111c487ce5d0d4f776943129f8c2208009ea",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

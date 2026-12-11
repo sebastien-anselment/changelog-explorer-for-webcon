@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 32,
+  "pages": [
+    338
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0349-6_5",
+  "title": "Fixed an issue with the Generate/Update a Word file action – the issue occurred when the template used in the action was edited at the form level, this led to some fields used in…",
+  "plainTextOriginal": "• Fixed an issue with the Generate/Update a Word file action – the issue occurred when the template used in the action was edited at the form level, this led to some fields used in the template not working correctly during document generation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "54eff36c016b54fc37ce91abf307c453de9b2e944b96294d27395fd2b34af6d6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.301",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    18
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0008-3_3",
+  "title": "Reworked how browsers suggest previously saved values into form fields, so the behavior is uniform across all browsers. This behavior was inconsistent for different browsers –…",
+  "plainTextOriginal": "• Reworked how browsers suggest previously saved values into form fields, so the behavior is uniform across all browsers. This behavior was inconsistent for different browsers – especially Microsoft Edge. From now on, values will be suggested in Single line of text, Multiple lines of text, and E-mail form fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a60cdd9775916a45c8022105aa49875eed9687bb5f22229f1a69644a1f01286a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

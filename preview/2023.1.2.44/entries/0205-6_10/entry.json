@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    230
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0205-6_10",
+  "title": "Fixed a bug related to barcode settings in HotFolders. The \"+\" button and drop-down list will be grayed out if all available code types are added from the list. The \"-\" button…",
+  "plainTextOriginal": "• Fixed a bug related to barcode settings in HotFolders. The \"+\" button and drop-down list will be grayed out if all available code types are added from the list. The \"-\" button will not be available if no code is selected from the list. In addition, added a correct icon for the \"Stop\" button in the OCR Framework configuration verification window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bbf69e467a38b3de8efd14b7fda55204ff7e90f5afe171cd08d4df99ae485ebf",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

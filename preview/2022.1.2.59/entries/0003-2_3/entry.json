@@ -1,0 +1,27 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "2.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    243,
+    244
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0003-2_3",
+  "title": "Fixed an error when cloning form fields in WEBCON BPS Designer Studio. The error was related to an incorrect configuration of the form fields order in groups. • The \"Attachment…",
+  "plainTextOriginal": "• Fixed an error when cloning form fields in WEBCON BPS Designer Studio. The error was related to an incorrect configuration of the form fields order in groups. • The \"Attachment database\" field in the process configuration in WEBCON BPS Designer Studio has been changed to non-editable. • Changed the button style, which resulted in the standardization and the appearance change of some of them. Standardized the appearance of buttons in the system. • When WEBCON BPS Designer Studio is started for the first time in the Cloud installation, the \"Login via browser\" option will be checked by default. • The \"Show confirmation\" checkbox in the path configuration has been removed. This checkbox was used to determine whether the message box confirming the path transition was shown or not, this message window will now always be shown. • The behavior of the system has been changed if duplicate users are detected during synchronization. Until now, if there were BPS users in two formats (e.g. t.green.webcon.com and WEBCON\\t.green), both users were sent to the CacheOrganizationStructure table during full synchronization.\nBefore the synchronization, a user logged in as t.green@webcon.com, and after synchronization - as WEBCON\\t.green. After the change, only one entry will appear in the CacheOrganizationStructure table during full synchronization (t.green@webcon.com). If it is not possible to connect to Active Directory, the WEBCON\\t.green will appear in the CacheOrganizationStructure table, and after regaining access and synchronization - the t.green@webcon.com entry.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b8b19e206095756d498ebf1e05348c96267e724729973478ed6e346e362799ed",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

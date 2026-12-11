@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    337
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0331-6_5",
+  "title": "Fixed an issue with signing PDF attachments in Adobe with IT Hit Edit Doc Opener.",
+  "plainTextOriginal": "• Fixed an issue with signing PDF attachments in Adobe with IT Hit Edit Doc Opener.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3162b51e629bcaa185ce523aac1f8a8260988b9f94bbd52b50159fbce3f7dca8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

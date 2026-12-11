@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.217",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    66
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0025-6_4",
+  "title": "Fixed a bug that caused form fields to double after importing an application. This occurred when the application was imported with a related process from a different application…",
+  "plainTextOriginal": "• Fixed a bug that caused form fields to double after importing an application. This occurred when the application was imported with a related process from a different application, and the process was exported without its original application.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "047b1cf32e232ac0fd4dc5f9592ffb176ec412173e786cf02ea6cc782dbd3d00",
+  "releaseDate": "2025-02-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/323?q=54ddb54",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

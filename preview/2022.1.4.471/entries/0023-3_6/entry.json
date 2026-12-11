@@ -1,0 +1,29 @@
+{
+  "build": "2022.1.4.471",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "3.6",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    6
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.6",
+  "entryKey": "0023-3_6",
+  "title": "Improved the method for limiting the names of files processed by HotFolders. File names longer than 100 characters will be truncated by removing the last characters.",
+  "plainTextOriginal": "• Improved the method for limiting the names of files processed by HotFolders. File names longer than 100 characters will be truncated by removing the last characters.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fb3aadf8f5744bd8b7319bfe3c437524607cadc9a96de09f5ba11d2aa5439db5",
+  "releaseDate": "2024-08-02",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=f97a21a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

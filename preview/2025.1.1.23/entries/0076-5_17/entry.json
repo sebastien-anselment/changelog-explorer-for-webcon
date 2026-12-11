@@ -1,0 +1,50 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Extended REST API",
+  "section": "5.17",
+  "sectionTitle": "Extended REST API",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    297
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.17",
+  "entryKey": "0076-5_17",
+  "title": "The API beta has been extended to include additional functionalities for assigning tasks and editing attachments.",
+  "plainTextOriginal": "The API beta has been extended to include additional functionalities for assigning tasks and editing attachments.\nDynamic task assignment\nIntroduced the ability to dynamically assign tasks via the API beta. An additional parameter, specifiedUsersTasks, has been added to the PublicApiElements endpoint that can be used to specify users to be assigned a task.\nIf dynamic task assignment has been configured in Designer Studio on the path through which a workflow instance goes, the settings made via the API will be overridden.\nDynamic assignment of tasks to users is also possible via the new additionalUsersTasks parameter in the HighTrustApiElements endpoint. In this case, the task will be assigned to additional users while maintaining the dynamic assignment settings entered in Designer Studio.\nIgnored checkout when editing an attachment\nAn ignoreCheckout parameter has been added to selected attachment endpoints in HighTrustApiElements mode, allowing users to perform operations on the attachment without having to check out the workflow instance.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 297,
+      "bbox": [
+        250.5749969482422,
+        357.7980041503906,
+        390.07501220703125,
+        435.7980041503906
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 297,
+      "bbox": [
+        104.89999389648438,
+        615.155029296875,
+        543.360595703125,
+        660.751708984375
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8d7d05c6827ac362d7a274e3fcbd351a42d874e4ad5cc332dbe533b714cdbe0e",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    32
+  ]
+}

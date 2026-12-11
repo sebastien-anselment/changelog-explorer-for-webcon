@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0370-6_7",
+  "title": "Fixed the handling of global constants when testing connections to data sources (REST, MSSQL, Oracle). Global constant values are now correctly retrieved based on the selected…",
+  "plainTextOriginal": "• Fixed the handling of global constants when testing connections to data sources (REST, MSSQL, Oracle). Global constant values are now correctly retrieved based on the selected test environment. Additionally, a bug causing global constants to be incorrectly interpreted as process constants in REST sources has been fixed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "37eabbf8f239c19c1aac23952a9ce5a5e153f4c041f6ff05f4a2eaec6f3d281b",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    66
+  ]
+}

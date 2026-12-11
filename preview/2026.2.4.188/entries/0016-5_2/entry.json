@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    33
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0016-5_2",
+  "title": "In administration mode, additional details are also available, including the Agent’s step-by-step reasoning, the model used, the full log, and the duration of AI requests.",
+  "plainTextOriginal": "• In administration mode, additional details are also available, including the Agent’s step-by-step reasoning, the model used, the full log, and the duration of AI requests.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b51ba1bc782753f35e179757df3d842f2a388ba22be5ae8b955c3a29dd5a1ef6",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=e4e4eeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

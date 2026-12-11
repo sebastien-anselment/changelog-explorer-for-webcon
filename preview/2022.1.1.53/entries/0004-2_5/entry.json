@@ -1,0 +1,37 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "The “Add a substitution” action",
+  "section": "2.5",
+  "sectionTitle": "The “Add a substitution” action",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    275
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0004-2_5",
+  "title": "The actions of adding a substitution have been expanded with the ability to define the type of substitution (“Substitution in tasks” and “Work on behalf of another user”) and…",
+  "plainTextOriginal": "The actions of adding a substitution have been expanded with the ability to define the type of substitution (“Substitution in tasks” and “Work on behalf of another user”) and selection of applications and processes in which the substitution will be carried out.\nThe instance identifier in which the “Add a substitution” action was triggered is saved in the table storing the created substitutions. This is a significant change because so far, a substitution ID has been saved in the defined form field.\nPreviously configured actions will stop working and will have to be corrected manually.\nDuring the update, a prerequisite will appear that checks if there are any configured actions of adding a substitution with the active “Save substitution definition ID” option. If so, the user will see a message informing that these actions need to be manually reconfigured to work properly.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 275,
+      "bbox": [
+        107.31999969482422,
+        183.8399658203125,
+        533.0700073242188,
+        459.02996826171875
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "25c6065f5f9fba3e6477c03c3d9430e7b3735e53b914cb12a524263a0fd8cd74",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

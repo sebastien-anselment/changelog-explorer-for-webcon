@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.4",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    210
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0045-4_4",
+  "title": "Updated the system behavior when changing the source in the configuration of a Report added to the Dashboard. The default view is now maintained in such cases.",
+  "plainTextOriginal": "• Updated the system behavior when changing the source in the configuration of a Report added to the Dashboard. The default view is now maintained in such cases.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "74bb7687922518a6738959b7171e2a5511ccc3d60a2dcd6ec74feeffbac91ab3",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

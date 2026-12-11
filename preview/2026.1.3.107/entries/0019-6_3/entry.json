@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.3.107",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    179
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0019-6_3",
+  "title": "Fixed a bug that prevented additional configured form-field styles from being applied. The issue occurred only when the form was displayed in OCR Verification mode.",
+  "plainTextOriginal": "• Fixed a bug that prevented additional configured form-field styles from being applied. The issue occurred only when the form was displayed in OCR Verification mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5be55b9002c13c462719bb685ed8481f9cc4d87f94c689523a9c26c404139c26",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/393?q=34eba1e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

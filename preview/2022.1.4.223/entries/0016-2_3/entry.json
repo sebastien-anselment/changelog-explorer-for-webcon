@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.223",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "2.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    82
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0016-2_3",
+  "title": "Improved the contextual help in the REST Web Service and SOAP Web Service data source configuration windows by removing unnecessary HTML tags.",
+  "plainTextOriginal": "• Improved the contextual help in the REST Web Service and SOAP Web Service data source configuration windows by removing unnecessary HTML tags.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "387a236e66dc221f69ee266389fa02a767577c2d49114f9bfe53a28bd5b9685d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

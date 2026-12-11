@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 39,
+  "pages": [
+    252
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0264-6_3",
+  "title": "Fixed an issue where the attachment date in the Email conversations tab was not displayed on small screens (< 14”). As a result, if the date does not fit on the screen, it will…",
+  "plainTextOriginal": "• Fixed an issue where the attachment date in the Email conversations tab was not displayed on small screens (< 14”). As a result, if the date does not fit on the screen, it will now be displayed below the email address.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cebb394289daf177561b8c9f3b9c3fccf82be35b6d11ef21b7ecd36dd0c573a5",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

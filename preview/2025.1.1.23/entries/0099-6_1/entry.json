@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    305
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0099-6_1",
+  "title": "Changed the execution condition for the script that alters report configuration during the platform update to the 2021 version. Previously, the script was executed unnecessarily…",
+  "plainTextOriginal": "• Changed the execution condition for the script that alters report configuration during the platform update to the 2021 version. Previously, the script was executed unnecessarily when updating the content database from version 2021.1.4.9 or higher to the 2022 version. The script execution error resulted in changing the predefined filter of the date saved in the report view.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fe3fa60c3d3e12dafc156a2b4ec5a6170c15cea14f51c61a49094480076c0047",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

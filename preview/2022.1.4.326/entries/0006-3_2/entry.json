@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.326",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "3.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    44
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0006-3_2",
+  "title": "Improved the way that the collation and language of created databases are displayed in the installer. The information windows that appear before and after database creation have…",
+  "plainTextOriginal": "• Improved the way that the collation and language of created databases are displayed in the installer. The information windows that appear before and after database creation have also had their parameters rearranged for readability.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5b5fed6d27019029d0474e1f5343a1b6bcd8f3c4eb8d590ed8ab0ae791b251c0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,27 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    339,
+    340
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0370-6_7",
+  "title": "Fixed an issue that occurred when migrating to 2022 R3 or newer versions due to which the account accessing the database did not have privileges",
+  "plainTextOriginal": "• Fixed an issue that occurred when migrating to 2022 R3 or newer versions due to which the account accessing the database did not have privileges\nto the dbo.Split function. Added privileges to the dbo.Split function to the proc_GrantLowPrivileges procedure.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8d441862092497e6735dee7c2f583f1f3e599653ea54164635d22139a17489e4",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

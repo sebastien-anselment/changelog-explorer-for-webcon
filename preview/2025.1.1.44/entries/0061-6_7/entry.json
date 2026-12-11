@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0061-6_7",
+  "title": "Improved filtering of Data source values based on a condition, so that the configuration of the Data source itself (e.g., limiting the value to a selected process) is also taken…",
+  "plainTextOriginal": "• Improved filtering of Data source values based on a condition, so that the configuration of the Data source itself (e.g., limiting the value to a selected process) is also taken into account.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d52ae4015d2e5374158cfef754b38fbdf6db7dca21c4836dce298100c15f4972",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=de2ff33",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

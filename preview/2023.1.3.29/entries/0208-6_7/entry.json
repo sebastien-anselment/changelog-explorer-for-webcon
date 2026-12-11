@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    168
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0208-6_7",
+  "title": "Fixed a bug that occurred when trying to reference Dictionary processes where form field names contained the characters \":\", \"}\", \"{\", so that they could not be converted…",
+  "plainTextOriginal": "• Fixed a bug that occurred when trying to reference Dictionary processes where form field names contained the characters \":\", \"}\", \"{\", so that they could not be converted correctly to XML.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2663904576c6bd873ded64d47b828852982e9844b50059ccab56f641fd7cf2aa",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Desk",
+  "section": "4.12",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    215
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.12",
+  "entryKey": "0082-4_12",
+  "title": "Improved the layout of the Designer Desk home and project pages. Consequently, repositioned the WEBCON BPS text, increased spacing between elements, and enhanced the appearance…",
+  "plainTextOriginal": "• Improved the layout of the Designer Desk home and project pages. Consequently, repositioned the WEBCON BPS text, increased spacing between elements, and enhanced the appearance of tiles containing tutorial links. The changes have improved readability and visual appeal on both desktop and mobile devices.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4ecd229cfc668257a3bb7e77ae5c5deb2b0d0447929d827ce3666b9ea282ac5d",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    18
+  ]
+}

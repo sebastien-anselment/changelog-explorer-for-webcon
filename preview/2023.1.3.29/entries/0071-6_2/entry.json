@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    156
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0071-6_2",
+  "title": "Fixed a bug that prevented saving changes to the BPS Group configuration in the Admin panel. The issue arose when an inactive user (either deleted or deactivated in AD or AAD)…",
+  "plainTextOriginal": "• Fixed a bug that prevented saving changes to the BPS Group configuration in the Admin panel. The issue arose when an inactive user (either deleted or deactivated in AD or AAD) was one of the group members. To rectify the issue, a validation of BPS Group members was included when editing the group. Whenever a user, who is a BPS Group member, is inactive, a message displays indicating to remove them from the group before saving changes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "af4bbda41e307fcf8b2e8b5b0c4cb234ead1e9e175ea09ef1875949b2047cebd",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

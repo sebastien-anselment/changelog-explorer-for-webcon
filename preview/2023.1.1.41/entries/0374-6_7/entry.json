@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    340
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0374-6_7",
+  "title": "Invoking SharePoint list type data sources will also work through a proxy if the use of a proxy has been enabled in the system configuration.",
+  "plainTextOriginal": "• Invoking SharePoint list type data sources will also work through a proxy if the use of a proxy has been enabled in the system configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f42c379584bb681129f478cb65532cf1441c77b17711d4367de3ecb3678ae28c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.17",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    157
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.17",
+  "entryKey": "0082-5_17",
+  "title": "Added the feature that allows for logging the information about opening the Portal page by users. In addition to the information including the user login, the log records the IP…",
+  "plainTextOriginal": "• Added the feature that allows for logging the information about opening the Portal page by users. In addition to the information including the user login, the log records the IP address of the device used for opening the Portal page. The activation of the feature requires adding the Microsoft.AspNetCore.Authentication parameter with the Information logging level to the Logging section of the appsettings.user.json configuration file. \"Logging\": { \"LogLevel\": { \"Default\": \"Warning\", \"Microsoft.AspNetCore.Authentication\": \"Information\", } } The location where the information is logged depends on the configuration of the NLog module. By default this is the AdminWFEventLogs table of the configuration database.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a38a090b586829b624c8aa2faed9d48bbdaf180ada546ee767b89dc7c4c97d92",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    44
+  ]
+}

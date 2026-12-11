@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Before upgrading WEBCON",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    74
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0003-1_1",
+  "title": "Depending on the environment configuration and the licensing model used so far, different system behavior scenarios may occur after the upgrade. In particular, in environments…",
+  "plainTextOriginal": "• Depending on the environment configuration and the licensing model used so far, different system behavior scenarios may occur after the upgrade. In particular, in environments that previously used legacy user licenses (User CAL), a 14-day transition period will be activated. During this period, both old and new licenses can operate in parallel, allowing administrators to switch users to the new license types.\nA detailed description of the possible scenarios and the required administrative actions is available in the article: https://community.webcon.com/posts/post/licenses-2026/598/3\nBefore upgrading, it is recommended to review the article, identify the scenario applicable to a given environment, and plan any necessary administrative activities in advance. Special attention should be paid to the change in license management in the Perpetual model – starting from version 2026.1.4, user licenses are assigned by name rather than automatically.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5733ea59ec16ec6a66da8dc3da527930315d8a0851fa8c96d516214e20f5b7d5",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

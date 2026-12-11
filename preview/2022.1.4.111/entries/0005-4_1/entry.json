@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.111",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Security fixes",
+  "section": "4.1",
+  "sectionTitle": "Security fixes",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    126
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0005-4_1",
+  "title": "Updated component BouncyCastle.Crypto to version (1.9.0.0) due to it being erroneously treated as a threat: https://www.virustotal.com/gui/file/de1c0dd2bbcdf8a3af539a8de351d55a01…",
+  "plainTextOriginal": "• Updated component BouncyCastle.Crypto to version (1.9.0.0) due to it being erroneously treated as a threat: https://www.virustotal.com/gui/file/de1c0dd2bbcdf8a3af539a8de351d55a01 a9dde5d1bcdc5dc564ec70cc0784a2/detection",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "28a3ceb6869b50bcfc6b16eb91ac89ded25efcf6eb9e653462ba16c772e1295d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.61",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    147
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0018-4_4",
+  "title": "Fixed an issue that blocked certain areas of Designer Studio (e.g. REST API) when the number of other available licenses was exceeded (even if the user using Designer Studio had…",
+  "plainTextOriginal": "• Fixed an issue that blocked certain areas of Designer Studio (e.g. REST API) when the number of other available licenses was exceeded (even if the user using Designer Studio had the correct license).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e23f656828eaaf25d063424c4e4db33b4428b1dd2811e14d6d274bad08676a4c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

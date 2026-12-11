@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.4",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0046-5_4",
+  "title": "Fixed incorrect text display in MS Word file generated from a template. Previously, the text entered in three lines in the Multiple lines of text column of the item list was…",
+  "plainTextOriginal": "• Fixed incorrect text display in MS Word file generated from a template. Previously, the text entered in three lines in the Multiple lines of text column of the item list was displayed in the MS Word file in one line.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "88d7927d072e6754bfa1b1f9e822b1595d82b5856c8a0da39d5c99d0a0c84013",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

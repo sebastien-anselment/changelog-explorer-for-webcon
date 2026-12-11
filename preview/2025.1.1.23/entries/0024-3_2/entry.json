@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "3.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    272
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0024-3_2",
+  "title": "To run Designer Studio remotely (launched on a local machine from the User menu in Portal), a symmetrical connection with a transfer of at least 100Mb/s is recommended.",
+  "plainTextOriginal": "• To run Designer Studio remotely (launched on a local machine from the User menu in Portal), a symmetrical connection with a transfer of at least 100Mb/s is recommended.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3d35ae626fb9ed0a07b9c07b0b48102201d9232ec7ea2b5526c9a4be9cced420",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

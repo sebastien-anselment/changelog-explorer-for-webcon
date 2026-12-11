@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    96
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0129-5_12",
+  "title": "Expanded the OAuth2 Connection configuration to include the scope \"Mcp.Tools\". Added \"well-known\" endpoints for the OAuth configuration. Also expanded TokenValidation…",
+  "plainTextOriginal": "• Expanded the OAuth2 Connection configuration to include the scope \"Mcp.Tools\". Added \"well-known\" endpoints for the OAuth configuration. Also expanded TokenValidation functionality with \"RFC 8707 Resource Indicators for OAuth 2.0\" support.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "76431ec585dd67198a7833167466056cbb110e0742de0afe39279beac7e868c6",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    26
+  ]
+}

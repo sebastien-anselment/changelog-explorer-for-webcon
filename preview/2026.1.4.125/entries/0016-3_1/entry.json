@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.4.125",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    162
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0016-3_1",
+  "title": "Implemented a mechanism ensuring proper license update in the Perpetual licensing model.",
+  "plainTextOriginal": "• Implemented a mechanism ensuring proper license update in the Perpetual licensing model.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b92a2cbfa825366f2696eb45743eebe8c53846ca1d505f44bd7c302344c983d8",
+  "releaseDate": "2026-02-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/403?q=cd665ce",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

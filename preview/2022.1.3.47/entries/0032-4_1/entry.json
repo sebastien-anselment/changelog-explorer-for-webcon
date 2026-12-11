@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.3.47",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Security fixes",
+  "section": "4.1",
+  "sectionTitle": "Security fixes",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    196
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0032-4_1",
+  "title": "Upgrade of System.Text.Encodings.Web to version (4.7.2) due to vulnerabilities: CVE-2021-26701 and CWE-94 https://snyk.io/vuln/SNYK-DOTNET-SYSTEMTEXTENCODINGSWEB-1253267",
+  "plainTextOriginal": "• Upgrade of System.Text.Encodings.Web to version (4.7.2) due to vulnerabilities: CVE-2021-26701 and CWE-94 https://snyk.io/vuln/SNYK-DOTNET-SYSTEMTEXTENCODINGSWEB-1253267",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "54af34918e6197369b2b75c3598be134c9cf9d951cbb1bc3384734e133eee5ad",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

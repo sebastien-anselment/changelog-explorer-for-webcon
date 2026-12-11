@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.1.53",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New WEBCON BPS Designer Desk documentation template",
+  "section": "3.30",
+  "sectionTitle": "New WEBCON BPS Designer Desk documentation template",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    326
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.30",
+  "entryKey": "0044-3_30",
+  "title": "Changed the app description text, process step, permissions, launch restrictions, visibility restrictions, tooltips, behaviors, default value rules, visibility rules, editable…",
+  "plainTextOriginal": "Changed the app description text, process step, permissions, launch restrictions, visibility restrictions, tooltips, behaviors, default value rules, visibility rules, editable rules, requiredness rules.\nThe style of the step name, path name and action has been changed.\nThe style of the bullets has been changed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d07f02d3f4d8c6f3e1f3b5d5b860fc98b538cfa06677ffa956e8fe9308b6b33f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

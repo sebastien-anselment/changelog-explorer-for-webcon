@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Rules",
+  "section": "5.24",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    304
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.24",
+  "entryKey": "0093-5_24",
+  "title": "The Business rules editor now has two additional context variables: Do I have permission to edit? and Is this a new instance? These variables can be used to build conditions…",
+  "plainTextOriginal": "• The Business rules editor now has two additional context variables: Do I have permission to edit? and Is this a new instance? These variables can be used to build conditions (e.g. visibility) based on the relevant information: does the user have privileges to edit the form or is the form a part of a new, unsaved workflow instance.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "920e99901d273d57fe78a54b01fa976348526f36ad416a526bf18435f00342ab",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    39
+  ]
+}

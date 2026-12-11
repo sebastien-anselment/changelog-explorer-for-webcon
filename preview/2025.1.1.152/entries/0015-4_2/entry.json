@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.152",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    225
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0015-4_2",
+  "title": "Fixed a bug that caused a timeout error to be displayed after pressing the New button in the My tasks panel. Consequently, the error handling mechanism for the configuration…",
+  "plainTextOriginal": "• Fixed a bug that caused a timeout error to be displayed after pressing the New button in the My tasks panel. Consequently, the error handling mechanism for the configuration database has been fixed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "66c3a625ee5e46331d2e4f6e2a469a651965481e19ba1ce11871ae79dfc83c58",
+  "releaseDate": "2025-04-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/325?q=0c60c5d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

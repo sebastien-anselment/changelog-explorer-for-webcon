@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.155",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    110
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0016-3_3",
+  "title": "Fixed a bug that caused form rules to continue running when switching from a form of one instance to a form of another instance. The bug could occur when the form rule execution…",
+  "plainTextOriginal": "• Fixed a bug that caused form rules to continue running when switching from a form of one instance to a form of another instance. The bug could occur when the form rule execution time was long and the SET VALUE or DELETE ALL ROWS function was used in the rule. The fix changes the behavior of the rules to stop after form reloading.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3bf383c836cb7df4a52cd5646416f38188d496b3a8620dced6ac94f88ef63a0a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

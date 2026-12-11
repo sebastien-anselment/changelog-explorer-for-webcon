@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.84",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Add-In",
+  "section": "2.2",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    134
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0004-2_2",
+  "title": "The names and descriptions of our Add-ins for Outlook and Word have been updated to: WEBCON BPS Add-In for Microsoft Outlook A web Office add-in for Microsoft Outlook online and…",
+  "plainTextOriginal": "• The names and descriptions of our Add-ins for Outlook and Word have been updated to: WEBCON BPS Add-In for Microsoft Outlook A web Office add-in for Microsoft Outlook online and desktop client for Windows or macOS WEBCON BPS Add-In for Microsoft Word A web Office add-in form Microsoft 365 Word online and Microsoft 365 Word desktop for Windows or macOS",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9c2bd7588098d213344b69a4cc02953fc6757f12cadbe1414f8c94bbae5328bc",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

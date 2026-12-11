@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.111",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    130
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0041-6_10",
+  "title": "E-mails processed by a HotMailBox configured to use Exchange Online - Microsoft Graph will be marked as read in the archival mailbox.",
+  "plainTextOriginal": "• E-mails processed by a HotMailBox configured to use Exchange Online - Microsoft Graph will be marked as read in the archival mailbox.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0e2685b09a938fc5e49c0eb1a2ad20bca76c35b8056c4d0111988063608803cf",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

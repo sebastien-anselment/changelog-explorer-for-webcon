@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Data sources",
+  "section": "4.10",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    281
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.10",
+  "entryKey": "0055-4_10",
+  "title": "Changed the default setting for a newly created Users and groups data source. Now, the checkbox Data source type: person or group is selected by default immediately after…",
+  "plainTextOriginal": "• Changed the default setting for a newly created Users and groups data source. Now, the checkbox Data source type: person or group is selected by default immediately after creating the source.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7d6ff6cb83c3e5ef7399c327a44e62dc5f30cb7d9a58df40508fcb05521eea3c",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

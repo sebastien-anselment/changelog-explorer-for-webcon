@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.2.59",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    260
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0031-5_4",
+  "title": "Minor typo fixes and improved service activity logging in the Reports section of Designer Studio. • Fixed an error when trying to change the translation. For some of the…",
+  "plainTextOriginal": "• Minor typo fixes and improved service activity logging in the Reports section of Designer Studio. • Fixed an error when trying to change the translation. For some of the translations, there was no link between the translated phase and the specific process or application for which the translation was introduced. • Improved handling of translation errors that appeared when importing processes. When WEBCON BPS Translation Tool 2022 was used, some of the translations (e.g. application or process name) will not be imported correctly. After the fix, detailed error information and corresponding logs will appear. • WebService communication mode - the process of importing, saving, and modifying OCR projects has been fixed. The error appeared during each attempt to edit the project in WEBCON BPS Designer Studio. • Optimized the saving process of data sources. The cache will now be refreshed once everything is saved, instead of after saving every single data source. • WebService communication mode - the ability to check and set default paths has been added. • Fixed text wrapping in a field containing a description for the documentation of automation elements. • Fixed an error in the \"SOLR indexer queue\" report in WEBCON BPS Designer Studio. When deleting an instance, the \"Description\" column in the report was empty and a user didn't know what operation was executed. • Fixed an error where the form did not work correctly if an empty constant value was used in the UX rule. • Replaced a blurred icon of WEBCON BPS Designer Studio on the taskbar.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "792e2a48876da80ccca9970e635b7225a1b3f5ccdc823faf991a16f9f1781c47",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

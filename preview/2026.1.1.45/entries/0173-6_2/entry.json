@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 36,
+  "pages": [
+    244
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0173-6_2",
+  "title": "Fixed the display of tooltips in the dashboard data source configuration window. Due to a bug, tooltips in the configuration window of a newly created data source for a report…",
+  "plainTextOriginal": "• Fixed the display of tooltips in the dashboard data source configuration window. Due to a bug, tooltips in the configuration window of a newly created data source for a report were shifted to the left, making them difficult to read.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c171bf4bdfa5aa042be3bf5739c246517d7f055bd71e5b7132a50ac98ab68b2b",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    47
+  ]
+}

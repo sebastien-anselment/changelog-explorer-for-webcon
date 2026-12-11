@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.3.29",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    162
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0127-6_4",
+  "title": "Fixed a bug that prevented the display of an error message when clicking the Create universal rule button while attempting to create a universal rule that refers to an Item list…",
+  "plainTextOriginal": "• Fixed a bug that prevented the display of an error message when clicking the Create universal rule button while attempting to create a universal rule that refers to an Item list column.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "39575b4df686a241a827a558d9aa5cc687b8488e787b2b5fdcc7ee52fe16ddba",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}

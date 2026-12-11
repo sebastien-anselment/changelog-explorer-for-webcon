@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Rules for using AI functionalities",
+  "section": "5.1",
+  "sectionTitle": "Rules for using AI functionalities",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    174
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0041-5_1",
+  "title": "DISCLAIMER!",
+  "plainTextOriginal": "DISCLAIMER!\nAI features are based on solutions from third parties, OpenAI Ireland Ltd or Google Cloud Poland Sp. z o.o. (AI providers). Using AI functionalities is tantamount to accepting the current terms of cooperation with AI providers, which are outlined in the EULA when installing the new version and/or in the WEBCON EULA.\nThis version introduces new features that use LLM models, such as AI actions, AI rules and the AI Assistant (Process Builder) available in Designer Desk. All of these features require an additional type of licenses called AI Token, available only in the subscription model. Each activation of a feature using AI will subtract from this AI Token pool. Additional details concerning AI Token pricing are available in the license price guide.\nThe rules for using AI Tokens and the way in which data is shared to the models has been described in the EULA document. Currently, AI functionalities in the system use Google Gemini 1.5 Flash and Google Gemini 2 Flash models. If Google services are unavailable, the system will use OpenAI GPT-40 mini as backup.\nAI models are accessed in the moment a feature is invoked (e.g. an action is triggered) by using the available Proxy. Due to this, the system environment must have constant access to https://aiservices.webconapps.com.\nSystem administrators can monitor the usage of AI Tokens through a report in the Admin panel on Portal under User management → Users and licenses → AI Token Settlements. Detailed information concerning AI Token pricing is available in the license price guide.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "edaab79e01ac6b5e30fbb93b883d30966ffbe1b43de01c5c645bfd0dbdbfa520",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=288802d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    108
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0263-6_5",
+  "title": "Fixed the behavior of the Invoke SOAP Web service action. For one-way operations triggered from a form, the issue occurred when the Service returned an invalid response with the…",
+  "plainTextOriginal": "• Fixed the behavior of the Invoke SOAP Web service action. For one-way operations triggered from a form, the issue occurred when the Service returned an invalid response with the \"Transfer-Encoding: chunked\" header and non-empty response content \"0\\r\\n\\r\\n\". As a result, the call ended with an error. Such a response is now treated as a successful completion of the operation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4ba4a849df9e6757577e12ca099a25dfd511f8c8db95c9717afe63916b7e16e0",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

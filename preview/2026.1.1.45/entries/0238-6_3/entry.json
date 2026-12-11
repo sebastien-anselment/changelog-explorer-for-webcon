@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0238-6_3",
+  "title": "Fixed a bug that occurred when deleting an instance using the Delete button (form menu). Due to this bug, the Recent activities report displayed the user who last performed a…",
+  "plainTextOriginal": "• Fixed a bug that occurred when deleting an instance using the Delete button (form menu). Due to this bug, the Recent activities report displayed the user who last performed a path transition as the person who deleted the instance, instead of the actual user who performed the deletion.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "464784d499a047d6642cd01f043a79c2090aeff9666c477bc44834bce8225246",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=2572541",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

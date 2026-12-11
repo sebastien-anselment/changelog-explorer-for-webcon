@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.223",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "2.9",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    84
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.9",
+  "entryKey": "0032-2_9",
+  "title": "Fixed a bug where SDK plugin reference files were being skipped when exporting an application that used the plugin.",
+  "plainTextOriginal": "• Fixed a bug where SDK plugin reference files were being skipped when exporting an application that used the plugin.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "77bb41bc16350fef459c5e8b024694c83c2bf21898ccd248f37d75bc493d3627",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

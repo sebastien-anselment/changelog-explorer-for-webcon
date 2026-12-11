@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    142
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0028-5_2",
+  "title": "Fixed an issue that prevented setting an empty value for the Choice tree form field both in Form rules executed by value changes and in the JavaScript API.",
+  "plainTextOriginal": "• Fixed an issue that prevented setting an empty value for the Choice tree form field both in Form rules executed by value changes and in the JavaScript API.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "927edc30d3e02e988c85e97830d1e8c070fb1d8291993b8c6d8e8e782303f5bc",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=530b013",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

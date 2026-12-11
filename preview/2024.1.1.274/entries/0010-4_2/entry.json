@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.274",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    47
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0010-4_2",
+  "title": "Fixed a bug where an incorrect step was shown in the History for a specific historical version of an instance. In addition to resolving this issue, the Info panel now hides…",
+  "plainTextOriginal": "• Fixed a bug where an incorrect step was shown in the History for a specific historical version of an instance. In addition to resolving this issue, the Info panel now hides elements related to the current version's data, such as Author, Assigned to, Modified by, Creation date, and the statistics panel, when viewing a historical version. Another bug was also fixed where the creation date was incorrectly displayed in the history; now, only the modification date of the given version is shown.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "837cfd137e517e32bb554fd86f9ca45a08b59664ba7987b24b87130c61554faa",
+  "releaseDate": "2025-06-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/335?q=efde6f7",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

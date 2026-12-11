@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.84",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    138
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0027-5_6",
+  "title": "Fixed an issue after defining a Form rule on a page load with respect to the Item list whose visibility on the Field matrix was hidden. A similar issue occurred when the Item…",
+  "plainTextOriginal": "• Fixed an issue after defining a Form rule on a page load with respect to the Item list whose visibility on the Field matrix was hidden. A similar issue occurred when the Item list was visible and one of its columns was not.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "14db41faab60dae7ba2e1b386b2159cb7c31c8351c7fd59ed8ce436ef18f3c2b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

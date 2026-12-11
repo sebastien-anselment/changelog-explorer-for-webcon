@@ -1,0 +1,26 @@
+{
+  "build": "2022.1.4.47",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.4",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0048-5_4",
+  "title": "Fixed an issue caused by substituting variable Is edit mode active? with Do I have permission to edit? in form rules resulting in returning TRUE value every time.",
+  "plainTextOriginal": "• Fixed an issue caused by substituting variable Is edit mode active? with Do I have permission to edit? in form rules resulting in returning TRUE value every time.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0f6010f802731ac2235736b6a53a8357032e2e08f7f82c5319f6f9aeb574fb70",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+  "changelogUrlType": "cumulative"
+}

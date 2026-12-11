@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.3.107",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    179
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0020-6_3",
+  "title": "Fixed an incorrect icon display that appeared when the public link to an instance was blocked. Due to this bug, the icon partially obscured the email address.",
+  "plainTextOriginal": "• Fixed an incorrect icon display that appeared when the public link to an instance was blocked. Due to this bug, the icon partially obscured the email address.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "39feada5c978bcf7b25bf5fb7511996283683c21bf0577044171eea2797906c1",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/393?q=34eba1e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

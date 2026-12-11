@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.217",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    67
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0032-6_5",
+  "title": "Improved the handling of translations for variables used in the Send custom email action. Variables used in the message body were translated to the recipient's language, now…",
+  "plainTextOriginal": "• Improved the handling of translations for variables used in the Send custom email action. Variables used in the message body were translated to the recipient's language, now variables in the title will also be translated.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "26775426f113aedc11877a3712ca26b3416567335b50a480a6a99b298133ea34",
+  "releaseDate": "2025-02-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/323?q=54ddb54",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

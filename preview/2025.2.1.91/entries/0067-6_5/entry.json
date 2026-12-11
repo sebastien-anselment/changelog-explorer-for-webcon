@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    157
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0067-6_5",
+  "title": "Improved handling of invalid JSON format in the Invoke REST Web service action. Previously, attempting to load a JSON template containing data in the request header resulted in…",
+  "plainTextOriginal": "• Improved handling of invalid JSON format in the Invoke REST Web service action. Previously, attempting to load a JSON template containing data in the request header resulted in an error.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "da4b5426b44996aca731271adf8c40fcedd41ca462cb845a419eb571ddfea6ad",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=612d3b8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

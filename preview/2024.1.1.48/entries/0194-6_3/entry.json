@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    170
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0194-6_3",
+  "title": "Fixed incorrect loading of values from a Person or group field. If the e-mail address of the superior of the chosen person was entered into a target field – that e-mail address…",
+  "plainTextOriginal": "• Fixed incorrect loading of values from a Person or group field. If the e-mail address of the superior of the chosen person was entered into a target field – that e-mail address was incorrect.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d4b26a2d6d13549d797db11f077bd5457fefcb77bdabf50d459dc8339127a877",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    57
+  ]
+}

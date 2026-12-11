@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "4.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    86
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.9",
+  "entryKey": "0097-4_9",
+  "title": "Fixed an issue with determining the language when executing business rules and generating Word documents by the service. The language forced in the application is now correctly…",
+  "plainTextOriginal": "• Fixed an issue with determining the language when executing business rules and generating Word documents by the service. The language forced in the application is now correctly taken into account in these scenarios.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4405fbdfd6fa35162851ebe3b0b8c3b317d3f5073a0ab707c90a7715332813d0",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=05ba6bb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

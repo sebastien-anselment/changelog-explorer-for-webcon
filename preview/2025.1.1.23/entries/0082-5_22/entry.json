@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.22",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    300
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.22",
+  "entryKey": "0082-5_22",
+  "title": "Added functionality that allows users to define the name displayed above the Start button on the Dashboard. To enable this, a Display name field has been added to the Start…",
+  "plainTextOriginal": "• Added functionality that allows users to define the name displayed above the Start button on the Dashboard. To enable this, a Display name field has been added to the Start button's configuration panel.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "34d6c0716b9e7b1e89c37b6a5eee51b4890ed08a9649198e78676514cff87f39",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=a1ee2fe",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35
+  ]
+}

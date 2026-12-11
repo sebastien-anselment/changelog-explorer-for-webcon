@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.41",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    327
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0199-6_3",
+  "title": "In Diagnostic mode on the form, when an Item list column is set using the Target field configuration, it will not be erroneously logged with an \"inline rule\" header (which…",
+  "plainTextOriginal": "• In Diagnostic mode on the form, when an Item list column is set using the Target field configuration, it will not be erroneously logged with an \"inline rule\" header (which implies that it was set using a rule).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2e44a316920ac0348922904b4edcbdb0d1b20ee229d3b65ae4fb4328c640399d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/333?q=375b689",
+  "changelogUrlType": "cumulative"
+}
