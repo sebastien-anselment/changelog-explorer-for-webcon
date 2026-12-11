@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.5",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    210
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0048-4_5",
+  "title": "Added a frame to the button that hides objects requiring authorization in the WEBCON Contrast Black Yellow theme.",
+  "plainTextOriginal": "• Added a frame to the button that hides objects requiring authorization in the WEBCON Contrast Black Yellow theme.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ec892db232f07198451843e69d693b31105e72929a6f2387e3b85fa2a19e3d83",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

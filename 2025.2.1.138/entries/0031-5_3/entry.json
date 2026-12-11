@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    142
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0031-5_3",
+  "title": "Improved process documentation generation. Previously, for REST connections with SDK-style authentication, a bug prevented it from being generated. Documentation now generates…",
+  "plainTextOriginal": "• Improved process documentation generation. Previously, for REST connections with SDK-style authentication, a bug prevented it from being generated. Documentation now generates correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4bda47a76b0f6dc18073ec8c00f2f4790c67194a2e7e1a03ac745f8897eac728",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=5f85ca5",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

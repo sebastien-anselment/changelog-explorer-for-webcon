@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    184
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0361-6_10",
+  "title": "Improved information logging in cases where the HotMailBox and HotFolder stop processing. The log will contain info about which task caused the processing to stop.",
+  "plainTextOriginal": "• Improved information logging in cases where the HotMailBox and HotFolder stop processing. The log will contain info about which task caused the processing to stop.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "251690e968195ad5074294490e25c3f3a80a0fec02cd23627afc978c45c1cead",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    71
+  ]
+}

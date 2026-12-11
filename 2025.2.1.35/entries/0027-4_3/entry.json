@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    171
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0027-4_3",
+  "title": "Enhanced the highlighting behavior of the Item list and Data table form fields. The updated highlighting color improves row differentiation, making it easier for users to…",
+  "plainTextOriginal": "• Enhanced the highlighting behavior of the Item list and Data table form fields. The updated highlighting color improves row differentiation, making it easier for users to identify the currently hovered row.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dadd5a229d55f4cbcb8dd16b4a90a0806068cdda899da917c76ced53a8f6a9e4",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

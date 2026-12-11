@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    170
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0016-4_1",
+  "title": "Modified the message displayed when activating a Freemium Edition license in an environment with multiple content databases. The message currently reads: \"Multiple Content…",
+  "plainTextOriginal": "• Modified the message displayed when activating a Freemium Edition license in an environment with multiple content databases. The message currently reads: \"Multiple Content databases are not available on the Freemium Edition\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "079978c23bddec1458bac7bc4c4cab3486238154d70212267d2f45871077aa8c",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

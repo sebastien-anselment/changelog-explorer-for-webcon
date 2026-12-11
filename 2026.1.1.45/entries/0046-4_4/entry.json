@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.4",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 16,
+  "pages": [
+    210
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0046-4_4",
+  "title": "Modified character limit in search bars within the Report toolbar and the top menu, plus the search results page on Portal. Currently, the character limit is 255 characters with…",
+  "plainTextOriginal": "• Modified character limit in search bars within the Report toolbar and the top menu, plus the search results page on Portal. Currently, the character limit is 255 characters with spaces.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0fee3be4c0adfaae694c5cb9bc25da29f00b26f5dad24fc392bbc0106afd1add",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

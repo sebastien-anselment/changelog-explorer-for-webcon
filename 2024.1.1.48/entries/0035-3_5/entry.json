@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Updated components",
+  "section": "3.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    125
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0035-3_5",
+  "title": "The Microsoft.Graph library and its component, Microsoft.Graph.Core, were updated. This update also included related system messages.",
+  "plainTextOriginal": "• The Microsoft.Graph library and its component, Microsoft.Graph.Core, were updated. This update also included related system messages.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d9d2786fe5b9225b10b57925c51030eeb811be0673641a8697d6adb457b2385c",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "5.8",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    144
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0044-5_8",
+  "title": "Fixed an issue where a null value was returned in the user API after changing the mapping from an Item list column to a Single line of text form field. The problem was caused by…",
+  "plainTextOriginal": "• Fixed an issue where a null value was returned in the user API after changing the mapping from an Item list column to a Single line of text form field. The problem was caused by the field type (FieldTypeID) not being updated in the database, which prevented correct data retrieval at runtime.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "28bd91fef26faf2ee7a65cc648264f81c9193d4c043e5355ad89c33bc64c54ae",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=5f85ca5",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

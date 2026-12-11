@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    124
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0014-2_1",
+  "title": "The protobufjs component has been updated to version 7.5.5 due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-JS-PROTOBUFJS- 16094665 in protobufjs: 7.5.4.",
+  "plainTextOriginal": "• The protobufjs component has been updated to version 7.5.5 due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-JS-PROTOBUFJS- 16094665 in protobufjs: 7.5.4.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b2929097dce4aa3358f0a54455bc9ecb3c4d6cd3f32152a7d553836b19b30d60",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=3217f1b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

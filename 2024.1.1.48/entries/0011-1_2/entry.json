@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "General",
+  "section": "1.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.2",
+  "entryKey": "0011-1_2",
+  "title": "Removed unused SQL function GetUserComment.",
+  "plainTextOriginal": "• Removed unused SQL function GetUserComment.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "68ae832d6f559fef633af1b8689c0be5e9949ff2aec361eb0214bf139f80e6a7",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

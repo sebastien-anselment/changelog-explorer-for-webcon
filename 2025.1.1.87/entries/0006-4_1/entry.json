@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    245
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0006-4_1",
+  "title": "If Content-Security-Policy was added to the Custom response header list, blob support next to img-src will be added automatically. This is because OCR verification step requires…",
+  "plainTextOriginal": "• If Content-Security-Policy was added to the Custom response header list, blob support next to img-src will be added automatically. This is because OCR verification step requires blob image loading to function correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0c57b05c18ad222155eeb6bcef89f547c38005ae5d0cd930ea5e8a71d1ac6e34",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=f4a9f30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

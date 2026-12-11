@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.9",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0383-6_9",
+  "title": "Improved User Defined API (UDA) handling in the mobile application. The issue was an \"Invalid authentication type\" error when attempting to retrieve data from a dictionary process.",
+  "plainTextOriginal": "• Improved User Defined API (UDA) handling in the mobile application. The issue was an \"Invalid authentication type\" error when attempting to retrieve data from a dictionary process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8a41bc602f08983cbc560b9971340477071aab86a90f38f472ac84890e0f01eb",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    67
+  ]
+}

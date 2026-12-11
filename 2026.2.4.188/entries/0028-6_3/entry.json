@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    35
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0028-6_3",
+  "title": "Fixed an issue that prevented a workflow instance from being saved again when the attachment database was selected based on a form field value.",
+  "plainTextOriginal": "• Fixed an issue that prevented a workflow instance from being saved again when the attachment database was selected based on a form field value.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2e35ec7fe20e4c4495f121c614846a92bb104528b95afe038234a6921251e7d6",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=fd0405a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

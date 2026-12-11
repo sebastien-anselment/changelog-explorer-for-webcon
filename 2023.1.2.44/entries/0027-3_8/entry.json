@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Mobile app",
+  "section": "3.8",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    201
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.8",
+  "entryKey": "0027-3_8",
+  "title": "Implemented changes in viewing PDF documents within mobile application. Currently, instead of viewing a PDF file natively inside the application, such a document is downloaded…",
+  "plainTextOriginal": "• Implemented changes in viewing PDF documents within mobile application. Currently, instead of viewing a PDF file natively inside the application, such a document is downloaded and opened in a suitable PDF viewer software configured in the operating system (Android/iOS) or suggested by the system.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "90515a04e01707bd49a1a55429f76a363604a89bcc90a18562845ebe5419fc87",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

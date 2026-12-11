@@ -1,0 +1,253 @@
+{
+  "build": "2025.1.1.94",
+  "source": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 12,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To upgrade to 2025 R1, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        238
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2025-02-13",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        238
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": "2025-02-13",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "Fixed a bug that prevented WEBCON BPS version upgrades if the names of content/attachment databases contained special, non-Latin characters, e.g. ö, ä.",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        239
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2025-02-13",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-2_2",
+      "title": "Improved layout responsiveness of the Recent activities widget. After the change, the widget dynamically adjusts to fit the width of the column in the dashboard or the width of…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        239
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-2_2/content.html",
+      "json": "entries/0004-2_2/entry.json",
+      "releaseDate": "2025-02-13",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-2_2",
+      "title": "Improved the display of Table report values when a form field that is not a Data source column is defined as a Standard filter for that report.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        239
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-2_2/content.html",
+      "json": "entries/0005-2_2/entry.json",
+      "releaseDate": "2025-02-13",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0006-2_2",
+      "title": "Fixed the display of the Total row in the Item list so that it does not overlap other rows in the list when Limited height of the control is enabled.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        239
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-2_2/content.html",
+      "json": "entries/0006-2_2/entry.json",
+      "releaseDate": "2025-02-13",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0007-2_3",
+      "title": "Fixed an issue that caused deleted Microsoft Teams groups to be synchronized to the group list in the system.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "2.3",
+      "categoryNumber": "2",
+      "sectionNumber": "2.3",
+      "categoryOrder": 2,
+      "pages": [
+        239
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-2_3/content.html",
+      "json": "entries/0007-2_3/entry.json",
+      "releaseDate": "2025-02-13",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0008-2_3",
+      "title": "Fixed an issue with logging user synchronization in scenarios where a user was removed from Microsoft Entra ID.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "2.3",
+      "categoryNumber": "2",
+      "sectionNumber": "2.3",
+      "categoryOrder": 2,
+      "pages": [
+        239
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-2_3/content.html",
+      "json": "entries/0008-2_3/entry.json",
+      "releaseDate": "2025-02-13",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0009-2_4",
+      "title": "The bug with counting the number of pages remaining under the ABBYY FineReader license when performing the Add a text layer action has been fixed so that it does not interrupt…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "2.4",
+      "categoryNumber": "2",
+      "sectionNumber": "2.4",
+      "categoryOrder": 2,
+      "pages": [
+        239
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-2_4/content.html",
+      "json": "entries/0009-2_4/entry.json",
+      "releaseDate": "2025-02-13",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0010-2_4",
+      "title": "Fixed an error in the execution of the Teach OCR AI action when the Attachment selection mode is specified using an SQL query.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "2.4",
+      "categoryNumber": "2",
+      "sectionNumber": "2.4",
+      "categoryOrder": 2,
+      "pages": [
+        239
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-2_4/content.html",
+      "json": "entries/0010-2_4/entry.json",
+      "releaseDate": "2025-02-13",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0011-2_5",
+      "title": "Fixed an issue in the configuration of the Default value of a form field that contained a Business rule with the DATA SOURCE VALUE function. The error occurred after cloning such…",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "2.5",
+      "categoryNumber": "2",
+      "sectionNumber": "2.5",
+      "categoryOrder": 2,
+      "pages": [
+        239
+      ],
+      "imageCount": 0,
+      "html": "entries/0011-2_5/content.html",
+      "json": "entries/0011-2_5/entry.json",
+      "releaseDate": "2025-02-13",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0012-2_6",
+      "title": "Optimized mechanism for reloading the configuration and restarting the WEBCON BPS WorkFlow Service for long-running operations of the task recalculation module.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "2.6",
+      "categoryNumber": "2",
+      "sectionNumber": "2.6",
+      "categoryOrder": 2,
+      "pages": [
+        239
+      ],
+      "imageCount": 0,
+      "html": "entries/0012-2_6/content.html",
+      "json": "entries/0012-2_6/entry.json",
+      "releaseDate": "2025-02-13",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2025-02-13",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    255
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0295-6_4",
+  "title": "Fixed a bug that caused excessive saving time for application configuration changes. This issue occurred only during the first save after opening Designer Studio.",
+  "plainTextOriginal": "• Fixed a bug that caused excessive saving time for application configuration changes. This issue occurred only during the first save after opening Designer Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "24519aaf898e6e132ed18725a6662a8f37f12cb451cd3ae1f6aa91f04bde8d9d",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    58
+  ]
+}

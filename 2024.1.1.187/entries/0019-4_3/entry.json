@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.187",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    74
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0019-4_3",
+  "title": "Fixed a bug that caused the form page to take a long time to load when using the SET function to set the values of the Person or group form field and the Choice field (in Popup…",
+  "plainTextOriginal": "• Fixed a bug that caused the form page to take a long time to load when using the SET function to set the values of the Person or group form field and the Choice field (in Popup search window and Autocomplete mode).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c4c067f455500d17e4dc176486d545a30a2e44ed8485f85d5bfdb8f9a5b76565",
+  "releaseDate": "2025-01-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/312?q=37c1011",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

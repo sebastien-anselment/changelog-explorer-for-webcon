@@ -1,0 +1,40 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    170
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0018-4_1",
+  "title": "Changed the names of selected Authentication types available in the MSSQL database connection configuration. The change consisted in replacing the phrase \"Active Directory\" with…",
+  "plainTextOriginal": "• Changed the names of selected Authentication types available in the MSSQL database connection configuration. The change consisted in replacing the phrase \"Active Directory\" with \"Microsoft Entra\".",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 170,
+      "bbox": [
+        131.25,
+        307.864990234375,
+        508.5,
+        501.364990234375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8065d555aeefe4f68ef72283449dabbfa00cb9af62f103c9ba0bb487ef25c3c2",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

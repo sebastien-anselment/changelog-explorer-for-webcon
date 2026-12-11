@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0025-5_2",
+  "title": "Fixed a bug where the SQL report exported to Excel contained extra information (Name and surname, Date and hour) in the [System] Last comment column. This occurred even though…",
+  "plainTextOriginal": "• Fixed a bug where the SQL report exported to Excel contained extra information (Name and surname, Date and hour) in the [System] Last comment column. This occurred even though the column was configured to show only Comment content in the View tab.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7d46ba762d26d30a93398fe91c7b6eceaefc7332b788a62aec339ee8e12c289b",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=5b93a30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

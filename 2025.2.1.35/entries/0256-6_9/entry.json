@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    217
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0256-6_9",
+  "title": "A fix was introduced to resolve the issue of missing statistics for the CacheOrganizationStructureExtendedTokens table after full user synchronization, which caused timeouts…",
+  "plainTextOriginal": "• A fix was introduced to resolve the issue of missing statistics for the CacheOrganizationStructureExtendedTokens table after full user synchronization, which caused timeouts during report generation. The problem resulted from statistics being out of date as a result of operations performed during synchronization, which negatively affected query performance. As part of the solution, a step was added to update SQL statistics for the mentioned table, performed after the full user synchronization was completed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fa9ff59f2d0e02c04c74420383a9d4d80e3cabd51d58307b434c03a3a0a05ec0",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    54
+  ]
+}

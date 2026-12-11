@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.242",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "3.7",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.7",
+  "entryKey": "0036-3_7",
+  "title": "Improved User Defined API handling in the mobile application. The issue was an \"Invalid authentication type\" error when attempting to retrieve data from a dictionary process.",
+  "plainTextOriginal": "• Improved User Defined API handling in the mobile application. The issue was an \"Invalid authentication type\" error when attempting to retrieve data from a dictionary process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c41a037872d4ec5c73664254bd88282c5ad4cef181b63e9903d353bde38965ca",
+  "releaseDate": "2025-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/348?q=8526cfd",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    165
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0130-6_2",
+  "title": "Added migration to fix configuration of Document templates reports with SearchIndex source included. The report configuration may have been saved incorrectly due to a system bug…",
+  "plainTextOriginal": "• Added migration to fix configuration of Document templates reports with SearchIndex source included. The report configuration may have been saved incorrectly due to a system bug that was independently fixed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5aea89faee6749468c9339a966961203f031221048f810cee739569c31884522",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    52
+  ]
+}

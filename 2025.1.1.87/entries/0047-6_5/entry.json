@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0047-6_5",
+  "title": "Improved creation of the Unicode content and attachment databases from the Installer. During the version upgrade, the corresponding columns of the content/attachment database are…",
+  "plainTextOriginal": "• Improved creation of the Unicode content and attachment databases from the Installer. During the version upgrade, the corresponding columns of the content/attachment database are now automatically updated. This allowed to optimize the OCR AI recognition action so that the recognition of logos and non- Latin characters on document no longer generates errors.\nNOTE: if the size of the ATF_FRData column of the attachment database exceeds 3 GB, automatic database update is not possible. In this case, the Installer will display a message informing the user that a manual update is required, with instructions on how to proceed. For more information, see the article: https://community.webcon.com/posts/post/manual-database-update-prerequisites- and-procedure/515/3.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "57054c0777674f418443d1615979b868bbf8cbe53b7a8000a4f65d7102e76820",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=f4a9f30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

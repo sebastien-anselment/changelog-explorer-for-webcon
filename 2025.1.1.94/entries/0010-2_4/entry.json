@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.94",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "2.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    239
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.4",
+  "entryKey": "0010-2_4",
+  "title": "Fixed an error in the execution of the Teach OCR AI action when the Attachment selection mode is specified using an SQL query.",
+  "plainTextOriginal": "• Fixed an error in the execution of the Teach OCR AI action when the Attachment selection mode is specified using an SQL query.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "58621ad2a4e8fec3034f58ab733aa03476cf650523559f026e095b236e886429",
+  "releaseDate": "2025-02-13",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    154
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0029-6_2",
+  "title": "Fixed an issue where the bottom of the calendar report in Month view was cut off on smaller screens - added a vertical scroll so that all calendar content is now accessible.…",
+  "plainTextOriginal": "• Fixed an issue where the bottom of the calendar report in Month view was cut off on smaller screens - added a vertical scroll so that all calendar content is now accessible. Additionally, in Week and Work Week views, improved handling of parallel events - a maximum of two are displayed, and the rest are accessible via the Show more button.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b5e819b9465721e22bedd8f68ad5e71bed49eec18db13fa8b68cdc176389f899",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    12
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0034-4_2",
+  "title": "Simplified the package usage view in the AI Tokens settlement report. The Number of licenses used in the selected period tile has been removed, and clicking the Remaining to use…",
+  "plainTextOriginal": "• Simplified the package usage view in the AI Tokens settlement report. The Number of licenses used in the selected period tile has been removed, and clicking the Remaining to use until (…) tile now opens the Package details tab.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7be4787ebae3c8c3f61efa6dcf99bf3d205ebf6468afe3676b3af17eafff9a61",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

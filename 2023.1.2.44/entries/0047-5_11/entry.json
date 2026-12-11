@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.11",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    216
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.11",
+  "entryKey": "0047-5_11",
+  "title": "Introduced mechanisms to filter out from analytical reports (Key application indicators, Heatmap) data saved in the database due to configuration changes.",
+  "plainTextOriginal": "• Introduced mechanisms to filter out from analytical reports (Key application indicators, Heatmap) data saved in the database due to configuration changes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f383aece2cffa969d27aec1b5139c8e363a93afb9ad1742280b7703d35bc8130",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

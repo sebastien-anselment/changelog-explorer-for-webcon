@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    184
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0355-6_10",
+  "title": "Fixed a bug where after synchronizing individual users from an external Azure Active Directory source, the user's relationships to their parent AAD groups were removed. This…",
+  "plainTextOriginal": "• Fixed a bug where after synchronizing individual users from an external Azure Active Directory source, the user's relationships to their parent AAD groups were removed. This resulted in the user having no permissions to instances that could only be accessed by members of the parent group.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c984fb08c700316c09fb8762315f2bfccce626ee577a2b069afaa433a9e78ccd",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    71
+  ]
+}

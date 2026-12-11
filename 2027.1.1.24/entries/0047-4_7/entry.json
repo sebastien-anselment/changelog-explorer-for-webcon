@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "4.7",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    14
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0047-4_7",
+  "title": "WEBCON Legacy Designer Studio now allows applications to be migrated to the web-based Designer Studio, including validation of their configuration. During migration, process…",
+  "plainTextOriginal": "• WEBCON Legacy Designer Studio now allows applications to be migrated to the web-based Designer Studio, including validation of their configuration. During migration, process configuration components (e.g., form fields and rules) and global form fields are checked for the use of Custom data sources with add-in-side filtering enabled. As this configuration is not yet supported in the web-based Designer Studio, it must be adjusted before migrating the application.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d51f386fe2dff016e18e3abb1575896a5725129eda8fa3b022bffc6449745ee8",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

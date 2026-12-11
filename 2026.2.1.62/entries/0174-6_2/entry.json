@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 27,
+  "pages": [
+    100
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0174-6_2",
+  "title": "Fixed the behavior of the Form type filter in reports using an SQL data source. The error occurred in a scenario where the initial process configuration, which included all Form…",
+  "plainTextOriginal": "• Fixed the behavior of the Form type filter in reports using an SQL data source. The error occurred in a scenario where the initial process configuration, which included all Form types, was changed for one process by selecting a specific Form type. As a result, after applying this filter, the report displayed extra instances from the remaining processes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ceeac3fdc7f203da2f857bddb41b1ac8affafed722f3d395547b5d33e9d13621",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    30
+  ]
+}

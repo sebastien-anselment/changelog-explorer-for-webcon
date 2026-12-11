@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    7
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0014-4_2",
+  "title": "Fixed an issue that could cause the Portal to accept access tokens issued for another environment. The Portal now validates the iss and aud claims and rejects tokens of deleted…",
+  "plainTextOriginal": "• Fixed an issue that could cause the Portal to accept access tokens issued for another environment. The Portal now validates the iss and aud claims and rejects tokens of deleted or disabled applications. The iss value now points to the Portal address, while aud is {Portal address}/resources.\nNOTE: Integrations that validate Portal tokens independently must update the expected values. Tokens issued before the update are no longer valid.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8472414062d7ec9d016800968cdaeed8c9f38eac434dd13ebc6f00ba9e7f7f44",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=a263f0d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

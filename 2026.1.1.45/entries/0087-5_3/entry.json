@@ -1,0 +1,54 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "AI Process builder – File support",
+  "section": "5.3",
+  "sectionTitle": "AI Process builder – File support",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    222,
+    223,
+    224
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0087-5_3",
+  "title": "The Designer Desk AI Process builder has been enhanced with functionality that allows users to upload files as data sources. These files can then be used when generating AI…",
+  "plainTextOriginal": "The Designer Desk AI Process builder has been enhanced with functionality that allows users to upload files as data sources. These files can then be used when generating AI prompts to create application or process prototypes. Both text and image files can be uploaded—individually or together in one prompt. This update significantly reduces the time needed to prepare application prototypes and enables automation of transforming source documentation into a WEBCON BPS solution concept.\nFile upload\nOn the Designer Desk homepage, clicking the Start with AI button opens a text field for interacting with the AI assistant. A new Upload file button has been added in the bottom-left corner of this field, allowing users to add files from disk.\nThe file upload option is also available while editing a prototype, in the sidebar where the conversation with the AI assistant takes place. Users can attach files at any point during the conversation with the AI assistant.\nNote: Supported text file formats include: .pdf, .docx, .doc, .rtf, .txt, .xml (.bpmn 2.0)—all of which are converted to PDF. Supported image formats include: .tiff, .jpg, .png, .bmp, and .svg. Depending on the AI model, other file types such as .webp, .json, or .vsdx may also be accepted.\nA single file upload is limited to 20 MB. Users can attach up to 5 files per prompt— once this limit is reached, the Add File button will be disabled.\nAn attachment is valid only for a single prompt—after each message is sent, the file must be attached again. Files added to the window remain valid for one hour. If no prompt is sent to the AI within that hour, the files will need to be uploaded again.\nFile interpretation\nThe AI assistant analyzes the uploaded files along with any descriptions provided, which may include references to the files themselves. For example, if the uploaded files contain a process diagram, the assistant will take it into account when generating its own version. However, the resulting layout and assigned users may differ from the original.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 222,
+      "bbox": [
+        105.5,
+        471.9599914550781,
+        534.7999877929688,
+        582.4599609375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 223,
+      "bbox": [
+        187.39999389648438,
+        76.79998779296875,
+        452.5,
+        553.6799926757812
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "71f21611eddb676fa88d4147fc414fa1f0878eee06b3373f42fd986f3d05b9d8",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    25,
+    26,
+    27
+  ]
+}

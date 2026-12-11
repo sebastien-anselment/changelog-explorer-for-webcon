@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    305
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0100-6_1",
+  "title": "Improved the SQL query that triggered a timeout during the execution of migration scripts while updating the WEBCON BPS platform.",
+  "plainTextOriginal": "• Improved the SQL query that triggered a timeout during the execution of migration scripts while updating the WEBCON BPS platform.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ebed1cd686abb0a5db3fe955c98cb0d9096e3ee0caa4c6ba43d758aa96648b59",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

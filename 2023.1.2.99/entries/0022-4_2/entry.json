@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.99",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    185
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0022-4_2",
+  "title": "Fixed an error that prevented the user from choosing their business entity on the form.",
+  "plainTextOriginal": "• Fixed an error that prevented the user from choosing their business entity on the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4f819ca6704a61cadb9dd2707797896da07743b92215c08dc14db01a83e0f364",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/215?q=4a8ab29",
+  "changelogUrlType": "original"
+}

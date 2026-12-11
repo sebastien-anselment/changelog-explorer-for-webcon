@@ -1,0 +1,37 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Query parameters in OpenTelemetry",
+  "section": "5.4",
+  "sectionTitle": "Query parameters in OpenTelemetry",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    207
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0040-5_4",
+  "title": "Users who use the OpenTelemetry tracing module in Portal can now access information about parameters values of a query. The new functionality is available only for Portal – in…",
+  "plainTextOriginal": "Users who use the OpenTelemetry tracing module in Portal can now access information about parameters values of a query. The new functionality is available only for Portal – in Service there is only a tag containing the query text.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 207,
+      "bbox": [
+        104.9000015258789,
+        566.5299682617188,
+        524.1000366210938,
+        676.1699829101562
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a069776cd0d5e84b2da7e4d1fc15973c66ad559e0e0bef6b188d8b8de1604731",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

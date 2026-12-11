@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    227
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0165-6_5",
+  "title": "Fixed a bug that prevented the correct setting of dependent column values of Item list when executing the action Read data from an Excel file. Field values will now be set…",
+  "plainTextOriginal": "• Fixed a bug that prevented the correct setting of dependent column values of Item list when executing the action Read data from an Excel file. Field values will now be set according to the action configuration. The exceptions are the values in the \"id#name\" format that will be treated as if they had already been validated on the form and the corresponding dependent fields set.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0a994cc7e013dc808e66f81d7ef7f7bc6a66d1f158964be8faf58e878b77873c",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

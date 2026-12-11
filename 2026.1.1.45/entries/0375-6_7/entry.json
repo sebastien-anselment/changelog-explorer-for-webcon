@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0375-6_7",
+  "title": "Fixed an issue with updating data source columns in the WFDataSourceColumns table. After saving changes to a data source using the Save all button, entries in the table are now…",
+  "plainTextOriginal": "• Fixed an issue with updating data source columns in the WFDataSourceColumns table. After saving changes to a data source using the Save all button, entries in the table are now generated and refreshed immediately, ensuring that columns are displayed correctly in Designer Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e302d5d0958b9f7a92a913ce3621f21ea4ac35f7cfd81d50c720326761643f6f",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    66
+  ]
+}

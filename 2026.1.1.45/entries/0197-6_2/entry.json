@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 60,
+  "pages": [
+    246
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0197-6_2",
+  "title": "Unified validation of choice fields on the form. Inconsistencies between how the Service and Portal handled unvalidated values potentially led to errors. Now, the service…",
+  "plainTextOriginal": "• Unified validation of choice fields on the form. Inconsistencies between how the Service and Portal handled unvalidated values potentially led to errors. Now, the service prevents the saving of unvalidated values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "078f67bd6610e79398b1418b817a5c2479f72b6f26457afd9b5fb13f8ac2bcf4",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

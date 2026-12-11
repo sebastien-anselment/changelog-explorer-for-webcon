@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    106
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0009-4_3",
+  "title": "Changed the moment when the Update item list values action sets the value of target fields dependent on Choice columns. Currently, after setting the value in a Choice column…",
+  "plainTextOriginal": "• Changed the moment when the Update item list values action sets the value of target fields dependent on Choice columns. Currently, after setting the value in a Choice column, this value is immediately copied into the target field and then potentially replaced by the aforementioned action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e4753fe154bf752b8b0db0071cb49609c26d5a754c25338dc2977356cda0ab4e",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

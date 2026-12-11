@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    76
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0014-2_5",
+  "title": "The following component has been updated: - react-router to version 7.13.0, due to the vulnerability patches: - CVE-2025-68470, CWE-601, - CVE-2025-59057, CWE-79…",
+  "plainTextOriginal": "• The following component has been updated: - react-router to version 7.13.0, due to the vulnerability patches: - CVE-2025-68470, CWE-601, - CVE-2025-59057, CWE-79, - CVE-2026-21884, CWE-79, - CVE-2026-22030, CWE-346, CWE-352, - CVE-2026-22029, CWE-79, - CVE-2025-68470, CWE-601, - CVE-2025-68470, CWE-601, - CVE-2026-22029, CWE-79.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c42297b100e1b90e019732e00dacc7cd5678850324dd52cd1e300eed122b20a9",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

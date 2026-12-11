@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    6
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0004-2_2",
+  "title": "The following component has been updated: - open to version 11.0.4, due to the vulnerability patch: - CVE-2026-119025, CWE-116 - https://security.snyk.io/vuln/SNYK-JS-OPEN…",
+  "plainTextOriginal": "• The following component has been updated: - open to version 11.0.4, due to the vulnerability patch: - CVE-2026-119025, CWE-116 - https://security.snyk.io/vuln/SNYK-JS-OPEN- 22112123.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7707e59f54e100fafab4335ddf1057da90bbe38cc68d0673664a98196b3319cf",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

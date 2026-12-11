@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Desk",
+  "section": "4.3",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    19
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0013-4_3",
+  "title": "The AI Assistant functionality has been expanded with the ability to configure the Field matrix. AI Assistant can now define the visibility, editability, and requiredness of form…",
+  "plainTextOriginal": "• The AI Assistant functionality has been expanded with the ability to configure the Field matrix. AI Assistant can now define the visibility, editability, and requiredness of form fields at individual process steps, reducing the need to configure these settings manually in Designer Desk.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5957cb13d0247769c9747c2609a909991eafa04c6ad247acf329b3fced3cd7ab",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=4cce72a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

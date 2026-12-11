@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    163
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0111-6_1",
+  "title": "Fixed a bug that was preventing the system from updating to the newest version due to failure to execute the script updating parameters for sending e-mail notifications for…",
+  "plainTextOriginal": "• Fixed a bug that was preventing the system from updating to the newest version due to failure to execute the script updating parameters for sending e-mail notifications for messages queued for delivery. Currently, after detecting incorrect configuration that prevents decrypting credentials of the message prepared for sending (queued) it is skipped and the update is continued. Additionally, the message is marked as not sent.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f93329a99f0e2a1aeaed0476f005ab3f936df3c2a288c5f01b657645af7ac7e1",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}

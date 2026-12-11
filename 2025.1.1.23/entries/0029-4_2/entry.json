@@ -1,0 +1,52 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Changes to the Workflow designer",
+  "section": "4.2",
+  "sectionTitle": "Changes to the Workflow designer",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    275,
+    276
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0029-4_2",
+  "title": "A web-based version of the Workflow designer, previously known from WEBCON BPS Designer Desk and Portal, has been introduced in WEBCON BPS Designer Studio. As part of this…",
+  "plainTextOriginal": "A web-based version of the Workflow designer, previously known from WEBCON BPS Designer Desk and Portal, has been introduced in WEBCON BPS Designer Studio. As part of this update, a number of changes have been made to the workflow design tools.\nSteps and Automations\nEach newly created workflow is automatically configured with one start step and one positive final step connected by a path. Users have the option to extend the workflow by adding General steps, as well as the steps associated with OCR and scanning operations available from the menu on the left. Note that adding workflow steps is now only possible from the Workflow designer. The new Automations tab allows users to add process and global automations by dragging and dropping them onto the step entry/exit and the path.\nPath/Step context menu and Designer tools\nThe Show analysis option has been added to the context menu of steps, replacing the Analysis parameter previously available in Designer tools. When the Hide on diagram option is used in the context of a step or path, the selected workflow design element is highlighted in grey and, for steps, [HIDDEN] appears next to the step name.\nAt the same time, the Designer tools have been restricted to the Diagram management tab, where the Save preview and Grid options are available.\nNotes\nAll notes added in Designer Studio are now visible in the Workflow designer in Portal, where it is also possible to edit their content, move them freely, and resize them in the diagram. All notes added will be visible in the generated documentation.\nNotes can now also be created and edited in WEBCON BPS Designer Desk.\nButtons for resizing the workflow preview\nThe menu for zooming in and out of the Workflow designer has also been changed. The diagram size is now given as a percentage, and there is also a Fit to screen button which, when pressed, automatically adjusts the diagram size to the current window size. The appearance of this menu has been standardized in all places where the workflow preview is available: in the Workflow designer in Designer Desk and Portal, in the Workflow heatmap report, and in the workflow preview on the form. In addition, the zoom status and position in the preview are remembered and saved in the browser.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 275,
+      "bbox": [
+        109.57499694824219,
+        313.09600830078125,
+        531.0297241210938,
+        554.2283935546875
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 276,
+      "bbox": [
+        234.625,
+        168.0260009765625,
+        405.72222900390625,
+        240.77598571777344
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e98b3d47a9ed581f792af3e6609f031faea3dc393858a2243063d5ac32e5882c",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10,
+    11
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.99",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    186
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0034-4_4",
+  "title": "Fixed a bug where executing the Generate an Excel file action from a template resulted in the creation of a file whose configured name was replaced with a default one.",
+  "plainTextOriginal": "• Fixed a bug where executing the Generate an Excel file action from a template resulted in the creation of a file whose configured name was replaced with a default one.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "204b6d8146fe77ee0f60a75124273e9948e64961f7d549ccfc7de8a6140064b7",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/215?q=4a8ab29",
+  "changelogUrlType": "original"
+}

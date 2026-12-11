@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    24
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0095-6_7",
+  "title": "Fixed an issue that caused information about the initialization of the same Item lists to be saved multiple times in the database.",
+  "plainTextOriginal": "• Fixed an issue that caused information about the initialization of the same Item lists to be saved multiple times in the database.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7763690c050075226896bcbd1405c1f29f76ded756f64ed6a2c8c6507a93bfc2",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    24
+  ]
+}

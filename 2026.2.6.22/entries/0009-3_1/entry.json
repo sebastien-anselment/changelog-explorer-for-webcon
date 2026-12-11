@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    6
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0009-3_1",
+  "title": "A new Indicator colors section has been added to the theme configuration, allowing three colors to be defined independently for indicators displayed in report columns and tiles…",
+  "plainTextOriginal": "• A new Indicator colors section has been added to the theme configuration, allowing three colors to be defined independently for indicators displayed in report columns and tiles, time indicators, and tables on forms. The selected colors are applied without automatic shade adjustments. Indicators in the KPI panel continue to use status colors.\nNOTE: During the update, existing themes are assigned default indicator colors based on their type. In custom themes, this may change the appearance of indicators if their previously calculated shades differ from the new default values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e517e420cd9e8f1dd6db296b568b747a0eb8e1b193f440acd150ed9c003b4ac6",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=a263f0d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

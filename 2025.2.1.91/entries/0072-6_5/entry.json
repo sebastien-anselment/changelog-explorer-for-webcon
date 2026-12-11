@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    158
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0072-6_5",
+  "title": "Fixed the mechanism for generating Word documents using the Generate/Update a Word file action when they contain Handwritten signature or Image form fields. Previously, if these…",
+  "plainTextOriginal": "• Fixed the mechanism for generating Word documents using the Generate/Update a Word file action when they contain Handwritten signature or Image form fields. Previously, if these fields were empty, the Word document displayed a yellow area with the form field name. Now, empty fields display a blank image instead.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "54752cb87395cebae40abce975d1d15d57166fe8615545c3fb9de4e24584f069",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

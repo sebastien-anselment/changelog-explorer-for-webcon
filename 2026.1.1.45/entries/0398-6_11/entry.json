@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "6.11",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    265
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0398-6_11",
+  "title": "Enhanced handling of adding, updating, and deleting Process phases, steps, and paths when using the assistant (AI).",
+  "plainTextOriginal": "• Enhanced handling of adding, updating, and deleting Process phases, steps, and paths when using the assistant (AI).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d84ee5d89fb8e3ecd8384916ac2c3b3305d0af7a15c8eff35417aa9d5e7c04f2",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    68
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "5.9",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    133
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0039-5_9",
+  "title": "Improved UDA endpoint parallel invocation handling. Enhanced the functionality of actions that malfunctioned under concurrent requests from external systems. Previously, faulty…",
+  "plainTextOriginal": "• Improved UDA endpoint parallel invocation handling. Enhanced the functionality of actions that malfunctioned under concurrent requests from external systems. Previously, faulty parallel invocation handling resulted in issues with signing documents.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "721cf1e42ce77c008e99b246fd76ba31a9a7d4a39c028e278f0ca51214484308",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=92af1e9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 57,
+  "pages": [
+    206
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0131-6_2",
+  "title": "Fixed a bug that caused report tiles and summary rows in tabular reports, calculated for a column of type Rating scale, to display average values ??as integers - regardless of…",
+  "plainTextOriginal": "• Fixed a bug that caused report tiles and summary rows in tabular reports, calculated for a column of type Rating scale, to display average values ??as integers - regardless of the decimal precision set. After the fix, averages are presented according to the configuration, including the specified number of decimal places.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "81bfb1fa56118f88e82f46b5f2d33e65fd31becac3fac8b9f7c47f402d5ec640",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    131
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0046-6_4",
+  "title": "Fixed an issue in Designer Studio reports: Workflow users and System Usage Analysis, so that they correctly display data for the last quarter (90 days), even in environments with…",
+  "plainTextOriginal": "• Fixed an issue in Designer Studio reports: Workflow users and System Usage Analysis, so that they correctly display data for the last quarter (90 days), even in environments with less than 90 days of data.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0673a88a1ad9c3bc1b7a75cd09eacd4e47c7b7ab10812b9249ad13c7213100ae",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=3217f1b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

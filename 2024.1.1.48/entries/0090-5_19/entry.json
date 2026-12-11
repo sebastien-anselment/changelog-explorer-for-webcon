@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.19",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    159
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.19",
+  "entryKey": "0090-5_19",
+  "title": "Added the ability to open the editing window for universal rules by double- clicking on the respective rule block.",
+  "plainTextOriginal": "• Added the ability to open the editing window for universal rules by double- clicking on the respective rule block.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f256640744b60b3a373d6f3644565d1901d905fda2a41cf3881d0460310a159e",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

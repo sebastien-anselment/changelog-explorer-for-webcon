@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.9",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0382-6_9",
+  "title": "Improved screen reader behavior for application elements on mobile devices running iOS and Android. Previously, there were issues with starting the instance and reading certain…",
+  "plainTextOriginal": "• Improved screen reader behavior for application elements on mobile devices running iOS and Android. Previously, there were issues with starting the instance and reading certain elements, such as the calendar.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "342d01558fb7110d7e6136b51201a2de791b0f4da95b654d82db4a36abaa4ac5",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    67
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.94",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "2.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    239
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0004-2_2",
+  "title": "Improved layout responsiveness of the Recent activities widget. After the change, the widget dynamically adjusts to fit the width of the column in the dashboard or the width of…",
+  "plainTextOriginal": "• Improved layout responsiveness of the Recent activities widget. After the change, the widget dynamically adjusts to fit the width of the column in the dashboard or the width of the home page. If the username does not fit in the space provided, it is displayed when the cursor hovers over the user's profile picture.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9a4cd70600ed51dbcc081e7f46eacfbfc52949fa22c1daa3569c02d4b968badf",
+  "releaseDate": "2025-02-13",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/319?q=ddcfc85",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

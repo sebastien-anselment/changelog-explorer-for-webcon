@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "5.9",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    21
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0071-5_9",
+  "title": "The AI Concierge settings have been extended with an Available to: field (the AI Configuration node), which allows access to this functionality to be restricted to selected users…",
+  "plainTextOriginal": "• The AI Concierge settings have been extended with an Available to: field (the AI Configuration node), which allows access to this functionality to be restricted to selected users and groups. Leaving the field empty grants access to all users. Users without the required permissions cannot access AI Concierge in the Portal, and attempting to use this functionality results in an access denied message.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4446c5f61385e6112c5898f43b2b94c0c71348aa9b37d610462d981e3de42e23",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    21
+  ]
+}

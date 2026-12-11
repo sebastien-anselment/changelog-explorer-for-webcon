@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    155
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0040-6_3",
+  "title": "Improved dynamic column width adjustment in the Item list. The fix addresses a situation where the column width wasn't maintained after selecting a value from a choice column.",
+  "plainTextOriginal": "• Improved dynamic column width adjustment in the Item list. The fix addresses a situation where the column width wasn't maintained after selecting a value from a choice column.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0629edbd8959191806645a0a2cb33342343e8e2de0603b66a42b06a910c900ab",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

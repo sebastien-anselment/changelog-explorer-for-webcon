@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.2.88",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    189
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0005-3_1",
+  "title": "Fixed the display of text on filter buttons in SOLR search – filter labels now wrap instead of being truncated with an ellipsis, making it easier to identify the filter contents.",
+  "plainTextOriginal": "• Fixed the display of text on filter buttons in SOLR search – filter labels now wrap instead of being truncated with an ellipsis, making it easier to identify the filter contents.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f1a13a8fffd23b30b687a35e852a12a3c57a2791e0917f3c61ff5d14bc693a01",
+  "releaseDate": "2025-12-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/389?q=9f506a9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

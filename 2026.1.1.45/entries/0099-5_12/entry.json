@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.12",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    234
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0099-5_12",
+  "title": "Adjusted and standardized the appearance of dialog boxes across Portal. Pop-up windows that appear while interacting with the form or elements of Portal have been improved in…",
+  "plainTextOriginal": "• Adjusted and standardized the appearance of dialog boxes across Portal. Pop-up windows that appear while interacting with the form or elements of Portal have been improved in terms of height, width, and button placement.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "39d3de490882041a6fe84e7ff34d052e5b903cac71a1308c6c3df90bcd90fd98",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    37
+  ]
+}

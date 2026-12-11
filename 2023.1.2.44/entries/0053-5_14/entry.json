@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Rules",
+  "section": "5.14",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    217
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.14",
+  "entryKey": "0053-5_14",
+  "title": "Added the ability to retrieve the value of the Local attachments column by means of Form rules. Such values are now returned in the format \"AttachmentID#Name\".",
+  "plainTextOriginal": "• Added the ability to retrieve the value of the Local attachments column by means of Form rules. Such values are now returned in the format \"AttachmentID#Name\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1a40c5017df52e6775050e032cf8138563a2e590ed10c67a79638cfb3a6c1bbd",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

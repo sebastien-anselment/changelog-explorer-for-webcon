@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    182
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0332-6_6",
+  "title": "Fixed an issue in the GET AT INDEX function when used in a Form rule.",
+  "plainTextOriginal": "• Fixed an issue in the GET AT INDEX function when used in a Form rule.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "137bba201c1974aa7531ceb639687820022eaeca8de09e622675fa39748cfc89",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    69
+  ]
+}

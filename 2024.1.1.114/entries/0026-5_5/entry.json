@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.114",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    99
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0026-5_5",
+  "title": "Fixed a bug that occurred when attempting to delete a non-existing meeting through the Exchange events action. Currently, when trying to delete such a meeting through the…",
+  "plainTextOriginal": "• Fixed a bug that occurred when attempting to delete a non-existing meeting through the Exchange events action. Currently, when trying to delete such a meeting through the aforementioned action embedded On entry or On path, the message \"Meeting does not exist\" is displayed in the instance History.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e6b51e4bcee0297801aff4af4ee5655a729996cf3e2ca4feb9a6b7318379e4ea",
+  "releaseDate": "2024-09-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/287?q=05ebdeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

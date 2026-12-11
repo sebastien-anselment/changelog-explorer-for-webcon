@@ -1,0 +1,52 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New system column: “Last comment”",
+  "section": "5.9",
+  "sectionTitle": "New system column: “Last comment”",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    148,
+    149
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0073-5_9",
+  "title": "A new Last comment column has been added to the group of system columns available in the Reports configuration, which displays the content of the last comment in the workflow…",
+  "plainTextOriginal": "A new Last comment column has been added to the group of system columns available in the Reports configuration, which displays the content of the last comment in the workflow instance, together with information about its author and date of addition. The column is available for reports with SQL and SearchIndex sources.\nThe options for displaying the column in the report view are the same as for a Multiple lines of text column with Append mode enabled (Default, Do not wrap, First 100 characters). It is also possible to specify that only the content of the comment is visible in the column, without information about the date and author.\nThe Last comment can also be displayed in the Task panel in the compact view, as well as in Calendar reports (event title, description, and location).\nThe Last comment column has value filter settings (<Empty value>, <Not empty>) and can be exported to an Excel file.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 149,
+      "bbox": [
+        146.89999389648438,
+        76.79998779296875,
+        493.1999816894531,
+        346.72998046875
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 149,
+      "bbox": [
+        113.9000015258789,
+        452.29998779296875,
+        525.8699951171875,
+        601.6499633789062
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "eab495ee68fe5c775040543087e1f1117eeaf7342624bfc52508bb206d109d6f",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35,
+    36
+  ]
+}

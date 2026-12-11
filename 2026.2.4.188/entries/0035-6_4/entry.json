@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    36
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0035-6_4",
+  "title": "Fixed an issue in the installer where an incorrect SOLR username was specified during a new installation (WEBCON instead of WEBCON_BPS). As a result, the default credentials…",
+  "plainTextOriginal": "• Fixed an issue in the installer where an incorrect SOLR username was specified during a new installation (WEBCON instead of WEBCON_BPS). As a result, the default credentials could not be used to establish a connection to SOLR.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6e3693886852b2634ea7a71252e0bb57f0aec26b07d49f711564a318de4d624b",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=fd0405a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

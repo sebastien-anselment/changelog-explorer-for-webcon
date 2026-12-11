@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0020-4_4",
+  "title": "Fixed an issue with authentication using the OAuth2 Authentication form field when the cookie containing tokens exceeded 4 KB. In such cases, the browser rejected the cookie…",
+  "plainTextOriginal": "• Fixed an issue with authentication using the OAuth2 Authentication form field when the cookie containing tokens exceeded 4 KB. In such cases, the browser rejected the cookie, causing an error after refreshing the page.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "42e9db44f72e57a0a80f9ca92d2da3dcbe8992eb765792cf245e2ed8954f02ad",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=a263f0d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

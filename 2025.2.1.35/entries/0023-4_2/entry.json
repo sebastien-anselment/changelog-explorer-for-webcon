@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    171
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0023-4_2",
+  "title": "The behavior of the Navigation grid widget tile embedded on the application dashboard has been changed. Previously, users had to click the respective button to navigate to the…",
+  "plainTextOriginal": "• The behavior of the Navigation grid widget tile embedded on the application dashboard has been changed. Previously, users had to click the respective button to navigate to the defined application element. Now, users can click anywhere on the tile to achieve the same result. Additionally, the button can be hidden by removing its label.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a447490294066577f32ebb35136b5f9503341ae464cb53c09d3909258ad6a1b8",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

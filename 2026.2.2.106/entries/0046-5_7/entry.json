@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.7",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    70
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0046-5_7",
+  "title": "Fixed an issue where a local Service account configured in the .\\user format was not recognized as the Service account when the login was provided in the [Machine name]\\user…",
+  "plainTextOriginal": "• Fixed an issue where a local Service account configured in the .\\user format was not recognized as the Service account when the login was provided in the [Machine name]\\user format. Both formats are now handled correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b32be174057a1aa9d756dc7fc6bdccff2408b6482aa7b8bf73a10aa11136738f",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=dfa2969",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

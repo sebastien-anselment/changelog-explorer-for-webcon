@@ -1,0 +1,62 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Alternative application addresses",
+  "section": "5.6",
+  "sectionTitle": "Alternative application addresses",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    185,
+    186
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0047-5_6",
+  "title": "Added the ability to configure an Alternative application address - a URL address under which the application will be available to users. When accessing an application through an…",
+  "plainTextOriginal": "Added the ability to configure an Alternative application address - a URL address under which the application will be available to users. When accessing an application through an alternative address, users may only work in that one application and will not have access to others. Links generated from the application will take the alternative address into account.\nAn alternative address may be configured in the Alternative application addresses node of the System settings.\nA correctly configured address will appear in the application configuration.\nThe configuration involves defining an address and choosing an authentication provider. The users will use this provider to log in, at least one must be chosen.\nAlternative address may be defined as subdomain (e.g. https://myapplication.webcon.com), but will require an additional certificate.\nIn order to ensure that the alternative address works for the application, additional network infrastructure configuration is necessary (DNS Alias, IIS, firewall).\nThe application alternative address functionality can be used only in environments where no Portal virtual directory (RunningAddress) was defined during installation.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 185,
+      "bbox": [
+        107.22499084472656,
+        207.27401733398438,
+        533.468994140625,
+        501.27398681640625
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 185,
+      "bbox": [
+        108.07499694824219,
+        544.2630004882812,
+        532.0950927734375,
+        687.5130004882812
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 186,
+      "bbox": [
+        161.89999389648438,
+        76.75,
+        478.77093505859375,
+        361.75
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e77ce363ea9bfc9277f8d4a7fc8ccd3c625e9ba581bbcf483948616afb69efc5",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    22,
+    23
+  ]
+}

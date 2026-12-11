@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    261
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0025-6_2",
+  "title": "Fixed an error in the document template report that occurred when the system column, Attachment name, was deleted, preventing further editing of the report.",
+  "plainTextOriginal": "• Fixed an error in the document template report that occurred when the system column, Attachment name, was deleted, preventing further editing of the report.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "363b05e0fa1c117860c33fc4ea26e9b4a663541ff616b8fd03b56e32f2439ef9",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=7a4ecc8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

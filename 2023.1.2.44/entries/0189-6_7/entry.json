@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    229
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0189-6_7",
+  "title": "Information on the REST connection authentication types has been included in the content-sensitive help.",
+  "plainTextOriginal": "• Information on the REST connection authentication types has been included in the content-sensitive help.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4905ebe1bd4331861840883963bac4c92dcc866e481360aae02baf97a95cde4f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

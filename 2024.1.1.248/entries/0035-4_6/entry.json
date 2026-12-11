@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "4.6",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    57
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0035-4_6",
+  "title": "Fixed a bug that caused historical login sessions to be removed during database maintenance hours by the WebcCon WorkFlow Service.",
+  "plainTextOriginal": "• Fixed a bug that caused historical login sessions to be removed during database maintenance hours by the WebcCon WorkFlow Service.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6e2f4014f290539fdbae65aaaf2e81f062ee91e7633f0b1cf21ff03833a16301",
+  "releaseDate": "2025-04-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/327?q=c31dc82",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

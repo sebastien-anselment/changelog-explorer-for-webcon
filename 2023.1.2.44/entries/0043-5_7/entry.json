@@ -1,0 +1,48 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Global logout",
+  "section": "5.7",
+  "sectionTitle": "Global logout",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    210,
+    211
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0043-5_7",
+  "title": "Added new functionality that facilitates the termination of all current user sessions through a new button called Global logout. Upon clicking the button, the system logs the…",
+  "plainTextOriginal": "Added new functionality that facilitates the termination of all current user sessions through a new button called Global logout. Upon clicking the button, the system logs the user out of all environments or platforms that utilize cookies- based authorization, including Internet browsers, mobile browsers, the WEBCON BPS Teams add-in, and the WEBCON BPS add-ins for MS Outlook. This button is accessible in Portal within the user menu, located below the current Logout button. The introduction of this new functionality aims to enhance security and prevent unauthorized access.\nConfiguration in Designer Studio\nIntroduced a new field, WEBCON BPS Portal logout behavior (located in System Settings → Security → WEBCON BPS Portal logout behavior), which allows users to configure the new functionality. Through a drop-down list, users can select one of the three available options:\nLog out from a single session (default) – the user menu in Portal includes the\nLogout button for logging out of a single user session; Log out from all sessions – apart from the aforementioned Logout button, the\nuser menu provides the Global logout button that enables logging out of all user sessions on all devices;\nForce logging out from all sessions – only the Global logout button is available. After entering a new configuration, it is necessary to restart Portal.\nNew OpenTelemetry metrics\nAccompanying the new functionality that facilitates logging out of all sessions, a new OpenTelemetry metric has been introduced. This metric is accessible through the webcon-workflow-portal-ticket-store-cache module allowing the display of user authorization identifiers currently stored in the cache memory.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 210,
+      "bbox": [
+        225.82000732421875,
+        245.87994384765625,
+        414.82000732421875,
+        547.3499755859375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 211,
+      "bbox": [
+        104.9000015258789,
+        123.27999877929688,
+        524.0800170898438,
+        412.5799865722656
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "562f36c9249c8ddb5b4e951e02b5f049b43b68865b47651c91e1fa4a598a0014",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

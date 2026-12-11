@@ -1,0 +1,64 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Color theme configuration",
+  "section": "5.7",
+  "sectionTitle": "Color theme configuration",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    228,
+    229,
+    230
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0091-5_7",
+  "title": "Redesigned the Color theme configuration in the Portal (Administration → Color themes), providing a simplified and more intuitive interface for creating and editing themes…",
+  "plainTextOriginal": "Redesigned the Color theme configuration in the Portal (Administration → Color themes), providing a simplified and more intuitive interface for creating and editing themes without requiring detailed knowledge of styles or color definitions.\nThe new color configurator is based on modifying a set of base colors (including Brand color, Text color on brand, Background color, Text color). These values are used to automatically generate a full palette of color variables applied across all areas of the Portal. Enabling the Define custom palette option in the brand color settings allows further fine-tuning of shades assigned to individual UI elements.\nThe theme editing page has been extended with additional configuration options, including the ability to define:\n• Background counter color (new tasks, active tasks, overdue tasks), • Status indicator color (success, warning, error). Theme preview has been added, providing a live view that enables immediate verification of the applied changes. The preview is not visible on narrow screens.\nThis functionality does not support the creation of rigidly predefined brand color themes — i.e., themes with fixed color values tied to a specific corporate identity. If such a theme is required, individual colors can still be customized via a custom CSS configuration.\nNOTE: The previous color theme configuration has been removed, which may affect themes used previously. All areas of the Portal now use new variables and tokens aligned with the refreshed user interface. A large number of statically defined colors, previously independent of theme configuration and tokens, have also been removed.\nIn the theme configuration, only colors in the HEX format (e.g., #33ff11) are allowed. Additional validation mechanisms have also been introduced — the system no longer allows creating two themes with the same name. If a duplicate name is detected, a suffix such as (2) will be automatically added to the new theme.\nAs part of these changes, the colors in the default mass notification template have also been updated. The migration to the new design will affect users who rely on the default mass notification settings.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 228,
+      "bbox": [
+        179.8800048828125,
+        249.8499755859375,
+        460.7799987792969,
+        606.949951171875
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 229,
+      "bbox": [
+        174.07000732421875,
+        76.79998779296875,
+        465.9700012207031,
+        399.27996826171875
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 230,
+      "bbox": [
+        157.57000732421875,
+        76.79998779296875,
+        482.9200134277344,
+        373.239990234375
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7dc1e74b7190a80c7609b6e18ee0dde10951d9dfebd2afbd7c10d29a40055a8a",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    31,
+    32,
+    33
+  ]
+}

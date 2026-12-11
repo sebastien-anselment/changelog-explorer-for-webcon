@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 31,
+  "pages": [
+    107
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0252-6_4",
+  "title": "Fixed the Portal address change mechanism in Designer Studio. Due to an issue, the database context was not always refreshed after switching Portal, which in some cases could…",
+  "plainTextOriginal": "• Fixed the Portal address change mechanism in Designer Studio. Due to an issue, the database context was not always refreshed after switching Portal, which in some cases could cause errors when saving changes or deleting elements used in the system.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "23b20e383987c41cba6c66d60586932b4d0611081ff0d8d5d02274d074a114a2",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    37
+  ]
+}

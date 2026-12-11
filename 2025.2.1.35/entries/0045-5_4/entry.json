@@ -1,0 +1,74 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "AI rules",
+  "section": "5.4",
+  "sectionTitle": "AI rules",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    179,
+    180,
+    181
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0045-5_4",
+  "title": "Three new functions have been added to the AI Rules group in the Business rules configuration – AI TEXT SUMMARY, AI SENTIMENT ANALYSIS, and AI PROMPT.",
+  "plainTextOriginal": "Three new functions have been added to the AI Rules group in the Business rules configuration – AI TEXT SUMMARY, AI SENTIMENT ANALYSIS, and AI PROMPT.\nNote: these functions are based on an external AI model and require an additional license. For more information, see the \"Rules for using AI functionalities\" section.\nAI TEXT SUMMARY\nThe function uses artificial intelligence to create a summary of text taken from form fields, attachments (using the GET ATTACHMENTS function), or manually entered as one of the function’s arguments. It is possible to specify the maximum number of words in the summary to customize the length of the summary. Depending on the length of the source text, the rule execution time may increase.\nAI SENTIMENT ANALYSIS\nThe function uses artificial intelligence to analyze the emotional overtones of a text, i.e. its sentiment. The analysis can be performed on text entered manually as one of the function's arguments, text retrieved from attachments (using the GET ATTACHMENTS function), or form field values. The result of the analysis is presented as an integer within a specified range, where extreme values indicate negative or positive sentiment, and intermediate values, close to the middle of the range, correspond to neutral sentiment.\nBy default, the scale is -1 to 1, but the user can customize it, keeping in mind that the scale range should include at least 3 values, such as 0 to 2 or 1 to 3.\nAI PROMPT\nThe function allows the user to pass their own commands or system instructions to communicate with the AI model and receive a text value in response. The function takes two arguments: the first is used to define the command text that will be passed to the model (entered manually, retrieved from an attachment using the GET ATTACHMENTS function, or retrieved from a form field), while the second is optional (it plays a supporting role) and allows you to pass texts that are system instructions.\nIn its simplest form, the function can take a single variable that is a general question, e.g. \"Compare the advantages and disadvantages of contract and B2B employment\". The function can also operate on any number of attachments (provided by the GET ATTACHMENTS function), which will be analyzed/processed based on the command entered as the function's second variable, e.g. \"Write what are the contractor's obligations under the attached contract and its appendices\". The command can also be passed in the content of one of the attachments of the workflow instance.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 180,
+      "bbox": [
+        187.5749969482422,
+        76.75,
+        453.07501220703125,
+        409.75
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 180,
+      "bbox": [
+        192.8249969482422,
+        555.6409912109375,
+        447.07501220703125,
+        596.8909912109375
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 181,
+      "bbox": [
+        163.5749969482422,
+        119.84199523925781,
+        477.07501220703125,
+        155.0919952392578
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 181,
+      "bbox": [
+        173.89999389648438,
+        314.21002197265625,
+        465.6499938964844,
+        353.96002197265625
+      ]
+    }
+  ],
+  "imageCount": 4,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5bf929e9334ba15b22e9495d0e9df1efbd1efa950abfb48b21654d6c03240bdb",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16,
+    17,
+    18
+  ]
+}

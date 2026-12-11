@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.4",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    209
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0035-4_4",
+  "title": "Improved the performance of fetching the subordinate structure for dashboard Reports and Report type form fields by reducing the number of requests. Now, if multiple Reports are…",
+  "plainTextOriginal": "• Improved the performance of fetching the subordinate structure for dashboard Reports and Report type form fields by reducing the number of requests. Now, if multiple Reports are present on a dashboard or form, only a single request for the subordinate structure is sent.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3060ba549b3fa6f15c730ea29a147f113795ebeb44827e857229f05d5cd36284",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Actions for managing BPS group owners",
+  "section": "5.16",
+  "sectionTitle": "Actions for managing BPS group owners",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    297
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.16",
+  "entryKey": "0075-5_16",
+  "title": "Two new actions have been added to automate the management of BPS group owners. The first action, Add BPS groups owners, allows users to add or overwrite the owners of a BPS…",
+  "plainTextOriginal": "Two new actions have been added to automate the management of BPS group owners. The first action, Add BPS groups owners, allows users to add or overwrite the owners of a BPS group, while the second action, Remove BPS groups owners, enables users to delete existing owners from a group. In both cases, the user to be added or deleted and the target group are specified using the BPS ID (the User identifiers (BPS ID) and Group identifier (BPS ID) fields in the action configuration window). These actions can also be used within global automations; however, in this scenario, it is not possible to use variables that refer to form fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1670cf11bcafe6b2f1e0c57159735572f78a2799981066654a8546f3266728a4",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    32
+  ]
+}

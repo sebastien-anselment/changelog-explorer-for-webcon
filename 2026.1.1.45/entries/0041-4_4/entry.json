@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.4",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    209
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0041-4_4",
+  "title": "Modified tile icons for Image in the center and Image filled to reflect the actual appearance of the Description panel widget.",
+  "plainTextOriginal": "• Modified tile icons for Image in the center and Image filled to reflect the actual appearance of the Description panel widget.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1b28283ca0fc1aae66cddee8c135ef17f9eca9746d7693462e31bec08e7e6ebf",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

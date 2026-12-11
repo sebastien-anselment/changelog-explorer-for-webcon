@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.27",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    304
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.27",
+  "entryKey": "0098-5_27",
+  "title": "The SDK has been expanded to include a mechanism that enables loading from a plugin package independent files for service and Portal. This mechanism relies on two folders…",
+  "plainTextOriginal": "• The SDK has been expanded to include a mechanism that enables loading from a plugin package independent files for service and Portal. This mechanism relies on two folders, ServiceDependencies and PortalDependencies where the respective files for Service and Portal are stored. These folders can be added to a plugin package, ensuring that the files they contain are loaded only in the specific environment (Service or Portal).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2bc5b648ccc019447ffd3c6fc4e96728f393167f8dbf208db839c2c8300d290f",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    39
+  ]
+}

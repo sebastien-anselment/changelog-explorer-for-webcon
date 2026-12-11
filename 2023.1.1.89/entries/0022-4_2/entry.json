@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.89",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    237
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0022-4_2",
+  "title": "Improved login with an ADD account when editing documents via WebDAV protocol.",
+  "plainTextOriginal": "• Improved login with an ADD account when editing documents via WebDAV protocol.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "55e75f71a7f184748efcfed7380956fdd593275dc4859e350cee5b61efc91d78",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/195?q=7a0fa7e",
+  "changelogUrlType": "original"
+}

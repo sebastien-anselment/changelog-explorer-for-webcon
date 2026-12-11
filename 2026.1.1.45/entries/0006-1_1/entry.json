@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    201
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0006-1_1",
+  "title": "After updating the WEBCON BPS platform from version 2025 R2 to 2026 R1, the system automatically queues content reindexing in SOLR. Attachments added to workflow instances are…",
+  "plainTextOriginal": "• After updating the WEBCON BPS platform from version 2025 R2 to 2026 R1, the system automatically queues content reindexing in SOLR. Attachments added to workflow instances are not included in this process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3b5b9837e63ff0e41d857bd84b97698f52fc6bf1fce12bedfcb203e90e499e94",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

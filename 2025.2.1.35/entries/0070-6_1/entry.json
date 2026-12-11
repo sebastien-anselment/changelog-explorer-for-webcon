@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    201
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0070-6_1",
+  "title": "Fixed a bug that prevented the platform update. The bug occurred when executing the 7363 script and was caused by a script execution timeout. As a result, the business rule…",
+  "plainTextOriginal": "• Fixed a bug that prevented the platform update. The bug occurred when executing the 7363 script and was caused by a script execution timeout. As a result, the business rule migration mechanism was improved by disabling the default timeout when retrieving data for the update.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c86b4f7127aaaada57dd8fb2c82e3f3bb0e85b58b032c3e506ad110a865dc340",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

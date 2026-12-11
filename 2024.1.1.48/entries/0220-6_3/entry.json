@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 34,
+  "pages": [
+    172
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0220-6_3",
+  "title": "Fixed an issue that prevented Mass actions from being used if the form contained choice fields that used a REST source that had OAuth2 app type authentication.",
+  "plainTextOriginal": "• Fixed an issue that prevented Mass actions from being used if the form contained choice fields that used a REST source that had OAuth2 app type authentication.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0e12d88dd0d6566cdc259760ddfab03f25f1319ad83b32df5f8483599ce89733",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    59
+  ]
+}

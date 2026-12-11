@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0022-4_4",
+  "title": "Fixed an issue where clearing the Prompt field in the step appearance configuration caused the field name to be hidden on the form. An empty label no longer overrides the default…",
+  "plainTextOriginal": "• Fixed an issue where clearing the Prompt field in the step appearance configuration caused the field name to be hidden on the form. An empty label no longer overrides the default field name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "10e871d6f6a903fa4da57a02b574f8c1b598bf7988510f3c8053f9575a162502",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=a263f0d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

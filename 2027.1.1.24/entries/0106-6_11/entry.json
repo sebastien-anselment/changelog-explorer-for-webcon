@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "6.11",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    25
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0106-6_11",
+  "title": "Fixed an issue in automation error handling where using the Set error message operator caused the error message and error code to be lost. As a result, this information was…",
+  "plainTextOriginal": "• Fixed an issue in automation error handling where using the Set error message operator caused the error message and error code to be lost. As a result, this information was unavailable to subsequent actions and could be missing from email notifications, for example.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "be0821eca2d6312960a7d73c368d58936fc9ac9677695d49c665daa63d150b53",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    25
+  ]
+}

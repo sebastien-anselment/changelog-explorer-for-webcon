@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    83
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0067-4_2",
+  "title": "Changed how the Single-Use license works. The license now unlocks an element for a 30-day period from the moment of the operation, instead of for the current calendar month.…",
+  "plainTextOriginal": "• Changed how the Single-Use license works. The license now unlocks an element for a 30-day period from the moment of the operation, instead of for the current calendar month. Furthermore, carrying out 20 operations no longer makes subsequent operations free. For such scenarios, the Lite CAL license is now recommended. These Single-Use license modifications apply to all agreement types, irrespective of prior or revised terms (pre-2026 or 2026+).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d4ea86d057ffa663185c07e172d39bec75ec9e9bfd506ecdd0aa69aba234e982",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

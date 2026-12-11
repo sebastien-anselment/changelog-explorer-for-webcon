@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    108
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0262-6_5",
+  "title": "Fixed a bug that caused cyclic actions without a defined execution limit to be disabled when an error occurred while retrieving their configuration.",
+  "plainTextOriginal": "• Fixed a bug that caused cyclic actions without a defined execution limit to be disabled when an error occurred while retrieving their configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4d91189339f3882ffcc5f94a3f6103c8b61f40fe40738b44bac228e4b6688d88",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

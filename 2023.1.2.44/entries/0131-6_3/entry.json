@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 28,
+  "pages": [
+    224
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0131-6_3",
+  "title": "Fixed an aggregation bug inside the Report Tile embedded in a Dashboard column. The problem resulted from the failure to update the column containing the Report Tile.",
+  "plainTextOriginal": "• Fixed an aggregation bug inside the Report Tile embedded in a Dashboard column. The problem resulted from the failure to update the column containing the Report Tile.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a6ed8251002b3fd89da3b98640b8c3714d5b43e38025053aea164778b57615b8",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    272
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0020-3_1",
+  "title": "The introduction of a new graphical user interface entails modifying the HTML structure of the Portal pages and adjusting the CSS that these pages employ. This is particularly…",
+  "plainTextOriginal": "• The introduction of a new graphical user interface entails modifying the HTML structure of the Portal pages and adjusting the CSS that these pages employ. This is particularly relevant when using the Global CSS styles functionality, which may not function as intended following the system upgrade, potentially impacting the Portal's visual appearance. Altering the HTML structure may also influence the operation of the HTML code widget on the application dashboards and the HTML form field, if system CSS styles were incorporated into these controls.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bd5776f88caaa3272eb3a2fc2571d02ef803c34e9e357513c995aefe9f99a9a1",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

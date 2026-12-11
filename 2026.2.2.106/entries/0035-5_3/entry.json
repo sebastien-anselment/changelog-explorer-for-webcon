@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    69
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0035-5_3",
+  "title": "Fixed an issue that prevented uploading multiple attachments from the local attachments column on an Item list with a custom category configured.",
+  "plainTextOriginal": "• Fixed an issue that prevented uploading multiple attachments from the local attachments column on an Item list with a custom category configured.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2ea8181e990bdc5b95106145a09c10568cc2c1538c04359f1da3dad0a8fab4d4",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=dfa2969",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

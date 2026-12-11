@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "API & SDK",
+  "section": "3.10",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    201
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.10",
+  "entryKey": "0030-3_10",
+  "title": "Changed the model of the Survey form field in REST API 5.0 and beta, in order for it to look the same on the form as it does on Reports. The \"other\" property has been removed.…",
+  "plainTextOriginal": "• Changed the model of the Survey form field in REST API 5.0 and beta, in order for it to look the same on the form as it does on Reports. The \"other\" property has been removed. The response is now available in a value table as a standard object with ID and Name fields. The ID of this value is always \"__Other__\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "66851788c3df6893ed97ee886903f69f46efabb236fd920410f38cf2d3eb40c1",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    35
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0029-6_3",
+  "title": "Improved the form checkout mechanism, eliminating the risk of operations blocking each other during parallel instance processing. The issue could occur, among others, in…",
+  "plainTextOriginal": "• Improved the form checkout mechanism, eliminating the risk of operations blocking each other during parallel instance processing. The issue could occur, among others, in scenarios involving multiple subworkflows completed at the same time.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "37aa72b77014abe4f026bd7dad2ae0f1699d30a97ddbcc45d5d4a53a798e27aa",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=fd0405a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

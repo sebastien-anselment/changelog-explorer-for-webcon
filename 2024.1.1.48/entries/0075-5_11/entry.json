@@ -1,0 +1,40 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Improved readability of automation configuration",
+  "section": "5.11",
+  "sectionTitle": "Improved readability of automation configuration",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    151
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.11",
+  "entryKey": "0075-5_11",
+  "title": "The latest version provides users with a more comprehensive understanding of the automation’s functionality by allowing them to swiftly access information about individual…",
+  "plainTextOriginal": "The latest version provides users with a more comprehensive understanding of the automation’s functionality by allowing them to swiftly access information about individual actions and action templates within the automation configuration. By simply hovering the mouse cursor over the action/template icon within the automation definition area, a tooltip will be displayed, showcasing the action / action template name and description (entered in the Documentation field). This solution eliminates the need to carefully check the configuration of the actions and templates that comprise it.\nIn addition, the default name of automations created in WEBCON BPS Designer Studio has been changed. When a new automation is added, its default name (previously New Automation) will be dependent on the context in which the automation is to be triggered. For example, the default name of an action triggered On exit will be labeled as Automation \"On exit\". The change does not apply to process and global automations.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 151,
+      "bbox": [
+        110.31999969482422,
+        333.3999938964844,
+        530.3099975585938,
+        604.2999877929688
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2fa959ae10ac2214ab34e844ff08084c64a57c3265671125ba70cf8b98dadc4c",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

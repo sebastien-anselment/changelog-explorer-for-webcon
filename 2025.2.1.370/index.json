@@ -1,0 +1,293 @@
+{
+  "build": "2025.2.1.370",
+  "source": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 14,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To upgrade to 2025 R2, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+      "category": "Before upgrading WEBCON",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        43
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2026-05-29",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        43
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": "2026-05-29",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "The fast-uri component has been updated to version 3.1.2 due to the vulnerability patches: CVE-2026-6322, CWE-436 - https://security.snyk.io/vuln/SNYK-JS-FASTURI- 16642394…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        44
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2026-05-29",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-2_1",
+      "title": "The following packages have been updated: - Microsoft.Extensions.Primitives, - System.Threading.Tasks.Extensions, - Microsoft.Bcl.AsyncInterfaces…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        44
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-2_1/content.html",
+      "json": "entries/0004-2_1/entry.json",
+      "releaseDate": "2026-05-29",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-2_1",
+      "title": "The following package has been added: - Microsoft.Kiota.Http.HttpClientLibrary version 1.22.2., due to the vulnerability patch: - https://security.snyk.io/vuln/SNYK-DOTNET…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        44
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-2_1/content.html",
+      "json": "entries/0005-2_1/entry.json",
+      "releaseDate": "2026-05-29",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0006-2_1",
+      "title": "The MimeKit component has been updated to version 4.16.0 due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-DOTNET-MIMEKIT-15468175.",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        44
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-2_1/content.html",
+      "json": "entries/0006-2_1/entry.json",
+      "releaseDate": "2026-05-29",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0007-3_1",
+      "title": "Added support for creating, retrieving, and updating SharePoint connections using OAuth 2.0 authentication in the public API. Connections of this type are also displayed in the…",
+      "category": "New features",
+      "component": "API & SDK",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        45
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-3_1/content.html",
+      "json": "entries/0007-3_1/entry.json",
+      "releaseDate": "2026-05-29",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0008-4_1",
+      "title": "Fixed an issue with Text widget translation mapping on dashboards after configuration import between environments. When language identifiers differed between environments…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        46
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-4_1/content.html",
+      "json": "entries/0008-4_1/entry.json",
+      "releaseDate": "2026-05-29",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0009-4_1",
+      "title": "Fixed an issue where variables used in report calculated columns were not substituted when retrieving grouping data.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        46
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-4_1/content.html",
+      "json": "entries/0009-4_1/entry.json",
+      "releaseDate": "2026-05-29",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0010-4_2",
+      "title": "Fixed an issue with the Choice field operating in the Popup search window mode. Due to the error, after entering a value and starting the search, the user received immediately a…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        46
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-4_2/content.html",
+      "json": "entries/0010-4_2/entry.json",
+      "releaseDate": "2026-05-29",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0011-4_3",
+      "title": "Fixed an issue causing Incremental synchronization of the organizational structure with Entra ID to fail. The issue occurred when duplicated user photo entries were present. As…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "4.3",
+      "categoryNumber": "4",
+      "sectionNumber": "4.3",
+      "categoryOrder": 4,
+      "pages": [
+        46
+      ],
+      "imageCount": 0,
+      "html": "entries/0011-4_3/content.html",
+      "json": "entries/0011-4_3/entry.json",
+      "releaseDate": "2026-05-29",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0012-4_3",
+      "title": "Fixed an issue that occurred during application import. The issue was caused by incorrect behavior of the mechanism responsible for deleting elements related to existing workflow…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "4.3",
+      "categoryNumber": "4",
+      "sectionNumber": "4.3",
+      "categoryOrder": 4,
+      "pages": [
+        46
+      ],
+      "imageCount": 0,
+      "html": "entries/0012-4_3/content.html",
+      "json": "entries/0012-4_3/entry.json",
+      "releaseDate": "2026-05-29",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0013-4_4",
+      "title": "Fixed an issue that caused excessive memory consumption when generating barcodes in documents. The optimized barcode insertion functionality reduces server load and improves…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        46
+      ],
+      "imageCount": 0,
+      "html": "entries/0013-4_4/content.html",
+      "json": "entries/0013-4_4/entry.json",
+      "releaseDate": "2026-05-29",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0014-4_4",
+      "title": "Fixed the import and saving of large OCR AI projects in the cloud environment by introducing package uploads in chunks (chunk upload).",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        46
+      ],
+      "imageCount": 0,
+      "html": "entries/0014-4_4/content.html",
+      "json": "entries/0014-4_4/entry.json",
+      "releaseDate": "2026-05-29",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2026-05-29",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,52 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Access authorization to report columns",
+  "section": "5.10",
+  "sectionTitle": "Access authorization to report columns",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    189,
+    190
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.10",
+  "entryKey": "0051-5_10",
+  "title": "Added the ability to authorize access to report columns. A form field that has Access authorization configured on it can now be added as a column of a Table report. It may not be…",
+  "plainTextOriginal": "Added the ability to authorize access to report columns. A form field that has Access authorization configured on it can now be added as a column of a Table report. It may not be used in a chart or calendar view.\nAfter successfully authorizing, all columns that require authorization will be visible.\nIn the configuration of the report, columns that require authorization cannot be used for Grouping or Additional filters.\nHowever, on the report, it is possible to group/filter by the column after access has been successfully authorized.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 190,
+      "bbox": [
+        104.89999389648438,
+        76.75,
+        534.6500244140625,
+        209.12501525878906
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 190,
+      "bbox": [
+        160.5749969482422,
+        318.27301025390625,
+        479.784912109375,
+        525.7229614257812
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "47e90565d87e5e3f0b29f4cdffe241ac9618c01d7da5958802ebb63d1a059a59",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    26,
+    27
+  ]
+}

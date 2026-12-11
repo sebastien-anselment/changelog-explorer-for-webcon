@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    172
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0034-4_3",
+  "title": "Increased the character limit in choice fields and columns from 1000 to 4000 characters. Due to this, the upgrade may take more time. Depending on the amount of data collected in…",
+  "plainTextOriginal": "• Increased the character limit in choice fields and columns from 1000 to 4000 characters. Due to this, the upgrade may take more time. Depending on the amount of data collected in the database, executing the update script may take from several to several dozen minutes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d09d2472fb74f291e8d3e258b9d30a8da595b02c265126a4c3cfa210e2f1971b",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

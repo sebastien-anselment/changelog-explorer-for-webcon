@@ -1,0 +1,31 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "6.10",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    218,
+    219
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0275-6_10",
+  "title": "The way unsaved changes are handled in Designer Desk projects has been standardized. Previously, when trying to return to the Designer Desk home page, a message would appear…",
+  "plainTextOriginal": "• The way unsaved changes are handled in Designer Desk projects has been standardized. Previously, when trying to return to the Designer Desk home page, a message would appear about losing unsaved changes - after confirming it, the\nchanges would be permanently deleted. From now on, instead of deleting changes after confirming exit, the application will preserve the project state - after reopening the project, the user will still be able to restore unsaved changes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "285a13c550dd37746a45a3c7543d9b24cb68f31c075e574159e7a26ebb6ca73f",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55,
+    56
+  ]
+}

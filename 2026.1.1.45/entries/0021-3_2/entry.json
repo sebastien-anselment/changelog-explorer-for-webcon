@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "3.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    204
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0021-3_2",
+  "title": "The appearance of the Edit profile window for users has been improved. The overall look has been refined to be more readable.",
+  "plainTextOriginal": "• The appearance of the Edit profile window for users has been improved. The overall look has been refined to be more readable.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6565db03b78954519fe42de3f0617d3ba431236eddfeb7a9a72681b5dc6cc68e",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

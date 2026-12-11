@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    121
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0043-5_5",
+  "title": "Fixed a bug encountered when loading attachment categories in the Add attachment action configuration. The problem appeared when the source file was selected based on an SQL…",
+  "plainTextOriginal": "• Fixed a bug encountered when loading attachment categories in the Add attachment action configuration. The problem appeared when the source file was selected based on an SQL query containing context variables.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e21a361bf96cb2690e9c7f8dbc76a173f66a5bd6df78c8dffdef6843845b1fe5",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=5b93a30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

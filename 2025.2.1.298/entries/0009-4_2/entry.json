@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.298",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    80
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0009-4_2",
+  "title": "Improved the filtering of attachment categories dependent on the admin mode. The issue caused the system to always interpret the admin mode flag as FALSE, which prevented the…",
+  "plainTextOriginal": "• Improved the filtering of attachment categories dependent on the admin mode. The issue caused the system to always interpret the admin mode flag as FALSE, which prevented the filters from being applied correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "662a894e52520d022d78dd518b393d1a05ddf124710536d48b88c350955adad9",
+  "releaseDate": "2026-02-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/401?q=aa1918d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

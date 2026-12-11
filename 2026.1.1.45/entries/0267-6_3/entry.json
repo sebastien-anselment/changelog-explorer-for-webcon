@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 42,
+  "pages": [
+    252
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0267-6_3",
+  "title": "Fixed a bug in Form initialization that occurred when Business rules referenced non-existent elements (e.g., other Business rules). Due to the bug, no form fields were visible on…",
+  "plainTextOriginal": "• Fixed a bug in Form initialization that occurred when Business rules referenced non-existent elements (e.g., other Business rules). Due to the bug, no form fields were visible on the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "81a4535ad7b7f8dc180e639a0ff6cfa2670a77a26d9cd56ad1f66abf4e10839e",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

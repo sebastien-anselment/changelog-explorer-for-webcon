@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.3.107",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    179
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0015-6_2",
+  "title": "Fixed a report coloring issue that prevented setting text color for a column based on a calculated column of type lamp.",
+  "plainTextOriginal": "• Fixed a report coloring issue that prevented setting text color for a column based on a calculated column of type lamp.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "79d312eaccefe350d428cd2f4e2efc85641942ea0420432800c363bd86a70656",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/393?q=38628a1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

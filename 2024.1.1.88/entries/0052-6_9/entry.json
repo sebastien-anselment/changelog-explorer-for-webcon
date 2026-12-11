@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.9",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    113
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0052-6_9",
+  "title": "Fixed an issue in the SDK, that prevented the configuration from being updated if the group contained a grid.",
+  "plainTextOriginal": "• Fixed an issue in the SDK, that prevented the configuration from being updated if the group contained a grid.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "607e05ec26586db3669faf0278f8697ea3a6dc565fb461d7bcdc764b3592f678",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

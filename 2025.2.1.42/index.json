@@ -1,0 +1,153 @@
+{
+  "build": "2025.2.1.42",
+  "source": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 7,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To upgrade to 2025 R2, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        162
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2025-05-08",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/331?q=d4faaab",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        162
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": "2025-05-08",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/331?q=d4faaab",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "Fixed the \"Cannot read properties of undefined (reading 'original')\" error that occurred after deleting the last button in the Description panel widget on the application…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        163
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2025-05-08",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/331?q=d4faaab",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-2_2",
+      "title": "Fixed a bug that caused the message \"Not found\" to be displayed after expanding the value filter from the column context menu on the Report attribute.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        163
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-2_2/content.html",
+      "json": "entries/0004-2_2/entry.json",
+      "releaseDate": "2025-05-08",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/331?q=d4faaab",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-2_3",
+      "title": "Fixed an issue with passing automation parameters after using the FOR EACH operator. Previously, automation variable values ??were not passed correctly after the FOR EACH loop…",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "2.3",
+      "categoryNumber": "2",
+      "sectionNumber": "2.3",
+      "categoryOrder": 2,
+      "pages": [
+        163
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-2_3/content.html",
+      "json": "entries/0005-2_3/entry.json",
+      "releaseDate": "2025-05-08",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/331?q=d4faaab",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0006-2_4",
+      "title": "Fixed an error that caused empty Mass notifications to be sent. Empty messages were sent to users who had only CC tasks assigned.",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "2.4",
+      "categoryNumber": "2",
+      "sectionNumber": "2.4",
+      "categoryOrder": 2,
+      "pages": [
+        163
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-2_4/content.html",
+      "json": "entries/0006-2_4/entry.json",
+      "releaseDate": "2025-05-08",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/331?q=d4faaab",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0007-2_5",
+      "title": "Fixed a bug that occurred when editing and saving HTML in the Designer Desk form editor. Fixed to prevent loss of changes during undo/redo operations, and restore unsaved changes.",
+      "category": "Bug fixes",
+      "component": "Designer Desk",
+      "section": "2.5",
+      "categoryNumber": "2",
+      "sectionNumber": "2.5",
+      "categoryOrder": 2,
+      "pages": [
+        163
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-2_5/content.html",
+      "json": "entries/0007-2_5/entry.json",
+      "releaseDate": "2025-05-08",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/331?q=d4faaab",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2025-05-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/331?q=d4faaab",
+  "changelogUrlType": "original"
+}

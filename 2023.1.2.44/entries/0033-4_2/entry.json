@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "4.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    202
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0033-4_2",
+  "title": "Updated components: - Aspose.BarCode, - Aspose.Cells, - Aspose.Email, - Aspose.PDF, - Aspose.Words, all to version 23.4.0 due to CVE-2021-24112 and CWE-94…",
+  "plainTextOriginal": "• Updated components: - Aspose.BarCode, - Aspose.Cells, - Aspose.Email, - Aspose.PDF, - Aspose.Words, all to version 23.4.0 due to CVE-2021-24112 and CWE-94: https://security.snyk.io/vuln/SNYK-DOTNET-SYSTEMDRAWINGCOMMON- 3063427.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "841e54cf2bbd48d6d66fa8d87505ea4b0857e7b495e5431d0f98a353853a566d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

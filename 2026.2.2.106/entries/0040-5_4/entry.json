@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    69
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0040-5_4",
+  "title": "Fixed a bug that prevented users from signing in to the Portal from the WEBCON web part on the SharePoint Online platform.",
+  "plainTextOriginal": "• Fixed a bug that prevented users from signing in to the Portal from the WEBCON web part on the SharePoint Online platform.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "585117d422c64e5f434743525b21e9918b3aba477d912804bb92c2c0d25a5ced",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=dfa2969",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0049-6_5",
+  "title": "Fixed a bug that allowed the Invoke SOAP Web service action configuration to be saved with an incorrect WSDL address.",
+  "plainTextOriginal": "• Fixed a bug that allowed the Invoke SOAP Web service action configuration to be saved with an incorrect WSDL address.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a5950a0276e8d55b836bc4004a51ce17e69f31dc7b30e6346cd2921d7b1d0dea",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=f4a9f30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

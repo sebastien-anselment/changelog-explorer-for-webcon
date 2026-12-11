@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    157
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0060-6_5",
+  "title": "Corrected the error encountered when modifying attachments using the DOCX file modification action configured in a For Each operator based on an Item list. Previously, the…",
+  "plainTextOriginal": "• Corrected the error encountered when modifying attachments using the DOCX file modification action configured in a For Each operator based on an Item list. Previously, the modification action incorrectly used data from the wrong item list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "865782aed921c5fd02eaf00bcf0ed18e147c6d1075f61dba48fba8eedeebd691",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    106
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0240-6_4",
+  "title": "Fixed a Proxy server (System settings › Global parameters) configuration issue where Portal analyzed the Exceptions list even when the proxy server was disabled. Entries saved on…",
+  "plainTextOriginal": "• Fixed a Proxy server (System settings › Global parameters) configuration issue where Portal analyzed the Exceptions list even when the proxy server was disabled. Entries saved on such a list no longer block Portal from starting if the proxy server is disabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d3de1d39750feb4a58c07f223095e7716652270152ad67303cef88d1d8ce03c4",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    36
+  ]
+}

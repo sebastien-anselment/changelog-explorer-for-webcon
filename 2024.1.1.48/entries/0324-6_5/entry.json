@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 39,
+  "pages": [
+    181
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0324-6_5",
+  "title": "Changed the type of data that is recorded in the execution logs of the Add a substitution and Remove a substitution actions. The adminMessage property in the browser's…",
+  "plainTextOriginal": "• Changed the type of data that is recorded in the execution logs of the Add a substitution and Remove a substitution actions. The adminMessage property in the browser's administration tools, which appeared as a result of the user viewing the Instance history, has been hidden.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f6bc890de29fef8c9df55b12ceb689dbdc5bf1aed98c5f40f3300d16e044f373",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    68
+  ]
+}

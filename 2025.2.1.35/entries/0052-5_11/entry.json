@@ -1,0 +1,54 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Saving and loading global automations to/from a file",
+  "section": "5.11",
+  "sectionTitle": "Saving and loading global automations to/from a file",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    190,
+    191,
+    192
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.11",
+  "entryKey": "0052-5_11",
+  "title": "The ability to save the Global automation configuration to a file and then import it to another environment and/or installation has been introduced.",
+  "plainTextOriginal": "The ability to save the Global automation configuration to a file and then import it to another environment and/or installation has been introduced.\nSaving an automation to a file\nOnce the automation to be shared has been created and saved, it can be exported to a .bpa file by selecting Save definition to file from the top menu or context menu of the global automation tree. The file will be saved to the specified location on the local disk.\nNote: It will not be possible to create a file with a global automation definition if it contains references to another Global automation, Global business rules, Global constants, Data sources or SDK plugins. In this case a message will be displayed and the exported automation will need to be reconfigured.\nIf there are references to Connections in the automation definition, any sensitive data present in their configuration, such as user logins and passwords, secrets, etc. will be removed during export.\nLoading an automation to a file\nImporting a global automation into the target environment is done by selecting the Load definition from file option from the top menu or context menu of the main global automation tree. Once the location of the .bpa file has been specified, the Automation configuration import wizard is launched. The Connection configuration step displays a list of all the connections used by the automation. In order for the import to continue, an existing Connection that the automation will use after the import must be specified, or a new Connection must be created based on the imported data. Such a new Connection can be temporarily saved even if not all its parameters (including the sensitive data removed during the export) have been specified, but their subsequent completion is necessary for the correct operation of the imported global automation.\nIt should be noted that it is possible to import global automation configurations within the same major versions of the system, or from a lower to a higher version (provided that the configuration structure of the elements that make up the imported automation has not been modified).",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 191,
+      "bbox": [
+        124.57499694824219,
+        76.75,
+        515.6546020507812,
+        346.3180236816406
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 192,
+      "bbox": [
+        131.3249969482422,
+        76.75,
+        508.840576171875,
+        307.7499694824219
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4d6935e2acbba8bddfc4bed9707d808c3b46bce7b08b54c80110a686f0e6050b",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    27,
+    28,
+    29
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.11",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    113
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0315-6_11",
+  "title": "Fixed a bug that occurred when attempting to change the Instance number of an existing workflow instance using Run an SDK action.",
+  "plainTextOriginal": "• Fixed a bug that occurred when attempting to change the Instance number of an existing workflow instance using Run an SDK action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "40dda906e369f0d5608282acb410255b0979bf66b3f79e2b469e224e30c5f658",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43
+  ]
+}

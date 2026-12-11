@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.321",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    70
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0009-4_1",
+  "title": "Fixed application import to preserve custom folder visibility privileges so they are not removed during application transfer.",
+  "plainTextOriginal": "• Fixed application import to preserve custom folder visibility privileges so they are not removed during application transfer.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "96f1b3d7ba72456abf207454cdc5e5d7454457b46bda122028a55f03fd81b2b0",
+  "releaseDate": "2026-03-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/419?q=4d347fa",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

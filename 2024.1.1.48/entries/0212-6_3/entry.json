@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 26,
+  "pages": [
+    172
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0212-6_3",
+  "title": "Fixed a bug that hindered opening the attached PDF file for editing at the form level. The problem occurred after refreshing a form site where such a file had been previously…",
+  "plainTextOriginal": "• Fixed a bug that hindered opening the attached PDF file for editing at the form level. The problem occurred after refreshing a form site where such a file had been previously edited.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b43dfc7cfc998e2f95e93dc4686abba9ca911d2a2f6b67680b8ab9bdf164cf34",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    59
+  ]
+}

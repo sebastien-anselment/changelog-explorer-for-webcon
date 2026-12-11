@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 33,
+  "pages": [
+    243
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0170-6_2",
+  "title": "Fixed the issue preventing the update of the parent workflow after a task completion in a related subworkflow by a user with a Single-Solution Access License. This occurred if…",
+  "plainTextOriginal": "• Fixed the issue preventing the update of the parent workflow after a task completion in a related subworkflow by a user with a Single-Solution Access License. This occurred if the user lacked permissions to the parent workflow located in a different application than the subworkflow.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "622ebac5ada520d30c5940156c024a32f855c2c2decdeabacb712defc944f3ed",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

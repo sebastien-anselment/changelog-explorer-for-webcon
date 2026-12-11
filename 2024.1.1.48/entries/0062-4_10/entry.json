@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "API & SDK",
+  "section": "4.10",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    130
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.10",
+  "entryKey": "0062-4_10",
+  "title": "Additional connection validation has been added to the configuration windows of the Invoke REST Web Service action and the REST Web Service data source. If a connection is not…",
+  "plainTextOriginal": "• Additional connection validation has been added to the configuration windows of the Invoke REST Web Service action and the REST Web Service data source. If a connection is not defined, pressing the Load button will display a corresponding message.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7dc70dbf5b0d218f49532cd9ad4f9a053daa4e6695909062b97452d98bd25d11",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    17
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    170
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0196-6_3",
+  "title": "Fixed an issue with editing attachments, whose extensions were written in capital letters. A PDF attachment with such an extension would open in view mode instead of edit mode.",
+  "plainTextOriginal": "• Fixed an issue with editing attachments, whose extensions were written in capital letters. A PDF attachment with such an extension would open in view mode instead of edit mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "be82da7721f4889a48264c615e3aa553622d61e8906c4df526fcc9837f51b1f2",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    57
+  ]
+}

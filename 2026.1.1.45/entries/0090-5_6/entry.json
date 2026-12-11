@@ -1,0 +1,40 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Editing Dashboard widgets in WYSIWYG mode",
+  "section": "5.6",
+  "sectionTitle": "Editing Dashboard widgets in WYSIWYG mode",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    227
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0090-5_6",
+  "title": "It is now possible to edit the text of certain widgets directly within the tile (inline editing). As a result, the dashboard designer can now edit text exactly where it is…",
+  "plainTextOriginal": "It is now possible to edit the text of certain widgets directly within the tile (inline editing). As a result, the dashboard designer can now edit text exactly where it is displayed on the widget and preview the changes in real time (without the need to save the dashboard and exit edit mode). Text editing in this way is available for the header of the Start group widget and the titles of widgets belonging to the Reports group [in each of these cases, the user can also provide a translation by clicking the translation icon ( ) displayed below the edited text].\nAdditionally, the Navigation grid widget has been enhanced with the ability to arrange the widget’s internal tiles using drag and drop. Changes made to the tile layout in this way are reflected in the widget configuration side panel.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 227,
+      "bbox": [
+        257.510009765625,
+        622.083984375,
+        267.96002197265625,
+        633.2799682617188
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "975b04384e899795d1117c0fbe94248c13f20ff69438798511ed205d5449d51f",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    30
+  ]
+}

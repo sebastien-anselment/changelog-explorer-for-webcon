@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    20
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0023-5_4",
+  "title": "Fixed an issue that prevented sending a test email (from Configuration of sending notifications) when using an SMTP server without authentication. Testing notification delivery…",
+  "plainTextOriginal": "• Fixed an issue that prevented sending a test email (from Configuration of sending notifications) when using an SMTP server without authentication. Testing notification delivery no longer requires a username or password when SMTP authentication is disabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f1d3fad11c43bef1e8527f7910f47b33d6c256733463f2ac2782f1ae9eb73591",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=4cce72a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

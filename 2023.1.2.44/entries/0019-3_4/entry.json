@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "3.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    200
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0019-3_4",
+  "title": "The Sign in as a different user button is now hidden if only one Active Directory authentication provider is available. Previously, the button was displayed after a failed…",
+  "plainTextOriginal": "• The Sign in as a different user button is now hidden if only one Active Directory authentication provider is available. Previously, the button was displayed after a failed attempt to log into Designer Studio using the credentials of a user with no access rights.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "13c8f642932cc09833bbf51faf9af27f3053c0582b66eb97b70f47edf18989f0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

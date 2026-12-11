@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    212
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0207-6_5",
+  "title": "Fixed a bug that caused incorrect passing of output parameter values ??in nested automations. In some scenarios, especially when using the Start subworkflow action and deep…",
+  "plainTextOriginal": "• Fixed a bug that caused incorrect passing of output parameter values ??in nested automations. In some scenarios, especially when using the Start subworkflow action and deep nesting of cycles, parameter values ??were lost or set to null. The parameter handling mechanism was rewritten so that passing and setting them now works correctly in all cases.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cb2a38be623e3d373ac5ada53948d7f7168ed51024144f2665c581c31ab68b82",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

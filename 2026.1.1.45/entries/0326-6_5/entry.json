@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    258
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0326-6_5",
+  "title": "Fixed an issue with setting a dynamic attachment category in the Add attachment to other workflow instance action configuration. Previously, even when a dynamic category was…",
+  "plainTextOriginal": "• Fixed an issue with setting a dynamic attachment category in the Add attachment to other workflow instance action configuration. Previously, even when a dynamic category was selected, an error message would appear indicating no category was specified.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "85001838ac75f9c2c2676cf1f8b26de578e3ce9ef984f22fdcab4901bc5aa02a",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    61
+  ]
+}

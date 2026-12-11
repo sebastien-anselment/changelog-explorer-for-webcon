@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 28,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0145-6_2",
+  "title": "Improved the grouping of Performance indicators available when configuring Dashboards. After the change, the indicators are displayed divided into Active and Inactive, and…",
+  "plainTextOriginal": "• Improved the grouping of Performance indicators available when configuring Dashboards. After the change, the indicators are displayed divided into Active and Inactive, and, within each of these groups, by process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "955078d8d3751505192eb98e65bf83ed977930a6224dfe06a001bcf43797b9c7",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

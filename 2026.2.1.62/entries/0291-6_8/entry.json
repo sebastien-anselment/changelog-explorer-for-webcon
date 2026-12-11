@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.8",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    110
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0291-6_8",
+  "title": "Improved PUSH notification handling on iOS — after a prolonged period of inactivity with the app running in the background, users are now redirected to the login screen.",
+  "plainTextOriginal": "• Improved PUSH notification handling on iOS — after a prolonged period of inactivity with the app running in the background, users are now redirected to the login screen.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b7bcd033dcf4cc12ee90629d517c34892dbd318bc2406f5aa12e7294355f8204",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

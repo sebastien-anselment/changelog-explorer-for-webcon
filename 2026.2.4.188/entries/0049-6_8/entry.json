@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    37
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0049-6_8",
+  "title": "Fixed an issue that caused the OpenTelemetry:Logs:Enabled setting in the telemetry configuration to be interpreted inversely. As a result, logs were not sent when the value was…",
+  "plainTextOriginal": "• Fixed an issue that caused the OpenTelemetry:Logs:Enabled setting in the telemetry configuration to be interpreted inversely. As a result, logs were not sent when the value was set to TRUE, while setting it to FALSE caused them to be sent.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "045456d6a6bffc200f1e784f9962ef3c708e1c3202e5622c335e0a06bd919098",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=fd0405a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

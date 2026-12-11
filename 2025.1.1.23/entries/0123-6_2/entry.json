@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    307
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0123-6_2",
+  "title": "Fixed a bug that occurred when the URL address of any Portal page included the phrase \"DB\" in capital letters. Now, such pages will open correctly regardless of the letter case…",
+  "plainTextOriginal": "• Fixed a bug that occurred when the URL address of any Portal page included the phrase \"DB\" in capital letters. Now, such pages will open correctly regardless of the letter case of this phrase.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8d1eb6b027eb74da414b8181adc1539dd1478467c975308370913b00632f037d",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    97
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0139-6_1",
+  "title": "Fixed XML configuration saving to prevent removal of valid Unicode characters represented as surrogate pairs, both in Studio and in the Portal.",
+  "plainTextOriginal": "• Fixed XML configuration saving to prevent removal of valid Unicode characters represented as surrogate pairs, both in Studio and in the Portal.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8d1057853ff5fdc84ee2d7d4d440e2a449aaf288fd87fc84622d84cdd7841a6d",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    27
+  ]
+}

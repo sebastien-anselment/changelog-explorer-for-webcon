@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.121",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    59
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "The following component has been updated: - i18next-http-backend to version 4.0.0., due to the vulnerability patch…",
+  "plainTextOriginal": "• The following component has been updated: - i18next-http-backend to version 4.0.0., due to the vulnerability patch: - https://security.snyk.io/vuln/SNYK-JS-I18NEXTHTTPBACKEND-16414786.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cc69528fa0bb9d82496111f0809c161b4c99be777b633f60c7611ddc37582312",
+  "releaseDate": "2026-07-29",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/451?q=0dd1c96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

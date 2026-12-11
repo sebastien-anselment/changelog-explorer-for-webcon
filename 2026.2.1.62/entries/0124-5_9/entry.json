@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.9",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    95
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0124-5_9",
+  "title": "Added support for Unicode characters in group and user names, as well as in user job titles and email addresses for Unicode installations. Unicode characters are not supported in…",
+  "plainTextOriginal": "• Added support for Unicode characters in group and user names, as well as in user job titles and email addresses for Unicode installations. Unicode characters are not supported in non-Unicode installations.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e330d791144178f06a3879b2441fb8acef29849779363dd7be73a0304dfbf514",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    25
+  ]
+}

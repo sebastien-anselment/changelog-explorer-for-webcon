@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    155
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0037-6_3",
+  "title": "Resolved an issue preventing loading the history of archived instances. Improved data validation by adding NULL handling to translated list item column values.",
+  "plainTextOriginal": "• Resolved an issue preventing loading the history of archived instances. Improved data validation by adding NULL handling to translated list item column values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bc811e7985f6e28ae8d2ded4d0d5f1c5ccb86bff3a1520dcebb3a323e4765668",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 26,
+  "pages": [
+    226
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0162-6_4",
+  "title": "Fixed a bug that occurred when transferring a process between applications – the Usages report displayed elements that did not actually block the process from transfer. After the…",
+  "plainTextOriginal": "• Fixed a bug that occurred when transferring a process between applications – the Usages report displayed elements that did not actually block the process from transfer. After the change, the report will not contain redundant elements.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8a3e64b736e372ca720a39142492aa3ee3bf26dd4eafccb466561de18c515ad0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    68
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0031-5_3",
+  "title": "Fixed the display of text fragments marked with the HTML <code> tag in Portal, including Rich text fields. Code fragments are now clearly highlighted in edit and read mode, also…",
+  "plainTextOriginal": "• Fixed the display of text fragments marked with the HTML <code> tag in Portal, including Rich text fields. Code fragments are now clearly highlighted in edit and read mode, also after being copied from external tools.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "384067b647b7c128fb0f3edb594ea5057d885741ecd8d925a12b4754743fcb49",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=dfa2969",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

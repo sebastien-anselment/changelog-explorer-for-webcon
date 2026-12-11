@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Rules",
+  "section": "5.14",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    217
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.14",
+  "entryKey": "0052-5_14",
+  "title": "Added a new SET FORM TITLE Form rule. It is used to replace the text of the instance number at the top of the form, as well as the title of tabs/windows of the browser.",
+  "plainTextOriginal": "• Added a new SET FORM TITLE Form rule. It is used to replace the text of the instance number at the top of the form, as well as the title of tabs/windows of the browser.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "92146f577fa128edda69f33cfc906668b998b7742994cf8dad62376017bd6498",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

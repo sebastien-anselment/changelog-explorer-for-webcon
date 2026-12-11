@@ -1,0 +1,31 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    141,
+    142
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0023-5_2",
+  "title": "Improved the display of column translations in the Data Table formfield. This fix resolves an issue where the original column name was displayed instead of the translation when…",
+  "plainTextOriginal": "• Improved the display of column translations in the Data Table formfield. This fix resolves an issue where the original column name was displayed instead of the translation when the user interface language was different from the database\ntranslation language. The correct translation is now displayed regardless of the language setting.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1d7372e75ec4fc13d6be8663ee05296576841246cca850d8ce6f9416f687795e",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=5f85ca5",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8,
+    9
+  ]
+}

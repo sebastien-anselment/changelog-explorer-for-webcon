@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 28,
+  "pages": [
+    307
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0134-6_2",
+  "title": "Added handling for incorrectly configured SQL Filters in Reports. Until now, an incorrectly configured filter could cause errors and a \"kill state\" in the Report. The fix adds a…",
+  "plainTextOriginal": "• Added handling for incorrectly configured SQL Filters in Reports. Until now, an incorrectly configured filter could cause errors and a \"kill state\" in the Report. The fix adds a mechanism to prevent a \"kill state\" when the filter is configured incorrectly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5d15790ac636250d849a9393c02d03e8fd830d6ce6d702c504cc4ee04ffe0a63",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

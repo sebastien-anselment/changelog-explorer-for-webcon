@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 28,
+  "pages": [
+    100
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0175-6_2",
+  "title": "Fixed server-side required-field validation for Yes/No choice form field. An empty value for this type of field is now stored in the database as NULL instead of FALSE. As a…",
+  "plainTextOriginal": "• Fixed server-side required-field validation for Yes/No choice form field. An empty value for this type of field is now stored in the database as NULL instead of FALSE. As a result, required-field validation works correctly when the field does not yet have a stored value, for example because it was not visible in previous workflow steps.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0afbf62ea1be739081ebb4d63969bdf5642eb51d24d1c15db8614f1837ff86d9",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    30
+  ]
+}

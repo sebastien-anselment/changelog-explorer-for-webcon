@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    229
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0194-6_7",
+  "title": "Fixed a bug that occurred when searching for phrases containing square brackets \"[ ]\" among the values of a Choice field (Autocomplete) configured based on a REST Web Service…",
+  "plainTextOriginal": "• Fixed a bug that occurred when searching for phrases containing square brackets \"[ ]\" among the values of a Choice field (Autocomplete) configured based on a REST Web Service data source.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8c0a8e18e069543e98ae9834e985877d3f84d9586db6682052398b0bf3a62290",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "General",
+  "section": "2.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    4
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "Improved the security of generating access codes for shared instances and Active Directory account passwords by bringing the random value generation mechanism in line with the…",
+  "plainTextOriginal": "• Improved the security of generating access codes for shared instances and Active Directory account passwords by bringing the random value generation mechanism in line with the latest standards.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "11d3f9bb7fccf1922a450650b3a20f4db9f22c1bbb792d520d655ae6a49994e0",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=a263f0d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

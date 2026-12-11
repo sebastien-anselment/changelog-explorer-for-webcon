@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    158
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0074-6_6",
+  "title": "Fixed a bug where the value displayed in a Widget form field was not recalculated after a change in a related form field. This issue occurred when a business rule configured in…",
+  "plainTextOriginal": "• Fixed a bug where the value displayed in a Widget form field was not recalculated after a change in a related form field. This issue occurred when a business rule configured in the Widget field included an SQL COMMAND function referencing a form form field value.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "020ed8dcfb4752a97f23969b30b1d6b51845a9f93f8e84221cb0aa3a3e89566f",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    112
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0307-6_9",
+  "title": "Fixed an issue with searching and matching user logins, which impacted the service's ability to handle attachments. The fault was caused by an attempt to match a user's UPN…",
+  "plainTextOriginal": "• Fixed an issue with searching and matching user logins, which impacted the service's ability to handle attachments. The fault was caused by an attempt to match a user's UPN format login based on a NetBIOS login. The fix allows the service to correctly process e-mail attachments within the HotMailBox feature.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "516c98720db7a116194b43765f1a12137815eac63d3346ba9265977a57dba931",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Dashboard grid and widget configuration changes",
+  "section": "5.5",
+  "sectionTitle": "Dashboard grid and widget configuration changes",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    181,
+    182,
+    183,
+    184
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0046-5_5",
+  "title": "Modified the dashboard design process by implementing a design grid and introducing changes to the widget configuration. As a result, improved dashboard space management and…",
+  "plainTextOriginal": "Modified the dashboard design process by implementing a design grid and introducing changes to the widget configuration. As a result, improved dashboard space management and provided designers with greater flexibility in widget placement and management.\nGrid-based dashboard design\nA design grid, visible only in the Edit mode while dragging a widget, has been applied to the dashboard space. The grid's width consists of 12 columns, while its height is not fixed and is determined by the number of rows. It organizes the dashboard space and streamlines its design. Thanks to its feature that automatically moves widgets upward (as close to the upper edge as possible), it enables optimal utilization of available space.\nNOTE: a twelve-column dashboard view automatically adapts to the screen width. For narrower screens, widgets adjust to a six-column grid, and for very narrow screens (e.g., on mobile phones), to a one-column grid. As a result, users can edit widget locations only in the twelve-column view, which is available only for screen resolutions above 1024 px.\nAlong with the addition of the design grid, a field has been added to the upper part of the dashboard, allowing users to enter the dashboard's name and description.\nNOTE: updating to the newest version may change the size and appearance of dashboard components, which may require modifications to their configuration. This is particularly relevant in scenarios where the dashboard contains an HTML code widget with unconventional code.\n• Changes to widget embedding Following changes to the widget embedding process on dashboards, the Add widget button has been introduced in the upper panel of the widget configuration window. Clicking this button opens the widget panel, where users can add widgets by dragging and dropping them into available spaces within the widget grid. (The new platform version no longer requires creating dashboard sections.) As part of the new approach to managing grid space, the vertical alignment option from previous platform versions has been removed.\nNew widget: Separator\nA new widget, Separator, has been added. This widget allows users to divide the dashboard grid space with a horizontal line that spans the full width of the grid. Once embedded, it serves as the upper edge to which widgets located below it are automatically moved.\nChanges to existing widget configurations\nGiven that the widgets are currently automatically aligned with the grid, it is no longer possible to set custom margins.\nNOTE: after updating the platform to the latest version, the widget width is adjusted according to the width of the section in which it was originally embedded. This means that the widget width will be 33%, 66%, or 100% of the dashboard width.\nIt is now possible to define the width of the area occupied by widgets. The configured width is either automatically filled with widget content (e.g., Table, Report tile) or gradually expanded as new elements or information are added to the widget (e.g., Start group, Suggested). In addition, for the report-type (e.g., Table or Chart), Image, and HTML code widgets, users can manually adjust their height or select the Automatic height option, which adjusts the height based on the content (the height of other widgets is always automatically adjusted to their content).\nApart from the above-mentioned changes, individual changes to specific widgets are outlined below:\n• Start group\nThe appearance of the Start buttons embedded within the widget has been modified to improve legibility across different screen setups. As a result, the option to align the widget to the right has been removed, and a new option to configure a Start button within the widget has been added. Users can now create a Start button at the widget level.\n• Report tile Users can now adjust the width and height of the tile by stretching it, which also affects the font size of the value displayed within the tile. As a result of this change, it is no longer possible to define the tile's height, width, or font size in the widget configuration. (Additionally, the size and type of the heading font are now standardized and cannot be modified.) It is now possible to define an expected value and change the color of the tile or bar once that value is reached (for the Progress bar, Circular progress bar, and Gauge widgets, users can also define a maximum value). The Footnote field has been replaced with the Description tooltip field – the description now appears when hovering over the tooltip button in the tile’s upper-right corner. For the Numeric value tile, the Basic layout scheme has been removed. After the update, existing widgets using this scheme will be replaced with the No accent style.\nNOTE: after the update, the widget height will be set based on the value from its previous configuration; however, it will be adjusted to align with the new design grid. (For values entered in units other than pixels, the default tile height will be applied.) Additionally, since the original sizes of the value and header fonts are not considered when calculating the target widget height, minor differences in the widget's appearance may occur after the update.\n• Image The image displayed within the widget now automatically adapts to its size. As a result of this change, the Horizontal align option from the previous version has been removed.\nNOTE: similar to the Report tile widget, after the update, the height of existing Image widgets will be set based on their previous configuration, with adjustments made to fit the new design grid. (If the previous configuration used the “auto” value or specified units other than pixels, the Automatic height option will be applied after the update.)\n• Application description A gradient background has now been applied to the widget.\n• HTML code The HTML code widget replaces the Embedded element widget available in previous versions of the platform. After the update, all widgets of this type previously embedded on the dashboard will be replaced with the HTML code widget.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 182,
+      "bbox": [
+        107.92499542236328,
+        146.93399047851562,
+        532.7250366210938,
+        411.1739807128906
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 183,
+      "bbox": [
+        107.92499542236328,
+        76.74998474121094,
+        532.7250366210938,
+        306.42999267578125
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7cb0a19d3d92fd67f591ffceb3619ed1091953fff3ef66cc90cf55a15644aab0",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    18,
+    19,
+    20,
+    21
+  ]
+}

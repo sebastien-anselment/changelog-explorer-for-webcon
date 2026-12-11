@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "API & SDK",
+  "section": "4.6",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    14
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0046-4_6",
+  "title": "Removed the encoding and decoding mechanism for SDK configuration values using the TagEvaluationMode.None setting. Previously saved values have been automatically decoded and do…",
+  "plainTextOriginal": "• Removed the encoding and decoding mechanism for SDK configuration values using the TagEvaluationMode.None setting. Previously saved values have been automatically decoded and do not require manual updates.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "12f792fbc80bc1bb0f6264ef42fb7469a8a4a16625314ed4e2e80d53e42ce2eb",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

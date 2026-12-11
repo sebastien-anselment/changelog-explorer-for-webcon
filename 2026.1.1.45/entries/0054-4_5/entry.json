@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.5",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    211
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0054-4_5",
+  "title": "Changed how form fields requiring Access authorization impact the form set to open in Dynamic mode. From now on, if a field requiring authorization, which is configured as…",
+  "plainTextOriginal": "• Changed how form fields requiring Access authorization impact the form set to open in Dynamic mode. From now on, if a field requiring authorization, which is configured as visible on the specific step within the Field Matrix, the form will invariably open in View (Read-Only) mode. Previously, a form with a task assigned to the user would open in edit mode, which, if fields requiring authorization were present, immediately triggered an authorization pop-up. Currently, a user can consciously switch to edit mode and initiate authorization at a chosen time.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f61e7090bea3aa992572aaaeb05f3d83f114e21cf177e73388532b6650212a25",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

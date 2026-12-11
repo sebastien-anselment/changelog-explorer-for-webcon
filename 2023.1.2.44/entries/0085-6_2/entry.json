@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    221
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0085-6_2",
+  "title": "Fixed a bug due to which not all suggested values were translated in accordance with the user language in the hint window displayed after clicking on the search bar in WEBCON BPS…",
+  "plainTextOriginal": "• Fixed a bug due to which not all suggested values were translated in accordance with the user language in the hint window displayed after clicking on the search bar in WEBCON BPS Portal.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4fde5ab2d0ea226f0cc820052f095458502aa6f83f6a037e6d3751cca374b72f",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

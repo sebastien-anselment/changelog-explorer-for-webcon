@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    241
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0149-6_2",
+  "title": "Fixed the behavior of the filter based on the system column Created date (dashboard → Filter panel). When filtering the dashboard by a date scope, the results now also include…",
+  "plainTextOriginal": "• Fixed the behavior of the filter based on the system column Created date (dashboard → Filter panel). When filtering the dashboard by a date scope, the results now also include the last day of the selected interval.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d86b56359db7826d01fdd287a2a21c03f840abd47279b9476bcb5b0cf198d5a4",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    44
+  ]
+}

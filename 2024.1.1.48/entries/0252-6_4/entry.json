@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    175
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0252-6_4",
+  "title": "Fixed a login failure through AAD or another OpenID Connect authentication provider when accessing Portal using the local http://localhost address. This configuration is used in…",
+  "plainTextOriginal": "• Fixed a login failure through AAD or another OpenID Connect authentication provider when accessing Portal using the local http://localhost address. This configuration is used in environments with multiple front-ends and a load balancer.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9221b47dde9d1d589bc749931cb0b8aa85dc6160e7650da1c8c3857f1f4f5d0d",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    62
+  ]
+}

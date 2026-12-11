@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    35
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0030-6_3",
+  "title": "Fixed an issue with the Merge attachments into a Word/PDF file action where the merged document included properties only from the first attachment. The issue occurred when the…",
+  "plainTextOriginal": "• Fixed an issue with the Merge attachments into a Word/PDF file action where the merged document included properties only from the first attachment. The issue occurred when the merged documents used different properties.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "960ec0710fb4eefcba8866a01a9412f94f1ba90a3ae634a63c0e0de12ceff71a",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=fd0405a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

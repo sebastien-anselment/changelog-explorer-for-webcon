@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.26",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    162
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.26",
+  "entryKey": "0105-5_26",
+  "title": "Versioning has been added for SDK plugin packages. If a plugin's version is incompatible with the current version of WEBCON BPS, a warning will be displayed either in the…",
+  "plainTextOriginal": "• Versioning has been added for SDK plugin packages. If a plugin's version is incompatible with the current version of WEBCON BPS, a warning will be displayed either in the Installer or in WEBCON BPS Designer Studio when updating the system or uploading the plugin. In this case, it will be necessary to migrate the plugin packages to the corresponding version.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "780ce5f07da7d8999f3bb0c68b986af7fec13f207822ef953b5964df330aa0e6",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

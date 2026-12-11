@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.304",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "2.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    74
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.4",
+  "entryKey": "0007-2_4",
+  "title": "Optimized the waiting time for barcode reading when the Number of starting pages to look for barcode parameter (in the Read a barcode action) was set to a value greater than 1.",
+  "plainTextOriginal": "• Optimized the waiting time for barcode reading when the Number of starting pages to look for barcode parameter (in the Read a barcode action) was set to a value greater than 1.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7b30a8deeeca3bb5dfbc973c8876a894025146b638a725bfc03d8adc863eb40c",
+  "releaseDate": "2026-02-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/411?q=4f8d706",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

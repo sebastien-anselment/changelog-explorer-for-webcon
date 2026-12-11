@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.179",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    42
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "The following components have been updated: - Microsoft.Bcl.Cryptography do wersji 10.0.11, - System.Security.Cryptography.Xml do wersji 10.0.11…",
+  "plainTextOriginal": "• The following components have been updated: - Microsoft.Bcl.Cryptography do wersji 10.0.11, - System.Security.Cryptography.Xml do wersji 10.0.11, - System.Security.Cryptography.Pkcs do wersji 10.0.11, due to the vulnerability patches: - CVE-2026-26171, CWE-611 - https://security.snyk.io/vuln/SNYK-DOTNET- SYSTEMSECURITYCRYPTOGRAPHYXML-16065994, - CVE-2026-33116, CWE-835 - https://security.snyk.io/vuln/SNYK-DOTNET- SYSTEMSECURITYCRYPTOGRAPHYXML-16066064, - CVE-2026-50648, CWE-770 - https://security.snyk.io/vuln/SNYK-DOTNET- SYSTEMSECURITYCRYPTOGRAPHYXML-17980677, - CVE-2026-47304, CWE-345, CWE-347 - https://security.snyk.io/vuln/SNYK- DOTNET-SYSTEMSECURITYCRYPTOGRAPHYXML-18134058, - CVE-2022-34716, CWE-611 - https://security.snyk.io/vuln/SNYK-DOTNET- SYSTEMSECURITYCRYPTOGRAPHYXML-2977914.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1378e75df43a9907f08808acafac54043d644a8c3735d6dc5c08059dda02ae13",
+  "releaseDate": "2026-09-11",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/464?q=395bc04",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

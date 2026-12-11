@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    247
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0015-6_2",
+  "title": "Corrected the message displayed when the Instance numbers in the Dictionary process are conflicting during application import.",
+  "plainTextOriginal": "• Corrected the message displayed when the Instance numbers in the Dictionary process are conflicting during application import.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "297e5393764f34adbb8a77d872267a906de693e966a8934418f36788c2ce326c",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=f4a9f30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    108
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0266-6_5",
+  "title": "Fixed a translation issue in the Timer action configuration. For the Week interval, weekday names in the Launch day dropdown list are now correctly displayed according to the…",
+  "plainTextOriginal": "• Fixed a translation issue in the Timer action configuration. For the Week interval, weekday names in the Launch day dropdown list are now correctly displayed according to the language selected in Designer Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f0c84e3e4daae4b0e51266e437f913e36f907ea3e814aa6525703ec816266bd8",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

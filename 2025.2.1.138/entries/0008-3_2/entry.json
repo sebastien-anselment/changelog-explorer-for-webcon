@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "3.2",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    138
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0008-3_2",
+  "title": "Modified the logic of the Start editing a file using OneDrive action. Permissions are now granted optimistically – users that can be identified receive access, while the rest are…",
+  "plainTextOriginal": "• Modified the logic of the Start editing a file using OneDrive action. Permissions are now granted optimistically – users that can be identified receive access, while the rest are logged as warnings. Additionally, users are now grouped by provider (BPS, AD, AAD, LDAP), and the issue of assigning permissions twice (for users selected both on the form and on the path transition) has been resolved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3c8616cac4fd170563f06a0a8d83c64f50982fe0364fd6baf110692b4519cb46",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=5f85ca5",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

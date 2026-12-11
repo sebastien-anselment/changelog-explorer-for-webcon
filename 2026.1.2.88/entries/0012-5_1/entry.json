@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.2.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    191
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0012-5_1",
+  "title": "Added error handling on the Substitutions definition screen in the Portal. Introduced the logging and displaying messages for unexpected API errors during user validation in…",
+  "plainTextOriginal": "• Added error handling on the Substitutions definition screen in the Portal. Introduced the logging and displaying messages for unexpected API errors during user validation in Substitutions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "52642b43893eae89c2752ce0cbc8383a722c75b7f1039bc359d9298b72fcd6e4",
+  "releaseDate": "2025-12-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/389?q=9f506a9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

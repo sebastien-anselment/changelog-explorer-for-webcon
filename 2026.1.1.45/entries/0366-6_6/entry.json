@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    262
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0366-6_6",
+  "title": "Fixed an issue where the TO LOWER function used inside the CONCAT function in Business rules would automatically become TO UPPER.",
+  "plainTextOriginal": "• Fixed an issue where the TO LOWER function used inside the CONCAT function in Business rules would automatically become TO UPPER.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "97013d6caf406b6c131b5b746f3f945f73f77b3d64920e3378f866ce5388591f",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    65
+  ]
+}

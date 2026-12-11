@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.8",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    280
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.8",
+  "entryKey": "0050-4_8",
+  "title": "If an error occurs when parsing Form rules, the error log available in Administration tools will contain the name and ID of the form rule that failed.",
+  "plainTextOriginal": "• If an error occurs when parsing Form rules, the error log available in Administration tools will contain the name and ID of the form rule that failed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9e0eaccb23f95b10fad249e38dfdfb9f40920a95656c203bdb41638fe891fc09",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15
+  ]
+}

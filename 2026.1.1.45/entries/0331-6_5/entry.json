@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    259
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0331-6_5",
+  "title": "Improved the handling of actions within the Exchange group. Previously, passing control characters within a text field caused an error. Now, these characters are ignored.",
+  "plainTextOriginal": "• Improved the handling of actions within the Exchange group. Previously, passing control characters within a text field caused an error. Now, these characters are ignored.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e28d1165b3fb7c35628b7028d3fb9f47dc534c90310e6bc21c50db2c94755f9b",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    62
+  ]
+}

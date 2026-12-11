@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.7",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    279
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0043-4_7",
+  "title": "Changed the approach to retrieving data in Choice field operating in the Dropdown mode and the Choice tree form field. Now, in both cases, data is not retrieved when the form is…",
+  "plainTextOriginal": "• Changed the approach to retrieving data in Choice field operating in the Dropdown mode and the Choice tree form field. Now, in both cases, data is not retrieved when the form is not displayed in the edit mode. Furthermore, data is not retrieved if the form operates in the edit mode but the form fields are configured as Read-only in the Field matrix, and, additionally, for Dropdown mode, if the value has already been filled out.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c8e33dc25277893eae0436a733930a1222aedf1270269ba9ee51e3ad798e7f4f",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 75,
+  "pages": [
+    247
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0212-6_2",
+  "title": "Fixed incorrect message display (in the upper right corner) when searching for an instance. Previously, the error message displayed an incorrect ID.",
+  "plainTextOriginal": "• Fixed incorrect message display (in the upper right corner) when searching for an instance. Previously, the error message displayed an incorrect ID.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0668b46066caaaccca2d7fb31ba98452d9f654a44ce931ff32309ba2c3715af9",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}

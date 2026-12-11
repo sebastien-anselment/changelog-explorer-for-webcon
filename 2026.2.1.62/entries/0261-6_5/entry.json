@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    108
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0261-6_5",
+  "title": "Fixed an issue where the OCR AI recognition action did not populate form fields mapped to recognized data if those fields were hidden at a given step. Recognized OCR AI data is…",
+  "plainTextOriginal": "• Fixed an issue where the OCR AI recognition action did not populate form fields mapped to recognized data if those fields were hidden at a given step. Recognized OCR AI data is now correctly saved for such fields as well.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8b7c7e3a844f8267f12de22ec695a5476544fa9a95c108d30d2752031e31cc38",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

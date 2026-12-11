@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    249
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0040-6_4",
+  "title": "Fixed a bug that caused an incorrect error message to be displayed when testing an SQL query. This message contained redundant and incorrect information: Object reference not set…",
+  "plainTextOriginal": "• Fixed a bug that caused an incorrect error message to be displayed when testing an SQL query. This message contained redundant and incorrect information: Object reference not set to an instance of an object. The bug occurred only in WEBCON BPS installations where no low-privilege users were defined.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "24a6da131f4fa84879cec3f8edec33e11f4abd81ead89d14b166502c75e93c56",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=f4a9f30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

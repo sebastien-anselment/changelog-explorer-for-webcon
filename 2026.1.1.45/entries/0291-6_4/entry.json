@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    255
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0291-6_4",
+  "title": "Fixed a bug causing incorrect logging of errors that occurred when executing Business rules utilized in mass notifications. This issue was triggered when a defined rule included…",
+  "plainTextOriginal": "• Fixed a bug causing incorrect logging of errors that occurred when executing Business rules utilized in mass notifications. This issue was triggered when a defined rule included curly braces \"{” and “}”.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b9a9f8e639b978ef1b7c2d3352e6505a8bb5d94a31daf6a1dbe2231954878309",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    58
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    54
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0025-5_3",
+  "title": "Fixed an issue that caused Polish characters to be displayed incorrectly in the preview of XML attachments encoded in UTF-8.",
+  "plainTextOriginal": "• Fixed an issue that caused Polish characters to be displayed incorrectly in the preview of XML attachments encoded in UTF-8.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dc7d5bd03ccb48981b6130bd18a64430bc94fa4face095369bf90f456e462b6a",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=7eb5240",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

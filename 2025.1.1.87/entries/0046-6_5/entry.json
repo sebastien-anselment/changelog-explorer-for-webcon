@@ -1,0 +1,31 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    249,
+    250
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0046-6_5",
+  "title": "Fixed a bug that occurred when executing the Generate/Update a Word file action. The issue arose if the Download after file generation checkbox was",
+  "plainTextOriginal": "• Fixed a bug that occurred when executing the Generate/Update a Word file action. The issue arose if the Download after file generation checkbox was\nselected in the action configuration window, and the action was initiated through the Menu button.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "afde99c78a6f52aa47a935fb8d57b24915d44ead9da83edb6487818bd8e829ee",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=f4a9f30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10,
+    11
+  ]
+}

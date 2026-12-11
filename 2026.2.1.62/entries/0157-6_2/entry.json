@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    98
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0157-6_2",
+  "title": "Fixed an issue where the applied filter name on the Portal (Analysis > Suggested) was not displayed correctly after an URL change or page reload.",
+  "plainTextOriginal": "• Fixed an issue where the applied filter name on the Portal (Analysis > Suggested) was not displayed correctly after an URL change or page reload.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4a6b246a9b3382e759bd83b32aa413049cacb93d8bbec5d79a7a3c7f636f8783",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    28
+  ]
+}

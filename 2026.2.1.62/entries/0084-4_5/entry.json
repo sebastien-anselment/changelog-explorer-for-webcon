@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    85
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0084-4_5",
+  "title": "NOTE: this change may require updates to existing configurations if the current workflow path was verified based on the name returned by the variables above. In such cases, they…",
+  "plainTextOriginal": "• NOTE: this change may require updates to existing configurations if the current workflow path was verified based on the name returned by the variables above. In such cases, they should be replaced with the {I:CURRENT_PATH} variable, which verifies workflow paths based on their identifier (ID).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d8dcba95263df78fa8176653703d6eb25a981ccd7aa7d078e49a9eeb5f3f006f",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15
+  ]
+}

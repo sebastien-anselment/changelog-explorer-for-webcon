@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.370",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    44
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0006-2_1",
+  "title": "The MimeKit component has been updated to version 4.16.0 due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-DOTNET-MIMEKIT-15468175.",
+  "plainTextOriginal": "• The MimeKit component has been updated to version 4.16.0 due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-DOTNET-MIMEKIT-15468175.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6ec5a70610cfdb69bc1960e1ec6cd68fc6bc03054308ca5811f50790d0b8f7b5",
+  "releaseDate": "2026-05-29",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/436?q=16fe165",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.390",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    28
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0005-2_1",
+  "title": "The following components have been updated: - Microsoft.Data.SqlClient to version 6.1.6, - Azure.Identity to version 1.17.1, - System.Text.Json to version 8.0.6, due to the…",
+  "plainTextOriginal": "• The following components have been updated: - Microsoft.Data.SqlClient to version 6.1.6, - Azure.Identity to version 1.17.1, - System.Text.Json to version 8.0.6, due to the vulnerability patch: - CVE-2024-43483, CWE-407 - https://security.snyk.io/vuln/SNYK-DOTNET- SYSTEMRUNTIMECACHING-8168846.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "65a5aa7fb035b5bfa694133c9a8eb649dd905759cd1c961be5141dde19cc630a",
+  "releaseDate": "2026-08-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/458?q=bf11fe1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

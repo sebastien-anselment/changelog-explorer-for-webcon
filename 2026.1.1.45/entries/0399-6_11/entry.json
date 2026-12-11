@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "6.11",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    265
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0399-6_11",
+  "title": "Fixed intermittent bug encountered when users performed two consecutive form field configuration saves. This resulted in errors appearing after navigating to the Field matrix…",
+  "plainTextOriginal": "• Fixed intermittent bug encountered when users performed two consecutive form field configuration saves. This resulted in errors appearing after navigating to the Field matrix page and during documentation generation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fe4dc026e0f293aaffbcf6abd39aad64c041a7362332e09a266a446154cc1de9",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    68
+  ]
+}

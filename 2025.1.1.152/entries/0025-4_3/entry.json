@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.152",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    226
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0025-4_3",
+  "title": "Fixed a bug that prevented entering the value of a Floating point number with a Prefix set.",
+  "plainTextOriginal": "• Fixed a bug that prevented entering the value of a Floating point number with a Prefix set.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b428a490f9875a8e83ae662b2664bc4d3d236129b8087fd6eec36d5547b1b6fc",
+  "releaseDate": "2025-04-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/325?q=96d0389",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

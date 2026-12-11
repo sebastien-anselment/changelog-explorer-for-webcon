@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    121
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0044-5_6",
+  "title": "Fixed an issue where the SELECT VALUES function automatically converted an empty value in the Item list column to the default DATE value (0001-01-01T00). This issue occurred only…",
+  "plainTextOriginal": "• Fixed an issue where the SELECT VALUES function automatically converted an empty value in the Item list column to the default DATE value (0001-01-01T00). This issue occurred only when testing a rule (the Test buton) containing this function in Designer Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6783f10b1e3e27f054f3e2c1fdc3fea17ebce77adb10d8b0a8b655e601cd6b44",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=5b93a30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

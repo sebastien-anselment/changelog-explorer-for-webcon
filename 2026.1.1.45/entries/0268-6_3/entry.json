@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 43,
+  "pages": [
+    252
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0268-6_3",
+  "title": "Fixed a bug in the Item list that prevented users from switching from one Floating-point number column—when it was used as a variable in a Calculated floating-point value column…",
+  "plainTextOriginal": "• Fixed a bug in the Item list that prevented users from switching from one Floating-point number column—when it was used as a variable in a Calculated floating-point value column formula—to another Floating point number column using the tab key.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9ad6e08d4a34fc148fe70db9a26f2bc95f676cb9e86eb32f14de8cfcbfc2bfbf",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

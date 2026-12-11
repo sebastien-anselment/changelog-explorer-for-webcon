@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    105
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0226-6_4",
+  "title": "Fixed the display of tooltips for checkboxes in the Advanced configuration of Group of form fields in Designer Studio when the screen scaling is set to a value other than 100%.",
+  "plainTextOriginal": "• Fixed the display of tooltips for checkboxes in the Advanced configuration of Group of form fields in Designer Studio when the screen scaling is set to a value other than 100%.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bbd7715798d05241ea5461c00401eacd5fd6dd0ee2e4a266728c184e35170fa9",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35
+  ]
+}

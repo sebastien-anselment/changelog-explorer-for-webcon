@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    229
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0192-6_7",
+  "title": "Fixed a bug that prevented the import of items from MS Excel – the program incorrectly recognized the type of the entire Data source column based on its first row.",
+  "plainTextOriginal": "• Fixed a bug that prevented the import of items from MS Excel – the program incorrectly recognized the type of the entire Data source column based on its first row.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ec6ec76eadc0ac465e043a0f8fafdff8a1d37d7b2bab68201c0a7fc061acfcbf",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

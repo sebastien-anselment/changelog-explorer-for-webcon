@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    155
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0045-6_4",
+  "title": "Fixed a bug that appeared on SOLR reports. Previously, importing a Document templates process with the Replace all instances option enabled resulted in the report displaying both…",
+  "plainTextOriginal": "• Fixed a bug that appeared on SOLR reports. Previously, importing a Document templates process with the Replace all instances option enabled resulted in the report displaying both the replacing and replaced elements.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2cd735aa6389ca15ab8fa190572804e61d06c46fea71d7e58e31ee8511ec06dd",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

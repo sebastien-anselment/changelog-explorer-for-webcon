@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    179
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0305-6_5",
+  "title": "Fixed a bug that occurred when defining a Run an SDK action on a path and retrieving the Connection ID via a Business rule in the action configuration.",
+  "plainTextOriginal": "• Fixed a bug that occurred when defining a Run an SDK action on a path and retrieving the Connection ID via a Business rule in the action configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "271070ee080b8adbd7dcc31dcb507a28f0e49e0b2b714014f35e05406dfcf11a",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    66
+  ]
+}

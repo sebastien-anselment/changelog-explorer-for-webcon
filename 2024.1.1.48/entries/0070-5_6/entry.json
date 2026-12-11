@@ -1,0 +1,110 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Importing applications using the public API",
+  "section": "5.6",
+  "sectionTitle": "Importing applications using the public API",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    141,
+    142,
+    143,
+    144,
+    145,
+    146
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0070-5_6",
+  "title": "Administrators can now import applications using the REST API in Portal. With the new tool and API application, they can define import parameters that previously required…",
+  "plainTextOriginal": "Administrators can now import applications using the REST API in Portal. With the new tool and API application, they can define import parameters that previously required navigating separate wizard steps in WEBCON BPS Studio. This solution automates the process of importing applications and transferring configuration data between environments (DEV/TEST/PROD).\nNote: the import operation will be performed in the context of the application registered in Portal. Therefore, using this functionality will not require an additional license for Designer Studio.\nApplication for automatic import\nAs part of this new functionality, a console application named BatchImportApp (.exe file) was created. It is available among the WEBCON BPS installation files in the “Tools” directory (previously “Migration Tools”). The table below lists the parameters required for automated default application import, as well as some optional import parameters:\nRequired parameters\nName Description -a, --portalAddress Portal address -d, --dbId Content database ID -c, --clientId Client ID -s, --clientSecret Client secret -p, --package Path of the exported package\nOptional parameters\nName Description\n-i, --importConfiguration Path of the .json file with custom import configuration\n-l, --splitFileLargerThan Used to split the package files larger than 20 MB -f, --fileChunkSize Size of a single chunk; 4 MB by default\n--help Used to display context-sensitive help with parameter descriptions --version Used to display application version\nThe application uses the Client ID and Client secret credentials available in the API application configuration (User profile → Administration → Integration → API).\nFor the import to be possible, a new role, Admin.Import, must be checked in the list of API application permissions, which allows reading and modifying all configuration data used during the application import. (The operation will also succeed if the Admin.ReadWrite.All permission is checked).\nSuccessful application import is indicated by the \"Completed\" status in the CMD console.\nIn addition to being able to use the new/updated application on the target environment, Designer Studio users will also be able to review the details of the performed import. As with a standard import wizard, all relevant information and logs will be available in the Import history. Also, a LogSummary section that provides a summary of the import has been added to the logged information.\nImport with an additional configuration file\nThe Create file with default import parameters (API) option has been added to the Designer Studio export wizard. When this option is enabled, an additional .json configuration file with import settings is created when the application is exported. The file can optionally be used to import the application into the target environment using the API. The parameters passed in the file will be applied at the stage related to the parsing of the package and the environment where the import takes place.\nAfter a successful export, the .json file will be saved automatically to the location indicated for the standard .bpe export file. Additionally, it is possible to view the contents of the .json file by clicking the Import parameters button in the Finish step of the wizard.\nThe file contains the default import configuration, which remains constant regardless of the exported process.\nOnce properly completed, it will enable the customized import of an application and its process configuration data. The file's contents are transferred when a command containing the -i parameter and the path of the .json file on disk is entered in the BatchImportApp console application.\nFor detailed information on the functionality, as well as a description of the individual application parameters and the additional configuration file, please refer to the related article on our technical blog.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 142,
+      "bbox": [
+        118.12999725341797,
+        526.5700073242188,
+        522.0700073242188,
+        669.52001953125
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 143,
+      "bbox": [
+        147.3000030517578,
+        76.79998779296875,
+        492.97998046875,
+        421.4999694824219
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 143,
+      "bbox": [
+        199.57000732421875,
+        511.78900146484375,
+        441.010009765625,
+        755.239013671875
+      ]
+    },
+    {
+      "file": "images/image-004.png",
+      "page": 144,
+      "bbox": [
+        104.9000015258789,
+        111.77001953125,
+        510.79998779296875,
+        248.32000732421875
+      ]
+    },
+    {
+      "file": "images/image-005.png",
+      "page": 144,
+      "bbox": [
+        158.32000732421875,
+        517.47998046875,
+        482.1600036621094,
+        719.8800048828125
+      ]
+    },
+    {
+      "file": "images/image-006.png",
+      "page": 145,
+      "bbox": [
+        157.97999572753906,
+        152.78997802734375,
+        482.6400146484375,
+        355.78997802734375
+      ]
+    },
+    {
+      "file": "images/image-007.png",
+      "page": 145,
+      "bbox": [
+        222.4499969482422,
+        414.8399658203125,
+        418.16998291015625,
+        677.8099975585938
+      ]
+    }
+  ],
+  "imageCount": 7,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "94b7dcaa8e005fbfd56d16d8d269564e6d287ad2ef3a74c360ab08d955ad9b37",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    163
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0108-6_1",
+  "title": "When a person who had a task shared with them via public link opens it, the TSK_ElementWasDisplayed column in the ActiveTasks table will be correctly updated.",
+  "plainTextOriginal": "• When a person who had a task shared with them via public link opens it, the TSK_ElementWasDisplayed column in the ActiveTasks table will be correctly updated.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "114296d6e452bddba00cf0b4f2a01b9cb6ddedcbfe04fd0d2bcf3257e2faa9dd",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.130",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    90
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0015-4_5",
+  "title": "Improved creation of a content database and Unicode attachments from the Installer to streamline the OCR AI recognition action.",
+  "plainTextOriginal": "• Improved creation of a content database and Unicode attachments from the Installer to streamline the OCR AI recognition action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e2a219b509350a5d40fd30b43231c6d11446b4e6c07cc5cbb3d4dd4aa54fefc2",
+  "releaseDate": "2024-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/291?q=d59a353",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

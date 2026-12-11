@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 26,
+  "pages": [
+    176
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0259-6_4",
+  "title": "Improved validation of user data in webcon.pl\\svc.bps format in a non- domain environment, as well as connecting to and retrieving OUs and user data from such a domain when…",
+  "plainTextOriginal": "• Improved validation of user data in webcon.pl\\svc.bps format in a non- domain environment, as well as connecting to and retrieving OUs and user data from such a domain when synchronizing BPS users.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f191a4e680057d1a6de284f16e825dd0efb0eadf8bccab4e2c307265f2a4e868",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    63
+  ]
+}

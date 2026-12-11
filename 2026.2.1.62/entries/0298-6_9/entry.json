@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0298-6_9",
+  "title": "Fixed an issue preventing HotMailBox configuration from saving in the German version of Designer Studio. Previously, the Attachments to be processed field defaulted to an empty…",
+  "plainTextOriginal": "• Fixed an issue preventing HotMailBox configuration from saving in the German version of Designer Studio. Previously, the Attachments to be processed field defaulted to an empty value, which could not be saved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f8daa55a8d9333496837a1f1951b2fc82c83577edc706bc46daffce4ff12dae3",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

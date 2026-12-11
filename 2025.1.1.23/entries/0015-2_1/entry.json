@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    271
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0015-2_1",
+  "title": "The react-native component has been updated to version 0.75.3 due to the vulnerability patches: - CVE-2024-4067, CWE-1333 https://security.snyk.io/vuln/SNYK-JS-MICROMATCH-6838728.",
+  "plainTextOriginal": "• The react-native component has been updated to version 0.75.3 due to the vulnerability patches: - CVE-2024-4067, CWE-1333 https://security.snyk.io/vuln/SNYK-JS-MICROMATCH-6838728.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "57d963cda8522b5784be0fd72e7dfb88e2a750d0eb6413ac56e45a7b3f78478c",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

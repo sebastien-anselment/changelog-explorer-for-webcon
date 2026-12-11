@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    133
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0062-6_7",
+  "title": "Fixed an issue that occurred when attempting to add and save a new data source owner. As a result, selecting a user and saving the configuration of such a data source now work…",
+  "plainTextOriginal": "• Fixed an issue that occurred when attempting to add and save a new data source owner. As a result, selecting a user and saving the configuration of such a data source now work correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3236cf27be11e1eae34715c0ead3084272f57000faf1d3a95ff7e0456fa2dddf",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=3217f1b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

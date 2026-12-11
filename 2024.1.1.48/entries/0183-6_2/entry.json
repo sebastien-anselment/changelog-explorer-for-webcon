@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 66,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0183-6_2",
+  "title": "Fixed a bug that caused the current browser tab (previously opened by clicking a link in Portal) to close when using the global search option and selecting one of the search…",
+  "plainTextOriginal": "• Fixed a bug that caused the current browser tab (previously opened by clicking a link in Portal) to close when using the global search option and selecting one of the search results from the list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8bd00b2fa54b39f2a64565c4762ff01811ef2b73c9cecc74252f7ebb731b9c9d",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    56
+  ]
+}

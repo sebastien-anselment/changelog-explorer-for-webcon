@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    215
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0237-6_6",
+  "title": "When testing the DATA SOURCE VALUE business rule in WEBCON Designer Studio, the number of returned rows parameter was taken into account. The execution of the DATA SOURCE VALUE…",
+  "plainTextOriginal": "• When testing the DATA SOURCE VALUE business rule in WEBCON Designer Studio, the number of returned rows parameter was taken into account. The execution of the DATA SOURCE VALUE business rule was optimized so that the narrowing to the column and the number of returned rows was done on the data source side, and not only after retrieving its value.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "76a627dede3f8a60aa8eabe7ce8167040646b5fd9303fdba371fcb1da508445b",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    52
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.1.89",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    237
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0031-4_3",
+  "title": "Added validation of header values entered into the CustomResponseHeaders configuration database.",
+  "plainTextOriginal": "• Added validation of header values entered into the CustomResponseHeaders configuration database.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a7f2d00b0c8d7e3990094564e7933f9ba03b1a6d747bad9da7fe275bb6a9d8eb",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/195?q=7a0fa7e",
+  "changelogUrlType": "original"
+}

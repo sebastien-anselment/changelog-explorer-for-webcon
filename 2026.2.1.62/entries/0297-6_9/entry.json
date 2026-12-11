@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0297-6_9",
+  "title": "Fixed how the service user is set in the ServiceModuleRunner workflow, eliminating cases where a checkout created by service modules blocked further document processing in…",
+  "plainTextOriginal": "• Fixed how the service user is set in the ServiceModuleRunner workflow, eliminating cases where a checkout created by service modules blocked further document processing in OCR/HotFolder.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bb98579f350b8e7b1cabe062e4cb98ddc4239559e903eae22f3912d405dcffea",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

@@ -1,0 +1,1881 @@
+{
+  "generated": "2026-12-11",
+  "groups": [
+    {
+      "id": "webcon",
+      "title": "Errors WEBCON can fix",
+      "description": "Mistakes in the official changelog PDFs and download pages. Each one can be corrected in the source document."
+    },
+    {
+      "id": "note",
+      "title": "Other findings",
+      "description": "Observations that are not necessarily mistakes, for example older builds that are no longer listed on the download pages. They limit what this index can show."
+    }
+  ],
+  "types": [
+    {
+      "id": "missing-changelog",
+      "group": "webcon",
+      "title": "Release without changelog section",
+      "description": "The build is listed as a Standalone release on the download page, but neither the cumulative changelog PDF nor an individual EN changelog contains a section for it."
+    },
+    {
+      "id": "missing-en-link",
+      "group": "webcon",
+      "title": "Release without EN changelog link",
+      "description": "The build is listed on the download page without a link to an English changelog."
+    },
+    {
+      "id": "build-format",
+      "group": "webcon",
+      "title": "Build number in non-standard format",
+      "description": "The cover says \"history of changes for version\" with a build number that does not have four parts (e.g. 2022.1.1 instead of 2022.1.1.53). Tools cannot tell where the section starts."
+    },
+    {
+      "id": "unnumbered-chapter",
+      "group": "webcon",
+      "title": "Chapter heading without number",
+      "description": "All other chapters are numbered (\"1. Before upgrading ...\"). This one is not, while its sections are (1.1, 1.2, ...)."
+    },
+    {
+      "id": "numbering",
+      "group": "webcon",
+      "title": "Gap or duplicate in heading numbers",
+      "description": "Chapter or section numbers skip a value or occur twice."
+    },
+    {
+      "id": "toc-missing",
+      "group": "webcon",
+      "title": "Heading in table of contents but not in the text",
+      "description": ""
+    },
+    {
+      "id": "toc-extra",
+      "group": "webcon",
+      "title": "Heading in the text but not in the table of contents",
+      "description": ""
+    },
+    {
+      "id": "toc-title",
+      "group": "webcon",
+      "title": "Table of contents title differs from heading",
+      "description": ""
+    },
+    {
+      "id": "toc-page",
+      "group": "webcon",
+      "title": "Table of contents page number is wrong",
+      "description": ""
+    },
+    {
+      "id": "empty-section",
+      "group": "webcon",
+      "title": "Section without content",
+      "description": "A section heading is directly followed by the next heading."
+    },
+    {
+      "id": "empty-bullet",
+      "group": "webcon",
+      "title": "Empty bullet point",
+      "description": "A bullet point without text, often directly before a \"NOTE:\" paragraph."
+    },
+    {
+      "id": "duplicate-bullet",
+      "group": "webcon",
+      "title": "Bullet point repeated in the same section",
+      "description": ""
+    },
+    {
+      "id": "double-space",
+      "group": "webcon",
+      "title": "Repeated spaces inside a line",
+      "description": "Two or more spaces between words (shown as ␣)."
+    },
+    {
+      "id": "foreign-header",
+      "group": "webcon",
+      "title": "Page header names another build",
+      "description": "A page inside this build section carries the running header of a different build."
+    },
+    {
+      "id": "unreachable-pdf",
+      "group": "webcon",
+      "title": "Changelog PDF link does not work",
+      "description": "The download page links an English changelog PDF for this release, but the link answers with an error, so the changelog as published with the release cannot be opened."
+    },
+    {
+      "id": "not-on-download-page",
+      "group": "note",
+      "title": "Build without official release date",
+      "description": "The PDF contains a section for this build, but the Standalone download page does not list the build, and no release date for it was found in any official source."
+    },
+    {
+      "id": "duplicate-build",
+      "group": "note",
+      "title": "Build section in more than one PDF",
+      "description": "The same build section appears in several official PDFs."
+    }
+  ],
+  "sources": {
+    "pdfs": {
+      "2021.pdf": "https://community.webcon.com/download/changelog/203?q=e0d3604",
+      "2022.pdf": "https://community.webcon.com/download/changelog/278?q=94b3f4d",
+      "2023.pdf": "https://community.webcon.com/download/changelog/333?q=375b689",
+      "2024.pdf": "https://community.webcon.com/download/changelog/439?q=0163ac1",
+      "2025.pdf": "https://community.webcon.com/download/changelog/508?q=f132e2c",
+      "2026.pdf": "https://community.webcon.com/download/changelog/479?q=9be046d",
+      "2027.pdf": "https://community.webcon.com/download/changelog/507?q=60b7a90"
+    },
+    "downloadPages": {
+      "2021": "https://community.webcon.com/webcon-bps-2021-downloads",
+      "2022": "https://community.webcon.com/webcon-bps-2022-downloads",
+      "2023": "https://community.webcon.com/webcon-bps-2023-downloads",
+      "2024": "https://community.webcon.com/webcon-bps-2024-downloads",
+      "2025": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "2026": "https://community.webcon.com/webcon-bps-2026-downloads",
+      "2027": "https://community.webcon.com/webcon-2027-downloads"
+    }
+  },
+  "issues": [
+    {
+      "type": "build-format",
+      "build": "2022.1.2",
+      "pdf": "2022.pdf",
+      "page": 239,
+      "printedPage": null,
+      "section": "",
+      "detail": "cover reads \"history of changes for version 2022.1.2\"",
+      "location": "2022.pdf, PDF page 239"
+    },
+    {
+      "type": "build-format",
+      "build": "2022.1.1",
+      "pdf": "2022.pdf",
+      "page": 269,
+      "printedPage": null,
+      "section": "",
+      "detail": "cover reads \"history of changes for version 2022.1.1\"",
+      "location": "2022.pdf, PDF page 269"
+    },
+    {
+      "type": "unnumbered-chapter",
+      "build": "2022.1.4.47",
+      "pdf": "2022.pdf",
+      "page": 151,
+      "printedPage": 3,
+      "section": "",
+      "detail": "\"Before upgrading WEBCON BPS\"",
+      "location": "2022.pdf, PDF page 151 (printed 3)"
+    },
+    {
+      "type": "unnumbered-chapter",
+      "build": "2022.1.1.53",
+      "pdf": "2022.pdf",
+      "page": 267,
+      "printedPage": null,
+      "section": "",
+      "detail": "\"Bug fixes\"",
+      "location": "2022.pdf, PDF page 267"
+    },
+    {
+      "type": "numbering",
+      "build": "2025.2.1.35",
+      "pdf": "2025.pdf",
+      "page": 174,
+      "printedPage": 11,
+      "section": "",
+      "detail": "sections of chapter 5: duplicate 1",
+      "location": "2025.pdf, PDF page 174 (printed 11)"
+    },
+    {
+      "type": "numbering",
+      "build": "2025.1.1.23",
+      "pdf": "2025.pdf",
+      "page": 276,
+      "printedPage": 11,
+      "section": "",
+      "detail": "sections of chapter 4: duplicate 1, 2",
+      "location": "2025.pdf, PDF page 276 (printed 11)"
+    },
+    {
+      "type": "numbering",
+      "build": "2023.1.1.41",
+      "pdf": "2023.pdf",
+      "page": 259,
+      "printedPage": 15,
+      "section": "",
+      "detail": "sections of chapter 3: duplicate 1, 2, 3, 4",
+      "location": "2023.pdf, PDF page 259 (printed 15)"
+    },
+    {
+      "type": "numbering",
+      "build": "2022.1.4.47",
+      "pdf": "2022.pdf",
+      "page": 152,
+      "printedPage": 4,
+      "section": "",
+      "detail": "chapters: missing 1",
+      "location": "2022.pdf, PDF page 152 (printed 4)"
+    },
+    {
+      "type": "toc-extra",
+      "build": "2025.1.1.44",
+      "pdf": "2025.pdf",
+      "page": 259,
+      "printedPage": 8,
+      "section": "5.1",
+      "detail": "\"5.1. New authentication type – SDK\"",
+      "location": "2025.pdf, PDF page 259 (printed 8), section 5.1"
+    },
+    {
+      "type": "toc-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 123,
+      "printedPage": 17,
+      "section": "5.2",
+      "detail": "TOC says page 16, heading is on page 17",
+      "location": "2023.pdf, PDF page 123 (printed 17), section 5.2"
+    },
+    {
+      "type": "toc-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 131,
+      "printedPage": 25,
+      "section": "5.3",
+      "detail": "TOC says page 24, heading is on page 25",
+      "location": "2023.pdf, PDF page 131 (printed 25), section 5.3"
+    },
+    {
+      "type": "toc-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 132,
+      "printedPage": 26,
+      "section": "5.4",
+      "detail": "TOC says page 25, heading is on page 26",
+      "location": "2023.pdf, PDF page 132 (printed 26), section 5.4"
+    },
+    {
+      "type": "toc-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 136,
+      "printedPage": 30,
+      "section": "5.5",
+      "detail": "TOC says page 29, heading is on page 30",
+      "location": "2023.pdf, PDF page 136 (printed 30), section 5.5"
+    },
+    {
+      "type": "toc-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 139,
+      "printedPage": 33,
+      "section": "5.7",
+      "detail": "TOC says page 32, heading is on page 33",
+      "location": "2023.pdf, PDF page 139 (printed 33), section 5.7"
+    },
+    {
+      "type": "toc-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 142,
+      "printedPage": 36,
+      "section": "5.8",
+      "detail": "TOC says page 35, heading is on page 36",
+      "location": "2023.pdf, PDF page 142 (printed 36), section 5.8"
+    },
+    {
+      "type": "toc-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 143,
+      "printedPage": 37,
+      "section": "5.9",
+      "detail": "TOC says page 36, heading is on page 37",
+      "location": "2023.pdf, PDF page 143 (printed 37), section 5.9"
+    },
+    {
+      "type": "toc-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 147,
+      "printedPage": 41,
+      "section": "5.11",
+      "detail": "TOC says page 40, heading is on page 41",
+      "location": "2023.pdf, PDF page 147 (printed 41), section 5.11"
+    },
+    {
+      "type": "toc-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 153,
+      "printedPage": 47,
+      "section": "5.19",
+      "detail": "TOC says page 46, heading is on page 47",
+      "location": "2023.pdf, PDF page 153 (printed 47), section 5.19"
+    },
+    {
+      "type": "toc-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 154,
+      "printedPage": 48,
+      "section": "5.20",
+      "detail": "TOC says page 47, heading is on page 48",
+      "location": "2023.pdf, PDF page 154 (printed 48), section 5.20"
+    },
+    {
+      "type": "toc-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 159,
+      "printedPage": 53,
+      "section": "6.3",
+      "detail": "TOC says page 52, heading is on page 53",
+      "location": "2023.pdf, PDF page 159 (printed 53), section 6.3"
+    },
+    {
+      "type": "toc-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 162,
+      "printedPage": 56,
+      "section": "6.4",
+      "detail": "TOC says page 55, heading is on page 56",
+      "location": "2023.pdf, PDF page 162 (printed 56), section 6.4"
+    },
+    {
+      "type": "toc-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 165,
+      "printedPage": 59,
+      "section": "6.5",
+      "detail": "TOC says page 58, heading is on page 59",
+      "location": "2023.pdf, PDF page 165 (printed 59), section 6.5"
+    },
+    {
+      "type": "toc-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 169,
+      "printedPage": 63,
+      "section": "6.8",
+      "detail": "TOC says page 62, heading is on page 63",
+      "location": "2023.pdf, PDF page 169 (printed 63), section 6.8"
+    },
+    {
+      "type": "toc-page",
+      "build": "2022.1.4.47",
+      "pdf": "2022.pdf",
+      "page": 168,
+      "printedPage": 20,
+      "section": "5.6",
+      "detail": "TOC says page 21, heading is on page 20",
+      "location": "2022.pdf, PDF page 168 (printed 20), section 5.6"
+    },
+    {
+      "type": "toc-page",
+      "build": "2022.1.4.47",
+      "pdf": "2022.pdf",
+      "page": 169,
+      "printedPage": 21,
+      "section": "5.9",
+      "detail": "TOC says page 22, heading is on page 21",
+      "location": "2022.pdf, PDF page 169 (printed 21), section 5.9"
+    },
+    {
+      "type": "empty-bullet",
+      "build": "2026.2.1.62",
+      "pdf": "2026.pdf",
+      "page": 85,
+      "printedPage": 15,
+      "section": "4.5",
+      "detail": "",
+      "location": "2026.pdf, PDF page 85 (printed 15), section 4.5"
+    },
+    {
+      "type": "empty-bullet",
+      "build": "2026.1.6.198",
+      "pdf": "2026.pdf",
+      "page": 129,
+      "printedPage": 10,
+      "section": "5.3",
+      "detail": "",
+      "location": "2026.pdf, PDF page 129 (printed 10), section 5.3"
+    },
+    {
+      "type": "empty-bullet",
+      "build": "2026.1.4.125",
+      "pdf": "2026.pdf",
+      "page": 160,
+      "printedPage": 3,
+      "section": "1.1",
+      "detail": "",
+      "location": "2026.pdf, PDF page 160 (printed 3), section 1.1"
+    },
+    {
+      "type": "empty-bullet",
+      "build": "2026.1.4.125",
+      "pdf": "2026.pdf",
+      "page": 160,
+      "printedPage": 3,
+      "section": "1.1",
+      "detail": "",
+      "location": "2026.pdf, PDF page 160 (printed 3), section 1.1"
+    },
+    {
+      "type": "empty-bullet",
+      "build": "2022.1.4.111",
+      "pdf": "2022.pdf",
+      "page": 127,
+      "printedPage": 7,
+      "section": "5.1",
+      "detail": "",
+      "location": "2022.pdf, PDF page 127 (printed 7), section 5.1"
+    },
+    {
+      "type": "duplicate-bullet",
+      "build": "2026.1.4.125",
+      "pdf": "2026.pdf",
+      "page": 160,
+      "printedPage": 3,
+      "section": "1.1",
+      "detail": "2x \"• A detailed description of the possible scenarios and the required administrative actions is available in the article: \"",
+      "location": "2026.pdf, PDF page 160 (printed 3), section 1.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.2.3.145",
+      "pdf": "2026.pdf",
+      "page": 50,
+      "printedPage": 4,
+      "section": "2.1",
+      "detail": "\"- react-router to version 7.18.2␣␣(applies to version 2026 R2),\"",
+      "location": "2026.pdf, PDF page 50 (printed 4), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.2.1.62",
+      "pdf": "2026.pdf",
+      "page": 75,
+      "printedPage": 5,
+      "section": "2.5",
+      "detail": "\"(CVSS␣␣6.1; CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N/E:F/RC:C), security\"",
+      "location": "2026.pdf, PDF page 75 (printed 5), section 2.5"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.2.1.62",
+      "pdf": "2026.pdf",
+      "page": 85,
+      "printedPage": 15,
+      "section": "4.6",
+      "detail": "\"article:␣␣https://community.webcon.com/posts/post/licenses-2026/598/3\"",
+      "location": "2026.pdf, PDF page 85 (printed 15), section 4.6"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.2.1.62",
+      "pdf": "2026.pdf",
+      "page": 88,
+      "printedPage": 18,
+      "section": "5.1",
+      "detail": "\"execution was also expanded, including instance␣␣registration, history entries, path\"",
+      "location": "2026.pdf, PDF page 88 (printed 18), section 5.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.2.1.62",
+      "pdf": "2026.pdf",
+      "page": 93,
+      "printedPage": 23,
+      "section": "5.7",
+      "detail": "\"article:␣␣https://community.webcon.com/posts/post/licenses-2026/598/3\"",
+      "location": "2026.pdf, PDF page 93 (printed 23), section 5.7"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.2.1.62",
+      "pdf": "2026.pdf",
+      "page": 94,
+      "printedPage": 24,
+      "section": "5.8",
+      "detail": "\"article:␣␣https://community.webcon.com/posts/post/licenses-2026/598/3\"",
+      "location": "2026.pdf, PDF page 94 (printed 24), section 5.8"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.2.1.62",
+      "pdf": "2026.pdf",
+      "page": 94,
+      "printedPage": 24,
+      "section": "5.9",
+      "detail": "\"article:␣␣https://community.webcon.com/posts/post/licenses-2026/598/3\"",
+      "location": "2026.pdf, PDF page 94 (printed 24), section 5.9"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.2.1.62",
+      "pdf": "2026.pdf",
+      "page": 112,
+      "printedPage": 42,
+      "section": "6.9",
+      "detail": "\"service to correctly␣␣process e-mail attachments within the HotMailBox feature.\"",
+      "location": "2026.pdf, PDF page 112 (printed 42), section 6.9"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.1.6.198",
+      "pdf": "2026.pdf",
+      "page": 128,
+      "printedPage": 9,
+      "section": "5.2",
+      "detail": "\"article:␣␣https://community.webcon.com/posts/post/licenses-2026/598/3\"",
+      "location": "2026.pdf, PDF page 128 (printed 9), section 5.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.1.5.164",
+      "pdf": "2026.pdf",
+      "page": 148,
+      "printedPage": 7,
+      "section": "5.1",
+      "detail": "\"article:␣␣https://community.webcon.com/posts/post/licenses-2026/598/3\"",
+      "location": "2026.pdf, PDF page 148 (printed 7), section 5.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.1.4.125",
+      "pdf": "2026.pdf",
+      "page": 161,
+      "printedPage": 4,
+      "section": "2.2",
+      "detail": "\"(CVSS␣␣6.1; CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N/E:F/RC:C), security\"",
+      "location": "2026.pdf, PDF page 161 (printed 4), section 2.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.1.4.125",
+      "pdf": "2026.pdf",
+      "page": 163,
+      "printedPage": 6,
+      "section": "4.4",
+      "detail": "\"article:␣␣https://community.webcon.com/posts/post/licenses-2026/598/3\"",
+      "location": "2026.pdf, PDF page 163 (printed 6), section 4.4"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.1.4.125",
+      "pdf": "2026.pdf",
+      "page": 164,
+      "printedPage": 7,
+      "section": "5.2",
+      "detail": "\"article:␣␣https://community.webcon.com/posts/post/licenses-2026/598/3\"",
+      "location": "2026.pdf, PDF page 164 (printed 7), section 5.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.1.4.125",
+      "pdf": "2026.pdf",
+      "page": 164,
+      "printedPage": 7,
+      "section": "5.3",
+      "detail": "\"article:␣␣https://community.webcon.com/posts/post/licenses-2026/598/3\"",
+      "location": "2026.pdf, PDF page 164 (printed 7), section 5.3"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.1.4.125",
+      "pdf": "2026.pdf",
+      "page": 166,
+      "printedPage": 9,
+      "section": "6.7",
+      "detail": "\"service to correctly␣␣process e-mail attachments within the HotMailBox feature.\"",
+      "location": "2026.pdf, PDF page 166 (printed 9), section 6.7"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.1.3.109",
+      "pdf": "2026.pdf",
+      "page": 170,
+      "printedPage": 4,
+      "section": "2.1",
+      "detail": "\"(CVSS␣␣6.1; CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N/E:F/RC:C), security\"",
+      "location": "2026.pdf, PDF page 170 (printed 4), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.1.3.107",
+      "pdf": "2026.pdf",
+      "page": 180,
+      "printedPage": 10,
+      "section": "6.5",
+      "detail": "\"service to correctly␣␣process e-mail attachments within the HotMailBox feature.\"",
+      "location": "2026.pdf, PDF page 180 (printed 10), section 6.5"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.1.1.45",
+      "pdf": "2026.pdf",
+      "page": 211,
+      "printedPage": 14,
+      "section": "4.5",
+      "detail": "\"to open in Dynamic mode.␣␣From now on, if a field requiring authorization,\"",
+      "location": "2026.pdf, PDF page 211 (printed 14), section 4.5"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.1.1.45",
+      "pdf": "2026.pdf",
+      "page": 250,
+      "printedPage": 53,
+      "section": "6.3",
+      "detail": "\"Fixed incorrect handling of␣␣OAuth2 Authentication type form fields when the\"",
+      "location": "2026.pdf, PDF page 250 (printed 53), section 6.3"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.1.1.45",
+      "pdf": "2026.pdf",
+      "page": 258,
+      "printedPage": 61,
+      "section": "6.5",
+      "detail": "\"an␣␣incorrect empty value. This occurred if any internal automation was\"",
+      "location": "2026.pdf, PDF page 258 (printed 61), section 6.5"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.1.1.45",
+      "pdf": "2026.pdf",
+      "page": 265,
+      "printedPage": 68,
+      "section": "6.11",
+      "detail": "\"form field␣␣configuration saves. This resulted in errors appearing after\"",
+      "location": "2026.pdf, PDF page 265 (printed 68), section 6.11"
+    },
+    {
+      "type": "double-space",
+      "build": "2026.1.1.45",
+      "pdf": "2026.pdf",
+      "page": 266,
+      "printedPage": 69,
+      "section": "6.12",
+      "detail": "\"the␣␣\"SqlExecutionHelper.ExecSqlCommandNonQueryOutsideTransactionAs\"",
+      "location": "2026.pdf, PDF page 266 (printed 69), section 6.12"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.2.1.390",
+      "pdf": "2025.pdf",
+      "page": 28,
+      "printedPage": 4,
+      "section": "2.1",
+      "detail": "\"- react-router to version 7.18.2␣␣(applies to version 2026 R2),\"",
+      "location": "2025.pdf, PDF page 28 (printed 4), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.2.1.340",
+      "pdf": "2025.pdf",
+      "page": 62,
+      "printedPage": 5,
+      "section": "3.1",
+      "detail": "\"Changed the execution mode for the␣␣Update privileges for a OneDrive file action\"",
+      "location": "2025.pdf, PDF page 62 (printed 5), section 3.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.2.1.293",
+      "pdf": "2025.pdf",
+      "page": 84,
+      "printedPage": 4,
+      "section": "2.1",
+      "detail": "\"(CVSS␣␣6.1; CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N/E:F/RC:C), security\"",
+      "location": "2025.pdf, PDF page 84 (printed 4), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.2.1.289",
+      "pdf": "2025.pdf",
+      "page": 90,
+      "printedPage": 5,
+      "section": "3.1",
+      "detail": "\"the␣␣button in the Navigation menu.\"",
+      "location": "2025.pdf, PDF page 90 (printed 5), section 3.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.2.1.179",
+      "pdf": "2025.pdf",
+      "page": 131,
+      "printedPage": 8,
+      "section": "5.3",
+      "detail": "\"Improved the handling of␣␣OAuth2 Authentication type form fields when the form\"",
+      "location": "2025.pdf, PDF page 131 (printed 8), section 5.3"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.2.1.91",
+      "pdf": "2025.pdf",
+      "page": 159,
+      "printedPage": 15,
+      "section": "6.10",
+      "detail": "\"field␣␣configuration saves. This resulted in errors appearing after navigating to the\"",
+      "location": "2025.pdf, PDF page 159 (printed 15), section 6.10"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.2.1.35",
+      "pdf": "2025.pdf",
+      "page": 169,
+      "printedPage": 6,
+      "section": "3.2",
+      "detail": "\"- Microsoft.Net.Http.Headers version␣␣2.2.0 has been updated to version 2.3.0\"",
+      "location": "2025.pdf, PDF page 169 (printed 6), section 3.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.2.1.35",
+      "pdf": "2025.pdf",
+      "page": 169,
+      "printedPage": 6,
+      "section": "3.2",
+      "detail": "\"- Microsoft.AspNetCore.Http version␣␣2.2.2 has been updated to version␣␣2.3.0\"",
+      "location": "2025.pdf, PDF page 169 (printed 6), section 3.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.2.1.35",
+      "pdf": "2025.pdf",
+      "page": 194,
+      "printedPage": 31,
+      "section": "5.14",
+      "detail": "\"window (Global parameters →␣␣System settings).\"",
+      "location": "2025.pdf, PDF page 194 (printed 31), section 5.14"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.1.1.44",
+      "pdf": "2025.pdf",
+      "page": 257,
+      "printedPage": 6,
+      "section": "4.1",
+      "detail": "\"name:␣␣Microsoft Entra ID.\"",
+      "location": "2025.pdf, PDF page 257 (printed 6), section 4.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.1.1.23",
+      "pdf": "2025.pdf",
+      "page": 269,
+      "printedPage": 4,
+      "section": "1.1",
+      "detail": "\"which␣␣Portal will be displayed after the upgrade will be WEBCON Light.\"",
+      "location": "2025.pdf, PDF page 269 (printed 4), section 1.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.1.1.23",
+      "pdf": "2025.pdf",
+      "page": 270,
+      "printedPage": 5,
+      "section": "2.1",
+      "detail": "\"-␣␣␣Azure.Identity to version 1.11.4,\"",
+      "location": "2025.pdf, PDF page 270 (printed 5), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.1.1.23",
+      "pdf": "2025.pdf",
+      "page": 270,
+      "printedPage": 5,
+      "section": "2.1",
+      "detail": "\"-␣␣␣Microsoft.Identity.Client to version 4.61.3\"",
+      "location": "2025.pdf, PDF page 270 (printed 5), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.1.1.23",
+      "pdf": "2025.pdf",
+      "page": 275,
+      "printedPage": 10,
+      "section": "4.1",
+      "detail": "\"- UserPrincipalName␣␣(for users)\"",
+      "location": "2025.pdf, PDF page 275 (printed 10), section 4.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.1.1.23",
+      "pdf": "2025.pdf",
+      "page": 275,
+      "printedPage": 10,
+      "section": "4.1",
+      "detail": "\"- objectsid␣␣(for groups)\"",
+      "location": "2025.pdf, PDF page 275 (printed 10), section 4.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.1.1.23",
+      "pdf": "2025.pdf",
+      "page": 275,
+      "printedPage": 10,
+      "section": "4.1",
+      "detail": "\"- groupuniqueidentifier␣␣(for groups)\"",
+      "location": "2025.pdf, PDF page 275 (printed 10), section 4.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.1.1.23",
+      "pdf": "2025.pdf",
+      "page": 293,
+      "printedPage": 28,
+      "section": "5.8",
+      "detail": "\"–␣␣HIDE ITEM LIST ROW BUTTON – hides a selected action button in the Item list row\"",
+      "location": "2025.pdf, PDF page 293 (printed 28), section 5.8"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.1.1.23",
+      "pdf": "2025.pdf",
+      "page": 296,
+      "printedPage": 31,
+      "section": "5.15",
+      "detail": "\"The Notifications group in the action selection menu now includes a new action␣␣named\"",
+      "location": "2025.pdf, PDF page 296 (printed 31), section 5.15"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.1.1.23",
+      "pdf": "2025.pdf",
+      "page": 302,
+      "printedPage": 37,
+      "section": "5.23",
+      "detail": "\"can␣␣select their preferred icon from a set of approximately 2,500 icons using the\"",
+      "location": "2025.pdf, PDF page 302 (printed 37), section 5.23"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.1.1.23",
+      "pdf": "2025.pdf",
+      "page": 312,
+      "printedPage": 47,
+      "section": "6.5",
+      "detail": "\"prevents␣␣queries utilizing SQL connections from sending excessive query to\"",
+      "location": "2025.pdf, PDF page 312 (printed 47), section 6.5"
+    },
+    {
+      "type": "double-space",
+      "build": "2025.1.1.23",
+      "pdf": "2025.pdf",
+      "page": 313,
+      "printedPage": 48,
+      "section": "6.6",
+      "detail": "\"functions␣␣in comparison rules. As a result, in the case of dates, the values\"",
+      "location": "2025.pdf, PDF page 313 (printed 48), section 6.6"
+    },
+    {
+      "type": "double-space",
+      "build": "2024.1.1.319",
+      "pdf": "2024.pdf",
+      "page": 26,
+      "printedPage": 4,
+      "section": "2.1",
+      "detail": "\"(CVSS␣␣6.1; CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N/E:F/RC:C), security\"",
+      "location": "2024.pdf, PDF page 26 (printed 4), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2024.1.1.161",
+      "pdf": "2024.pdf",
+      "page": 83,
+      "printedPage": 8,
+      "section": "3.5",
+      "detail": "\"prevents␣␣queries utilizing SQL connections from sending excessive query to\"",
+      "location": "2024.pdf, PDF page 83 (printed 8), section 3.5"
+    },
+    {
+      "type": "double-space",
+      "build": "2024.1.1.114",
+      "pdf": "2024.pdf",
+      "page": 95,
+      "printedPage": 4,
+      "section": "2.1",
+      "detail": "\"-␣␣␣Azure.Identity to version 1.11.4,\"",
+      "location": "2024.pdf, PDF page 95 (printed 4), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2024.1.1.114",
+      "pdf": "2024.pdf",
+      "page": 95,
+      "printedPage": 4,
+      "section": "2.1",
+      "detail": "\"-␣␣␣Microsoft.Identity.Client to version 4.61.3\"",
+      "location": "2024.pdf, PDF page 95 (printed 4), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2024.1.1.88",
+      "pdf": "2024.pdf",
+      "page": 112,
+      "printedPage": 12,
+      "section": "6.6",
+      "detail": "\"functions␣␣in comparison rules. As a result, in the case of dates, the values\"",
+      "location": "2024.pdf, PDF page 112 (printed 12), section 6.6"
+    },
+    {
+      "type": "double-space",
+      "build": "2024.1.1.48",
+      "pdf": "2024.pdf",
+      "page": 120,
+      "printedPage": 7,
+      "section": "2.2",
+      "detail": "\"CVSS –␣␣https://security.snyk.io/vuln/SNYK-DOTNET-\"",
+      "location": "2024.pdf, PDF page 120 (printed 7), section 2.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2024.1.1.48",
+      "pdf": "2024.pdf",
+      "page": 120,
+      "printedPage": 7,
+      "section": "2.2",
+      "detail": "\"- @progress/kendo-licensing␣␣to version 1.3.5,\"",
+      "location": "2024.pdf, PDF page 120 (printed 7), section 2.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2024.1.1.48",
+      "pdf": "2024.pdf",
+      "page": 120,
+      "printedPage": 7,
+      "section": "2.2",
+      "detail": "\"- core-js␣␣to version 3.35.1,\"",
+      "location": "2024.pdf, PDF page 120 (printed 7), section 2.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2024.1.1.48",
+      "pdf": "2024.pdf",
+      "page": 120,
+      "printedPage": 7,
+      "section": "2.2",
+      "detail": "\"- office-addin-dev-certs␣␣to version 1.12.1,\"",
+      "location": "2024.pdf, PDF page 120 (printed 7), section 2.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2024.1.1.48",
+      "pdf": "2024.pdf",
+      "page": 184,
+      "printedPage": 71,
+      "section": "6.10",
+      "detail": "\"After the change, warnings about devices present in Security␣␣groups are\"",
+      "location": "2024.pdf, PDF page 184 (printed 71), section 6.10"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.301",
+      "pdf": "2023.pdf",
+      "page": 19,
+      "printedPage": 6,
+      "section": "3.5",
+      "detail": "\"prevents␣␣queries utilizing SQL connections from sending excessive query to\"",
+      "location": "2023.pdf, PDF page 19 (printed 6), section 3.5"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.289",
+      "pdf": "2023.pdf",
+      "page": 27,
+      "printedPage": 8,
+      "section": "5.3",
+      "detail": "\"number␣␣copied from the Application panel. The bug occurred only when the\"",
+      "location": "2023.pdf, PDF page 27 (printed 8), section 5.3"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.269",
+      "pdf": "2023.pdf",
+      "page": 36,
+      "printedPage": 8,
+      "section": "5.6",
+      "detail": "\"functions␣␣in comparison rules. As a result, in the case of dates, the values\"",
+      "location": "2023.pdf, PDF page 36 (printed 8), section 5.6"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.118",
+      "pdf": "2023.pdf",
+      "page": 85,
+      "printedPage": 4,
+      "section": "2.1",
+      "detail": "\"- @progress/kendo-licensing␣␣to version 1.3.5\"",
+      "location": "2023.pdf, PDF page 85 (printed 4), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.118",
+      "pdf": "2023.pdf",
+      "page": 85,
+      "printedPage": 4,
+      "section": "2.1",
+      "detail": "\"- core-js␣␣to version 3.35.1\"",
+      "location": "2023.pdf, PDF page 85 (printed 4), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.118",
+      "pdf": "2023.pdf",
+      "page": 85,
+      "printedPage": 4,
+      "section": "2.1",
+      "detail": "\"- office-addin-dev-certs␣␣to version 1.12.1\"",
+      "location": "2023.pdf, PDF page 85 (printed 4), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.76",
+      "pdf": "2023.pdf",
+      "page": 99,
+      "printedPage": 4,
+      "section": "2.1",
+      "detail": "\"CVSS –␣␣https://security.snyk.io/vuln/SNYK-DOTNET-\"",
+      "location": "2023.pdf, PDF page 99 (printed 4), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 112,
+      "printedPage": 6,
+      "section": "2.3",
+      "detail": "\"-␣␣␣CVE-2023-48219, CWE-79 –\"",
+      "location": "2023.pdf, PDF page 112 (printed 6), section 2.3"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 112,
+      "printedPage": 6,
+      "section": "2.3",
+      "detail": "\"-␣␣␣CVE-2023-48219, CWE-79 – https://security.snyk.io/vuln/SNYK-JS-TINYMCE-\"",
+      "location": "2023.pdf, PDF page 112 (printed 6), section 2.3"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 112,
+      "printedPage": 6,
+      "section": "2.3",
+      "detail": "\"-␣␣␣CVE-2023-45819, CWE-79 – https://github.com/advisories/GHSA-hgqx-r2hp-\"",
+      "location": "2023.pdf, PDF page 112 (printed 6), section 2.3"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 112,
+      "printedPage": 6,
+      "section": "2.3",
+      "detail": "\"-␣␣␣CVE-2023-45818, CWE-79 – https://github.com/advisories/GHSA-v65r-p3vv-jjfv\"",
+      "location": "2023.pdf, PDF page 112 (printed 6), section 2.3"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 112,
+      "printedPage": 6,
+      "section": "2.3",
+      "detail": "\"-␣␣␣CVE-2022-23494, CWE-79 – https://security.snyk.io/vuln/SNYK-JS-TINYMCE-\"",
+      "location": "2023.pdf, PDF page 112 (printed 6), section 2.3"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 117,
+      "printedPage": 11,
+      "section": "4.5",
+      "detail": "\"functions␣␣(ITEM LIST COUNT, HAS ANY ROWS, SELECT VALUES, GET IDS,\"",
+      "location": "2023.pdf, PDF page 117 (printed 11), section 4.5"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 144,
+      "printedPage": 38,
+      "section": "5.10",
+      "detail": "\"type section now contains the following three options to␣␣choose from:\"",
+      "location": "2023.pdf, PDF page 144 (printed 38), section 5.10"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 152,
+      "printedPage": 46,
+      "section": "5.17",
+      "detail": "\"of␣␣Form rules. Such values are now returned in the format\"",
+      "location": "2023.pdf, PDF page 152 (printed 46), section 5.17"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 155,
+      "printedPage": 49,
+      "section": "6.2",
+      "detail": "\"correctly –␣␣the bars overlapped each other and had the wrong width.\"",
+      "location": "2023.pdf, PDF page 155 (printed 49), section 6.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": 165,
+      "printedPage": 59,
+      "section": "6.5",
+      "detail": "\"Destination file settings␣␣is ignored and the category from the query is assigned\"",
+      "location": "2023.pdf, PDF page 165 (printed 59), section 6.5"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.2.123",
+      "pdf": "2023.pdf",
+      "page": 175,
+      "printedPage": 6,
+      "section": "3.1",
+      "detail": "\"-␣␣␣Azure.Identity to version 1.10.3,\"",
+      "location": "2023.pdf, PDF page 175 (printed 6), section 3.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.2.123",
+      "pdf": "2023.pdf",
+      "page": 175,
+      "printedPage": 6,
+      "section": "3.1",
+      "detail": "\"-␣␣␣Azure.Core to version 1.35.0\"",
+      "location": "2023.pdf, PDF page 175 (printed 6), section 3.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.2.44",
+      "pdf": "2023.pdf",
+      "page": 205,
+      "printedPage": 12,
+      "section": "5.2",
+      "detail": "\"the value of a Choice field.␣␣However, whether the thousands separator will be\"",
+      "location": "2023.pdf, PDF page 205 (printed 12), section 5.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.2.44",
+      "pdf": "2023.pdf",
+      "page": 219,
+      "printedPage": 26,
+      "section": "6.1",
+      "detail": "\"in␣␣AutomationSessionExecutions,\"",
+      "location": "2023.pdf, PDF page 219 (printed 26), section 6.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.2.44",
+      "pdf": "2023.pdf",
+      "page": 224,
+      "printedPage": 31,
+      "section": "6.3",
+      "detail": "\"was case-sensitive.␣␣Currently – in contrast to the Contains mode – the Starts\"",
+      "location": "2023.pdf, PDF page 224 (printed 31), section 6.3"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.1.56",
+      "pdf": "2023.pdf",
+      "page": 243,
+      "printedPage": 5,
+      "section": "3.1",
+      "detail": "\"in␣␣AutomationSessionExecutions,\"",
+      "location": "2023.pdf, PDF page 243 (printed 5), section 3.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.1.41",
+      "pdf": "2023.pdf",
+      "page": 252,
+      "printedPage": 8,
+      "section": "3.1",
+      "detail": "\"should be done from WEBCON BPS Designer Studio (System settings␣␣→\"",
+      "location": "2023.pdf, PDF page 252 (printed 8), section 3.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.1.41",
+      "pdf": "2023.pdf",
+      "page": 257,
+      "printedPage": 13,
+      "section": "3.3",
+      "detail": "\"the name of a group of form fields on a workflow instance –␣␣␣a \"pointer\"\"",
+      "location": "2023.pdf, PDF page 257 (printed 13), section 3.3"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.1.41",
+      "pdf": "2023.pdf",
+      "page": 262,
+      "printedPage": 18,
+      "section": "3.5",
+      "detail": "\"Date: DateTime␣␣\"11.06.2022\" for \"pl-PL\", \"06/11/2022\" for \"en-US\"\"",
+      "location": "2023.pdf, PDF page 262 (printed 18), section 3.5"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.1.41",
+      "pdf": "2023.pdf",
+      "page": 264,
+      "printedPage": 20,
+      "section": "4.2",
+      "detail": "\"threat:␣␣https://www.virustotal.com/gui/file/de1c0dd2bbcdf8a3af539a8de3\"",
+      "location": "2023.pdf, PDF page 264 (printed 20), section 4.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.1.41",
+      "pdf": "2023.pdf",
+      "page": 280,
+      "printedPage": 36,
+      "section": "5.3",
+      "detail": "\"External User Access and␣␣Single Solution Access licenses (the latter is only visible\"",
+      "location": "2023.pdf, PDF page 280 (printed 36), section 5.3"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.1.41",
+      "pdf": "2023.pdf",
+      "page": 320,
+      "printedPage": 76,
+      "section": "5.26",
+      "detail": "\"to be edited through the API –␣␣endpoints get /elements and get\"",
+      "location": "2023.pdf, PDF page 320 (printed 76), section 5.26"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.1.41",
+      "pdf": "2023.pdf",
+      "page": 330,
+      "printedPage": 86,
+      "section": "6.3",
+      "detail": "\"Dashboard.␣␣Previously, despite correct configuration, it was not possible to\"",
+      "location": "2023.pdf, PDF page 330 (printed 86), section 6.3"
+    },
+    {
+      "type": "double-space",
+      "build": "2023.1.1.41",
+      "pdf": "2023.pdf",
+      "page": 337,
+      "printedPage": 93,
+      "section": "6.5",
+      "detail": "\"a␣␣\"RequestBroker--ParseUri\" error.\"",
+      "location": "2023.pdf, PDF page 337 (printed 93), section 6.5"
+    },
+    {
+      "type": "double-space",
+      "build": "2022.1.4.404",
+      "pdf": "2022.pdf",
+      "page": 19,
+      "printedPage": 4,
+      "section": "2.2",
+      "detail": "\"- @progress/kendo-licensing␣␣to version 1.3.5\"",
+      "location": "2022.pdf, PDF page 19 (printed 4), section 2.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2022.1.4.404",
+      "pdf": "2022.pdf",
+      "page": 19,
+      "printedPage": 4,
+      "section": "2.2",
+      "detail": "\"- core-js␣␣to version 3.35.1\"",
+      "location": "2022.pdf, PDF page 19 (printed 4), section 2.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2022.1.4.404",
+      "pdf": "2022.pdf",
+      "page": 19,
+      "printedPage": 4,
+      "section": "2.2",
+      "detail": "\"- office-addin-dev-certs␣␣to version 1.12.1\"",
+      "location": "2022.pdf, PDF page 19 (printed 4), section 2.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2022.1.4.377",
+      "pdf": "2022.pdf",
+      "page": 29,
+      "printedPage": 5,
+      "section": "3.2",
+      "detail": "\"functions␣␣(ITEM LIST COUNT, HAS ANY ROWS, SELECT VALUES, GET IDS,\"",
+      "location": "2022.pdf, PDF page 29 (printed 5), section 3.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2022.1.4.346",
+      "pdf": "2022.pdf",
+      "page": 35,
+      "printedPage": 4,
+      "section": "2.1",
+      "detail": "\"-␣␣␣Azure.Identity to version 1.10.3,\"",
+      "location": "2022.pdf, PDF page 35 (printed 4), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2022.1.4.346",
+      "pdf": "2022.pdf",
+      "page": 35,
+      "printedPage": 4,
+      "section": "2.1",
+      "detail": "\"-␣␣␣Azure.Core to version 1.35.0\"",
+      "location": "2022.pdf, PDF page 35 (printed 4), section 2.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2022.1.4.274",
+      "pdf": "2022.pdf",
+      "page": 70,
+      "printedPage": 5,
+      "section": "3.2",
+      "detail": "\"case-sensitive.␣␣Currently – in contrast to the Contains mode – the Starts filter\"",
+      "location": "2022.pdf, PDF page 70 (printed 5), section 3.2"
+    },
+    {
+      "type": "double-space",
+      "build": "2022.1.4.248",
+      "pdf": "2022.pdf",
+      "page": 76,
+      "printedPage": 5,
+      "section": "3.1",
+      "detail": "\"in␣␣AutomationSessionExecutions,\"",
+      "location": "2022.pdf, PDF page 76 (printed 5), section 3.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2022.1.4.111",
+      "pdf": "2022.pdf",
+      "page": 126,
+      "printedPage": 6,
+      "section": "4.1",
+      "detail": "\"threat:␣␣https://www.virustotal.com/gui/file/de1c0dd2bbcdf8a3af539a8de351d55a01\"",
+      "location": "2022.pdf, PDF page 126 (printed 6), section 4.1"
+    },
+    {
+      "type": "double-space",
+      "build": "2022.1.4.47",
+      "pdf": "2022.pdf",
+      "page": 165,
+      "printedPage": 17,
+      "section": "5.2",
+      "detail": "\"Portal.␣␣Data source column names are no longer displayed instead of the user-\"",
+      "location": "2022.pdf, PDF page 165 (printed 17), section 5.2"
+    },
+    {
+      "type": "unreachable-pdf",
+      "build": "2023.1.2.99",
+      "pdf": "",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "HTTP 404: https://community.webcon.com/download/changelog/215?q=4a8ab29",
+      "location": ""
+    },
+    {
+      "type": "unreachable-pdf",
+      "build": "2023.1.2.44",
+      "pdf": "",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "HTTP 404: https://community.webcon.com/download/changelog/202?q=dc81d4c",
+      "location": ""
+    },
+    {
+      "type": "unreachable-pdf",
+      "build": "2023.1.1.89",
+      "pdf": "",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "HTTP 404: https://community.webcon.com/download/changelog/195?q=7a0fa7e",
+      "location": ""
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.3.327",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.3.301",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.3.289",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.3.269",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.3.240",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.3.231",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.3.202",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.3.169",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.3.131",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.3.118",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.3.76",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.3.29",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.2.123",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.2.99",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.2.68",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.2.44",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.1.89",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.1.56",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2023.1.1.41",
+      "pdf": "2023.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2023-downloads",
+      "location": "2023.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.431",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.419",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.404",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.377",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.346",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.326",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.311",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.297",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.291",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.288",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.274",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.248",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.223",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.207",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.204",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.174",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.155",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.127",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.111",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.84",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.61",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.4.47",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.3.75",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.3.65",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.3.47",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.2.59",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    },
+    {
+      "type": "not-on-download-page",
+      "build": "2022.1.1.53",
+      "pdf": "2022.pdf",
+      "page": null,
+      "printedPage": null,
+      "section": "",
+      "detail": "page https://community.webcon.com/webcon-bps-2022-downloads",
+      "location": "2022.pdf"
+    }
+  ]
+}

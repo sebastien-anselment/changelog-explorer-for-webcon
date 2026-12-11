@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.4",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    19
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0058-5_4",
+  "title": "Extended the information displayed in the tooltip of the icon marking form fields filled in by AI Concierge. The tooltip now displays the assistant's name and the reasoning…",
+  "plainTextOriginal": "• Extended the information displayed in the tooltip of the icon marking form fields filled in by AI Concierge. The tooltip now displays the assistant's name and the reasoning behind the selected value. The functionality applies to Basic form fields, Choice fields, Item list rows, and the Comments field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9f297534d088a5d0f457e824621626bcf692bae0df758943df929be4404b0f9f",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    19
+  ]
+}

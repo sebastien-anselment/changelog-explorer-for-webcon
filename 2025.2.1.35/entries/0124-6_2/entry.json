@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 50,
+  "pages": [
+    205
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0124-6_2",
+  "title": "Fixed a bug where selecting additional Form types in the configuration of a dashboard-embedded report resulted in deleting its Calculated columns and clearing the applied filters.",
+  "plainTextOriginal": "• Fixed a bug where selecting additional Form types in the configuration of a dashboard-embedded report resulted in deleting its Calculated columns and clearing the applied filters.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4c4c936afe82f44e3d8e33d853b6a04ca57739f735744181ed29a39420ebb8d2",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 33,
+  "pages": [
+    308
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0139-6_2",
+  "title": "Fixed a bug that caused discrepancies between the values shown in the Absence chart form field within an instance and the corresponding report in the Portal. Due to the bug…",
+  "plainTextOriginal": "• Fixed a bug that caused discrepancies between the values shown in the Absence chart form field within an instance and the corresponding report in the Portal. Due to the bug, absences occurring at the turn of the month were not visible in the form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "20496198c4bfcb4f4a22e4a1004a0e7d124b3ec596b360a5abd5ffc1480fdaea",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43
+  ]
+}

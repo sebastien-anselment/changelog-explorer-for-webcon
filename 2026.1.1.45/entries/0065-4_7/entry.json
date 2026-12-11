@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "4.7",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    212
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0065-4_7",
+  "title": "Fixed an issue where the End block in automations did not stop their execution. After the fix, the End block correctly terminates the automation without an error. To maintain…",
+  "plainTextOriginal": "• Fixed an issue where the End block in automations did not stop their execution. After the fix, the End block correctly terminates the automation without an error. To maintain backward compatibility, all existing instances of the End block were removed from automation definitions during the update. To take advantage of the corrected behavior, the End block must be re- added in the automation editor.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "023dc0240d8adca24fb843aedc18b1661835740d85ed173ddbeb464a1bea97a7",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15
+  ]
+}

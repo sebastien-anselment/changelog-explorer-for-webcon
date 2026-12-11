@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    209
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0170-6_4",
+  "title": "The scaling of the Exchange server connection test window in the HotMailBoxes configuration has been improved so that the Account field is always visible regardless of the screen…",
+  "plainTextOriginal": "• The scaling of the Exchange server connection test window in the HotMailBoxes configuration has been improved so that the Account field is always visible regardless of the screen resolution.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e87332bff9eff93122c4931211fc3772f756fb9ec7560d6d76ee60fc70556b8e",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

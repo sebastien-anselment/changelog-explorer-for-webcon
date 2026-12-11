@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.3.107",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.5",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    180
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0027-6_5",
+  "title": "Fixed an issue associated with the Service operation on Freemium-type environments. The bug occurred when the Service attempted to verify the license type and made the platform…",
+  "plainTextOriginal": "• Fixed an issue associated with the Service operation on Freemium-type environments. The bug occurred when the Service attempted to verify the license type and made the platform usage impossible.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8918b3d677eb0cf0bf99bf4af3e3561965f5a65b453107c229981c619bdd1d06",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/393?q=38628a1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

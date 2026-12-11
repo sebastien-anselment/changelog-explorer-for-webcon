@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    266
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.12",
+  "entryKey": "0407-6_12",
+  "title": "Fixed an issue with the attachment signing SDK add-on after updating to version 2023. The error was caused by SSL certificate validation issues during communication with the…",
+  "plainTextOriginal": "• Fixed an issue with the attachment signing SDK add-on after updating to version 2023. The error was caused by SSL certificate validation issues during communication with the signing service hosted on IIS.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c8d284d4ae6d5d9d4ddcc5c7d698ad6a9758e38b4106e822aa4e5c24e2a9c155",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    69
+  ]
+}

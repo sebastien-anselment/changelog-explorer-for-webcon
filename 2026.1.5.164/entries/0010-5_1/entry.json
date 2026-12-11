@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.5.164",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    148
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0010-5_1",
+  "title": "Implemented a feature that makes it possible to bypass Microsoft Entra ID groups during user synchronization. A new checkbox was added to the advanced configuration that can be…",
+  "plainTextOriginal": "• Implemented a feature that makes it possible to bypass Microsoft Entra ID groups during user synchronization. A new checkbox was added to the advanced configuration that can be disabled as necessary. This option is selected by default, and makes it so that Entra ID groups are synchronized (as in previous versions).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "01606283f499d82fec867245ecf4da4fded392a6b055700d3c130cba1a0f0f70",
+  "releaseDate": "2026-03-12",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/415?q=2449282",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0244-6_3",
+  "title": "Fixed incorrect handling of OAuth2 Authentication type form fields when the form contained multiple OAuth2 fields linked to the same source. Now, all fields using the same source…",
+  "plainTextOriginal": "• Fixed incorrect handling of OAuth2 Authentication type form fields when the form contained multiple OAuth2 fields linked to the same source. Now, all fields using the same source are refreshed regardless of the scopes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "028a31783e202c58523a4d389616986e322d516b66192e9efd2530baeb1ab390",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

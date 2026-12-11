@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "3.5",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    51
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0010-3_5",
+  "title": "Added automatic restart of the WEBCON Workflow Service after license activation using the installer. As a result, a service previously running in Safe mode can start working…",
+  "plainTextOriginal": "• Added automatic restart of the WEBCON Workflow Service after license activation using the installer. As a result, a service previously running in Safe mode can start working without requiring a manual restart.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ef060d8d1feafab87f2fa8e039d340f9ae0ee5aa151f231ea1b29a9b713e89b2",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=7eb5240",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

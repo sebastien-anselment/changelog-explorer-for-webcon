@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.160",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "2.1",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    46
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "Fixed an issue that could prevent a database upgrade if the configuration of the Start workflow (SQL) or Move workflow (SQL) action was invalid.",
+  "plainTextOriginal": "• Fixed an issue that could prevent a database upgrade if the configuration of the Start workflow (SQL) or Move workflow (SQL) action was invalid.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "acc955d74cb298e5e769958a107790125227d20f7175fefc963106cf05fe7cdf",
+  "releaseDate": "2026-08-26",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/459?q=0bf7e2d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

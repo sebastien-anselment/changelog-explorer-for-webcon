@@ -1,0 +1,52 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Seeing a shared private view in the browser",
+  "section": "5.12",
+  "sectionTitle": "Seeing a shared private view in the browser",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    192,
+    193
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0053-5_12",
+  "title": "After opening another user's Private View, the user will see the name of this view in the Report header and in the navigation menu. This will persist after exiting the view.",
+  "plainTextOriginal": "After opening another user's Private View, the user will see the name of this view in the Report header and in the navigation menu. This will persist after exiting the view.\nWhen a user’s Private View is shared with the public, it will be indicated by an open padlock icon.\nIf another user is seeing a view that has been made available to them, they will see a sharing icon.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 192,
+      "bbox": [
+        231.65000915527344,
+        497.365966796875,
+        399.6500244140625,
+        669.115966796875
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 193,
+      "bbox": [
+        231.65000915527344,
+        76.75,
+        399.6500244140625,
+        248.5
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dda1e61c468ceb689b7203a8cf40507a036170b16820ac2d0dec360ec322ba40",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    29,
+    30
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.6",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    211
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0059-4_6",
+  "title": "Removed the Endpoints omitted from anti CSRF checking section in the Security node (System settings → Global parameters). The modification follows Microsoft's recommendations.",
+  "plainTextOriginal": "• Removed the Endpoints omitted from anti CSRF checking section in the Security node (System settings → Global parameters). The modification follows Microsoft's recommendations.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "05a6ec8ac9d68f436f4c7813c843aa8356137b6e5b83a8d3693edfd0bb896b14",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

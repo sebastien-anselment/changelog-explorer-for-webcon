@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Important information",
+  "section": "3.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    125
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0015-3_1",
+  "title": "Changes introduced in this version will break the compatibility of the Export-Import mechanism. Exported process packages created in versions 2026.1.6 and older cannot be…",
+  "plainTextOriginal": "• Changes introduced in this version will break the compatibility of the Export-Import mechanism. Exported process packages created in versions 2026.1.6 and older cannot be imported to the newest system version. In order for an import to be possible, update the environment to the newest version and export the processes again.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1cc07d56af3c8c1e0f4f5c62f0c98cfcab14f66f0e83666f432a18809d516850",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=3217f1b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

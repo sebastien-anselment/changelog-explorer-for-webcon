@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.187",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    74
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0022-4_4",
+  "title": "In the Start a subworkflow (SQL) action, overwriting the instance author has been improved so that it is the person specified by the BPS_ID, not the currently logged-in user.",
+  "plainTextOriginal": "• In the Start a subworkflow (SQL) action, overwriting the instance author has been improved so that it is the person specified by the BPS_ID, not the currently logged-in user.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8e27c71ebacbc6ca543e1761c7be6b601b0ab28fa370b421356e746c05a76580",
+  "releaseDate": "2025-01-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/312?q=37c1011",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

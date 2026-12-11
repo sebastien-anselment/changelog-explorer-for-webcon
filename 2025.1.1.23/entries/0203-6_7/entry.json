@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    313
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0203-6_7",
+  "title": "Improved the warning message content that appears when loading a WSDL in the configuration of a SOAP Web Service data source. The warning should never be empty.",
+  "plainTextOriginal": "• Improved the warning message content that appears when loading a WSDL in the configuration of a SOAP Web Service data source. The warning should never be empty.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b1b54bd9c7e7fc7154b242786b8b897a8e2eab08a968ee5885c5d84e9282ba2a",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.259",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    102
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0014-4_3",
+  "title": "Fixed a bug that occurred when attempting to set 2:00 AM on October 26, 2026 (during the transition from daylight saving time to standard time) in the Date and time form field.",
+  "plainTextOriginal": "• Fixed a bug that occurred when attempting to set 2:00 AM on October 26, 2026 (during the transition from daylight saving time to standard time) in the Date and time form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dcbfe5d99221aa75aacbdbf2a52c8d0a5f3726dee54621031c707f59927336ec",
+  "releaseDate": "2025-11-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/352?q=36c9678",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

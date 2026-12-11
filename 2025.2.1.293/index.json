@@ -1,0 +1,113 @@
+{
+  "build": "2025.2.1.293",
+  "source": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 5,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To upgrade to 2025 R2, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        83
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2026-01-26",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/394?q=d6c52da",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        83
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": "2026-01-26",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/394?q=d6c52da",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "Due to the identification of a Cross-Site Scripting (XSS) security vulnerability (CVSS 6.1; CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N/E:F/RC:C), security fixes have been…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        84
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2026-01-26",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/394?q=d6c52da",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-3_1",
+      "title": "Fixed date formatting discrepancies on the form, that occurred when switching between applications with differing language settings.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        85
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-3_1/content.html",
+      "json": "entries/0004-3_1/entry.json",
+      "releaseDate": "2026-01-26",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/394?q=d6c52da",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-3_1",
+      "title": "Fixed a bug preventing data from loading in Chart-type reports embedded on a dashboard. The issue occurred when the dashboard also included a Filter panel with a defined filter…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        85
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-3_1/content.html",
+      "json": "entries/0005-3_1/entry.json",
+      "releaseDate": "2026-01-26",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/394?q=d6c52da",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2026-01-26",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/394?q=d6c52da",
+  "changelogUrlType": "original"
+}

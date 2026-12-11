@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.130",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    90
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0012-4_3",
+  "title": "Fixed a bug where using a Form rule with DELETE ALL ROWS function would unintentionally focus on the \"Add\" button of the Item list.",
+  "plainTextOriginal": "• Fixed a bug where using a Form rule with DELETE ALL ROWS function would unintentionally focus on the \"Add\" button of the Item list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "95f32623b23045df4de4d1aa044e44162597d58eb2d244830b0a3c19fd890f56",
+  "releaseDate": "2024-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/291?q=d59a353",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

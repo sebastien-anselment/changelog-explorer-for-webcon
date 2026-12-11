@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0020-5_1",
+  "title": "Improved installer logging during attachment database creation.",
+  "plainTextOriginal": "• Improved installer logging during attachment database creation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b170ecb5c49b9774c9ef10b1a1a31c6ea517cf8e9e3b07c859b76badb67b35a1",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=5b93a30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

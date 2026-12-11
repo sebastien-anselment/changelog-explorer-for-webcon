@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    228
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0177-6_5",
+  "title": "Fixed an issue in the For each operator using Item lists. The values of an Item list will now be updated in the database once the loop is completed.",
+  "plainTextOriginal": "• Fixed an issue in the For each operator using Item lists. The values of an Item list will now be updated in the database once the loop is completed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b0811163920de81b98093b61cf3a870aa4921befd0e5975d0085d039bc7e44ac",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

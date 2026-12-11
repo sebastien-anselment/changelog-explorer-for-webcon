@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    36
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0038-6_4",
+  "title": "Fixed an issue that prevented logs from being found using the identifier returned after a failed UDA call. The response now returns the CorrelationId, which can be used to find…",
+  "plainTextOriginal": "• Fixed an issue that prevented logs from being found using the identifier returned after a failed UDA call. The response now returns the CorrelationId, which can be used to find the related logs both under the Logs tab of an API Definiction and using Tasks › Administrative tools › Search for logs.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "141289aa1a40f9d544b1a8cd773ee6366cbc032e22024cf8003cf8274936b378",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=fd0405a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0386-6_10",
+  "title": "Fixed licensing functionality in the cloud installation (WEBCONAPPS-SaaS). If the number of assigned Power User (Designer Studio) licenses exceeds the number available, users can…",
+  "plainTextOriginal": "• Fixed licensing functionality in the cloud installation (WEBCONAPPS-SaaS). If the number of assigned Power User (Designer Studio) licenses exceeds the number available, users can still access the Portal, but Designer Studio access requires removal of the surplus assigned licenses via the Admin panel.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cbdf9f9f48fe1186962002db8d3206703afe69518d6f4410dcc7a2a24d036d8e",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    67
+  ]
+}

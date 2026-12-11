@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0032-6_3",
+  "title": "Fixed a bug that occurred when attempting to display a report whose Attachments column included file names containing the semicolon character.",
+  "plainTextOriginal": "• Fixed a bug that occurred when attempting to display a report whose Attachments column included file names containing the semicolon character.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f5cd8fb1208ff97534177eefb7a4fce76229f9f4ae4b842e44781fac31ec27ba",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

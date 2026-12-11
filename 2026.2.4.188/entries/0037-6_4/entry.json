@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    36
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0037-6_4",
+  "title": "Fixed an issue that prevented an SQL query configured for a Choice field from being executed if it contained content enclosed in curly braces that was not a WEBCON tag. When the…",
+  "plainTextOriginal": "• Fixed an issue that prevented an SQL query configured for a Choice field from being executed if it contained content enclosed in curly braces that was not a WEBCON tag. When the Query the data source if variables return empty values option is selected, such queries are now correctly passed to the database.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "75905a28cc4bb4fd74fd0461b275b6259e8f60f405c0caa5f034bf3616fbea15",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=fd0405a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

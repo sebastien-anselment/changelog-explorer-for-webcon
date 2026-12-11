@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 25,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0142-6_2",
+  "title": "Fixed a performance issue related to Granting privileges to BPS groups. After the change in the associated SQL query, fields are searched first for the BPS ID and then for other…",
+  "plainTextOriginal": "• Fixed a performance issue related to Granting privileges to BPS groups. After the change in the associated SQL query, fields are searched first for the BPS ID and then for other parameters.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "78053bdd7ff93785e9a7c8d71eba05345cfdfb66a520464823a9098f21881f3b",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

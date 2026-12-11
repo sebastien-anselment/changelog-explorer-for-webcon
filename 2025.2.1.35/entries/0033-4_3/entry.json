@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    172
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0033-4_3",
+  "title": "The behavior of the Multiple lines of text form field available in Rread-only mode (cannot be modified except by JavaScript) has been changed when the form is in edit mode. In…",
+  "plainTextOriginal": "• The behavior of the Multiple lines of text form field available in Rread-only mode (cannot be modified except by JavaScript) has been changed when the form is in edit mode. In this case, the form field is displayed with the number of lines set in the configuration, but if its value exceeds this number, a vertical scrollbar appears in the field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5ca12a5e501fdc3349ae870a16dde4b321b4cf00b67aff3ca78ed903d5209cae",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    57
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0031-4_5",
+  "title": "Fixed a bug that prevented printing of barcode labels using the TCP protocol of the SignalR Barcode Service.",
+  "plainTextOriginal": "• Fixed a bug that prevented printing of barcode labels using the TCP protocol of the SignalR Barcode Service.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "79830a50d3851add69bdaca13c26de866adad569794801956b59a8057f0fac9e",
+  "releaseDate": "2025-04-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/327?q=c31dc82",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

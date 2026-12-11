@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.19",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    159
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.19",
+  "entryKey": "0088-5_19",
+  "title": "Changed the operation of the Test and Show buttons in the Expression editor when the entered SQL query contains tags that refer to Item list columns. In this case, the Item list…",
+  "plainTextOriginal": "• Changed the operation of the Test and Show buttons in the Expression editor when the entered SQL query contains tags that refer to Item list columns. In this case, the Item list will be selected from the context. If such a context is missing, it will still be necessary to specify the Item list manually.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a0cc2b1ea5208d58349af5eee4679266f8ae30d1c5c8f5f7e52083a2d208bb01",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.1",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    152
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0015-5_1",
+  "title": "Added the ability to share a complete history of selected processes with designated users. A Full history access checkbox has been added to the process's Permissions tab. To view…",
+  "plainTextOriginal": "• Added the ability to share a complete history of selected processes with designated users. A Full history access checkbox has been added to the process's Permissions tab. To view the complete history, users granted such permissions must also possess administrative privileges or access to process instances.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2facb6a6556e7165c11602cf4dd955f1831a5d277dd6b0c144e1b65af45df12c",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

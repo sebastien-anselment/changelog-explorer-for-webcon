@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    7
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0012-2_2",
+  "title": "The following component has been updated: - brace-expansion@ do wersji 5.0.7, due to the vulnerability patch: - CVE-2026-13149, CWE-407 - https://security.snyk.io/vuln/SNYK-JS…",
+  "plainTextOriginal": "• The following component has been updated: - brace-expansion@ do wersji 5.0.7, due to the vulnerability patch: - CVE-2026-13149, CWE-407 - https://security.snyk.io/vuln/SNYK-JS- BRACEEXPANSION-17706650.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f2dccfea7813b2ba256c058b2d1a72b38fb060a87a674689126421bca0ddf5bd",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

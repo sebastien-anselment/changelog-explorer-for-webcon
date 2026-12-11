@@ -1,0 +1,42 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "AI Create transcription",
+  "section": "5.3",
+  "sectionTitle": "AI Create transcription",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    178,
+    179
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0044-5_3",
+  "title": "WEBCON BPS now has a new action group named AI where the action AI Create transcription has been added.",
+  "plainTextOriginal": "WEBCON BPS now has a new action group named AI where the action AI Create transcription has been added.\nThe action uses artificial intelligence to create a transcription of an audio recording attached to a workflow instance in .wav, .mp3, .aac, .ogg vorbis, or .flac format. The voice memo transcription created by the action can then be saved as a value of the Multiple lines of text or Comment field, or as an attachment in the form of a text file (in .txt, .docx, .pdf, or .pdf/a format).\nNote: the action requires an additional dedicated license. For more information, see the \"Rules for using AI functionalities\" section.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 179,
+      "bbox": [
+        111.74999237060547,
+        76.75,
+        528.9371337890625,
+        422.47039794921875
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2d7b7f0b630ecc5e221f14c230d48860a2657e91d211809eb18dc536f604436a",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15,
+    16
+  ]
+}

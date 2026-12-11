@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 24,
+  "pages": [
+    243
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0161-6_2",
+  "title": "Reduced the size of telemetry traces to prevent exceeding the default 5 MB limit in Grafana Tempo, eliminating the \"TRACE_TOO_LARGE\" error. The fix includes removing redundant…",
+  "plainTextOriginal": "• Reduced the size of telemetry traces to prevent exceeding the default 5 MB limit in Grafana Tempo, eliminating the \"TRACE_TOO_LARGE\" error. The fix includes removing redundant data from traces, such as detailed cache refresh information.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1354264e30fca80577f2a6511824704fdc7c0a652216ed60ae062e0d23176ae5",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

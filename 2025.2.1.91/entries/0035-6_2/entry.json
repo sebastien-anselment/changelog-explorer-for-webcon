@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    154
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0035-6_2",
+  "title": "Fixed the flickering issue affecting the Filter widget embedded on the Dashboard. This issue occurred when using custom zoom levels (Firefox 80% and Chrome 75%) in the browser.",
+  "plainTextOriginal": "• Fixed the flickering issue affecting the Filter widget embedded on the Dashboard. This issue occurred when using custom zoom levels (Firefox 80% and Chrome 75%) in the browser.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5fb27a60e47cc0a8e0c8dba55f029b66d96a046d6f1cbd91ce74aa80cb1552af",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

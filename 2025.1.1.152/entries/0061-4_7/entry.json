@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.152",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "4.7",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    229
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0061-4_7",
+  "title": "Added ability to set custom WebCon Workflow Service temporary file path via configuration file or environment variables. Additionally, fixed bug causing appsettings.user.json and…",
+  "plainTextOriginal": "• Added ability to set custom WebCon Workflow Service temporary file path via configuration file or environment variables. Additionally, fixed bug causing appsettings.user.json and otlpsettings.user.json files to not be included by the service, which previously led to inconsistency with portal configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4f4337e877788d1fef02518456624889194778b83e7e8edd2096ca6e84c8af9f",
+  "releaseDate": "2025-04-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/325?q=96d0389",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

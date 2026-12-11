@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 35,
+  "pages": [
+    101
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0182-6_2",
+  "title": "Fixed the display of an error message when configuring the Vacation schedule in a situation where duplicate values were present in the company structure source. Previously, the…",
+  "plainTextOriginal": "• Fixed the display of an error message when configuring the Vacation schedule in a situation where duplicate values were present in the company structure source. Previously, the message did not indicate which column contained duplicates. Now, the system clearly identifies the column where the error occurred, making it easier to identify and resolve the problem.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1b4e24add736fcc245dc7706d9bce6216e3ab3f0d506ac12141bb40cae759e7c",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    31
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    117
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0005-1_1",
+  "title": "Fixed a bug that prevented the Date and time form field value from being set correctly using the Invoke REST Web Service and Change value of single field actions. The bug was…",
+  "plainTextOriginal": "• Fixed a bug that prevented the Date and time form field value from being set correctly using the Invoke REST Web Service and Change value of single field actions. The bug was caused by incorrect date formatting in Business rules. In addition, in the configuration of the Invoke REST Web Service action, when Mapping response values, the Type column is used to convert the returned value before the Business rule is executed. It is therefore important to ensure that the value mapping type is set correctly. This is particularly important if the value mapping type is set using a Business rule, or if the type specified in the .json file does not match the form field type.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8bf869d90adfbeb1ade1235fc9311a7bf2a61cba4e829040984c4bb71ea3a058",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

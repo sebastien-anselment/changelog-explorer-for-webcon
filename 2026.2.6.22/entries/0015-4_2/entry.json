@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    7
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0015-4_2",
+  "title": "Fixed an issue that caused a timeout when importing large Excel files from reports in Dictionary processes and Document templates processes. As a result, the import of files…",
+  "plainTextOriginal": "• Fixed an issue that caused a timeout when importing large Excel files from reports in Dictionary processes and Document templates processes. As a result, the import of files containing a large number of items or attachments has been improved. Additionally, users can now track the import progress and cancel the operation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a22ebb5877276be423ae81319b6b1954f6692070a82427892bd42244e006f5e8",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=a263f0d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

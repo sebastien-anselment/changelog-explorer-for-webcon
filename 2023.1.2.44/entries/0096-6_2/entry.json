@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 31,
+  "pages": [
+    221
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0096-6_2",
+  "title": "Fixed a bug related to the missing values of the abld and appld parameters in diagnostic session recordings.",
+  "plainTextOriginal": "• Fixed a bug related to the missing values of the abld and appld parameters in diagnostic session recordings.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "67b8cbd539356a8c04d070f01a6aa44ebf7400b4012bb64d88311540bef9c3b2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.105",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    234
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0007-3_3",
+  "title": "Fixed a bug where after renaming an attachment and trying to add another attachment with the same name as the first attachment before the change, a message would appear stating…",
+  "plainTextOriginal": "• Fixed a bug where after renaming an attachment and trying to add another attachment with the same name as the first attachment before the change, a message would appear stating that an attachment with the same name already existed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a08383d3c1f6239097facc136a801879d22e39e839956ccd4490d14338b2b20d",
+  "releaseDate": "2025-02-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/321?q=0e8bb3e",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

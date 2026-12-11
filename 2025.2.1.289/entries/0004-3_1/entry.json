@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.289",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    90
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0004-3_1",
+  "title": "Fixed a bug that caused the plus icon for adding hidden report columns to disappear. The issue occurred only when a user opened the report page via the button in the Navigation…",
+  "plainTextOriginal": "• Fixed a bug that caused the plus icon for adding hidden report columns to disappear. The issue occurred only when a user opened the report page via the button in the Navigation menu.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "42a6dacbb62f1816d77bdc199cb4eae737f87314fa1db67fc6a6a884afd0ba0d",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/391?q=08bdd82",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

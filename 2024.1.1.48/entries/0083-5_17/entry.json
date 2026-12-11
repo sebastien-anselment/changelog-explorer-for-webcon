@@ -1,0 +1,31 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.17",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    157,
+    158
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.17",
+  "entryKey": "0083-5_17",
+  "title": "Changed the manner in which the system handles the ALERT and CONFIRM form rules. Consequently, the standard, JavaScript-based dialogue windows that are invoked by the CONFIRM and…",
+  "plainTextOriginal": "• Changed the manner in which the system handles the ALERT and CONFIRM form rules. Consequently, the standard, JavaScript-based dialogue windows that are invoked by the CONFIRM and ALERT functions are replaced with native implementations. The change allows you to use\nformatted text with HTML tags <i>, <b>, <u>, <br> inside the ALERT and CONFIRM functions. The change results in breaking backwards compatibility for those form rules which functioned in JavaScript mode and invoked in its code other form rules working in the block mode and containing the aforementioned ALERT and CONFIRM functions. For such a configuration, it is necessary to manually insert the Promise object in the JavaScript rule code. For any other configuration, backward compatibility is preserved, and no further modifications are required for the rule configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "058394eb125d036b72336705a1da45d2538b5a1c84089d8bb7d9d603536f2ee7",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    44,
+    45
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.4.125",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    162
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0014-3_1",
+  "title": "In the Perpetual licensing model (timeless licenses with annual Software Assurance payment), added support for new license types, mainly to allow perpetual users to use AI…",
+  "plainTextOriginal": "• In the Perpetual licensing model (timeless licenses with annual Software Assurance payment), added support for new license types, mainly to allow perpetual users to use AI Tokens. For details, please see the pricing page: https://webcon.com/pricing/",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6d4e7a91eafff0805f698d29eb59f0a88a665804ae164ef934c67f85e48a8b1d",
+  "releaseDate": "2026-02-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/403?q=6552e49",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

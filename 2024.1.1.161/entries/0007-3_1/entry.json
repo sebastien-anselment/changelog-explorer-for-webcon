@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.161",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    81
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0007-3_1",
+  "title": "Fixed an issue in the mechanism that waits for form operations to finish. The mechanism is supposed to ensure that operations executed on the form in the background (e.g. setting…",
+  "plainTextOriginal": "• Fixed an issue in the mechanism that waits for form operations to finish. The mechanism is supposed to ensure that operations executed on the form in the background (e.g. setting fields with rules) are executed correctly. The error caused the mechanism to not work correctly if the fields were set to an invalid value (e.g. a target choice field was set to an empty value) and would prevent path transition in such cases.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "15adcbc797e51254c3441c983e4027f97353ff3160695ac2ab8ebaf1bb16014a",
+  "releaseDate": "2024-12-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/305?q=c2722ab",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

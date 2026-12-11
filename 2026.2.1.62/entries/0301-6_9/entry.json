@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    111
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0301-6_9",
+  "title": "The message displayed after saving changes in Service schedules has been updated. It now informs users that restarting the WEBCON Workflow Service is required for the changes to…",
+  "plainTextOriginal": "• The message displayed after saving changes in Service schedules has been updated. It now informs users that restarting the WEBCON Workflow Service is required for the changes to take effect.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "10b0f1142b9f3508b8328cb5e8f166bec585da1f78fd268d856a158dd1367671",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

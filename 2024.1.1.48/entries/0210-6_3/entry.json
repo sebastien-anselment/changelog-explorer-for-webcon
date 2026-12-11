@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 24,
+  "pages": [
+    171
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0210-6_3",
+  "title": "The SetValue function has been restored to allow for setting form field values, while considering the full name of the field in the database (prefixed with \"WFD\").",
+  "plainTextOriginal": "• The SetValue function has been restored to allow for setting form field values, while considering the full name of the field in the database (prefixed with \"WFD\").",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "08370d84e4ab9aac6a67ec81a16500ba926762c9aa2893f69a8a7c0b55b095f1",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    58
+  ]
+}

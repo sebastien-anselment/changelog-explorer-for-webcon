@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "4.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    86
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.9",
+  "entryKey": "0093-4_9",
+  "title": "Separated OCR project field configuration into a dedicated database table to optimize memory usage. Existing projects were migrated while preserving their current functionality.",
+  "plainTextOriginal": "• Separated OCR project field configuration into a dedicated database table to optimize memory usage. Existing projects were migrated while preserving their current functionality.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "afecefdcf3ae18153a364e73bc57fb3e2bb2cd983c1949e1d41f9ce8627f94c1",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

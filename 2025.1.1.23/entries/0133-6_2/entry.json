@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 27,
+  "pages": [
+    307
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0133-6_2",
+  "title": "Improved the width scaling of the attachment preview section, so that attached e- mail previews correctly show larger images placed in the e-mail content.",
+  "plainTextOriginal": "• Improved the width scaling of the attachment preview section, so that attached e- mail previews correctly show larger images placed in the e-mail content.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0d600270a55d78076f65ba9c3ad1bdfd3c92c896887165f4223c3b9382a3870c",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

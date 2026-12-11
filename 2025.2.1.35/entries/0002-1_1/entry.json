@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0002-1_1",
+  "title": "This update changes the SOLR search database structure. During the update, it will be necessary to provide the SOLR database admin's password - in order to update the database…",
+  "plainTextOriginal": "• This update changes the SOLR search database structure. During the update, it will be necessary to provide the SOLR database admin's password - in order to update the database and correctly complete the update process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "087d6de4ba5fec88767ee23e9d4aa38cce03d64919d583b3a8075f498232d4f1",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

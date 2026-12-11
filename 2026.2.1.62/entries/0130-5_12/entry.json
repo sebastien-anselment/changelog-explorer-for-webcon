@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    96
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0130-5_12",
+  "title": "Added support for creating, retrieving, and updating SharePoint connections using OAuth 2.0 authentication in the public API. Connections of this type are also displayed in the…",
+  "plainTextOriginal": "• Added support for creating, retrieving, and updating SharePoint connections using OAuth 2.0 authentication in the public API. Connections of this type are also displayed in the list of connections retrieved via API. Additionally, the ability to configure SharePoint connections using a local account or as a current user has been removed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8a5bc349c4ec2702510cb86aaa98d1f9f9a03b24f119c04ce502b1d30ebb9383",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    26
+  ]
+}

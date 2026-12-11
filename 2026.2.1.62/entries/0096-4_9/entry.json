@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "4.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    86
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.9",
+  "entryKey": "0096-4_9",
+  "title": "Increased the validity period of Temporary deployment access from 30 to 90 days.",
+  "plainTextOriginal": "• Increased the validity period of Temporary deployment access from 30 to 90 days.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "974dc4e136985418551d4d23d2f09e8f649cfc64091f07f747531be45d2f2021",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

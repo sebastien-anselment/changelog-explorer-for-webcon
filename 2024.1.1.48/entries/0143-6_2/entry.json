@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 26,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0143-6_2",
+  "title": "Fixed a bug that prevented the saving of information about an individual who triggered an action. The format for displaying information about a user's last login has been updated…",
+  "plainTextOriginal": "• Fixed a bug that prevented the saving of information about an individual who triggered an action. The format for displaying information about a user's last login has been updated by adding specific time details to the date of the user's last activity.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9759ca617b963b673ef3e4dae237b9d7520da0241f65a716d5c9eee9f25d611f",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

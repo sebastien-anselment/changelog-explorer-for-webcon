@@ -1,0 +1,40 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.22",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    301
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.22",
+  "entryKey": "0085-5_22",
+  "title": "Added the option to share private views with other users. If the option to allow other users to access the view has been enabled, the view can be shared with other users simply…",
+  "plainTextOriginal": "• Added the option to share private views with other users. If the option to allow other users to access the view has been enabled, the view can be shared with other users simply by giving them the direct URL as long as they have privileges to see the report.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 301,
+      "bbox": [
+        143.15000915527344,
+        546.06103515625,
+        524.1500244140625,
+        711.81103515625
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b6b227b9b72dd3f007d049a435473f5fcb9fb46d73743baa230cbd52b1cbc317",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    36
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.5",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    278
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0034-4_5",
+  "title": "Updated and unified how suggested elements are selected to be displayed on the main application page. The Suggested dashboards and reports section will only display tiles for…",
+  "plainTextOriginal": "• Updated and unified how suggested elements are selected to be displayed on the main application page. The Suggested dashboards and reports section will only display tiles for views, not entire reports. In situations where the user has not used the report (not enough activity data to make a view suggestion), the default view will be suggested.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2436ac7b9dead4e127f863377990f992631a44c0dc68b257521cbd2ccf522c60",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

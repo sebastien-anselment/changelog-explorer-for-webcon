@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.3.107",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    175
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0007-3_1",
+  "title": "Standardized license operation in both standard and cloud (WEBCONAPPS-SaaS) installations.",
+  "plainTextOriginal": "• Standardized license operation in both standard and cloud (WEBCONAPPS-SaaS) installations.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "243ab13a458e3400ef499f7f433fcbeb95d87e4eb5e1a76bf10895a691d95f27",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/393?q=38628a1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

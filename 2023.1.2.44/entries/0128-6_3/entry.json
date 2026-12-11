@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 25,
+  "pages": [
+    224
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0128-6_3",
+  "title": "Fixed a bug that occurred when exporting a Data table to MS Excel and the form had been opened outside the application (e.g., from My tasks or as a Preview), resulting in…",
+  "plainTextOriginal": "• Fixed a bug that occurred when exporting a Data table to MS Excel and the form had been opened outside the application (e.g., from My tasks or as a Preview), resulting in incorrect loading of data in the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f9d4fb6a8fe75109db239b8c435c94180a3034a11dbdfe61c0273980b0477040",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

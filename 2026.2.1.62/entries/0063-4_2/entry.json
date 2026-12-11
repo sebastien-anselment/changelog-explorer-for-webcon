@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    83
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0063-4_2",
+  "title": "Updated event categorization in the EventLog tool. Errors related to transferring emails between HotMailBox folders and checkout errors are now registered as warnings.",
+  "plainTextOriginal": "• Updated event categorization in the EventLog tool. Errors related to transferring emails between HotMailBox folders and checkout errors are now registered as warnings.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3095434ea574876eb280d33a54a22249628e3819062cdc70f8e95559e3d7bbfd",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

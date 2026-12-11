@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    181
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0329-6_6",
+  "title": "If the BpsID of a BPS group added through the Portal or the API contains a space at the beginning, this space is automatically removed when the group is added. Therefore, such a…",
+  "plainTextOriginal": "• If the BpsID of a BPS group added through the Portal or the API contains a space at the beginning, this space is automatically removed when the group is added. Therefore, such a BPS Group can be used in the definition of Business rules containing USERS and CURRENT USER IS ONE OF functions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d167374a1286cfb3b3f6dccd724a981974c0f0b122e937fea52a2562babca819",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    68
+  ]
+}

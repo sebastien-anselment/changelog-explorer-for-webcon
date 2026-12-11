@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    54
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0017-5_1",
+  "title": "Fixed an issue in the webcon.elements_management.path.transitions telemetry span where the webcon.element.id tag was not recorded during a path transition that registered a new…",
+  "plainTextOriginal": "• Fixed an issue in the webcon.elements_management.path.transitions telemetry span where the webcon.element.id tag was not recorded during a path transition that registered a new workflow instance.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "250fed741143d0ba9977d37251c5cf4cce5bbfbfb25312e2db7d53293c7a8bc0",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=7eb5240",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "3.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    124
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0029-3_2",
+  "title": "When SQL queries configured in data presentation form fields (such as Data table, Data row, Picker fields) contain syntax that does not meet the assumptions described in the…",
+  "plainTextOriginal": "• When SQL queries configured in data presentation form fields (such as Data table, Data row, Picker fields) contain syntax that does not meet the assumptions described in the documentation: \"Columns must be named (e.g. SELECT column1, CAST(25.65 AS int) AS column2 FROM table_name). When using the ORDER BY clause, it is necessary to use defined column names (e.g. SELECT column1 AS Id, CAST(25.65 AS int) AS column2 FROM table_name ORDER BY Id)\", an error will be logged that reads: \"Detected unsupported configuration. Sql query contains keywords that are not supported in subqueries. Consider reconfiguration as this may become an error in future BPS versions\". In the future, such unsupported configuration may be disabled completely.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0dc498df5b074828adb3ad148b7a7422f0d8fcdbd7d91de227200dc245ece874",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

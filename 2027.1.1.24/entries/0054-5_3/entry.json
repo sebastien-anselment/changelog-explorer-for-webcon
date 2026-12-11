@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.3",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    19
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0054-5_3",
+  "title": "Added support for integrating WEBCON with the Sentry platform. The integration enables sending logs and error information through Serilog, as well as traces and metrics using…",
+  "plainTextOriginal": "• Added support for integrating WEBCON with the Sentry platform. The integration enables sending logs and error information through Serilog, as well as traces and metrics using OpenTelemetry.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "17cc289bba82a1c2cd3ff48ad5c1eb3453bbd77ca88d7752656ba8afb07484aa",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    19
+  ]
+}

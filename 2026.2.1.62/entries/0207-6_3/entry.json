@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    103
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0207-6_3",
+  "title": "Removed the unnecessary “0” shown in place of the action column in the Item list when the action column and editing are disabled and the maximum number of editable rows is set to…",
+  "plainTextOriginal": "• Removed the unnecessary “0” shown in place of the action column in the Item list when the action column and editing are disabled and the maximum number of editable rows is set to 0.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f130c4cc384922d74d289ab3db849e739aa9735deaae67eb3d76959d3ac22de0",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    33
+  ]
+}

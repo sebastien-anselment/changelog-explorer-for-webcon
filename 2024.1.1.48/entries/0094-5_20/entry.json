@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Actions",
+  "section": "5.20",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    160
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.20",
+  "entryKey": "0094-5_20",
+  "title": "Updated the Response tab in Invoke REST Web service actions. The Destination field column will now use choice-tree style control.",
+  "plainTextOriginal": "• Updated the Response tab in Invoke REST Web service actions. The Destination field column will now use choice-tree style control.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "52b1eaa8f2939b54109bea9f08a56f128a465c6a4496535d33e39a56204c7d18",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    47
+  ]
+}

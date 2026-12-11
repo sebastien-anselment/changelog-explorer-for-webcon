@@ -1,0 +1,29 @@
+{
+  "build": "2022.1.4.471",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    5
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0008-3_2",
+  "title": "Fixed a bug that prevented a Floating-point number column of the Item list from being converted correctly. Following the change, the conversion is correct regardless of the…",
+  "plainTextOriginal": "• Fixed a bug that prevented a Floating-point number column of the Item list from being converted correctly. Following the change, the conversion is correct regardless of the Portal language and the default decimal separator.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "67d89bcfa810c20d0c3be9453d4e24e0dde5c30e7af2c6c763642889f47b5e9e",
+  "releaseDate": "2024-08-02",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=6eb4f47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

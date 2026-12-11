@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    219
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0060-6_1",
+  "title": "Fixed a bug occurring in the Search Server address step of the installer due to which a prefix was not added to a database if the Independent Solr cluster option had been selected.",
+  "plainTextOriginal": "• Fixed a bug occurring in the Search Server address step of the installer due to which a prefix was not added to a database if the Independent Solr cluster option had been selected.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9da5dfcaac537978f32484952598c22d6e145f0c13ef23b18ada0aacc44fa444",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

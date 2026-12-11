@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    315
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0220-6_10",
+  "title": "The checkbox Interrupt synchronization on any Active Directory error has been added to the configuration for synchronization with the Active Directory service. This checkbox…",
+  "plainTextOriginal": "• The checkbox Interrupt synchronization on any Active Directory error has been added to the configuration for synchronization with the Active Directory service. This checkbox cancels the entire synchronization if an error related to the connection or data retrieval from AD occurs in any Organizational Unit. As a result, when an error occurs and synchronization is halted, all changes made during the process are reversed, and the cache tables are restored to their state prior to the synchronization.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "032f00c0d6c2b4a6d7b3e9219416ba9cff4bfbd01f2779f739f381defbf9442b",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}

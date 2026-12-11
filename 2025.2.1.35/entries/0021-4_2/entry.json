@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    170
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0021-4_2",
+  "title": "Changed the behavior of the Absence chart form field in case of an incorrectly configured company organizational structure (e.g. if the user is defined as their own supervisor).…",
+  "plainTextOriginal": "• Changed the behavior of the Absence chart form field in case of an incorrectly configured company organizational structure (e.g. if the user is defined as their own supervisor). In such a situation, an error message is displayed when trying to load the Absence chart.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bf003f4ee0b6bcd9a07a1c861259df75f69446edac6a1c873430ee0217d026ac",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

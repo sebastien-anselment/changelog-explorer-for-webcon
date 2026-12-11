@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.7",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    93
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0115-5_7",
+  "title": "Added a notification window about the MCP server needing to be restarted when API Definitions are changed while the MCP Server is already running.",
+  "plainTextOriginal": "• Added a notification window about the MCP server needing to be restarted when API Definitions are changed while the MCP Server is already running.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9ccb67d154a2856dd9b2c3a290d0f6a301961b4b7cd124b253b1d9ce08f0d8d7",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    23
+  ]
+}

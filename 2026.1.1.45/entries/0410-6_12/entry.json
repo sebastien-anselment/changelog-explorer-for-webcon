@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    267
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.12",
+  "entryKey": "0410-6_12",
+  "title": "Improved the error message displayed during data source filter configuration. The previous message presented the content in reverse order.",
+  "plainTextOriginal": "• Improved the error message displayed during data source filter configuration. The previous message presented the content in reverse order.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9cb725f87b669c776a66500e25fd45c83b9bb20190f5767dc39b849307506618",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    70
+  ]
+}

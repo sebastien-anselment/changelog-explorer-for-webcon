@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.187",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    74
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0017-4_3",
+  "title": "Fixed an error that caused the checkout of an instance in the parent workflow to be forcefully removed. The error occurred when going through a path in a subworkflow.",
+  "plainTextOriginal": "• Fixed an error that caused the checkout of an instance in the parent workflow to be forcefully removed. The error occurred when going through a path in a subworkflow.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c553c1053191682b9b2302e61b99f4dd2d1b4aee1a2cb84c43ac09e6470d5a8d",
+  "releaseDate": "2025-01-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/312?q=37c1011",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

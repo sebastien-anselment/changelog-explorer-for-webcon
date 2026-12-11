@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.161",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    81
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0011-3_1",
+  "title": "Improved parameter validation during WEBCON BPS installation using Service Principal authentication (Microsoft Entra ID) to SQL Server.",
+  "plainTextOriginal": "• Improved parameter validation during WEBCON BPS installation using Service Principal authentication (Microsoft Entra ID) to SQL Server.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b90f5cdb612d65640cd44aabad952529ff1827b91b3b8cee8105793a407b62b1",
+  "releaseDate": "2024-12-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/305?q=c2722ab",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.425",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    4
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "due to the vulnerability patch: - CVE-2026-118750, CWE-770 - https://snyk.io/vuln/SNYK-DOTNET- MICROSOFTASPNETCOREWEBUTILITIES-22409069.",
+  "plainTextOriginal": "• due to the vulnerability patch: - CVE-2026-118750, CWE-770 - https://snyk.io/vuln/SNYK-DOTNET- MICROSOFTASPNETCOREWEBUTILITIES-22409069.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2a5ecd423a96209d2349b293fd275562e5b220d8a21b6637a1cb0bd6d3f9b67f",
+  "releaseDate": "2026-12-07",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/508?q=5be3ac4",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

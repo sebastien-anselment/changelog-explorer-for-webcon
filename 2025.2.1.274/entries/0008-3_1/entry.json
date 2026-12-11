@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.274",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    95
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0008-3_1",
+  "title": "Restored the ability to display days on the Absence chart as floating-point values.",
+  "plainTextOriginal": "• Restored the ability to display days on the Absence chart as floating-point values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f2aba89c5fa52813b0ae521de20b99dc49d438646bed5961d8a88b9f7f87363e",
+  "releaseDate": "2025-12-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/386?q=db7bc73",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

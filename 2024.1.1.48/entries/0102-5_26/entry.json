@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.26",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    162
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.26",
+  "entryKey": "0102-5_26",
+  "title": "Add the ability to pass default values to the SDK attribute ConfigEditableGrid.",
+  "plainTextOriginal": "• Add the ability to pass default values to the SDK attribute ConfigEditableGrid.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cfd97d053725ea8f243a5044e02b28384cbc1c9fb7419a5f1c300b7d5e66021a",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

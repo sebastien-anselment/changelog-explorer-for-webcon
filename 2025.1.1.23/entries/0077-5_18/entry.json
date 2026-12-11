@@ -1,0 +1,42 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Updates to the Invoke REST Web service action",
+  "section": "5.18",
+  "sectionTitle": "Updates to the Invoke REST Web service action",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    297,
+    298
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.18",
+  "entryKey": "0077-5_18",
+  "title": "It is now possible to define the Invoke REST Web service action as a global Cyclical action. Due to the lack of access to form fields, the value mapping in this case is done…",
+  "plainTextOriginal": "It is now possible to define the Invoke REST Web service action as a global Cyclical action. Due to the lack of access to form fields, the value mapping in this case is done using a Business rule and reference to automation/operator parameters.\nThe action has also been updated with the ability to add attachments to workflow instances. In the action configuration window, in the Response tab, the Body type – Binary parameter has been added. The response to an HTTP request is loaded as a binary file and added to the form as an attachment. It is possible to take the file name from the Content-Disposition header (or define a custom name) and specify its category.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 298,
+      "bbox": [
+        121.22499084472656,
+        164.0260009765625,
+        519.4718017578125,
+        447.1479797363281
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fbef5d697f51243a7cf2dd8e09e791b35ea41a9f88114636aa3da24d453e185e",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    32,
+    33
+  ]
+}

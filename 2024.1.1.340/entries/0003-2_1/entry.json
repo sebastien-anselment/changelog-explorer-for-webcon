@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.340",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    17
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "The lodash component has been updated to version 4.17.23 in the WEBCON add- in for Word due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-JS-LODASH-15053838.",
+  "plainTextOriginal": "• The lodash component has been updated to version 4.17.23 in the WEBCON add- in for Word due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-JS-LODASH-15053838.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1ffcec1f177cef2cc9a403f7fc08f7a44a4116e05f26473924e3e2208c56578d",
+  "releaseDate": "2026-03-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/416?q=10d6db6",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

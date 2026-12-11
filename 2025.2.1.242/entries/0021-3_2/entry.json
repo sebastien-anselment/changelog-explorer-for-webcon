@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.242",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "3.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    109
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0021-3_2",
+  "title": "Fixed an issue that caused a form deadlock when adding rows to an Item list using a form rule invoked after callback.",
+  "plainTextOriginal": "• Fixed an issue that caused a form deadlock when adding rows to an Item list using a form rule invoked after callback.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "01f7553e7919f45f52c2f2c10981c1abc5c302293a740ff202e582f7b9dcbae2",
+  "releaseDate": "2025-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/348?q=8526cfd",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

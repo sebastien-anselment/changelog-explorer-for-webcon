@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Mobile app",
+  "section": "3.3",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    128
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0007-3_3",
+  "title": "Improved how Item list rows are edited on mobile devices. Previously, the edit mode behavior (single-row pop-up or on the form) depended on screen size. Now, it solely depends on…",
+  "plainTextOriginal": "• Improved how Item list rows are edited on mobile devices. Previously, the edit mode behavior (single-row pop-up or on the form) depended on screen size. Now, it solely depends on the Behavior settings in the Item list configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9e54db2081e3fc65ba8153ca9e270dde730ba2708a22a6ed77b8a923ef9089eb",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=92af1e9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

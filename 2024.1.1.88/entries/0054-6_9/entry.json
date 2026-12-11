@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.9",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    113
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0054-6_9",
+  "title": "Fixed a bug that occurred when changing the SQL connection type, where properties not required by the target connection type were being validated.",
+  "plainTextOriginal": "• Fixed a bug that occurred when changing the SQL connection type, where properties not required by the target connection type were being validated.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "90b148532aa2477d3c504062240ba160920ed2513392cc70e59d8c394fe7d416",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

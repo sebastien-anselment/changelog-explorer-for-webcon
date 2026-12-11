@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.242",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "3.5",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    110
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0033-3_5",
+  "title": "Improved handling of translations for business rules cloned in the editor using copy/paste. Copying inline rules (e.g., SQL COMMAND) could generate incorrect translation entries…",
+  "plainTextOriginal": "• Improved handling of translations for business rules cloned in the editor using copy/paste. Copying inline rules (e.g., SQL COMMAND) could generate incorrect translation entries without a process reference, which caused issues with application export and left orphaned translations in the database.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e8ee978f6d26f044761f668783ddd94ff3b72382bf300bb69165df63edbf4457",
+  "releaseDate": "2025-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/348?q=8526cfd",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    143
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0035-5_3",
+  "title": "Fixed an issue with importing and exporting process packages that occurred when privileges were being transferred during this operation while deployment mode was enabled.",
+  "plainTextOriginal": "• Fixed an issue with importing and exporting process packages that occurred when privileges were being transferred during this operation while deployment mode was enabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8e29cc72f1ababe0a4384a1bcad68de3e3dc5df6983c060f22eed3732743cfa8",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=5f85ca5",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

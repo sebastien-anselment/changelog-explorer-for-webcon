@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.242",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "3.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    109
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0024-3_3",
+  "title": "Fixed a bug that occurred when importing translations from an Excel file. The issue appeared if the target environment contained empty Business rules.",
+  "plainTextOriginal": "• Fixed a bug that occurred when importing translations from an Excel file. The issue appeared if the target environment contained empty Business rules.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d711855795219583fffe4e07ccf27f52be2074a4f58515a52f54cff39f12ec5c",
+  "releaseDate": "2025-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/348?q=8526cfd",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

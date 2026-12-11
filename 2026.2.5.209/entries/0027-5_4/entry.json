@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    21
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0027-5_4",
+  "title": "Also changed the execution context of the business rule defined in the advanced settings of this step. The rule is now always executed in the context of the parent instance.…",
+  "plainTextOriginal": "• Also changed the execution context of the business rule defined in the advanced settings of this step. The rule is now always executed in the context of the parent instance. Previously, it was sometimes executed in the context of child instances. Its execution history and any errors are visible only in the parent instance.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b1398fd7d2e132d3c1f0b8c1080958e08f0529d031bec0b55584e97cf64d060f",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=4cce72a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

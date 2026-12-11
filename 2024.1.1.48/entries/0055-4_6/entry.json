@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "4.6",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    129
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0055-4_6",
+  "title": "The conversion of text values for the Invoke REST Web service action has been changed. When a Business rule is used in the configuration of an action to map the request body or…",
+  "plainTextOriginal": "• The conversion of text values for the Invoke REST Web service action has been changed. When a Business rule is used in the configuration of an action to map the request body or response, and a Date or Floating-point number input parameter is defined, the conversion of the text value to the specified parameter type now follows the conversion logic of the Business rule types, rather than the current culture of the user who invoked the action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "794f75c1b311706f9f36c9360392a68272a090081ebb509ef44e20e1d023b7b2",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

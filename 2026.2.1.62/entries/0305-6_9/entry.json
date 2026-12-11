@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    112
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0305-6_9",
+  "title": "Fixed an issue that occurred when adding custom fields in OCR AI projects, caused by duplicate identifiers differing only in letter case. Identifiers are now always normalized to…",
+  "plainTextOriginal": "• Fixed an issue that occurred when adding custom fields in OCR AI projects, caused by duplicate identifiers differing only in letter case. Identifiers are now always normalized to uppercase. Also improved OCR AI project import in WEBCON Designer Studio so that it includes only the selected dedicated networks instead of importing all of them.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a91d0c6282a5fd45becc44f380db7e3d32c644faa4e6f339a84dc20787acdc21",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

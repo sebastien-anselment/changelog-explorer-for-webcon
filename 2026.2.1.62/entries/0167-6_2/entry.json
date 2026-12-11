@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    99
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0167-6_2",
+  "title": "Improved the Enter key behavior in the Replaced person field when using the user outside the source mode while creating a substitution — Enter now confirms the entered login…",
+  "plainTextOriginal": "• Improved the Enter key behavior in the Replaced person field when using the user outside the source mode while creating a substitution — Enter now confirms the entered login instead of triggering a source lookup, enabling substitutions to be set also for accounts deactivated in Active Directory.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "642c8a67de9a140d526590c41bb82c1b55e91eaf1b33b33de65bd07603491291",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    29
+  ]
+}

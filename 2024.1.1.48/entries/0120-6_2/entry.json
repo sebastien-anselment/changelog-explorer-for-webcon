@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    164
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0120-6_2",
+  "title": "Improved search for values and display of the Performance indicators node between report columns. After the change, the indicators are displayed in alphabetical order and the…",
+  "plainTextOriginal": "• Improved search for values and display of the Performance indicators node between report columns. After the change, the indicators are displayed in alphabetical order and the node is not displayed if the search does not apply to its subelements.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4c6bf59cd89be4507b569af1b1e92f6c287ab7237140fcc8667f731ac75ea50d",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    51
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    118,
+    119
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0007-1_1",
+  "title": "Updated the SOLR Search Server component to version 9.6. Updating Search Server will cause all SearchIndex data to be deleted. During the update, a full reindexing of the…",
+  "plainTextOriginal": "• Updated the SOLR Search Server component to version 9.6. Updating Search Server will cause all SearchIndex data to be deleted. During the update, a full reindexing of the database will be queued in the SOLR indexing queue to replace the removed data. Depending on the size of the database, this full reindexing may take from several minutes to several hours. When the indexing is underway, users may still use the system normally, with the exception of reports that use SearchIndex as their data source – such reports may contain incomplete data before the data is reindexed. Because it is not possible to reindex data regarding user activities and recently viewed areas, a backup copy of this data will be created during the update. The backup copy will be restored in the installer, after the SOLR Search Server component is updated. The backup contains data from the last 30 days. WEBON has also made the SolrActivitiesMigrationCli tool available which\ncan be used to create and restore a backup copy separately from the update process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7751f165b6ea2164a4e100e6399818d824947504caee3def466659f77c6aa5af",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5,
+    6
+  ]
+}

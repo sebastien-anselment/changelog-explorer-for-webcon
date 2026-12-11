@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.363",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    4
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0007-2_1",
+  "title": "The react-router-dom component has been updated to version 6.30.4 (for 2024.1.1 and 2025.2.1 versions of the WEBCON platform) and to version 7.17.0 (for 2026.2.1 version of the…",
+  "plainTextOriginal": "• The react-router-dom component has been updated to version 6.30.4 (for 2024.1.1 and 2025.2.1 versions of the WEBCON platform) and to version 7.17.0 (for 2026.2.1 version of the WEBCON platform) due to the vulnerability patch: CVE-2026-40181, CWE-601- https://security.snyk.io/vuln/SNYK-JS-REACTROUTER-17138887.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9db17b6551965fdc752e2a8b78230e0af4f747ee72cf59ad4dd863dc4ede961a",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/439?q=c9335ea",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

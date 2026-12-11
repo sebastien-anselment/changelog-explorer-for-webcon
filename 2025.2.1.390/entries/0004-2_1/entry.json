@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.390",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    28
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "The following component has been updated: - fast-uri to version 3.1.5, due to the vulnerability patch: - CVE-2026-18446, CWE-436 - https://security.snyk.io/vuln/SNYK-JS-FASTURI…",
+  "plainTextOriginal": "• The following component has been updated: - fast-uri to version 3.1.5, due to the vulnerability patch: - CVE-2026-18446, CWE-436 - https://security.snyk.io/vuln/SNYK-JS-FASTURI- 18506908.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1ad8547ebae17869f6565adf2ca719cf81ba5e0790f8e3381e7516126acdf3db",
+  "releaseDate": "2026-08-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/458?q=bf11fe1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

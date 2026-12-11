@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Rules",
+  "section": "4.8",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    213
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.8",
+  "entryKey": "0069-4_8",
+  "title": "Updated the context variable Is admin mode active? Previously, this variable returned text values (\"True\"/\"False\"). Now, it returns logic values (0 or 1). Consequently, to ensure…",
+  "plainTextOriginal": "• Updated the context variable Is admin mode active? Previously, this variable returned text values (\"True\"/\"False\"). Now, it returns logic values (0 or 1). Consequently, to ensure that rules used in filters will work correctly, it will be necessary to use “TRUE”/”FALSE” or “0”/”1”. The previous use of “True”/”False” will no longer work.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a0f7ad5bbfc924cca688881e77d4551a0831f00636d1081927a3557918d77d2f",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

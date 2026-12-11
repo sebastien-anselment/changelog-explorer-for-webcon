@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    261
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0034-6_2",
+  "title": "Fixed a bug that caused the running address to be removed from the Portal URL in Service mode.",
+  "plainTextOriginal": "• Fixed a bug that caused the running address to be removed from the Portal URL in Service mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b6bfc261ec527d5a047fca8e81a571c6058c3841d8f87f8421dcb61929cd76bf",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=7a4ecc8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

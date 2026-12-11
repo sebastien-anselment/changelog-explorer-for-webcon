@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.99",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    184
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0015-4_1",
+  "title": "Fixed a bug that prevented Tenant ID from being edited in the Azure AD Synchronization node of the Admin Panel for WEBCONAPPS-SaaS installations.",
+  "plainTextOriginal": "• Fixed a bug that prevented Tenant ID from being edited in the Azure AD Synchronization node of the Admin Panel for WEBCONAPPS-SaaS installations.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4746c555b73d7b173afa8728a44bb8a36612b717462897df1342f1029f91f1d0",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/215?q=4a8ab29",
+  "changelogUrlType": "original"
+}

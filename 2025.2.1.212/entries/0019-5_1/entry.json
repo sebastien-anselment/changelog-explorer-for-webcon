@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0019-5_1",
+  "title": "Improved the display of Maintenance mode during database updates. Maintenance mode wasn't activating correctly.",
+  "plainTextOriginal": "• Improved the display of Maintenance mode during database updates. Maintenance mode wasn't activating correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8379d387295001c89c24067c9e376192131f3068e92d0bca2c04e0b316cd10e6",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=5b93a30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

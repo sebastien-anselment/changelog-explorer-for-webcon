@@ -1,0 +1,153 @@
+{
+  "build": "2024.1.1.286",
+  "source": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 7,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        39
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2025-07-03",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/339?q=3a1e55f",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-2_1",
+      "title": "Improved handling of parameters passed from Form rules to Business rules. Values entered on the form are now interpreted according to the parameter type defined in the business…",
+      "category": "Changes to existing features",
+      "component": "Rules",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        40
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-2_1/content.html",
+      "json": "entries/0002-2_1/entry.json",
+      "releaseDate": "2025-07-03",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/339?q=3a1e55f",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_2",
+      "title": "Updated the non-configurable server response timeout for REST actions/sources executed from the Service level. The timeout is now set to 100 s, matching the timeout used for REST…",
+      "category": "Changes to existing features",
+      "component": "Service",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        40
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_2/content.html",
+      "json": "entries/0003-2_2/entry.json",
+      "releaseDate": "2025-07-03",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/339?q=3a1e55f",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-3_1",
+      "title": "Fixed a bug that prevented enabling maintenance mode when updating the content database from the 2022 version and earlier ones.",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        41
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-3_1/content.html",
+      "json": "entries/0004-3_1/entry.json",
+      "releaseDate": "2025-07-03",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/339?q=3a1e55f",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-3_2",
+      "title": "Fixed the issue preventing the update of the parent workflow after a task completion in a related subworkflow by a user with a Single-Solution Access License. This occurred if…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        41
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-3_2/content.html",
+      "json": "entries/0005-3_2/entry.json",
+      "releaseDate": "2025-07-03",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/339?q=3a1e55f",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0006-3_3",
+      "title": "Fixed an issue that caused form fields to be omitted from the e-mail notification body. The problem occurred when configuring multiple e-mail sending actions to be executed…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        41
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-3_3/content.html",
+      "json": "entries/0006-3_3/entry.json",
+      "releaseDate": "2025-07-03",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/339?q=3a1e55f",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0007-3_4",
+      "title": "Fixed a bug where sorting configuration for the Item list form field was not included in the generated PDF containing such a field. This issue occurred after cloning an Item list…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "3.4",
+      "categoryNumber": "3",
+      "sectionNumber": "3.4",
+      "categoryOrder": 3,
+      "pages": [
+        41
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-3_4/content.html",
+      "json": "entries/0007-3_4/entry.json",
+      "releaseDate": "2025-07-03",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/339?q=3a1e55f",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2025-07-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/339?q=3a1e55f",
+  "changelogUrlType": "original"
+}

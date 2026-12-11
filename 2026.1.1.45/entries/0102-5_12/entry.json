@@ -1,0 +1,42 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.12",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    234,
+    235
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0102-5_12",
+  "title": "For the Access authorization feature, it is now possible to add table Reports that contain columns requiring authorization to Dashboards. To facilitate this, columns requiring…",
+  "plainTextOriginal": "• For the Access authorization feature, it is now possible to add table Reports that contain columns requiring authorization to Dashboards. To facilitate this, columns requiring authorization can also be added to Datasets on Dashboards. Once added, the column's name will display an icon with a tooltip, indicating its special status.\nColumns requiring authorization cannot be used by the Filter widget, and they remain unseen in the Filter panel configuration on Dashboards.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 235,
+      "bbox": [
+        131.25,
+        76.79998779296875,
+        516.0,
+        143.5
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a41555860bbcabd94e2f7b49448509d8ce3c17e3d3065576ec7e00ec556c8c57",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    37,
+    38
+  ]
+}

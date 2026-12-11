@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    226
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0151-6_4",
+  "title": "Introduced additional validation of the package created during application export – if the attempt to generate it fails, the export will be aborted.",
+  "plainTextOriginal": "• Introduced additional validation of the package created during application export – if the attempt to generate it fails, the export will be aborted.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "145eefd6ff7810989b6cd91efb2aec7550f50837b816abc51d63554187f0cf77",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

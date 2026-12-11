@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    171
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0206-6_3",
+  "title": "Corrected alignment of the checkbox with the name of the Yes/No choice form field in a group when editing the form.",
+  "plainTextOriginal": "• Corrected alignment of the checkbox with the name of the Yes/No choice form field in a group when editing the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8db1632bb808978699a3d31cd2117f7fa6f63fa04f715c67da56e688d38f3233",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    58
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.217",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.7",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    67
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0035-6_7",
+  "title": "Improved operation of HotMailBoxes in Start one workflow for each selected attachment mode when processing certificate-signed emails with text attachments.",
+  "plainTextOriginal": "• Improved operation of HotMailBoxes in Start one workflow for each selected attachment mode when processing certificate-signed emails with text attachments.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4ba580d330efbc75cc5518ec99a24124e368110ee5e5143aac585fb73d5a4c0a",
+  "releaseDate": "2025-02-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/323?q=54ddb54",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

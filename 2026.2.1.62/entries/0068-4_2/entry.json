@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    83
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0068-4_2",
+  "title": "Extended Diagnostic Tool logging with additional data-type details to simplify identifying inconsistencies affecting SQL report performance on large datasets.",
+  "plainTextOriginal": "• Extended Diagnostic Tool logging with additional data-type details to simplify identifying inconsistencies affecting SQL report performance on large datasets.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "426721c5287b67291ff68d6112f0c7d61c7d119b7956e32831f110d9878da9ae",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

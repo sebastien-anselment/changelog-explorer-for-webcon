@@ -1,0 +1,52 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Columns indexed in the configuration",
+  "section": "5.14",
+  "sectionTitle": "Columns indexed in the configuration",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    154,
+    155
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.14",
+  "entryKey": "0078-5_14",
+  "title": "A new tool has been added to the Administration tools that allows users to locate where indexed columns are applied in the process configuration. This tool can be found in the…",
+  "plainTextOriginal": "A new tool has been added to the Administration tools that allows users to locate where indexed columns are applied in the process configuration. This tool can be found in the Columns indexed in the configuration tab under Tasks → Administration tools in WEBCON BPS Designer Studio.\nPressing the Show usages button will display variables containing references to indexed columns in the form of a standard usage tree that can be exported to an Excel file.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 155,
+      "bbox": [
+        107.56999969482422,
+        76.79998779296875,
+        532.719970703125,
+        352.0999755859375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 155,
+      "bbox": [
+        157.07000732421875,
+        427.27996826171875,
+        483.2200012207031,
+        635.4599609375
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5fb3cdff5601c12c011e2ff888a4aec130185eeb1530fe8cf6b9b6a4cb4b84c8",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41,
+    42
+  ]
+}

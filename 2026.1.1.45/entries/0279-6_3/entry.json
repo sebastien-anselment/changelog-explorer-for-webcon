@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 54,
+  "pages": [
+    253
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0279-6_3",
+  "title": "Fixed incorrect display of the Menu button in the form's top menu when no actions were defined for it.",
+  "plainTextOriginal": "• Fixed incorrect display of the Menu button in the form's top menu when no actions were defined for it.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1dc92b55ec465dc7065cb6fa6a04f723bed89d52ad3c1de295211032b30106c3",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    56
+  ]
+}

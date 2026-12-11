@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    78
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0029-2_5",
+  "title": "Fixed the security of the business rule execution mechanism. As a result, it now only allows global and process business rules to be executed.",
+  "plainTextOriginal": "• Fixed the security of the business rule execution mechanism. As a result, it now only allows global and process business rules to be executed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a8d60ee2ec2c6140b57643a277bb9b2faed7f1957a0b5dc31b37ba1b335b5e38",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

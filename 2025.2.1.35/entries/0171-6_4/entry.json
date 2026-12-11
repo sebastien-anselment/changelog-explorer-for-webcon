@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    209
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0171-6_4",
+  "title": "Fixed a bug that prevented the generation of process documentation if the process contained a Choice list that was previously configured as a Choice field (Popup search window).",
+  "plainTextOriginal": "• Fixed a bug that prevented the generation of process documentation if the process contained a Choice list that was previously configured as a Choice field (Popup search window).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d4f541e7e41978aac903896d6b233ad8c86471c40fbd0630fa7b0a1be8806d57",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

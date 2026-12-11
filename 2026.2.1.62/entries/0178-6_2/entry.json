@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 31,
+  "pages": [
+    100
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0178-6_2",
+  "title": "Fixed an issue where variables used in report calculated columns were not substituted when retrieving grouping data.",
+  "plainTextOriginal": "• Fixed an issue where variables used in report calculated columns were not substituted when retrieving grouping data.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c1460452e9f7fc74b66bed1ca17d8b71bcf5ecd62b4a265892c9422e51f0427e",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    30
+  ]
+}

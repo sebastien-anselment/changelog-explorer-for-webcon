@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.217",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    66
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0018-6_3",
+  "title": "Fixed a form error that occurred when filling in a Choice field (Autocomplete) with the computer screen scaling set to 150% and the browser window zoomed to 125%.",
+  "plainTextOriginal": "• Fixed a form error that occurred when filling in a Choice field (Autocomplete) with the computer screen scaling set to 150% and the browser window zoomed to 125%.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "99a194c0be2d95cef3814635df68a28c697f73a6bd8207e24820fff8c174d9dc",
+  "releaseDate": "2025-02-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/323?q=54ddb54",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

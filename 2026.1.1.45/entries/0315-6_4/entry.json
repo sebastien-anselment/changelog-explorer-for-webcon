@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 32,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0315-6_4",
+  "title": "Improved the HotMailBoxes’ ability to find attachments based on RegEx. The fix now makes regular expression attachment searches case-insensitive. Information about this was added…",
+  "plainTextOriginal": "• Improved the HotMailBoxes’ ability to find attachments based on RegEx. The fix now makes regular expression attachment searches case-insensitive. Information about this was added to the context info.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e5902b6c923622eadf1d8df10b2f09afe0988619cf877e1d3acd4f541fbc14fa",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    60
+  ]
+}

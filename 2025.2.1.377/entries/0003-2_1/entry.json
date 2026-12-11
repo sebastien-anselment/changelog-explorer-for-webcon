@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.377",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    36
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "The following component has been updated: - dompurify to version 3.4.12, due to the vulnerability patches: - CWE-79 - https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY-17342528…",
+  "plainTextOriginal": "• The following component has been updated: - dompurify to version 3.4.12, due to the vulnerability patches: - CWE-79 - https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY-17342528 CWE- 79, - CVE-2026-49978 - https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY- 17344504, - CWE-501 - https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY-17344516, - CVE-2026-49458, CWE-501 - https://security.snyk.io/vuln/SNYK-JS- DOMPURIFY-17344526, - CVE-2026-49459, CWE-1321 - https://security.snyk.io/vuln/SNYK-JS- DOMPURIFY-17344538, - CWE-79 - https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY-17344549, - CWE-693 - https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY-17344552, - CWE-471, CWE-665 - https://security.snyk.io/vuln/SNYK-JS-DOMPURIFY- 17375136.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fb35adde372e64c2bd27ec09d56c2e89705ac52c9f2b6276d6485110eea5178e",
+  "releaseDate": "2026-07-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/449?q=135edb9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

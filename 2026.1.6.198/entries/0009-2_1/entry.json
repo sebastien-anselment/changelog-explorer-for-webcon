@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    123
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0009-2_1",
+  "title": "The MimeKit component has been updated to version 4.15.1 due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-DOTNET-MIMEKIT- 15468175.",
+  "plainTextOriginal": "• The MimeKit component has been updated to version 4.15.1 due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-DOTNET-MIMEKIT- 15468175.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "985eea6090a494367b1a1b466aa50b729ed28a0b57344e5b3b89f2af26daddba",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=3217f1b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

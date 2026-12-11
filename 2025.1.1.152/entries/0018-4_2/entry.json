@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.152",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    225
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0018-4_2",
+  "title": "Fixed a bug that prevented an application from being searched correctly when the name of a process belonging to that application was entered in the Search application field on…",
+  "plainTextOriginal": "• Fixed a bug that prevented an application from being searched correctly when the name of a process belonging to that application was entered in the Search application field on the Portal home page.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8af071562006df5dbdd9975cfcb44fe179cfefb4c8343dd0b25fc429f8c4935e",
+  "releaseDate": "2025-04-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/325?q=96d0389",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

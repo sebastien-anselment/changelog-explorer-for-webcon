@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 22,
+  "pages": [
+    260
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0345-6_5",
+  "title": "Fixed a bug in the automatic task delegation mechanism. The bug resulted in assigning the substituting person higher privileges — specifically editing rights — to an instance…",
+  "plainTextOriginal": "• Fixed a bug in the automatic task delegation mechanism. The bug resulted in assigning the substituting person higher privileges — specifically editing rights — to an instance that the substituted person could only access in read- only mode. This problem occurred when the substituted person received a CC task and the substituting person had not previously had access to the respective instance.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "01c8b351da640b9b4e0017e2f64e8e79fd7d4a439b4de026f3f187caafbe4a59",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    63
+  ]
+}

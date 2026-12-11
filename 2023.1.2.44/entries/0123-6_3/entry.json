@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    224
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0123-6_3",
+  "title": "Fixed a bug that occurred after changing the type of a Global field to a different one when the inheritance of the field configuration had been broken.",
+  "plainTextOriginal": "• Fixed a bug that occurred after changing the type of a Global field to a different one when the inheritance of the field configuration had been broken.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "889eae68d9f0b024caf8549be14aa20cbbe021f9ab93f91f8e511cca44159917",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    23
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0085-6_2",
+  "title": "Fixed an issue causing incorrect counter values in the report Grouping panel. The problem occurred when the report definition included Item list columns that were not displayed…",
+  "plainTextOriginal": "• Fixed an issue causing incorrect counter values in the report Grouping panel. The problem occurred when the report definition included Item list columns that were not displayed in a particular view. In such cases, the counters included Item list rows instead of the actual number of instances. The counters now reflect the number of rows displayed in the report.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "622d04f7fc5deb63641faa02f754c1f325511cee94a043b7a15fe90165a260cf",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    23
+  ]
+}

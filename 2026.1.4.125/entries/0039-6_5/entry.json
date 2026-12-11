@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.4.125",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.5",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0039-6_5",
+  "title": "Fixed substitution of the {PickerVal} and {PickerCol} variables in business rule parameters used in REST data sources and REST actions (including custom suffix configuration)…",
+  "plainTextOriginal": "• Fixed substitution of the {PickerVal} and {PickerCol} variables in business rule parameters used in REST data sources and REST actions (including custom suffix configuration), restoring correct dynamic data filtering based on the Choice field’s ID and display name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6d1d79969bdda01ee837b397eea803ade0ee5b77272aaa40da0fe423419ad629",
+  "releaseDate": "2026-02-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/403?q=6552e49",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    261
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0030-6_2",
+  "title": "Fixed a bug that prevented going to the workflow instance preview via a link when the database context was missing, such as when searching for an instance on the Portal home page.",
+  "plainTextOriginal": "• Fixed a bug that prevented going to the workflow instance preview via a link when the database context was missing, such as when searching for an instance on the Portal home page.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "811bdeb064a78263174a454b6c78f76459e3bd6ed4f663852a60a54407635a37",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=7a4ecc8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.161",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "3.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    83
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.8",
+  "entryKey": "0041-3_8",
+  "title": "Added the \"User-Agent\" header to queries used by the service to download currency exchange rates from the NBP (National Bank of Poland). Queries without this header could result…",
+  "plainTextOriginal": "• Added the \"User-Agent\" header to queries used by the service to download currency exchange rates from the NBP (National Bank of Poland). Queries without this header could result in a 403 error.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "799b84a29dc46a0aaeb4c2531277903e0458cf63238e1c878ec19fdc5669353a",
+  "releaseDate": "2024-12-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/305?q=c2722ab",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

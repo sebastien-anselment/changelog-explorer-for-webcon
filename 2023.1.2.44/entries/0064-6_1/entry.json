@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    219
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0064-6_1",
+  "title": "Resolved the issue of the AutomationSessionExecutions table growing more than expected. Introduced a series of improvements which aim to limit the size of this table, e.g.…",
+  "plainTextOriginal": "• Resolved the issue of the AutomationSessionExecutions table growing more than expected. Introduced a series of improvements which aim to limit the size of this table, e.g.: - deleting/archiving elements will remove all connected records in AutomationSessionExecutions, - reduced the number of data stored in JSON by over half, - replaced two indexes in AutomationSessionExecutions with one.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "96124c082704363b3828ee5acd1eb23cabdd55587bb23f45bb3108f369982938",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

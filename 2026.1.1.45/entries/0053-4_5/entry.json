@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.5",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    211
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0053-4_5",
+  "title": "Aligned the behavior of the Choice field across the Autocomplete and Popup search window modes when inserting values from outside the data source. Currently, attempting to copy a…",
+  "plainTextOriginal": "• Aligned the behavior of the Choice field across the Autocomplete and Popup search window modes when inserting values from outside the data source. Currently, attempting to copy a value from a parent form field into a dependent field (where a value from the data source was previously inserted) results in the value being cleared and the message \"No exact match was found for: …\" being displayed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "437b4e2e81d424af064addcb15da3e008f62a3cafaf98b2e8fa729cdc2fbcc61",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

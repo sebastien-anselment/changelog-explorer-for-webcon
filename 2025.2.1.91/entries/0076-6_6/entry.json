@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    158
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0076-6_6",
+  "title": "Corrected the issue where warning messages appeared in the system when switching instances on the My tasks view. This occurred when a form rule triggered a business rule but lost…",
+  "plainTextOriginal": "• Corrected the issue where warning messages appeared in the system when switching instances on the My tasks view. This occurred when a form rule triggered a business rule but lost the form context, resulting in empty values being sent to the business rule.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a89bed1e70ea4ec28bd463b02a60bd5c703705d495d2dcc77b3f256c3547015b",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    156
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0049-6_4",
+  "title": "Fixed the application import bug. Deselecting and then reselecting the Application home node during import previously triggered an error. This occurred if the imported…",
+  "plainTextOriginal": "• Fixed the application import bug. Deselecting and then reselecting the Application home node during import previously triggered an error. This occurred if the imported application lacked any items, such as Reports, Dashboards, Start buttons, under the Configuration node.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "546bc46e8fa624a078e175a1bf797cc456f1bf3817f928e49186d7f288e5429b",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

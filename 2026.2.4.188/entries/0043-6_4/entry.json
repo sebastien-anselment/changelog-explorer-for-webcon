@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    36
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0043-6_4",
+  "title": "Fixed an error that redirected users to the application's home page after changing the selected company at the Start step. The issue only occurred in applications embedded in the…",
+  "plainTextOriginal": "• Fixed an error that redirected users to the application's home page after changing the selected company at the Start step. The issue only occurred in applications embedded in the application hub (under Alternative application address).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "207c3e65aa873a647672a625b14eb90de1eddca79b57a8221a17cd1f38404792",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=fd0405a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

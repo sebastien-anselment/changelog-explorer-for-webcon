@@ -1,0 +1,50 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Filtering dashboard data sets",
+  "section": "5.3",
+  "sectionTitle": "Filtering dashboard data sets",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    286
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0062-5_3",
+  "title": "Added a new tab named Filter panel to the dashboard configuration window. This tab allows users to define filters that apply to data sets created within dashboards which supply…",
+  "plainTextOriginal": "Added a new tab named Filter panel to the dashboard configuration window. This tab allows users to define filters that apply to data sets created within dashboards which supply the reports and Report tiles embedded in it. As a result, once a user adds and configures the filter(s), they can limit the data displayed in all dashboard reports that are supplied from the same data source.\nA dedicated widget named Filter has been added to allow users to apply the filters created in the Filter panel. Once a user adds this widget to the dashboard and selects the filters provided within it, they can enable or disable individual filters and define their values.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 286,
+      "bbox": [
+        115.57499694824219,
+        372.125,
+        524.6055908203125,
+        511.4891357421875
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 286,
+      "bbox": [
+        117.82499694824219,
+        587.7059936523438,
+        522.396484375,
+        759.5341796875
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "333584e0da8afc86fb49e79f0cbba6f30486840e6ef7bca6bf4d77a4c4f5230d",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    21
+  ]
+}

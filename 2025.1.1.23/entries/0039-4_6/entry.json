@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.6",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    279
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0039-4_6",
+  "title": "Changed the handling of prohibited special characters in addresses used in OData endpoints. Currently, those characters are replaced with an underscore (_).",
+  "plainTextOriginal": "• Changed the handling of prohibited special characters in addresses used in OData endpoints. Currently, those characters are replaced with an underscore (_).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "72dac733a243cff150e7e1a2143e9570c45136f4378b10a6e760e383afa2f887",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

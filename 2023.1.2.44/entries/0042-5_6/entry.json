@@ -1,0 +1,48 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New functionalities of selected actions from the Excel, Word and PDF group",
+  "section": "5.6",
+  "sectionTitle": "New functionalities of selected actions from the Excel, Word and PDF group",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    208,
+    209
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0042-5_6",
+  "title": "Generate a PDF file",
+  "plainTextOriginal": "Generate a PDF file\nThe Appearance tab of the action configuration window now features the Margin settings option which allows users to define custom margins of the generated PDF file.\nAdditionally, users configuring the action can decide whether the document will be generated in a special PDF/A format. This is ensured by the new PDF/A file checkbox available in the Output tab. This format allows the digital content of a file to be graphically represented in the same way, regardless of the operating system and software used. It is also intended for long-term storage of documents for archival purposes.\nConvert Word to PDF\nThe same checkbox has been added in the Output tab of the Convert Word to PDF action window. When this option is selected, the files created as a result of the conversion will be saved in PDF/A format.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 208,
+      "bbox": [
+        120.81999969482422,
+        492.85601806640625,
+        519.3200073242188,
+        761.656005859375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 209,
+      "bbox": [
+        107.69999694824219,
+        287.3600158691406,
+        532.9000244140625,
+        572.510009765625
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cd731aad2c2c40c3bdadb90ad053a3825f56d4b18c942e9d08f9616e6a08d95d",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

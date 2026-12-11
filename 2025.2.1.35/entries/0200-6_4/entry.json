@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 38,
+  "pages": [
+    212
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0200-6_4",
+  "title": "Fixed a validation error for the Popup search window choice field that caused an incorrect message about selecting multiple values to be displayed during validation. The issue…",
+  "plainTextOriginal": "• Fixed a validation error for the Popup search window choice field that caused an incorrect message about selecting multiple values to be displayed during validation. The issue occurred in the Firefox browser.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e4921b27a76a8d7ed0809fae7ea635e1b28b76ceaa5b215975cd41ab04295a67",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

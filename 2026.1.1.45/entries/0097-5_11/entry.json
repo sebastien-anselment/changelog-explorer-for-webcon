@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.11",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    233
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.11",
+  "entryKey": "0097-5_11",
+  "title": "Updated the appearance and functionality of the Tab list control used in the Portal and Designer Desk.",
+  "plainTextOriginal": "• Updated the appearance and functionality of the Tab list control used in the Portal and Designer Desk.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ceee97f7e95eb25ff93331d14ee4105c175d08cc52448fb0d28f00d6461bcc24",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    36
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0376-6_7",
+  "title": "Fixed a bug that occurred when the data source filter included the [System] Step column that belonged to the same data source.",
+  "plainTextOriginal": "• Fixed a bug that occurred when the data source filter included the [System] Step column that belonged to the same data source.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d5e3430cb40e2a545a7347291ad32280528d6634ac5cd6d86109ebc4eb00fe18",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    66
+  ]
+}

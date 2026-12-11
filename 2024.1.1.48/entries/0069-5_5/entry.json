@@ -1,0 +1,64 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "ToDo list",
+  "section": "5.5",
+  "sectionTitle": "ToDo list",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    139,
+    140,
+    141
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0069-5_5",
+  "title": "Added functionality that allows users to create a list of tasks (ToDo) for better work management and progress monitoring. The list within the table rows presents objects, such…",
+  "plainTextOriginal": "Added functionality that allows users to create a list of tasks (ToDo) for better work management and progress monitoring. The list within the table rows presents objects, such as form fields, actions, or rules, which are designated as requiring further configuration.\nEvery user with privileges to a given application can access the list. The list can be accessed either by clicking the ToDo list button in the Actions tab or by selecting the Show ToDo list option from the context menu, which is opened by right-clicking on the application icon in the selection tree.\nThe list items are arranged according to the application they belong to and displayed in the order in which the user added them. Users can mark a given task as executed (by selecting a checkbox in the Done column) and directly open the configuration window (the Navigate to object configuration).\nAdding objects to the list\nUsers can add objects to the ToDo list by right-clicking on an addable object and selecting the Add ToDo option from the context menu. When adding an object, users can provide its description in the dedicated window and mark it as Done. The name of the added object is highlighted in green in the Designer Studio configuration.\nNote: the information stored in the ToDo list is not preserved when importing or exporting the application.\nApplication prototypes transferred from Designer Desk to Designer Studio\nThe ToDo list, which contains certain objects and automatically generated task descriptions, is created upon importing the application from Designer Desk. The list contains the following objects provided they have been inserted in the prototype:\n• path (if the I need this path to be available only in some cases checkbox has been selected), • actions, • form fields, such as Choice field or fields belonging to the Data presentation group), • business rules, • data sources (except Fixed values list).",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 140,
+      "bbox": [
+        243.07000732421875,
+        76.79998779296875,
+        397.57000732421875,
+        177.25
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 140,
+      "bbox": [
+        104.9000015258789,
+        268.82000732421875,
+        518.1500244140625,
+        615.3199462890625
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 141,
+      "bbox": [
+        191.32000732421875,
+        76.79998779296875,
+        448.57000732421875,
+        322.75
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4c32a61c439de11c3fbfff59cedb0972a11e0ad4baf8495bef45189dfcbbdc29",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    26,
+    27,
+    28
+  ]
+}

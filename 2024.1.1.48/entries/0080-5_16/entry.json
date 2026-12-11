@@ -1,0 +1,42 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.16",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    156,
+    157
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.16",
+  "entryKey": "0080-5_16",
+  "title": "The Temporary deployment access functionality has been introduced, allowing the administrator to grant up to 5 designated users access to WEBCON BPS Portal and Designer Studio…",
+  "plainTextOriginal": "• The Temporary deployment access functionality has been introduced, allowing the administrator to grant up to 5 designated users access to WEBCON BPS Portal and Designer Studio for a period of 30 days without consuming an additional license. Temporary access is granted via a dedicated window in the Users and licenses section of the Admin Panel in Portal or from the License allocation window in Designer Studio based on a 10-digit code. The access code can be obtained by WEBCON Partners through the dedicated Partner Portal.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 157,
+      "bbox": [
+        131.25,
+        76.79998779296875,
+        496.5,
+        272.5
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f423f05ccd8af822d9b9f0fba52979893c1eaf1031bb4a0310e235ad05c1cbb7",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43,
+    44
+  ]
+}

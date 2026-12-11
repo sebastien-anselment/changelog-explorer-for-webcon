@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0372-6_7",
+  "title": "Restored default sorting in SearchIndex-based reports. If no custom sorting is configured and the report results do not include the WFD_ID column, the data is once again sorted…",
+  "plainTextOriginal": "• Restored default sorting in SearchIndex-based reports. If no custom sorting is configured and the report results do not include the WFD_ID column, the data is once again sorted by default in descending order by WFD_ID, as it was previously.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "462eb5468fa00c09eaab056d20b3a7ac88485fe895bf991214f7b6db5a3c6dee",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    66
+  ]
+}

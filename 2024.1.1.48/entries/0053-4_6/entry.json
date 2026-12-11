@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "4.6",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    129
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0053-4_6",
+  "title": "Added the capability to execute the Change value of single field action in automations performed in cycles. In this context, the action can only modify the values of local…",
+  "plainTextOriginal": "• Added the capability to execute the Change value of single field action in automations performed in cycles. In this context, the action can only modify the values of local automation parameters.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ba7a955d48ab7fd0b4df52f211cff0b179891d3747ecb29bbda452e5d0fb0bc2",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

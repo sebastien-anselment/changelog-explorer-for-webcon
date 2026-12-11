@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    202
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0083-6_2",
+  "title": "Fixed a bug that caused the sorting defined in the report's Views tab to be removed. The issue occurred after adding an additional filter at the report level and clicking the…",
+  "plainTextOriginal": "• Fixed a bug that caused the sorting defined in the report's Views tab to be removed. The issue occurred after adding an additional filter at the report level and clicking the Save view button.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b805566f11d6871a8ffc46aa8bddca07a3ce33720b445e5e615d362bbdc3358a",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    39
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    105
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0235-6_4",
+  "title": "Additionally, in URL mode, variables that were not correctly recognized and replaced are now also encoded.",
+  "plainTextOriginal": "• Additionally, in URL mode, variables that were not correctly recognized and replaced are now also encoded.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f848e5c0477561ea08ec52ba09be8ef2a5f3a6f75bacd2265f4ccf65dc2c36e9",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35
+  ]
+}

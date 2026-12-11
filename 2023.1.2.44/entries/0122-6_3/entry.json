@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    224
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0122-6_3",
+  "title": "Fixed a bug where translations of a Series were not included in the configuration of the Chart form field, preventing its data from being displayed on the form.",
+  "plainTextOriginal": "• Fixed a bug where translations of a Series were not included in the configuration of the Chart form field, preventing its data from being displayed on the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8656ce872b6308d0343973b17dab71b82bb572cb8bfec473e6da184df1350166",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 25,
+  "pages": [
+    211
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0187-6_4",
+  "title": "Fixed a bug that occurred when adding or modifying a filter containing the GROUP MEMBERS function for a choice column [Choice field, Choice field (picker), or Autocomplete] and…",
+  "plainTextOriginal": "• Fixed a bug that occurred when adding or modifying a filter containing the GROUP MEMBERS function for a choice column [Choice field, Choice field (picker), or Autocomplete] and then changing tabs within the column configuration window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4b34cd83a75dd8fec23a496b0a26d6d7f997dc720e46d39673f05e4fc903ace0",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

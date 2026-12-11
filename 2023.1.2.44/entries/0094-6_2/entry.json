@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 29,
+  "pages": [
+    221
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0094-6_2",
+  "title": "Fixed a bug due to which a value entered in the search box had been erased after refreshing the page and required clicking within the Portal's window to appear. Currently, such a…",
+  "plainTextOriginal": "• Fixed a bug due to which a value entered in the search box had been erased after refreshing the page and required clicking within the Portal's window to appear. Currently, such a value appears immediately after refreshing the page. Additionally, the entered value no longer blinks after its modification and clicking within the Portal's window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ef33a75068105b0a2a9d7de147ef1f689f524b9a330512719547b2fa4be399e6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

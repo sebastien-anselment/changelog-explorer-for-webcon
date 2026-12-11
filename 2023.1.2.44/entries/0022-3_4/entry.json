@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "3.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    200
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0022-3_4",
+  "title": "Values from outside the data source can now be added to the Choice field in the Dropdown mode and the Choice field column when the Allow selecting values no longer available in…",
+  "plainTextOriginal": "• Values from outside the data source can now be added to the Choice field in the Dropdown mode and the Choice field column when the Allow selecting values no longer available in the data source checkbox has been selected.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c69442d53e5171324b14b827c28ae3b37cd61c2c06714635e9d65ef6ee0b1b44",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

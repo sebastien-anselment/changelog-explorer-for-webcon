@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 51,
+  "pages": [
+    168
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0168-6_2",
+  "title": "Restored the ability to save changes to the Table report, even if there are errors in the configuration of its column coloring based on a condition.",
+  "plainTextOriginal": "• Restored the ability to save changes to the Table report, even if there are errors in the configuration of its column coloring based on a condition.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1aca251b2799e79379d68944a2720efad995a6200210b588fde67229671bccf7",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

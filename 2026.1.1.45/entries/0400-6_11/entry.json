@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "6.11",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    265
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0400-6_11",
+  "title": "Fixed a bug that occurred when editing and saving HTML in the Designer Desk form editor. The fix prevents the loss of changes during undo/redo operations, and restores unsaved…",
+  "plainTextOriginal": "• Fixed a bug that occurred when editing and saving HTML in the Designer Desk form editor. The fix prevents the loss of changes during undo/redo operations, and restores unsaved changes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ce5087c84a3db16a07ac0b0e04ce90aa376f72cc00b434e96d3ea02319dcbd8e",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    68
+  ]
+}

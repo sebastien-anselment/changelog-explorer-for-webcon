@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.348",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    55
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0005-2_1",
+  "title": "Due to the discovery of the security vulnerability https://security.snyk.io/vuln/SNYK- DOTNET-AUTOMAPPER-15602868, the use of the AutoMapper library in the WEBCON platform has…",
+  "plainTextOriginal": "• Due to the discovery of the security vulnerability https://security.snyk.io/vuln/SNYK- DOTNET-AUTOMAPPER-15602868, the use of the AutoMapper library in the WEBCON platform has been discontinued.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c8bf05c498ac32552310c23bcebbbb2c3d3fad2348f272778178aa0d5b53691c",
+  "releaseDate": "2026-04-27",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/428?q=6003b23",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

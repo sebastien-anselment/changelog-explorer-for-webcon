@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.9",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0380-6_9",
+  "title": "Resolved the issue preventing data source configuration saving on landscape-oriented tablets. Scrolling to the bottom of the window and saving will work correctly.",
+  "plainTextOriginal": "• Resolved the issue preventing data source configuration saving on landscape-oriented tablets. Scrolling to the bottom of the window and saving will work correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3865dde22de695bc784f46e5408a17ee046e0a05a579ea13b6b6ba187183709e",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    67
+  ]
+}

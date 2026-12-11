@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 28,
+  "pages": [
+    180
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0313-6_5",
+  "title": "Fixed an issue in the Invoke SOAP Web service action, which caused the user to be unable to close the error window that appeared when loading a WSDL file.",
+  "plainTextOriginal": "• Fixed an issue in the Invoke SOAP Web service action, which caused the user to be unable to close the error window that appeared when loading a WSDL file.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4a8c0e5f35ae5f8d20b5bc231405b679e2769040c1d85e032f8f5efecc16fe24",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    67
+  ]
+}

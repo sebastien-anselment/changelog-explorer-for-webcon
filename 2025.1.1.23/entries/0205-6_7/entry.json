@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    313
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0205-6_7",
+  "title": "Fixed a bug that caused the Report Tile filter value to load incorrectly. The bug occurred when the tile's data source contained calculated columns with IDs that were not in…",
+  "plainTextOriginal": "• Fixed a bug that caused the Report Tile filter value to load incorrectly. The bug occurred when the tile's data source contained calculated columns with IDs that were not in sequential order (e.g. 1, 3, 4).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "64a470f3e7d9858278a982617e86192cb73da8bf7b7f9532661d8a1233256dec",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

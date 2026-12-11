@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.274",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "3.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    96
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0013-3_4",
+  "title": "Improved the handling of EXIF data responsible for image orientation in attachment thumbnails on the form and in the Generate/Update a Word file action. Additionally, enhanced…",
+  "plainTextOriginal": "• Improved the handling of EXIF data responsible for image orientation in attachment thumbnails on the form and in the Generate/Update a Word file action. Additionally, enhanced the conditions for displaying graphic attachment thumbnails in the archive view.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8098c12545c4b4e79fbcfcb43d008d16b5c503162eb6085741882c4c26160990",
+  "releaseDate": "2025-12-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/386?q=db7bc73",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

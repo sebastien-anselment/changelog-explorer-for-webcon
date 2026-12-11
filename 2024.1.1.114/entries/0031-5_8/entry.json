@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.114",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    100
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0031-5_8",
+  "title": "Reduced memory consumption of WEBCON BPS Workflow Service when synchronizing users with Active Directory.",
+  "plainTextOriginal": "• Reduced memory consumption of WEBCON BPS Workflow Service when synchronizing users with Active Directory.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1cb103f6ae2268b0239ef1eb056771c0feb3b4d20c076fb3ccc10f8cf9106147",
+  "releaseDate": "2024-09-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/287?q=05ebdeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

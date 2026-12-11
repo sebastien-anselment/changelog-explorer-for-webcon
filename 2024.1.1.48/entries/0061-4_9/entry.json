@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "4.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    130
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.9",
+  "entryKey": "0061-4_9",
+  "title": "Values recognized by OCR AI will be additionally validated by the service, immediately before they are entered into the form. This is to ensure that they can be saved in form…",
+  "plainTextOriginal": "• Values recognized by OCR AI will be additionally validated by the service, immediately before they are entered into the form. This is to ensure that they can be saved in form fields (i.e. in corresponding SQL database columns). The length and format of the data will be checked in the following column types: - Varchar(255) (maximum 255 characters), - VarcharChoose (maximum 1000 characters), - Decimal (maximum 15 characters combined, before and after decimal separator), - DateTime (check date format by comparing it to 1 January 1753). The admin history will contain logs about discarded values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "51ab96eff33ac9490732e53db97b8b91b101dadf104e13ec43238806f9fd87fd",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    17
+  ]
+}

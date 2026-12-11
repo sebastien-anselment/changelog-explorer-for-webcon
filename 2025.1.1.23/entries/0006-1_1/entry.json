@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    269
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0006-1_1",
+  "title": "Due to the discontinuation of the Sign an attachment with CoSign action, it is necessary to remove all existing uses of this action before upgrading the system. The installer…",
+  "plainTextOriginal": "• Due to the discontinuation of the Sign an attachment with CoSign action, it is necessary to remove all existing uses of this action before upgrading the system. The installer will not allow an upgrade if the system has this action configured.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "54c8094169b3916894bd3d8381aee0b2748bed4438b4c3337e7e172b0b33c1d4",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

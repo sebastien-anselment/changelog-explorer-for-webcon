@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 30,
+  "pages": [
+    100
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0177-6_2",
+  "title": "Fixed an issue that occurred when filtering by a Date and time-type column in grouped reports when SQL Server used a day-month-year date format, e. g. with a German database…",
+  "plainTextOriginal": "• Fixed an issue that occurred when filtering by a Date and time-type column in grouped reports when SQL Server used a day-month-year date format, e. g. with a German database language setting. In this scenario, the report could return a data type conversion error instead of displaying the filtered results.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "eafbdeae1d4785e969de343b424c8af8964d88593901cb187b07092476736200",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    30
+  ]
+}

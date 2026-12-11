@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    249
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0037-6_3",
+  "title": "Fixed a bug that caused OCR data to load when initiating a form, regardless of whether the form was displayed in the OCR verification view.",
+  "plainTextOriginal": "• Fixed a bug that caused OCR data to load when initiating a form, regardless of whether the form was displayed in the OCR verification view.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7cbd58f1e3f0dbcc2033525308d31c7fd21d5de92544d14c4702b91cdfe3e126",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=f4a9f30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

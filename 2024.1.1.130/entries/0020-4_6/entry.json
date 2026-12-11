@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.130",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "4.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    91
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0020-4_6",
+  "title": "Fixed a bug that prevented the correct execution of the Send custom email action if a Business rule with a configured Parameter was used in the message body.",
+  "plainTextOriginal": "• Fixed a bug that prevented the correct execution of the Send custom email action if a Business rule with a configured Parameter was used in the message body.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fcb9eb802435db3171f2453ee636dfea1ca5fcdf827e1fadc39392f763ab62b3",
+  "releaseDate": "2024-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/291?q=d59a353",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

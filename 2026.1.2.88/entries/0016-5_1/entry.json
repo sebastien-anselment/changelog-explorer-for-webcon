@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.2.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    191
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0016-5_1",
+  "title": "Added a migration for dashboard widgets that changes the panelId type to GUID and automatically replaces duplicated identifiers from older versions. Introduced validation that…",
+  "plainTextOriginal": "• Added a migration for dashboard widgets that changes the panelId type to GUID and automatically replaces duplicated identifiers from older versions. Introduced validation that blocks saving the dashboard if it contains widgets with duplicated panelId.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "50c9be03856deaf701a50ae84c22baf63e23c25cbc7e49bfb820f019ed255836",
+  "releaseDate": "2025-12-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/389?q=9f506a9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Desk",
+  "section": "5.25",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    161
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.25",
+  "entryKey": "0101-5_25",
+  "title": "In the properties of Groups in Designer Desk, it is now possible to define the arrangement of group elements. Available options include: Vertical, Horizontal, and Horizontal with…",
+  "plainTextOriginal": "• In the properties of Groups in Designer Desk, it is now possible to define the arrangement of group elements. Available options include: Vertical, Horizontal, and Horizontal with wrap. The selected option will be visualized on the preview.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 161,
+      "bbox": [
+        131.25,
+        576.0,
+        519.0,
+        734.25
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d9efb18811c3d81ded0d1a0db51b7db49451bd05979f4434fed4c1cfdc8ded39",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

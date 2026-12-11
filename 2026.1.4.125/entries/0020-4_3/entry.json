@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.4.125",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    163
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0020-4_3",
+  "title": "Standardized functionality of Calculated column of the Link type. From now on, formatting that encompasses \"on click\" will function solely for Report form fields. For instance…",
+  "plainTextOriginal": "• Standardized functionality of Calculated column of the Link type. From now on, formatting that encompasses \"on click\" will function solely for Report form fields. For instance: link:www.google.com;displayname:GOOGLE;onclick:javascript:action This type of formatting does not function for Data table form fields and instead \"JavaScript\" formatting should be utilized, which is applicable across every available form field. For example: link:javascript:action;displayname:GOOGLE;",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d90aa73d06556ff9415a8c63ddcbe984757fec9a6bfcb3df9d8bc03f32d33c34",
+  "releaseDate": "2026-02-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/403?q=6552e49",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    174
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0237-6_4",
+  "title": "Fixed an issue in Dynamic task assignment based on the Person or group field. The error occurred when a field of a different type was originally used in the dynamic task…",
+  "plainTextOriginal": "• Fixed an issue in Dynamic task assignment based on the Person or group field. The error occurred when a field of a different type was originally used in the dynamic task assignment (e.g. another choice field) and was later changed to the Person or group type in its configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "776c7bff77bfd80f3cb951edb78923292147af944e9977f7890485dc95fb747e",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    61
+  ]
+}

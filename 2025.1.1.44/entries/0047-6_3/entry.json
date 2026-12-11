@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0047-6_3",
+  "title": "Limited the number of exceptions logged from Aspose to only those related to fonts. The error caused an excessive number of entries in the Event Viewer originating from Aspose…",
+  "plainTextOriginal": "• Limited the number of exceptions logged from Aspose to only those related to fonts. The error caused an excessive number of entries in the Event Viewer originating from Aspose (related to e.g. generating attachments or attachment preview).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f2f05cac9dd00b10b5574653892498c395902bb999609488073b9336b098d942",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=7a4ecc8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

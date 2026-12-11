@@ -1,0 +1,52 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.16",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    237,
+    238
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.16",
+  "entryKey": "0120-5_16",
+  "title": "The User Defined API (UDA) mechanism has been expanded to include a new Running mode: Actions on a workflow instance, which can be used to",
+  "plainTextOriginal": "• The User Defined API (UDA) mechanism has been expanded to include a new Running mode: Actions on a workflow instance, which can be used to\nstart and save a workflow instance, and to move it to the next step using a path.\nAfter selecting the Actions on a workflow instance mode, the configuration and mapping are available in the Access to workflow instances tab. This tab now allows configuring both retrieval (subtab Instance data) and sending (Request data) of data and attachments. Furthermore, support for the new field type [System] Comment has been added.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 238,
+      "bbox": [
+        131.5500030517578,
+        123.27996826171875,
+        523.0499877929688,
+        169.02996826171875
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 238,
+      "bbox": [
+        131.25,
+        279.6199951171875,
+        516.75,
+        531.6199951171875
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dd810560fd0aa7c8d6617240c0c61787ff4a334a1c4d4364de2154b4b7b91a49",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40,
+    41
+  ]
+}

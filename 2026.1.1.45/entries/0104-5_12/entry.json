@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.12",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    235
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0104-5_12",
+  "title": "During an active Access authorization session, any filtering, grouping, and sorting applied to authorized columns is remembered. Returning to the report during an active session…",
+  "plainTextOriginal": "• During an active Access authorization session, any filtering, grouping, and sorting applied to authorized columns is remembered. Returning to the report during an active session should restore these settings. Upon the expiration of authorization, filtering, grouping, and sorting settings applied to columns requiring authorization will be cleared.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e0b2c87f54b9aedf73e888e7b5c1b92ec15d287d725fb2648902061e55dcb55f",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

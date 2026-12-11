@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    104
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0221-6_3",
+  "title": "Fixed a bug that caused incorrect information about a missing license to appear in the message informing about the installation/environment type (DEV/TEST) displayed in the form.…",
+  "plainTextOriginal": "• Fixed a bug that caused incorrect information about a missing license to appear in the message informing about the installation/environment type (DEV/TEST) displayed in the form. The issue occurred only for installations operating on a perpetual license.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "91e7c8c3b713bbd07a58c53ed3f3c0b71cedd7ae69de6bed7643b1d98e32c037",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    34
+  ]
+}

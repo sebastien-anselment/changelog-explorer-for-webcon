@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    153
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0020-6_2",
+  "title": "Fixed a bug that occurred when attempting to group a Report by the [System] Workflow column. The issue arose when the data source included a filter containing a Choice field and…",
+  "plainTextOriginal": "• Fixed a bug that occurred when attempting to group a Report by the [System] Workflow column. The issue arose when the data source included a filter containing a Choice field and Person or group form fields belonging to different workflows.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0dae8cba2e4634c8ffa7158d13283330f791bc9b2cdf14d91872c384b56689bd",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

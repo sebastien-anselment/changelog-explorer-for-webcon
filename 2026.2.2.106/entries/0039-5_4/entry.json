@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    69
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0039-5_4",
+  "title": "Fixed an issue that occurred during application import. The issue was caused by incorrect behavior of the mechanism responsible for deleting elements related to existing workflow…",
+  "plainTextOriginal": "• Fixed an issue that occurred during application import. The issue was caused by incorrect behavior of the mechanism responsible for deleting elements related to existing workflow instances during application import.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "87eebafa879af86f33a80316ddc25669daa69ce61f941cfba322a60944f00a7a",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=dfa2969",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

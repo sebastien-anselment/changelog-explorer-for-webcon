@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "6.11",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    25
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0105-6_11",
+  "title": "Fixed an issue with exporting translations from Legacy Designer Studio that caused the generated language pack to contain only one file instead of the required two.",
+  "plainTextOriginal": "• Fixed an issue with exporting translations from Legacy Designer Studio that caused the generated language pack to contain only one file instead of the required two.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ca11b071c0e8281a23ab9b7531c8d4b7a79457e6a0b8cf97ba64ff837298380d",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    25
+  ]
+}

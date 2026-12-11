@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Service",
+  "section": "5.15",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    218
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.15",
+  "entryKey": "0055-5_15",
+  "title": "Delivered full OCR.space functionality in the WEBCONAPPS service. For this purpose, the configuration of the text layer actions in Designer Studio was adapted to the OCR.space…",
+  "plainTextOriginal": "• Delivered full OCR.space functionality in the WEBCONAPPS service. For this purpose, the configuration of the text layer actions in Designer Studio was adapted to the OCR.space engine by enhancing the algorithm that calculates the dimensions of text blocks and the padding mechanism. Additionally, the mechanism recognizing the block coordinates for joining words after the \":\" and \"=\" characters has been streamlined. Also, each processed document is now scaled separately.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5fa47ae149445453f4f3477781e4b4582fbff8541d597945521cf9dc5902d289",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

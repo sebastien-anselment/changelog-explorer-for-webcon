@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 31,
+  "pages": [
+    211
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0193-6_4",
+  "title": "Fixed a bug that allowed the system column Last comment to be selected in the section activated by enabling the Override sort option in the configuration window of the respective…",
+  "plainTextOriginal": "• Fixed a bug that allowed the system column Last comment to be selected in the section activated by enabling the Override sort option in the configuration window of the respective form fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3a3b9c79fccb2a6a70f2b256a3f9588c543c246f24c9205229f886345a7743f6",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

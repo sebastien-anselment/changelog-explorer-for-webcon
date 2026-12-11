@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    203
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0088-6_2",
+  "title": "Fixed the display of the Total row in the Item list so that it does not overlap other rows in the list when Limited height of the control is enabled.",
+  "plainTextOriginal": "• Fixed the display of the Total row in the Item list so that it does not overlap other rows in the list when Limited height of the control is enabled.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "97ed4e48aa8629bc7c1234c67bc5c71ece9d7cd64b8a9e0657911f34c2de73ac",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API definitions",
+  "section": "5.9",
+  "sectionTitle": "API definitions",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    188,
+    189
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0050-5_9",
+  "title": "In the process configuration, an API definitions node has been added to create the definition of a simple API and ultimately to integrate the external system with WEBCON BPS.",
+  "plainTextOriginal": "In the process configuration, an API definitions node has been added to create the definition of a simple API and ultimately to integrate the external system with WEBCON BPS.\nUsing the provided API, the external application will be able to execute the specified automation, retrieve and filter values from any data source, and retrieve the values of a workflow instance.\nSpecifying the Endpoint URL where the definition will be available to be called by the external system is critical for the functionality to work correctly. If the API operation mode requires a reference to a workflow instance, the API call path ends with an additional segment that contains the workflow instance ID.\nIn the case of an API definition configured in the context of a process, two authentication methods are available, i.e., API application authentication (OAuth2), using a token, as for a public API, and User authentication in BPS Portal (Cookie).\nAn API definition can be accessed by users with privileges for the application in which the definition was created, as well as users with appropriate permission scopes, as long as authentication is performed using the API application. However, it is possible to restrict access to the definition with a Business rule.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 189,
+      "bbox": [
+        108.67499542236328,
+        76.75,
+        531.9912109375,
+        368.5
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e7412f790bab05f08d08bde3b68c0a60b193c966297d917506b96f51bc5e1a65",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    25,
+    26
+  ]
+}

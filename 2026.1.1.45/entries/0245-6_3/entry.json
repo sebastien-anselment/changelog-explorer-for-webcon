@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 20,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0245-6_3",
+  "title": "Fixed an issue where attachments from signed email messages were corrupted after being added to a form via the HotMailBox functionality.",
+  "plainTextOriginal": "• Fixed an issue where attachments from signed email messages were corrupted after being added to a form via the HotMailBox functionality.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8df2fbedd56ec0d6d114d577b18c753f7bbea2c51124ba9caa1d78636ec048c1",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

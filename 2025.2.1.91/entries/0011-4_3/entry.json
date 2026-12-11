@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    150
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0011-4_3",
+  "title": "Improved validation of the user-defined Alternative application address to ensure they differ from the current Portal address (preventing their configuration otherwise).…",
+  "plainTextOriginal": "• Improved validation of the user-defined Alternative application address to ensure they differ from the current Portal address (preventing their configuration otherwise). Furthermore, the Alternative application addresses functionality (under System settings › Global parameters) is now disabled by default for Cloud installations.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0851d052f0ea09b9d81baa504b45d040b80b131c62f1eec19ce6bdd6c73c3828",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

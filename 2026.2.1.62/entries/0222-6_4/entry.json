@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    104
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0222-6_4",
+  "title": "Improved the handling of re-login in Designer Studio – if the token expires or the connection attempt fails, a message is displayed informing that the application will close, and…",
+  "plainTextOriginal": "• Improved the handling of re-login in Designer Studio – if the token expires or the connection attempt fails, a message is displayed informing that the application will close, and the error is logged.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e20e925a73024f2d484385bd9bd0cc69514ec39c6e94f841e7484bf332646431",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    34
+  ]
+}

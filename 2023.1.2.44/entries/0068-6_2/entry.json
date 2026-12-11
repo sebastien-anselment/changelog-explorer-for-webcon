@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    220
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0068-6_2",
+  "title": "Fixed a bug that caused a green confirmation window not to be displayed despite a successful path transition when a workflow instance was opened from My tasks.",
+  "plainTextOriginal": "• Fixed a bug that caused a green confirmation window not to be displayed despite a successful path transition when a workflow instance was opened from My tasks.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e2b4bc0f7962ef0c37caf06da477467cbbdfb87711943f367acedce670123619",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

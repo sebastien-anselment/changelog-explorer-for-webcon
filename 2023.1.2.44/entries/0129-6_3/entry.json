@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 26,
+  "pages": [
+    224
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0129-6_3",
+  "title": "Fixed a bug where the MS Excel export button was not visible for the Data table if it had been configured in a group of form fields in a horizontal layout.",
+  "plainTextOriginal": "• Fixed a bug where the MS Excel export button was not visible for the Data table if it had been configured in a group of form fields in a horizontal layout.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f90f7a6e0828f8d4745cc42132ca717413e6dbf869e23779a973ce4c0324e31b",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

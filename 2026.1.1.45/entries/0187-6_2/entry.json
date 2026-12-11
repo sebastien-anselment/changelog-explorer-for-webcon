@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 50,
+  "pages": [
+    245
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0187-6_2",
+  "title": "Improved the focus mechanism in the Report table on Portal. Previously, after removing a column from the report, the user was redirected to the first column. With this update…",
+  "plainTextOriginal": "• Improved the focus mechanism in the Report table on Portal. Previously, after removing a column from the report, the user was redirected to the first column. With this update, the user will now be redirected to the column preceding the one that was removed (or to the next column if the first column is removed).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bd5b7f3abbfd9bb46a869a305a0c2a6c33fd582dd24b91fe0a087784dd4216ec",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

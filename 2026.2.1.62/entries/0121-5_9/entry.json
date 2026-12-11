@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.9",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    94
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0121-5_9",
+  "title": "Improved the display of the Reasoning column in the AI Agent jobs report in Designer Studio to make it easier to review the work of configured AI Agents.",
+  "plainTextOriginal": "• Improved the display of the Reasoning column in the AI Agent jobs report in Designer Studio to make it easier to review the work of configured AI Agents.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c745c9fc69a82f091891f6422167dce59196306af3a49c4db4f7a6c02e1b9c4e",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    24
+  ]
+}

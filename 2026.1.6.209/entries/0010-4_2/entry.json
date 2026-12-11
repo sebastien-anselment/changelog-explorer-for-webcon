@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.209",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.2",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0010-4_2",
+  "title": "Fixed an issue with special character encoding in queries sent to REST data sources. The problem occurred when using Picker field filter tags, which could cause special…",
+  "plainTextOriginal": "• Fixed an issue with special character encoding in queries sent to REST data sources. The problem occurred when using Picker field filter tags, which could cause special characters in passed values to be interpreted incorrectly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c35f8be38c1eee7de36f0af2a7af22c2c125ffec0b63ed8f536f11bf4b23e0ac",
+  "releaseDate": "2026-05-07",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/430?q=88479f7",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

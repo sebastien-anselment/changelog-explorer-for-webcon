@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.152",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    222
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0003-1_1",
+  "title": "Due to security-related changes (new certificate for signing files), remembered user settings for Designer Studio and Workflow Service will be wiped clean. Please prepare the…",
+  "plainTextOriginal": "• Due to security-related changes (new certificate for signing files), remembered user settings for Designer Studio and Workflow Service will be wiped clean. Please prepare the following information: - When updating the service component, the installer will ask for the service account login and password. - When launching Designer Studio for the first time after the update, the Portal address will not autofill (it will need to be entered manually).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "85d05e2cc8dacd0d2d5b32f4df75c8489c3256070ebc56a62cc80de0f1f86233",
+  "releaseDate": "2025-04-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/325?q=96d0389",
+  "changelogUrlType": "original",
+  "originalPages": [
+    3
+  ]
+}

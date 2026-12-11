@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "6.8",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    216
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0243-6_8",
+  "title": "Fixed an issue that occurred during the installation of the Word Classic add-in, which caused a message to appear indicating that the deployment manifest certificate was…",
+  "plainTextOriginal": "• Fixed an issue that occurred during the installation of the Word Classic add-in, which caused a message to appear indicating that the deployment manifest certificate was untrusted. The same error also appeared when attempting to launch the installed add-in.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f5a1eeed0293b25ae12a670d86b7892c7c869ea1b60265a721ed41d5ec307e56",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

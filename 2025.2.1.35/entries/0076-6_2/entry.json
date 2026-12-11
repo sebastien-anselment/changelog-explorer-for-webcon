@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    202
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0076-6_2",
+  "title": "Improved the display of Navigation menu elements when searching for and opening a workflow instance in an application for which the user does not have privileges.",
+  "plainTextOriginal": "• Improved the display of Navigation menu elements when searching for and opening a workflow instance in an application for which the user does not have privileges.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "41aa6e0eb4ccfe890c41f204d04aa2b3a8da796cbf399fdefa6a2f7d5ff1daec",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    39
+  ]
+}

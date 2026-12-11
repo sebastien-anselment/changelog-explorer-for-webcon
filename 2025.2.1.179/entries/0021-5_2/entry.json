@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    131
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0021-5_2",
+  "title": "Improved Gantt chart display for leave Reports. Previously, applying a filter to individual users on the \"Whole Company\" view and switching to the \"Me and my subordinates\" view…",
+  "plainTextOriginal": "• Improved Gantt chart display for leave Reports. Previously, applying a filter to individual users on the \"Whole Company\" view and switching to the \"Me and my subordinates\" view resulted in displaying leave data for filtered individuals that should not have been visible.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0d08a513b68bb89c32caa0d2c40c330e8bd2602ac2d2190d5215fda691fc662b",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=92af1e9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

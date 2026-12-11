@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    315
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.12",
+  "entryKey": "0228-6_12",
+  "title": "Fixed the issue with updating SDK packages containing files for Portal and service environments. Now, files that do not exist in a package are correctly removed, regardless of…",
+  "plainTextOriginal": "• Fixed the issue with updating SDK packages containing files for Portal and service environments. Now, files that do not exist in a package are correctly removed, regardless of the environment.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "45540bfca5d4f6c9cc2853a3e1f16c584f8bbdf40e5bb352eff41074ec4e05fe",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    99
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0166-6_2",
+  "title": "Fixed a bug that deactivated the Filter widget. The issue occurred when switching between two different dashboards, one of which contained the aforementioned widget.",
+  "plainTextOriginal": "• Fixed a bug that deactivated the Filter widget. The issue occurred when switching between two different dashboards, one of which contained the aforementioned widget.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2bac37c39c2b7244b409049509e66443b8d15ad98b873e661da0e72cf833aaad",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    29
+  ]
+}

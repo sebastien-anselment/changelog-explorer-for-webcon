@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Information",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    65
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0010-3_1",
+  "title": "The workflow instance history in administrator mode has been extended with a separate node that displays action execution conditions along with their execution time.…",
+  "plainTextOriginal": "• The workflow instance history in administrator mode has been extended with a separate node that displays action execution conditions along with their execution time. Additionally, the process automation execution log now includes information about its execution time.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "522d4102af8a418c10113e5e8e6e097e55a360f2065f59d7510e3b8247767c5c",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=dfa2969",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

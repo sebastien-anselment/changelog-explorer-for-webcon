@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    263
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0369-6_7",
+  "title": "Fixed the login issue encountered on the WEBCON BPS platform. The problem occurred when an incorrect filter was configured in the system data source <Users and groups>, which…",
+  "plainTextOriginal": "• Fixed the login issue encountered on the WEBCON BPS platform. The problem occurred when an incorrect filter was configured in the system data source <Users and groups>, which prevented login. A revised error message is now displayed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8e6e255cac97dd6bcf1e5e2f563b5da1e7964aa22f5d617741d2f9ea97fe235a",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    66
+  ]
+}

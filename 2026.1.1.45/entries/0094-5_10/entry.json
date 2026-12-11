@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Change in image storage mechanism on dashboards",
+  "section": "5.10",
+  "sectionTitle": "Change in image storage mechanism on dashboards",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    233
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.10",
+  "entryKey": "0094-5_10",
+  "title": "Introduced a new mechanism for storing images used on dashboards (in navigation widgets: Description panel and Navigation grid). Images previously uploaded from a device or…",
+  "plainTextOriginal": "Introduced a new mechanism for storing images used on dashboards (in navigation widgets: Description panel and Navigation grid). Images previously uploaded from a device or computer are no longer stored directly in widget configurations but are now saved in a dedicated content database table (AppPresentationImages). A migration process has been implemented for existing dashboards to move images from widget configurations to the content database table. It is still possible to save links to images available online. To support a new architecture, image data handling and retrieval mechanisms have been optimized, resulting in better system performance and simplified management.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5a0d5e5c1dfd62ed598ffe2ff289dfc09302838729f3f902933ab139e996d76c",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    36
+  ]
+}

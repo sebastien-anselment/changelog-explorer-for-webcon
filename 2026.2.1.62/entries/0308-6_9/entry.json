@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    112
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0308-6_9",
+  "title": "Fixed the import and saving of large OCR AI projects by introducing package uploads in chunks (chunk upload).",
+  "plainTextOriginal": "• Fixed the import and saving of large OCR AI projects by introducing package uploads in chunks (chunk upload).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "28c85428b6d038dc76ee11015fab39efa8d956554cf2a8f3a143953321362eff",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

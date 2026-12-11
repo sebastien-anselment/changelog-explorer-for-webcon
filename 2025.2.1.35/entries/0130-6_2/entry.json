@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 56,
+  "pages": [
+    206
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0130-6_2",
+  "title": "Fixed a bug that prevented restoring the default filters in the configuration of the system reports All documents and Archive.",
+  "plainTextOriginal": "• Fixed a bug that prevented restoring the default filters in the configuration of the system reports All documents and Archive.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "dce5c5995cef1db9b7942df23afda3e5dad0475e4364c93f5b9f111d5ebbd78e",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43
+  ]
+}

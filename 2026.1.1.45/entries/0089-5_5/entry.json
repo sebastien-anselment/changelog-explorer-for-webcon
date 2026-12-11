@@ -1,0 +1,54 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Related instances in Info panel",
+  "section": "5.5",
+  "sectionTitle": "Related instances in Info panel",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    225,
+    226,
+    227
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0089-5_5",
+  "title": "Added a feature to the Portal that displays relationships between the current instance and other related instances in the Info panel — both within the same process and across…",
+  "plainTextOriginal": "Added a feature to the Portal that displays relationships between the current instance and other related instances in the Info panel — both within the same process and across dependent or business-related processes (including dictionary processes and document templates).\nRelated instances can be connected in a parent–child relationship (created, for example, by Start workflow or Change value of single field actions) or be linked indirectly through Choice field form fields used in BPS data sources, including Choice field columns in the Item list form fields.\nNote: Relationship searches in Choice fields will work only when the Choice field’s ID column matches the source instance’s ID column or its GUID.\nThis feature allows users to track relationships between instances in one place and conveniently manage them. Users can review the statuses of related instances, check what they refer to, and see when they were registered. Related instances are visible to all users regardless of their permissions; however, the system verifies permissions before displaying an instance’s details in a tooltip or opening the instance.\nThe Info panel includes the Show related instances button that opens a map of related instances presented on a timeline.\nAll instances are presented in a single view regardless of relationship type or hierarchy level. When a large number of results exist, up to 2,000 of the most recently modified instances are displayed.\nNote: this functionality requires no configuration. For new processes, the Show related instances button is displayed by default in the Info panel, but it can be hidden by clearing the Related instances checkbox for specific steps in the Standard areas tab of the field matrix in Studio. For existing processes, after migration, the button will be visible in processes where the Parent instance and Subworkflows checkboxes (now Parent instance and Subworkflow instances) were previously selected.\nKey features available for related instances:\n• Timeline – instances ordered by creation date and last modification. Users can change the time range (Days / Months / Years). On the first opening, the system automatically selects the Years range. • Process grouping – the diagram is grouped by process. • Status coloring – quick identification of active, successfully completed, and failed instances (positive and negative steps), with the ability to filter by instance status. The currently selected item is displayed in the brand color. • Application-scoped filtering – when invoked from the application hub, the view is automatically scoped to instances from a single application. • Navigation – ability to open a related instance while preserving permissions (the Go to workflow instance option) or preview it in the side panel (the Show preview option). These actions are available on hover and via the context menu. • Tooltips – when hovering over a related instance, users with the appropriate permissions can view its details, such as its instance number, creation and modification date, as well as the form fields defined as distinguishers for the given process. • Zoom – allows changing the timeline range (from years down to hours within a specific day). • On-demand loading – by default, only directly related instances are displayed, with an option to load further related instances (the option is available in the context menu). • Data refresh – manual refresh of the view without reloading the entire form. • Embedded view – the related instance diagram can be embedded (for example, on a Dashboard or in the Outlook or Teams add-in) while retaining full functionality.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 226,
+      "bbox": [
+        243.07000732421875,
+        76.79998779296875,
+        397.3699951171875,
+        306.69000244140625
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 226,
+      "bbox": [
+        146.97999572753906,
+        402.3599853515625,
+        493.67999267578125,
+        609.3099975585938
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "994e1fb852d413f9e87adec7ddfdce655817923ff59303d9dacd362b78d285de",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    28,
+    29,
+    30
+  ]
+}

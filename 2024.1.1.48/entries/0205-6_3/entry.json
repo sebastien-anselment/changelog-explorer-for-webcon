@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    171
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0205-6_3",
+  "title": "Fixed a bug that changed the formatting of numbers on the Y axis of a Chart type form field. This bug occurred after refreshing the form field.",
+  "plainTextOriginal": "• Fixed a bug that changed the formatting of numbers on the Y axis of a Chart type form field. This bug occurred after refreshing the form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "349d50e56e4efdfeada4ddb21edab45394760723059d050d309808672bf39e29",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    58
+  ]
+}

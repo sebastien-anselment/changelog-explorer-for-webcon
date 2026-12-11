@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.321",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    68
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0005-2_1",
+  "title": "Removed source map files from the production version of the web application. As a result, code published to production environments no longer includes additional maps that could…",
+  "plainTextOriginal": "• Removed source map files from the production version of the web application. As a result, code published to production environments no longer includes additional maps that could facilitate implementation analysis, improving application security and aligning with audit recommendations.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a0b57b67aacfecc6635f3e003d95281142d1ada8daa8082b7122371627324b9a",
+  "releaseDate": "2026-03-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/419?q=4d347fa",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

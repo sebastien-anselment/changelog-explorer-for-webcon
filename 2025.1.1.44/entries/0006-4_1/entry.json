@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0006-4_1",
+  "title": "When updating to Solr 9, if the option to skip the export of user activities was chosen, the installer will not attempt to export the user activities during future updates.…",
+  "plainTextOriginal": "• When updating to Solr 9, if the option to skip the export of user activities was chosen, the installer will not attempt to export the user activities during future updates. Skipping the export is noted in the AdminDBScriptInfos table.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "24b5d0028594db073525c84d107fd1aa1202b75e7a744c959a3793f010d4baf8",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=7a4ecc8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

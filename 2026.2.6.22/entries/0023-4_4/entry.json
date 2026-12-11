@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0023-4_4",
+  "title": "Fixed error handling when deleting a temporary directory after a file has been processed by HotFolder. A failure to delete the directory no longer causes a successfully processed…",
+  "plainTextOriginal": "• Fixed error handling when deleting a temporary directory after a file has been processed by HotFolder. A failure to delete the directory no longer causes a successfully processed file to be treated as unprocessed and processed again.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "186ac6de0f9d6cbd92fb37c8eaa724b2bcb7ca7d6f64b6a16c8b05f8b53a6ded",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=a263f0d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

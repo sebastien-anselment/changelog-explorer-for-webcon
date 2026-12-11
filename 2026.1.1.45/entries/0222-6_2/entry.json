@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 85,
+  "pages": [
+    248
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0222-6_2",
+  "title": "Fixed incorrect display of the search page when selecting a filter with a Global field. Previously, selecting such a filter would cause an error and the page would crash. Now…",
+  "plainTextOriginal": "• Fixed incorrect display of the search page when selecting a filter with a Global field. Previously, selecting such a filter would cause an error and the page would crash. Now, the page works correctly, and the selected filter is correctly reflected.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "695b94935c4206d41e4c8895d6b214dbae6923baddddd978ea2d201f35f1ffa5",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    51
+  ]
+}

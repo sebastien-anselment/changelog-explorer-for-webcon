@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.6",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    211
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0060-4_6",
+  "title": "Updated the message displayed when selecting the Single Solution license checkbox (in the Licensing section) in the configuration window of a process that contains more than two…",
+  "plainTextOriginal": "• Updated the message displayed when selecting the Single Solution license checkbox (in the Licensing section) in the configuration window of a process that contains more than two workflows. Currently, in such cases, the message states that the user cannot add more than two workflows to processes licensed under the Single Solution license.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "35f1c0cdd3b0b57e09cfe08b9b402537a766d58b8d86f485bf4d43fc71d9d259",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

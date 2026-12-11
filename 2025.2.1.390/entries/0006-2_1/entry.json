@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.390",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    28
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0006-2_1",
+  "title": "The following dependency has been added: - System.DirectoryServices in version 6.0.1, due to the vulnerability patch: - CVE-2021-24112, CWE-94…",
+  "plainTextOriginal": "• The following dependency has been added: - System.DirectoryServices in version 6.0.1, due to the vulnerability patch: - CVE-2021-24112, CWE-94 - https://security.snyk.io/vuln/SNYK-DOTNET- SYSTEMDRAWINGCOMMON-3063427.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b6c992c8d603f8216bed9931504987a78752d24c7dab528be618b754f79a7549",
+  "releaseDate": "2026-08-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/458?q=bf11fe1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

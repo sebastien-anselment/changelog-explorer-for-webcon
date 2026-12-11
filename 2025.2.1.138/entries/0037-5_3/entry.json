@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    143
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0037-5_3",
+  "title": "Fixed an issue that caused the error An item with the same key has already been added to appear when importing application packages via the import/export mechanism. The problem…",
+  "plainTextOriginal": "• Fixed an issue that caused the error An item with the same key has already been added to appear when importing application packages via the import/export mechanism. The problem occurred when only selected configuration elements were imported, leading to a database ID collision between imported and existing records during the cleanup of unused elements.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "31c7b34f18e08295bf08d8bc8cfbf005c08407b1b15f9f5bdbef5884ddc5f244",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=5f85ca5",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

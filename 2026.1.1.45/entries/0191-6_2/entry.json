@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 54,
+  "pages": [
+    245
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0191-6_2",
+  "title": "Fixed an issue where the Quick path icon was not displayed on the toolbar in the Report view to the right of the feature name.",
+  "plainTextOriginal": "• Fixed an issue where the Quick path icon was not displayed on the toolbar in the Report view to the right of the feature name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "61f99ddc7fe6388bff95d279fc3df5f2266a649e57c5937329d51f647695ff63",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

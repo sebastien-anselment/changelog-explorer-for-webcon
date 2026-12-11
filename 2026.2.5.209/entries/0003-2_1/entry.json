@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    17
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "The following components have been updated: - Microsoft.AspNetCore.OData to version 9.5.0, - Microsoft.OData.Core to version 8.4.0, - Microsoft.OData.Edm to version 8.4.0…",
+  "plainTextOriginal": "• The following components have been updated: - Microsoft.AspNetCore.OData to version 9.5.0, - Microsoft.OData.Core to version 8.4.0, - Microsoft.OData.Edm to version 8.4.0, - Microsoft.Spatial to version 8.4.0, - Microsoft.OData.ModelBuilder to version 2.0.0. due to the vulnerability patches: - CVE-2026-47303, CWE-302 - https://snyk.io/vuln/SNYK-DOTNET- MICROSOFTASPNETCOREAUTHENTICATIONNEGOTIATE-17979620, - CVE-2026-47300, CWE-863 - https://snyk.io/vuln/SNYK-DOTNET- MICROSOFTASPNETCOREAUTHENTICATIONNEGOTIATE-17979629, - CVE-2026-50506, CWE-770 - https://snyk.io/vuln/SNYK-DOTNET- MICROSOFTASPNETCOREODATA-19666383.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ae058aa9eac845abda8a03ee1ee3f61340a75f20722dc939c2dea969aeb40da6",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=4cce72a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

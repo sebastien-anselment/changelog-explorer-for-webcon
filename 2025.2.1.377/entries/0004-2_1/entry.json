@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.377",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    36
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "The immutable component has been updated to version 4.3.9 due to the vulnerability patches: - CVE-2026-59880, CWE-407 - https://security.snyk.io/vuln/SNYK-JS- IMMUTABLE-17900558…",
+  "plainTextOriginal": "• The immutable component has been updated to version 4.3.9 due to the vulnerability patches: - CVE-2026-59880, CWE-407 - https://security.snyk.io/vuln/SNYK-JS- IMMUTABLE-17900558 - CVE-2026-59879, CWE-190 - https://security.snyk.io/vuln/SNYK-JS- IMMUTABLE-17900573",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ca12de5b920c95c518071444bd075b3fdde24bac0292dea9097bc45a4e3ea405",
+  "releaseDate": "2026-07-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/449?q=135edb9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

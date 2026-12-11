@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    213
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0208-6_5",
+  "title": "Fixed a bug that occurred during the execution of the Add SP Privileges action for a specific object in the SharePoint environment. Currently, the URL address of a SharePoint…",
+  "plainTextOriginal": "• Fixed a bug that occurred during the execution of the Add SP Privileges action for a specific object in the SharePoint environment. Currently, the URL address of a SharePoint list can include both uppercase or lowercase characters.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3456d68188f2edef9e6a7719a64b690ff3eedee78f7db5a8695d3816a437386c",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}

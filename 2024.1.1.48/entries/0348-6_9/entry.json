@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.9",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    183
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0348-6_9",
+  "title": "Fixed a bug that occurred when scanning a QR code generated for the Start tile with a mobile device. Due to this bug, the form of the initiated instance did not include the…",
+  "plainTextOriginal": "• Fixed a bug that occurred when scanning a QR code generated for the Start tile with a mobile device. Due to this bug, the form of the initiated instance did not include the default values configured in the Start tile settings.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5fb79b2af0f940d3bdef7668466505e3a28cf9ed5ab0510eb78ae7990cfd36de",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    70
+  ]
+}

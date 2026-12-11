@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    130
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0035-6_2",
+  "title": "Fixed a bug in the Search everywhere field in SOLR-based reports. Entering a query with a wildcard character, such as \"*\" or \"?\", caused the query to be transformed incorrectly…",
+  "plainTextOriginal": "• Fixed a bug in the Search everywhere field in SOLR-based reports. Entering a query with a wildcard character, such as \"*\" or \"?\", caused the query to be transformed incorrectly, which resulted in different search results than in the main search engine and prevented SOLR syntax from being used correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "89bba927cbfabf72eb0df885c011fe1ab740293035ec20e3d04afcd41efd8221",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=3217f1b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

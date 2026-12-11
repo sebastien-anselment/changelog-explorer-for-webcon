@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 33,
+  "pages": [
+    101
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0180-6_2",
+  "title": "Fixed an issue causing the ellipsis character to be displayed unintentionally next to names in the Report tile, Description panel, and Navigation grid widgets embedded in a…",
+  "plainTextOriginal": "• Fixed an issue causing the ellipsis character to be displayed unintentionally next to names in the Report tile, Description panel, and Navigation grid widgets embedded in a Dashboard.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e126551f9c10b15472a4b4d1812b81f2e9e6df0212474ffbdd1b2e25e3541125",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    31
+  ]
+}

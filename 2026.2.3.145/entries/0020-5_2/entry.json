@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    54
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0020-5_2",
+  "title": "Fixed an issue with loading the application Navigation menu. As a result, the Navigation menu was not visible after the Portal page was loaded. The issue occurred in a specific…",
+  "plainTextOriginal": "• Fixed an issue with loading the application Navigation menu. As a result, the Navigation menu was not visible after the Portal page was loaded. The issue occurred in a specific scenario when the application configuration did not include the required My tasks or Analysis items. The missing items are now added automatically.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "731dfa1c548e35f27dd0e863f895cc7b2dbbba1cc145cafebf98e784ea03cdfb",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=7eb5240",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

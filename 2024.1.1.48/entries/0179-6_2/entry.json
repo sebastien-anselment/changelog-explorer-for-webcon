@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 62,
+  "pages": [
+    169
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0179-6_2",
+  "title": "Restored the correct behavior of the Search everywhere field in Portal, so that values entered in it are cleared after returning to the home page.",
+  "plainTextOriginal": "• Restored the correct behavior of the Search everywhere field in Portal, so that values entered in it are cleared after returning to the home page.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6ea33306d2ad6c4f373922342f5146c1808b1e1bb97e15fa11efb40a16c65329",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    56
+  ]
+}

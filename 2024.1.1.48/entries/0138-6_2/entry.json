@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 21,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0138-6_2",
+  "title": "Fixed a bug where a task was not correctly created for a Substitute if that task referred to an instance for which they already had a task assigned as a result of Task delegation…",
+  "plainTextOriginal": "• Fixed a bug where a task was not correctly created for a Substitute if that task referred to an instance for which they already had a task assigned as a result of Task delegation substitution.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a7b41537d45b376a787c34ca866a507a390014df28c42ad83f32b1845abb789d",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

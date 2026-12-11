@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    201
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0004-1_1",
+  "title": "WEBCON BPS was updated to a .NET 9 environment. The installer will check if .NET 9 and ASP.NET Core 9 Hosting bundle are installed in the system verification step.",
+  "plainTextOriginal": "• WEBCON BPS was updated to a .NET 9 environment. The installer will check if .NET 9 and ASP.NET Core 9 Hosting bundle are installed in the system verification step.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d2c63ca2b02cbfd6af089f3863b61d9b9e72977e3be38a55ac8f406a07452ca8",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

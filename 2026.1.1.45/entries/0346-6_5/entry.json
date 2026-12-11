@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 23,
+  "pages": [
+    260
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0346-6_5",
+  "title": "Fixed an issue, where the value in Choice field was not matched to the business entity defined in another form field, despite respective configuration. This problem occurred upon…",
+  "plainTextOriginal": "• Fixed an issue, where the value in Choice field was not matched to the business entity defined in another form field, despite respective configuration. This problem occurred upon starting a subworkflow instance via the Start workflow (SQL) action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b1fa4258593e971330f66b091b13aa517d959f31bc784b4bf3610295e985adaf",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    63
+  ]
+}

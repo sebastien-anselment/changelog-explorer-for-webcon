@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 33,
+  "pages": [
+    251
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0258-6_3",
+  "title": "Fixed the bug causing the form page to continuously load after selecting the next step transition path. This issue occurred when a Form rule checking data validity in a text form…",
+  "plainTextOriginal": "• Fixed the bug causing the form page to continuously load after selecting the next step transition path. This issue occurred when a Form rule checking data validity in a text form field was invoked after changing its value, and the user subsequently attempted to proceed along the path after correcting the data.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0c57792319428c5c9f14e41082cfc5bf9670bb54d0f13746589e313baa4d12f0",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    54
+  ]
+}

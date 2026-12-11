@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 45,
+  "pages": [
+    102
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0192-6_2",
+  "title": "Fixed an issue where newly created or modified dashboards were not included in Portal search results. After saving changes, the dashboard is now automatically added to the…",
+  "plainTextOriginal": "• Fixed an issue where newly created or modified dashboards were not included in Portal search results. After saving changes, the dashboard is now automatically added to the navigation reindexing queue, so it can be found without the need to run reindexing manually.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cc283dde603d3427b760479dc5d9d1a2f3efe5054f32262682f99c7f15b6ff96",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    32
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.6",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    279
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0041-4_6",
+  "title": "The Abbreviation option has been removed from the application configuration window in Designer Studio. This parameter is no longer available in the system or displayed on the…",
+  "plainTextOriginal": "• The Abbreviation option has been removed from the application configuration window in Designer Studio. This parameter is no longer available in the system or displayed on the application page, reports or dashboards.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "eae20e68cd6f33627bd274aaa7ad580f2b15adcefe725cb06b13b31ad48723c9",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

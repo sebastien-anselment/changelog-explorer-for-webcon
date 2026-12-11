@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "3.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    18
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0008-3_2",
+  "title": "Optimized the number of logs written at the Warning level. The log concerning a database context mismatch is now written at the Information level.",
+  "plainTextOriginal": "• Optimized the number of logs written at the Warning level. The log concerning a database context mismatch is now written at the Information level.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6eda134f7f4abd20abef73d71ef730e96a289d622e2a8e0fbc9ff27f563fdc30",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=4cce72a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

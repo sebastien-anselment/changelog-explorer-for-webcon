@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    309
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0157-6_4",
+  "title": "The FILE NAME function in Business rules has been improved to return the current name of the attachment rather than its original name. Similarly, the Convert Word to PDF action…",
+  "plainTextOriginal": "• The FILE NAME function in Business rules has been improved to return the current name of the attachment rather than its original name. Similarly, the Convert Word to PDF action and actions from the OneDrive group will use the current name of an attachment rather than its original name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9326714b9031627f9e907d9d8418cf90b9b08eb8edbe495ef895f724eac6c499",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    44
+  ]
+}

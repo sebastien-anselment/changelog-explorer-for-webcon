@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 77,
+  "pages": [
+    247
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0214-6_2",
+  "title": "Fixed incorrect calendar agenda view date and time display. Full-day events now show date ranges, and times are displayed as tooltips when hovering over the date. Single-day…",
+  "plainTextOriginal": "• Fixed incorrect calendar agenda view date and time display. Full-day events now show date ranges, and times are displayed as tooltips when hovering over the date. Single-day events remain in the previous format. These changes apply only to the agenda view, due to space limitations.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c66d212d7fdb5f7de84385cc69eee0510c656f24092aaa9c739d59250edf276b",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}

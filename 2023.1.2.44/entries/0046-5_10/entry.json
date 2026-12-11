@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.10",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    216
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.10",
+  "entryKey": "0046-5_10",
+  "title": "Added the option to perform a \"healthcheck\" for the SQL Server connection by including a \"/health\" suffix in the URL. The connection to the Configuration database will be checked.",
+  "plainTextOriginal": "• Added the option to perform a \"healthcheck\" for the SQL Server connection by including a \"/health\" suffix in the URL. The connection to the Configuration database will be checked.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c3fe810e56725af4c9e8ce1826152e1e0051ac68f024feffb1787d5fd8306680",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

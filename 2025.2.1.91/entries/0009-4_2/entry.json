@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    150
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0009-4_2",
+  "title": "Improved Tab display behavior within the Tab panel. Tabs are now always displayed horizontally, regardless of window resolution. Users can access hidden tabs by horizontally…",
+  "plainTextOriginal": "• Improved Tab display behavior within the Tab panel. Tabs are now always displayed horizontally, regardless of window resolution. Users can access hidden tabs by horizontally scrolling them or clicking the ellipsis button on the right side of the tab panel. Additionally, long tab names now wrap to a new line, and are not truncated.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0daf559798043e1eb1c623ff079ece051df5147039fdc808f194d1e570842192",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

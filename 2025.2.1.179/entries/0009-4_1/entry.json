@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    129
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0009-4_1",
+  "title": "Added support for logging in to Designer Studio in environments where the Portal is published via Azure AD Application Proxy with pre-authentication enabled. Login works for…",
+  "plainTextOriginal": "• Added support for logging in to Designer Studio in environments where the Portal is published via Azure AD Application Proxy with pre-authentication enabled. Login works for Studio installed through the installer and when logging in via WebView2.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "62eb16493985538cca8498ac5ee54e8f8dd4776e871f1795dc47da1e65b4e3bc",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=92af1e9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

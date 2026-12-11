@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 34,
+  "pages": [
+    101
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0181-6_2",
+  "title": "Fixed an issue with the display of dialog windows. Due to this bug, the dialog windows were stretched to the full width of the screen and the last word was wraped onto a new line.",
+  "plainTextOriginal": "• Fixed an issue with the display of dialog windows. Due to this bug, the dialog windows were stretched to the full width of the screen and the last word was wraped onto a new line.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5c5c8885c7ad12fc7738538b6b8805425f8cbb3f9bec714f343f31d0007e047a",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    31
+  ]
+}

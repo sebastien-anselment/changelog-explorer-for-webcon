@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 44,
+  "pages": [
+    168
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0161-6_2",
+  "title": "When attempting to access the Admin panel in a WEBCONAPPS SaaS environment, an administrator without the required licenses will be redirected to the relevant Portal page.",
+  "plainTextOriginal": "• When attempting to access the Admin panel in a WEBCONAPPS SaaS environment, an administrator without the required licenses will be redirected to the relevant Portal page.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "683ac8359d82e57ce28d116fa1bca789fbf21d3967376578a516ac38f2827a68",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

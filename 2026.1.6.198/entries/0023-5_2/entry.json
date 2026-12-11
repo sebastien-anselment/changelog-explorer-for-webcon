@@ -1,0 +1,42 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    128,
+    129
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0023-5_2",
+  "title": "In the Application configuration, it is now possible to run MCP Servers (Model Context Protocol) in two modes: General and Application-specific.",
+  "plainTextOriginal": "• In the Application configuration, it is now possible to run MCP Servers (Model Context Protocol) in two modes: General and Application-specific.\nThrough the general server, a set of seven pre-defined tools allows, among others, retrieving user tasks, reading workflow element data, or accessing attachments. For the Application-specific server, tools are based directly on configured API definitions within a given process. Through this, existing business logic can be used as operations available for external AI clients without the need to create additional endpoints. Generated automatically based on active API definitions, MCP tools map their input and output schema. The functionality supports OAuth2 authentication, and all operations are performed in the context of the current user, maintaining their permissions. Each MCP server provides documentation in OpenAPI format, facilitating easy integration with external tools through the creation of connectors. As a result, the solution forms an additional integration layer, extending the possibilities of using\nconfigured API definitions in AI scenarios. The functionality is available as a configuration option and requires activation by the administrator.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 128,
+      "bbox": [
+        131.25,
+        328.21502685546875,
+        514.5,
+        504.46502685546875
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b388e0c4ff6121079a5b9bd2b1ed9e4fbfba485616cebbce86697b6831bc8d30",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=3217f1b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9,
+    10
+  ]
+}

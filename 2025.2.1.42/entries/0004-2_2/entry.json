@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.42",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "2.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    163
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0004-2_2",
+  "title": "Fixed a bug that caused the message \"Not found\" to be displayed after expanding the value filter from the column context menu on the Report attribute.",
+  "plainTextOriginal": "• Fixed a bug that caused the message \"Not found\" to be displayed after expanding the value filter from the column context menu on the Report attribute.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bafa44939af7b0aa9c3fdc682944a97c56ed66aa4e0affd61636c4522ca190f7",
+  "releaseDate": "2025-05-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/331?q=d4faaab",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

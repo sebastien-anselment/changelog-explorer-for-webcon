@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 23,
+  "pages": [
+    311
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0175-6_4",
+  "title": "Improved the display of the ToDo List window. After the change, the window is always displayed in the upper left corner of the screen where the cursor is currently positioned.",
+  "plainTextOriginal": "• Improved the display of the ToDo List window. After the change, the window is always displayed in the upper left corner of the screen where the cursor is currently positioned.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "10680856c74e459b1364a609d646da0cb46d74001f2a8970cb42d3fa9e88025b",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

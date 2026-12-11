@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    6
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0005-2_2",
+  "title": "The following components have been updated: - minimatch to version 11.0.4, - glob to version 14.0.3, - joi to version 17.13.9, due to the vulnerability patches…",
+  "plainTextOriginal": "• The following components have been updated: - minimatch to version 11.0.4, - glob to version 14.0.3, - joi to version 17.13.9, due to the vulnerability patches: - CVE-2026-118764, CWE-405 - https://security.snyk.io/vuln/SNYK-JS- MINIMATCH-22111072, - CVE-2026-118772, CWE-1333 - https://security.snyk.io/vuln/SNYK-JS-JOI- 22114209.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e3add41b696d9eecb9e06355ab1b673f4385b7beccaf7f8794de701761e24a7c",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

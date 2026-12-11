@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.3",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    84
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0075-4_3",
+  "title": "Optimized data retrieval for the Vacation schedule. The change reduces the number of redundant queries and improves view loading times, especially in environments with a large or…",
+  "plainTextOriginal": "• Optimized data retrieval for the Vacation schedule. The change reduces the number of redundant queries and improves view loading times, especially in environments with a large or deeply nested organizational structure. The behavior of the Vacation schedule remains unchanged.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c7af94d1dbc33636b9328844a603c9f7a146131c16f60aed83b0f6c29d0f0120",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

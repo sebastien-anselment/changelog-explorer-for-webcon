@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 71,
+  "pages": [
+    247
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0208-6_2",
+  "title": "Fixed a bug that occurred when attempting to save the changes history for the Item list form field. The issue appeared when the user’s Portal language was set to Swedish.",
+  "plainTextOriginal": "• Fixed a bug that occurred when attempting to save the changes history for the Item list form field. The issue appeared when the user’s Portal language was set to Swedish.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "eaff99fddbf545bcefd477474f75440fd300a99adfc95b0c6309076b5d834c36",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}

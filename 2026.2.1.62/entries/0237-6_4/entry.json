@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 16,
+  "pages": [
+    106
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0237-6_4",
+  "title": "Fixed an error that caused an incorrect first execution time of a Timer to be displayed in its configuration testing window.",
+  "plainTextOriginal": "• Fixed an error that caused an incorrect first execution time of a Timer to be displayed in its configuration testing window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "086fa4de37955a81b1e280bf8ae705b9d54c0a64b3ca0fd4a35a0f4849401f2b",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    36
+  ]
+}

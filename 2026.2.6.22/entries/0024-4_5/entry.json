@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0024-4_5",
+  "title": "Fixed an issue causing data from form fields not to be displayed in documents generated from a Word template when the field GUID contained uppercase letters.",
+  "plainTextOriginal": "• Fixed an issue causing data from form fields not to be displayed in documents generated from a Word template when the field GUID contained uppercase letters.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "07ece3b99ef493eeba0179643c64a0904fb117f3c535646d957ad79b367b5abc",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=a263f0d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

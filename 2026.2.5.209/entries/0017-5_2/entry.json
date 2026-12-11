@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    20
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0017-5_2",
+  "title": "Fixed an error in reports where a Calculated column formula referenced an Item list column, but none of the columns in that list were set as visible. The issue affected both…",
+  "plainTextOriginal": "• Fixed an error in reports where a Calculated column formula referenced an Item list column, but none of the columns in that list were set as visible. The issue affected both standard reports and chart reports and could, for example, cause the invalid column name message to be displayed when entering chart details.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8b710a28c4535384d0ebe86212314c6394aff76e01870db1e43efdeb3215d8ce",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=4cce72a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

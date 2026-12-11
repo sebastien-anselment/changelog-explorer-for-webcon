@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.14",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    237
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.14",
+  "entryKey": "0111-5_14",
+  "title": "Improved ProcessBuilder architecture, now acting as an AI Agent, selecting specialized tools (DesignWorkflowTool, DesignDataModelTool) for task execution. Introduced two…",
+  "plainTextOriginal": "• Improved ProcessBuilder architecture, now acting as an AI Agent, selecting specialized tools (DesignWorkflowTool, DesignDataModelTool) for task execution. Introduced two operation modes: General, for creative solutions, and Specific, for precise operations. Enhanced tool specialization, thereby improving the accuracy of generated commands.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a34fdf4f1036993a7eeb42c2059d565b9b8870c8eb119ea33dc46d0c74c8b2f0",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

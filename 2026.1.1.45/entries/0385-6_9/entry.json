@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.9",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0385-6_9",
+  "title": "Fixed navigation \"Floating Button\" behavior, the button dropped in a disallowed area should snap into the closest allowable zone.",
+  "plainTextOriginal": "• Fixed navigation \"Floating Button\" behavior, the button dropped in a disallowed area should snap into the closest allowable zone.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2433254d1408f45fdad52c77fb8fd21e0cf65902ff5a9904a1a780d70e820674",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    67
+  ]
+}

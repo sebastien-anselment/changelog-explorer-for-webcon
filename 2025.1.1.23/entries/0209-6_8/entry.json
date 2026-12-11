@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "6.8",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    314
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0209-6_8",
+  "title": "Fixed a bug that caused the Word Modern add-in to hang. The bug occurred when the user first entered a correct ID and then an incorrect instance number. When attempting to search…",
+  "plainTextOriginal": "• Fixed a bug that caused the Word Modern add-in to hang. The bug occurred when the user first entered a correct ID and then an incorrect instance number. When attempting to search for an instance using the correct ID afterward, the add- in would hang.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cb13bb5ec016968f17fd9424adaf4aa91b6df2da4923a00d7ee054ac83963993",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

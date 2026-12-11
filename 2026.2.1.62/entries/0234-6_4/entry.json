@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    105
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0234-6_4",
+  "title": "Fixed an issue with character encoding in editors such as the URL editor, which support the tag encoding feature. Due to the bug, for values originating from Rule editor…",
+  "plainTextOriginal": "• Fixed an issue with character encoding in editors such as the URL editor, which support the tag encoding feature. Due to the bug, for values originating from Rule editor variables, all characters other than “{” were encoded. After the fix, this character is also encoded.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f15eba5c926c9931f92515d83214237a7522a4444c17836dc8b7bcd57bdd4b2a",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35
+  ]
+}

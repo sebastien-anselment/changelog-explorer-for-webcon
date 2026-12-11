@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    33
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0015-5_2",
+  "title": "Added the ability to review tasks performed by AI Agents in the instance History. For each task, its date and information indicating whether it was completed successfully or…",
+  "plainTextOriginal": "• Added the ability to review tasks performed by AI Agents in the instance History. For each task, its date and information indicating whether it was completed successfully or ended with an error are displayed. If an Agent performed more than one task at a given step, each task is displayed separately.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7bbbfb725fff9c3381b4b5ed940da08bf63e779fa4459252ac6062180cc47922",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=fd0405a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

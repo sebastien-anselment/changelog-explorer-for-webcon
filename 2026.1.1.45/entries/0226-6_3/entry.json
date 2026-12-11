@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    249
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0226-6_3",
+  "title": "Changed the behavior where, if the user did not have a manager, the form field returned the value {USERMANAGERFULL} instead of an empty string.",
+  "plainTextOriginal": "• Changed the behavior where, if the user did not have a manager, the form field returned the value {USERMANAGERFULL} instead of an empty string.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bcc543a9bc49eee72089dac4f7647d6c4d65e3667631c54b06cd39cbf3a04af1",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    52
+  ]
+}

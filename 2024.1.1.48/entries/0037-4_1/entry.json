@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Important information",
+  "section": "4.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    126
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0037-4_1",
+  "title": "From now on, the Public Access functionality will be licensed under the Single-Use Access License. Before executing the Share workflow instance and Share task actions as well as…",
+  "plainTextOriginal": "• From now on, the Public Access functionality will be licensed under the Single-Use Access License. Before executing the Share workflow instance and Share task actions as well as before manually sharing the instance from the form level, the availability of credits in the pool of credits purchased under the Single-Use Access License will be checked. Performing an operation on a workflow instance by an external user (e.g. saving, adding an attachment) will involve the consumption of one credit from the pool of credits. For perpetual licensing environments, the use of Public access functionality will not be possible.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d747a3eb74682f7b723d288d06ca2234217426b94902e86fe1c7ee3e5a4c4731",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

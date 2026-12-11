@@ -1,0 +1,31 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Add-In",
+  "section": "5.20",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    199,
+    200
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.20",
+  "entryKey": "0064-5_20",
+  "title": "For the Choice list form field, the Word add-in functionality has been extended to include the ability to use variables that return the name of the selected answer with",
+  "plainTextOriginal": "• For the Choice list form field, the Word add-in functionality has been extended to include the ability to use variables that return the name of the selected answer with\ntranslation included. Previously, this option was not available for the Choice list form field, which resulted in inserting raw values instead of translated names.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6c0828a17b447d51a22672d7e9d85787da967e8c373eaa44555f05eaefaf0f75",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    36,
+    37
+  ]
+}

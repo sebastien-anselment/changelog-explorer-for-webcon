@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.99",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    185
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0023-4_2",
+  "title": "Fixed a bug that caused form fields related to a Choice field (in Autocomplete mode) to be automatically populated with incorrect values from the Data source. This was the case…",
+  "plainTextOriginal": "• Fixed a bug that caused form fields related to a Choice field (in Autocomplete mode) to be automatically populated with incorrect values from the Data source. This was the case despite setting Allow adding values not in data source for the Choice field and attempting to populate it with new values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d8e6e2eb1db822bdd9a7c2f2e77344fe5f9c94f1f56238f18645c0b05fe3bd76",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/215?q=4a8ab29",
+  "changelogUrlType": "original"
+}

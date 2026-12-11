@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.152",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    227
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0042-4_4",
+  "title": "Fixed a bug that caused the exported application to contain BPS groups originating from processes not included in the export configuration (unchecked in the Related elements step).",
+  "plainTextOriginal": "• Fixed a bug that caused the exported application to contain BPS groups originating from processes not included in the export configuration (unchecked in the Related elements step).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f0846df099a06bcd32bce3cffad97a5292bbb589ab0c31c2a71562ea7404f677",
+  "releaseDate": "2025-04-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/325?q=96d0389",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    226
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0153-6_4",
+  "title": "Fixed a bug in which the system did not block access to the process instances in Portal after disabling the Allow to work on behalf of another user option in Designer Studio for…",
+  "plainTextOriginal": "• Fixed a bug in which the system did not block access to the process instances in Portal after disabling the Allow to work on behalf of another user option in Designer Studio for the process in question.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e1da0e231597614f40461b4a8c5a0293fd39dbb267bfd3ca6b58432ea0a17edd",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

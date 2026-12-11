@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    122
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0017-2_2",
+  "title": "Changed the algorithms used to hash Secrets for API applications. Previously generated Secrets will continue to use the previous algorithms, but it is recommended to generate new…",
+  "plainTextOriginal": "• Changed the algorithms used to hash Secrets for API applications. Previously generated Secrets will continue to use the previous algorithms, but it is recommended to generate new Secrets to increase security.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "69a9d2e1e4f68b0e1edd3a22ffa8103962d984078a033ade758aef3b4e86085a",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

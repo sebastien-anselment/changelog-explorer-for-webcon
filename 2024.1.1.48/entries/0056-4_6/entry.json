@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "4.6",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    129
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0056-4_6",
+  "title": "The description \"Additional information\" in the header of the email notification sent by the Add a substitution action has been replaced with \"Delegated task description\".",
+  "plainTextOriginal": "• The description \"Additional information\" in the header of the email notification sent by the Add a substitution action has been replaced with \"Delegated task description\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1f0c5367dbb321899ae7e8d2a43f51ec3a051b52f3b7d94460b1f4d14dc116d0",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

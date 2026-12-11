@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 16,
+  "pages": [
+    217
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0261-6_9",
+  "title": "Improved handling of throttling of sending administrative notifications by WEBCON WorkFlow Service. A default limit of one email per minute within a given notification category…",
+  "plainTextOriginal": "• Improved handling of throttling of sending administrative notifications by WEBCON WorkFlow Service. A default limit of one email per minute within a given notification category has been introduced. The limit applies per service instance.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "511c071f53c4b7a743edc9da2cdce36ed9dcd3d620f6bc48e3a8bb57c6f34bc2",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    54
+  ]
+}

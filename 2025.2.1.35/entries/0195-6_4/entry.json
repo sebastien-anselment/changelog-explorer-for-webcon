@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 33,
+  "pages": [
+    211
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0195-6_4",
+  "title": "Improved handling of the exception that occurs when the import history saving operation exceeds the time limit. The fix also corrected the error message displayed in this…",
+  "plainTextOriginal": "• Improved handling of the exception that occurs when the import history saving operation exceeds the time limit. The fix also corrected the error message displayed in this situation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0f6e6e81d38f8ca848c4c0d6c531c38aaeeaf1ad0547384291041a8681d732ca",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

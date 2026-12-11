@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    24
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0097-6_7",
+  "title": "Fixed an issue where system columns, such as WF_ID, STP_ID i DEF_ID, were missing from the WEBCON data source test results. These columns are now correctly displayed in the test…",
+  "plainTextOriginal": "• Fixed an issue where system columns, such as WF_ID, STP_ID i DEF_ID, were missing from the WEBCON data source test results. These columns are now correctly displayed in the test results.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d96ce36be9a39a5ca64b2bc806623c51b1ab9831f83029fb01449760c8b939ed",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    24
+  ]
+}

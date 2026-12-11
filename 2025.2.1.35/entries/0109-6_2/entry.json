@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 35,
+  "pages": [
+    204
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0109-6_2",
+  "title": "Fixed a bug that occurred when searching within a SearchIndex report containing the Attachments system column in an en-GB application. In such cases, users can now search for…",
+  "plainTextOriginal": "• Fixed a bug that occurred when searching within a SearchIndex report containing the Attachments system column in an en-GB application. In such cases, users can now search for attachments in Portal by typing the text they contain.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f713ead9c2c92bfdfa52394575099147e31fb468e20f643a06058f6e977362d4",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

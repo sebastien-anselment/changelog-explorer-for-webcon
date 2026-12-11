@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    23
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0081-6_2",
+  "title": "Fixed an issue where importing applications with processes linked to other applications could, in certain scenarios, cause the My Tasks and Analysis items to disappear, resulting…",
+  "plainTextOriginal": "• Fixed an issue where importing applications with processes linked to other applications could, in certain scenarios, cause the My Tasks and Analysis items to disappear, resulting in navigation menu errors.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "171c55b9610ba46cc3f49edc042cb3206094a976d64595ea1f29e9f4f4bda285",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    23
+  ]
+}

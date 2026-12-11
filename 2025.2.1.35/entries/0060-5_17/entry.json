@@ -1,0 +1,40 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.17",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    198
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.17",
+  "entryKey": "0060-5_17",
+  "title": "In the Description Panel application dashboard widget, the ability to change the order of buttons using the mouse (drag & drop function) has been added.",
+  "plainTextOriginal": "• In the Description Panel application dashboard widget, the ability to change the order of buttons using the mouse (drag & drop function) has been added.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 198,
+      "bbox": [
+        131.25,
+        631.135986328125,
+        379.5,
+        713.635986328125
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7746652eede69385f0ceb68228452a99f2fde903c2bb17831d1d19a2e70cc0e1",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35
+  ]
+}

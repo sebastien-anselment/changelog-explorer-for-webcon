@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    112
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0043-6_5",
+  "title": "Improved the performance of the Add a text layer action by modifying the default parameters for creating a text layer engine and aligning them with ABBYY documentation.",
+  "plainTextOriginal": "• Improved the performance of the Add a text layer action by modifying the default parameters for creating a text layer engine and aligning them with ABBYY documentation.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "db3ae7bf46d758a1a0802c476703613ee7764230f5611162c5d2ec9dff795ce5",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 21,
+  "pages": [
+    242
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0158-6_2",
+  "title": "Fixed the behavior of the Absence chart based on a custom organizational structure. Users outside this structure who have the appropriate permissions can view absence data in the…",
+  "plainTextOriginal": "• Fixed the behavior of the Absence chart based on a custom organizational structure. Users outside this structure who have the appropriate permissions can view absence data in the chart in the Report. Visibility now depends solely on permissions, not on membership in the structure.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "aa255265ccd597069e769e285a2c3b98ffb78d80ade50759e84ed070a2de4a7d",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    45
+  ]
+}

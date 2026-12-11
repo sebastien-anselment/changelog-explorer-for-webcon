@@ -1,0 +1,40 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Editing the position of paths in Workflow designer",
+  "section": "5.13",
+  "sectionTitle": "Editing the position of paths in Workflow designer",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    193
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.13",
+  "entryKey": "0054-5_13",
+  "title": "The ability to manually adjust the position of paths in the Workflow designer in WEBCON BPS Designer Studio and WEBCON BPS Designer Desk, as well as on the Process design and…",
+  "plainTextOriginal": "The ability to manually adjust the position of paths in the Workflow designer in WEBCON BPS Designer Studio and WEBCON BPS Designer Desk, as well as on the Process design and Heatmap pages in WEBCON BPS Portal has been introduced.\nThese modifications allow users to change the position of a path that, e.g. overlaps another path, improving the overall readability of the workflow diagram. For this purpose, special editing points have been added in the middle of each path section. Clicking on a larger point and dragging it in the desired direction causes a corresponding change in the position of the associated path section, always keeping the section aligned with the Grid. Clicking on a smaller point, on the other hand, creates an additional path breaking point. A double left click on a larger point is equivalent to restoring the previous state of the corresponding path segment. Note that editing points are only available for sections of path that are at least three grids long.\nChanges have also been made to the size and placement of ports on step blocks. In addition, it is now possible to route the path so that it is above adjacent steps when edited and below them when already drawn. If a loop is detected, the entire path is automatically redrawn.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 193,
+      "bbox": [
+        197.3249969482422,
+        476.4010009765625,
+        443.32501220703125,
+        664.5438232421875
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "86b5ba5c2b7ba00abb3be03b2baec637313dba4476d617e2c933692bca8e634d",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    30
+  ]
+}

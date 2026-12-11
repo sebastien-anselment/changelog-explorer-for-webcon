@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "4.4",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    19
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0014-4_4",
+  "title": "Added a new JS API function, InvokeBusinessRule(ruleId, params), which allows a business rule to be executed from the form's JavaScript code and returns its result. Rule…",
+  "plainTextOriginal": "• Added a new JS API function, InvokeBusinessRule(ruleId, params), which allows a business rule to be executed from the form's JavaScript code and returns its result. Rule parameters can be passed as an object in which they are identified by their IDs.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2e663176c7bae05813b8a7c1102a4e952285b6968a1e35893659fb51e8495e19",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=4cce72a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

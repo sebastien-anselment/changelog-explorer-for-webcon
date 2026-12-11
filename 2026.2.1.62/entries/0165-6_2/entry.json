@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    99
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0165-6_2",
+  "title": "Fixed an issue where the system dashboard was not imported during Portal batch import when using the option to import only selected application instances.",
+  "plainTextOriginal": "• Fixed an issue where the system dashboard was not imported during Portal batch import when using the option to import only selected application instances.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fdb7436033c18262d619170073a2b661fc4fc2f7558a5995bb6576524d082c78",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    29
+  ]
+}

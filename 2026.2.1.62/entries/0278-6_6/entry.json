@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    109
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0278-6_6",
+  "title": "Fixed the behavior of the form rule SET CELL FONT DECORATION (BOLD) triggered on value change in the Item list form field.",
+  "plainTextOriginal": "• Fixed the behavior of the form rule SET CELL FONT DECORATION (BOLD) triggered on value change in the Item list form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f84134fa29d2856b6610a1669669555b4e3190babfc3db2f723112e44496926c",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    39
+  ]
+}

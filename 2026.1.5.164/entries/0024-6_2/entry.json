@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.5.164",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    150
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0024-6_2",
+  "title": "Fixed the display of Designer Desk privileges in the Portal Admin panel when unchecking the Premium CAL license in the sidebar, eliminating cases where inactive items remained…",
+  "plainTextOriginal": "• Fixed the display of Designer Desk privileges in the Portal Admin panel when unchecking the Premium CAL license in the sidebar, eliminating cases where inactive items remained visually selected.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8e33916ba1cc1e556538c496b79abbbbf1e9b5d858dc43b10ef7405cdcffb8ab",
+  "releaseDate": "2026-03-12",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/415?q=2449282",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

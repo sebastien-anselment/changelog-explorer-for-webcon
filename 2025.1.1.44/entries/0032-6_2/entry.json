@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    261
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0032-6_2",
+  "title": "Fixed a bug that prevented editing a report view with misconfigured row coloring. The error was also present in WEBCON BPS Designer Studio.",
+  "plainTextOriginal": "• Fixed a bug that prevented editing a report view with misconfigured row coloring. The error was also present in WEBCON BPS Designer Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a6350c737d90b67c204d99e82847514e1a2631950a5ec9e6c49bf8191a42ec64",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=7a4ecc8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

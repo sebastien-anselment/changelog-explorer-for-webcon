@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    29
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0005-2_1",
+  "title": "The following components have been updated: - moment to version 2.31.0, - fast-uri to version 3.1.8, due to the vulnerability patch: - CVE-2026-17495, CWE-27…",
+  "plainTextOriginal": "• The following components have been updated: - moment to version 2.31.0, - fast-uri to version 3.1.8, due to the vulnerability patch: - CVE-2026-17495, CWE-27 - https://security.snyk.io/vuln/SNYK-JS-MOMENT- 19821607, - CVE-2026-86472, CWE-178 - https://security.snyk.io/vuln/SNYK-JS-FASTURI- 19846649.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "456e018aa40b7293ded4e83ca849843cfea2b6fa666faf4bdd97541924de835a",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=fd0405a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

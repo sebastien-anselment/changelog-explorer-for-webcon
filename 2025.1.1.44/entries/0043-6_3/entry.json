@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    262
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0043-6_3",
+  "title": "Fixed an issue that caused only one of many selected attachments to be added to a workflow instance. The error occurred if the workflow instance already had an attachment with…",
+  "plainTextOriginal": "• Fixed an issue that caused only one of many selected attachments to be added to a workflow instance. The error occurred if the workflow instance already had an attachment with the same name as one of the files to be added.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bff875310f836c1f57d66c03797cc2aa0c15e524435ab2f8f3c0fad5add20731",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=7a4ecc8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

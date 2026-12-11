@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    157
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0064-6_5",
+  "title": "Fixed an error that occurred when closing the filter editor in the configuration of the For each operator in automations. After the fix, closing an empty filter editor no longer…",
+  "plainTextOriginal": "• Fixed an error that occurred when closing the filter editor in the configuration of the For each operator in automations. After the fix, closing an empty filter editor no longer causes a NullReferenceException.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "49f7259021c8855a191550cd17f137fd4cb92da070462c15d1fcf341e36de9d0",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Connection to MSSQL database via Microsoft Entra ID",
+  "section": "5.10",
+  "sectionTitle": "Connection to MSSQL database via Microsoft Entra ID",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    149,
+    150
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.10",
+  "entryKey": "0074-5_10",
+  "title": "The feature to connect to an MSSQL database through Microsoft Entra ID has been introduced. This enables Microsoft service users to authenticate with credentials appropriate for…",
+  "plainTextOriginal": "The feature to connect to an MSSQL database through Microsoft Entra ID has been introduced. This enables Microsoft service users to authenticate with credentials appropriate for their database.\nA new Authentication parameter has been added in the MSSQL database connection configuration window, offering five options to choose from:\n− Active Directory Password – Microsoft Entra authentication with a username and password,\n− Active Directory Integrated – Microsoft Entra authentication using Integrated Windows Authentication (IWA),\n− Active Directory Service Principal – Microsoft Entra authentication with a Client ID and Client secret,\n− Active Directory Managed Identity – Microsoft Entra authentication using system-assigned or user-assigned managed identity,\n− Active Directory Default – Microsoft Entra authentication using non- password and non-interactive mechanisms, including managed identities, Visual Studio Code, Visual Studio, Azure Command-Line Interface (CLI), etc.\nIn addition, the option Trust server certificate has been added to the connection configuration window. When checked, communication between SQL Server and WEBCON BPS will be encrypted without certificate validation.\nThe above authentication methods are also available in the installer, REST API endpoints, and the WEBCON BPS System Administrators tool.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 150,
+      "bbox": [
+        155.6999969482422,
+        327.8899841308594,
+        520.9000244140625,
+        622.239990234375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "77aac8ba3865b5b0643b2a1de6cd5ff662eb8801a375e90a5ee2aac9a0cbc13f",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    36,
+    37
+  ]
+}

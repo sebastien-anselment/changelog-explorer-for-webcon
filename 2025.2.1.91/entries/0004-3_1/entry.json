@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Important information",
+  "section": "3.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    149
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0004-3_1",
+  "title": "Changes introduced in this version will break the compatibility of the Export-Import mechanism. Exported process packages created in versions 2025.2.1.42 and older cannot be…",
+  "plainTextOriginal": "• Changes introduced in this version will break the compatibility of the Export-Import mechanism. Exported process packages created in versions 2025.2.1.42 and older cannot be imported to the newest system version. In order for an import to be possible, update the environment to the newest version and export the processes again.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2185879315aed545f5f3ddb3207cc4bf507bcc1f9bafa3a4604ccdb136f2d6fe",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

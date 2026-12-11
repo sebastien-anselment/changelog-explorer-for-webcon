@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    67
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0014-5_1",
+  "title": "Removed the mechanism for automatically sending administrative logs from the user’s browser. Instead, it is now possible to copy error details and provide them for analysis.",
+  "plainTextOriginal": "• Removed the mechanism for automatically sending administrative logs from the user’s browser. Instead, it is now possible to copy error details and provide them for analysis.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "829039cfe125e363148f68f5c6f1711044a2c1666bf020e71d196a192c3a74d5",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=dfa2969",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

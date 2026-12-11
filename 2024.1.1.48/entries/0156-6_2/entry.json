@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 39,
+  "pages": [
+    167
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0156-6_2",
+  "title": "Validation has been added to the form to prevent the saving of invalid URLs. In addition, changes have been made to ensure that existing invalid URLs are displayed correctly on…",
+  "plainTextOriginal": "• Validation has been added to the form to prevent the saving of invalid URLs. In addition, changes have been made to ensure that existing invalid URLs are displayed correctly on forms and reports, and do not cause Portal errors.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a4f8359aa5536c8c36205f03690b2cde12f008375351e657cb40e84eb685c27f",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    54
+  ]
+}

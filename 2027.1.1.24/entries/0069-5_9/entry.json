@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "5.9",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    21
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0069-5_9",
+  "title": "Added the Move to Designer Studio (web interface) button to the application configuration tab in Legacy Designer Studio, allowing users to launch the application migration wizard…",
+  "plainTextOriginal": "• Added the Move to Designer Studio (web interface) button to the application configuration tab in Legacy Designer Studio, allowing users to launch the application migration wizard for the new Designer Studio. The wizard verifies whether the application and all its processes can be migrated and identifies any issues that prevent migration. Once the migration is complete, the application can only be edited in the new Designer Studio. The operation is irreversible.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0b6efd1659787ebc9f0c6f7188135573ac655ad252c2e3358c1ca75fc2c4f4ab",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    21
+  ]
+}

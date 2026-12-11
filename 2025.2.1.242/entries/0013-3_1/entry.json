@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.242",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    108
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0013-3_1",
+  "title": "Fixed bug which occurred when launching the full-screen mode for the Vacation schedule Widget embedded on the Dashboard.",
+  "plainTextOriginal": "• Fixed bug which occurred when launching the full-screen mode for the Vacation schedule Widget embedded on the Dashboard.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "af0f58fa92e3cf91c0137b43d48eecd2213f63b9942eca87856c32702ba851fd",
+  "releaseDate": "2025-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/348?q=8526cfd",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

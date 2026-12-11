@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 29,
+  "pages": [
+    243
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0166-6_2",
+  "title": "Fixed a bug causing incorrect display of previous form versions. The bug resulted in displaying form fields visible in the current step, instead of the fields configured as…",
+  "plainTextOriginal": "• Fixed a bug causing incorrect display of previous form versions. The bug resulted in displaying form fields visible in the current step, instead of the fields configured as visible in the selected step, when navigating to the History of an instance and opening a form version from a specific step.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "027179c6c63bb1150fc1c4563e99ad60d1b67125ea4b3a8c1149c4bfd18afe61",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

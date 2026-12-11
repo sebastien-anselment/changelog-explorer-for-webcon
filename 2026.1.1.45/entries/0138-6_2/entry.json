@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    240
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0138-6_2",
+  "title": "Fixed a bug that occurred when searching in an SQL report. The issue appeared when a user initiated a search from the [System] Assigned to column, which—although included in the…",
+  "plainTextOriginal": "• Fixed a bug that occurred when searching in an SQL report. The issue appeared when a user initiated a search from the [System] Assigned to column, which—although included in the Search panel—was hidden in the report View configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "13c5de429ce9973a3ab18753c89229a021222c8a7c71e9a82bdb6949dd3e71ac",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43
+  ]
+}

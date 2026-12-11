@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Form",
+  "section": "3.4",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    82
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0056-3_4",
+  "title": "Standardized the display of attachment names in the Portal preview and during download.",
+  "plainTextOriginal": "• Standardized the display of attachment names in the Portal preview and during download.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "11b306c5df611db2bbbb0b0f08fab2966e8d1d2588e3b2e020eb41932c836247",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.5",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    210
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0050-4_5",
+  "title": "Removed the minimum height of the text field in the Choice list form field. The field height now depends solely on the number of rows defined in the form field's Advanced…",
+  "plainTextOriginal": "• Removed the minimum height of the text field in the Choice list form field. The field height now depends solely on the number of rows defined in the form field's Advanced configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5d3b97c562a507f20772fbcb0bf4149ff7cb8f2c93841faad2b5f929e5334745",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

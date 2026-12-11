@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Portal",
+  "section": "2.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    198
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0006-2_2",
+  "title": "Improved the efficiency of Portal. The size of CSS used on Portal has been reduced from 12 MB to 3.5 MB. The size of JavaScript used on Portal has reduced from 50 MB to 20 MB.…",
+  "plainTextOriginal": "• Improved the efficiency of Portal. The size of CSS used on Portal has been reduced from 12 MB to 3.5 MB. The size of JavaScript used on Portal has reduced from 50 MB to 20 MB. This should improve the speed with which Portal is first loaded, especially on mobile devices.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7b15fb26c995bd360b9a3e4976df6bd218816469d2667454775b0270fad6b269",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

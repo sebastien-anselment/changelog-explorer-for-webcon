@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "5.9",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    21
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0068-5_9",
+  "title": "Added the ability to sort and search SDK add-ons by their creation and modification dates.",
+  "plainTextOriginal": "• Added the ability to sort and search SDK add-ons by their creation and modification dates.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f744837862f1f2856726b91f84d04493e7ed954b943ca9ecbd7d923ec57a22ed",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    21
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.3",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    208
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0028-4_3",
+  "title": "Updated currency exchange rate retrieval from the Narodowy Bank Polski (National Bank of Poland) API. Currently, currency rate requests are transmitted via HTTPS instead of HTTP…",
+  "plainTextOriginal": "• Updated currency exchange rate retrieval from the Narodowy Bank Polski (National Bank of Poland) API. Currently, currency rate requests are transmitted via HTTPS instead of HTTP protocol.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bb8a5d76d7db03e014f26c814f76b9495e549668f48b54601859adc92ebb7121",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

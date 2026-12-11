@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.16",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    218
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.16",
+  "entryKey": "0056-5_16",
+  "title": "The public API has been expanded to handle and download change requests and comments. For this purpose, two additional endpoints have been created: one returning lists containing…",
+  "plainTextOriginal": "• The public API has been expanded to handle and download change requests and comments. For this purpose, two additional endpoints have been created: one returning lists containing general information, and the other one providing details regarding individual change requests. Users who query the API receive only the change requests to which they are authorized.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7c2c7e1a0ac79e49e887e99fc1c1da26cbc240866998e9b5df07951d1cdb7ce2",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

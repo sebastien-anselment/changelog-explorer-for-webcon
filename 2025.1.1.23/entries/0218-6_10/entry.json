@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    314
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0218-6_10",
+  "title": "Fixed a bug that occurred during the execution of a query containing the Get_WIth_Body request in the course of a cyclical action.",
+  "plainTextOriginal": "• Fixed a bug that occurred during the execution of a query containing the Get_WIth_Body request in the course of a cyclical action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a85e9fbff4b6664224e09f9f5ef5d2693255a0dcaa0ca2644a4f6412a2a1c3cc",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

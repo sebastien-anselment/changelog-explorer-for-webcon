@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "3.3",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    6
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0011-3_3",
+  "title": "Changed the way form field values are processed by HotFolder and HotMailBox, eliminating errors that occurred when processing forms using SDK components built with .NET 10. The…",
+  "plainTextOriginal": "• Changed the way form field values are processed by HotFolder and HotMailBox, eliminating errors that occurred when processing forms using SDK components built with .NET 10. The validation of form field values has also been modified: - For boolean form fields, any value other than TRUE is interpreted as FALSE without raising an error, - For Floating-point number form fields, a comma is no longer accepted as a decimal separator. Decimal values must use a period instead (e.g., 12.5 instead of 12,5).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e21d19e6b00eb394dc086878c353fbe69de5804e46c0c11e64a561e6b7fce29e",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=a263f0d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

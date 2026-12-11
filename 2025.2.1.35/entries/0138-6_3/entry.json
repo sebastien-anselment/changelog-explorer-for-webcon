@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    206
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0138-6_3",
+  "title": "Fixed a bug that caused the text defined for an empty element (via the Display empty element option) to appear in a Choice field column when the column was displayed in read-only…",
+  "plainTextOriginal": "• Fixed a bug that caused the text defined for an empty element (via the Display empty element option) to appear in a Choice field column when the column was displayed in read-only mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "29b7c60d43d4ade2bb4ab61e84f4fbcc60e9d73c6568d711a13b078482864841",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43
+  ]
+}

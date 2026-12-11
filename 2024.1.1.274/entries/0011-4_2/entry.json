@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.274",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    47
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0011-4_2",
+  "title": "Fixed an issue with switching between applications from different content databases. When a user switched between applications in different databases, and the default dashboards…",
+  "plainTextOriginal": "• Fixed an issue with switching between applications from different content databases. When a user switched between applications in different databases, and the default dashboards in both applications had the same ID, the dashboard failed to refresh correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5a9379f71d08d82f37de9497b1b4cad2b01303f04877f4aae829546c38164c80",
+  "releaseDate": "2025-06-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/335?q=efde6f7",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

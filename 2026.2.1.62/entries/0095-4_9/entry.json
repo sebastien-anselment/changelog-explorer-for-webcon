@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "4.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    86
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.9",
+  "entryKey": "0095-4_9",
+  "title": "Added the option to queue reindexing of header data without attachment content in the SOLR search database. As a result, the Index only header data of process or entire database…",
+  "plainTextOriginal": "• Added the option to queue reindexing of header data without attachment content in the SOLR search database. As a result, the Index only header data of process or entire database option is now available in the SOLR indexer queue report (the Add button).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bc037dc66f5e7dada1bdfed9743ac84688f097c29c8edc6c01ab40dd933a5dae",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

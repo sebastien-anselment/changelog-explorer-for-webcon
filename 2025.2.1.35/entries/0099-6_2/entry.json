@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 25,
+  "pages": [
+    203
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0099-6_2",
+  "title": "Fixed a bug where the Vacation schedule displayed in the Simplified presentation (present/absent) did not show previous absences. The problem occurred in spite of selecting the…",
+  "plainTextOriginal": "• Fixed a bug where the Vacation schedule displayed in the Simplified presentation (present/absent) did not show previous absences. The problem occurred in spite of selecting the Vacations history template in the data source configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1a98a0b5e35e114916afc86d8900d716e711df8d45b815ab75cb7092d564252a",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

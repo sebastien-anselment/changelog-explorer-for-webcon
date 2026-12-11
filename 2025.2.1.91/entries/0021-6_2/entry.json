@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    153
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0021-6_2",
+  "title": "Fixed an issue with NULL values in report data grouping during application import. The issue occurred when a private view utilized a column removed during import.",
+  "plainTextOriginal": "• Fixed an issue with NULL values in report data grouping during application import. The issue occurred when a private view utilized a column removed during import.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f2371501c32ee53c7f7ca367dafacda5019e5af5e0f3a757326976675e8ea108",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

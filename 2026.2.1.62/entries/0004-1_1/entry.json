@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Before upgrading WEBCON",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    74
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0004-1_1",
+  "title": "Activating the license package will trigger a 14-day transition period for the implementation of updated licenses.",
+  "plainTextOriginal": "• Activating the license package will trigger a 14-day transition period for the implementation of updated licenses.\nA detailed description of the possible scenarios and the required administrative actions is available in the article: https://community.webcon.com/posts/post/licenses-2026/598/3",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "470792eb55f960d639635c911de4d3288bb9c2b5dfee98181107129878fae8d9",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

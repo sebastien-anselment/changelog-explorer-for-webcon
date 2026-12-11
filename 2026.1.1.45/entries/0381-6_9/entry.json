@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.9",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0381-6_9",
+  "title": "Fixed a bug that caused Push notifications and emails to display dates in inconsistent formats. The date format is now determined based on the language of the end user who…",
+  "plainTextOriginal": "• Fixed a bug that caused Push notifications and emails to display dates in inconsistent formats. The date format is now determined based on the language of the end user who receives the notification.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3d7ad8b5752ae79ba60791827c9de65f9bcd42ead64584aca6d2bbccd3c36d16",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    67
+  ]
+}

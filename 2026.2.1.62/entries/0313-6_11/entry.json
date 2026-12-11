@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.11",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    112
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0313-6_11",
+  "title": "Fixed the behavior of automations executed from API Definitions. Database transaction handling has been restored for this type of execution, the release mechanism for the…",
+  "plainTextOriginal": "• Fixed the behavior of automations executed from API Definitions. Database transaction handling has been restored for this type of execution, the release mechanism for the document check-out modified by the Move workflow (SQL) action has been fixed in the event of an error, and the configuration form for this action in Designer Studio has also been corrected. Additionally, fixed an issue where a failure to move a single workflow using this action when run as part of API Definitions did not interrupt the entire automation execution.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "930b0ed216e98bccb50325917366dc4df7d96fa1c17096d2db480b2d9358fc55",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

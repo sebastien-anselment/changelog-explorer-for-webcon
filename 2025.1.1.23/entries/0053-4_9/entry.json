@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "4.9",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    281
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.9",
+  "entryKey": "0053-4_9",
+  "title": "Removed the option for users to deactivate action execution logging. Consequently, the Log execution checkbox has been removed from the action Properties window. Additionally…",
+  "plainTextOriginal": "• Removed the option for users to deactivate action execution logging. Consequently, the Log execution checkbox has been removed from the action Properties window. Additionally, the ACT_LogExecution column has been removed from the content database table.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b2b0fed905c93a7dcd852bfacac568bd4844d5b04c09f95b64737761e14da78c",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

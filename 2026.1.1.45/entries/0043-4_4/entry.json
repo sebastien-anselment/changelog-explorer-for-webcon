@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.4",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    209
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0043-4_4",
+  "title": "Removed Searching structures from the Portal (from the application navigation and the home page) and replaced them with a new default Searching structures report, which is…",
+  "plainTextOriginal": "• Removed Searching structures from the Portal (from the application navigation and the home page) and replaced them with a new default Searching structures report, which is automatically added to the application. The new report will be added only if Searching structures were previously visible. If they were hidden, the report will not be created. Searching structures in the Outlook Classic add-in remain unchanged.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "42581b84500521e115be9034c00064ec6181f38ccde3461a9c84e5d3866cc6d1",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

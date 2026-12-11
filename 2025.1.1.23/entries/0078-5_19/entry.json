@@ -1,0 +1,42 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Viewing historical versions of attachments",
+  "section": "5.19",
+  "sectionTitle": "Viewing historical versions of attachments",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    298,
+    299
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.19",
+  "entryKey": "0078-5_19",
+  "title": "In the instance History, it is now possible to view historical versions of files added to the form. If the attachment file was modified in any way in the given step, the user can…",
+  "plainTextOriginal": "In the instance History, it is now possible to view historical versions of files added to the form. If the attachment file was modified in any way in the given step, the user can click the magnifying glass icon to view the different versions and compare the changes made to the current file.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 299,
+      "bbox": [
+        212.90000915527344,
+        76.75,
+        382.16961669921875,
+        322.75
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7c136ad2c6e4019908be3d9f6f239bc525571a4f7a170960e2302639077aeff0",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    33,
+    34
+  ]
+}

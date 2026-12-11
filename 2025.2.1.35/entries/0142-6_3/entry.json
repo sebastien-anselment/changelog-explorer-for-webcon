@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    207
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0142-6_3",
+  "title": "Fixed a bug that prevented the background of the Multiple lines of text value from being colored, even though the appropriate style was defined for that field value. In read-only…",
+  "plainTextOriginal": "• Fixed a bug that prevented the background of the Multiple lines of text value from being colored, even though the appropriate style was defined for that field value. In read-only mode, the entire form field value is colored, while in edit mode, the value is placed in a 4-pixel frame of the specified color.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "47ce231caa48386784c472545e0f7cf65c5d115252f955c58d8f2637c6c6dc94",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    44
+  ]
+}

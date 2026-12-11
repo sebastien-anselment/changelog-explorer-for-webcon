@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    225
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0147-6_4",
+  "title": "Fixed a bug due to which the NOW and TODAY functions did not work when the advanced coloring mode had been configured for a report.",
+  "plainTextOriginal": "• Fixed a bug due to which the NOW and TODAY functions did not work when the advanced coloring mode had been configured for a report.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "278d9cbae7ce413f35507e672c68558fbc1d0b840a42c2c764df3704f7970a6e",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

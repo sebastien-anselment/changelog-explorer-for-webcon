@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.187",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "4.9",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    75
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.9",
+  "entryKey": "0032-4_9",
+  "title": "Fixed an issue in an endpoint of the public API: /api/data/{ver}/db/{dbId}/workflows/{wfIdguid}/associatedFormTypes/{idguid}/admin /privileges The business entity will be…",
+  "plainTextOriginal": "• Fixed an issue in an endpoint of the public API: /api/data/{ver}/db/{dbId}/workflows/{wfIdguid}/associatedFormTypes/{idguid}/admin /privileges The business entity will be correctly taken into account when assigning privileges to the form type.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ea520a162b3edbe217ff6a6cb13c0b4d3ed3e555d2a032a6596adeb51ec5b526",
+  "releaseDate": "2025-01-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/312?q=37c1011",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

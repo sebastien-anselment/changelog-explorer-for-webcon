@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    243
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "On the page containing the redirection to the WEBCON BPS login screen on mobile devices, similarly to the rest of the system, a mechanism has been used to connect only to trusted…",
+  "plainTextOriginal": "• On the page containing the redirection to the WEBCON BPS login screen on mobile devices, similarly to the rest of the system, a mechanism has been used to connect only to trusted sites. In the event of an attempt to redirect to an untrusted site, an appropriate message is displayed and the redirection is blocked.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2825d20c4f253d678308636bff17bbde25ada0e8181906bad360e49bc4112cd8",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=f4a9f30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    259
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0337-6_5",
+  "title": "Fixed the saving of changes made in the configuration of the Add substitution action. The issue was that modifications made in the SQL query editor (accessible by clicking the…",
+  "plainTextOriginal": "• Fixed the saving of changes made in the configuration of the Add substitution action. The issue was that modifications made in the SQL query editor (accessible by clicking the ellipsis button) were not saved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "399e28c76eb1ae1aef4382db1d1c696cdfcdbec93e1c1bbdfbacd4543c294b3e",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    62
+  ]
+}

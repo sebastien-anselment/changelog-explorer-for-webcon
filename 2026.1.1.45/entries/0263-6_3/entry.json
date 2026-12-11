@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 38,
+  "pages": [
+    252
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0263-6_3",
+  "title": "Fixed an \"Unhandled exception\" error that occurred when expanding the instance's History when there was a missing parent instance. A safeguard was added to prevent such errors.",
+  "plainTextOriginal": "• Fixed an \"Unhandled exception\" error that occurred when expanding the instance's History when there was a missing parent instance. A safeguard was added to prevent such errors.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a4122d59d387ad55b449ac8d00a39d4c88fbba2aae0043b661be8b5f2d251b99",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

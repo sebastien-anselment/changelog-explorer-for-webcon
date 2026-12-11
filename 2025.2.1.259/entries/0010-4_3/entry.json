@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.259",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    102
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0010-4_3",
+  "title": "Fixed incorrect display of the Menu button in the form's top menu when no actions were defined for it.",
+  "plainTextOriginal": "• Fixed incorrect display of the Menu button in the form's top menu when no actions were defined for it.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1dc92b55ec465dc7065cb6fa6a04f723bed89d52ad3c1de295211032b30106c3",
+  "releaseDate": "2025-11-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/352?q=36c9678",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

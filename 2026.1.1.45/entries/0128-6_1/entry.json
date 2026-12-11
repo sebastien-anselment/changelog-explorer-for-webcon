@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    239
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0128-6_1",
+  "title": "Improved the operation of recalculating privileges and tasks after the end of a substitution. In the case of an expired or deleted substitution, when the option Leave…",
+  "plainTextOriginal": "• Improved the operation of recalculating privileges and tasks after the end of a substitution. In the case of an expired or deleted substitution, when the option Leave automatically delegated tasks after substitution expires is disabled, the tasks are deleted and the user loses privileges in the workflow instances for which they were a substitute. However, if this option is enabled, the task remains assigned, but the substitute retains only read privileges. Additionally, the administrative view of the form privileges has been updated with information that a given privilege comes from a substitution, which allows for unambiguous determination of its source.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c128a1219860b6eaab94b1d6055d5eadd23d97350d78ecf13aa2b8130377b6f4",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

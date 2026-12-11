@@ -1,0 +1,31 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    247,
+    248
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0023-6_2",
+  "title": "Fixed a bug that blocked the display of translations for name and description of the current workflow step. This issue occurred when the name or description was",
+  "plainTextOriginal": "• Fixed a bug that blocked the display of translations for name and description of the current workflow step. This issue occurred when the name or description was\ninserted into the form field using a context variable. The fix adds support for translations of context variables for names and descriptions of system fields (Application, Workflow, Step, Process, Form type, Form subtype, Phase, and Actor). The translation is now correctly retrieved based on the user’s selected language in Portal.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "79a740b82cfd4838c5e2119b0d97cecc3b93bf3234bc439c0f032e82e1cc5a3a",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=f4a9f30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8,
+    9
+  ]
+}

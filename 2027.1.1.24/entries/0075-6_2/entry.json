@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    22
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0075-6_2",
+  "title": "Improved the message displayed when attempting to transition the same workflow instance on a path simultaneously, for example in multiple browser tabs. The message now indicates…",
+  "plainTextOriginal": "• Improved the message displayed when attempting to transition the same workflow instance on a path simultaneously, for example in multiple browser tabs. The message now indicates the user saving the instance and when the save operation started, making it easier to identify the cause of the lock.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "01b9c95df4e0e17c8d74b0e9c7392fb0e87feade2c7df0ed3ab6155c82f01c1d",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    22
+  ]
+}

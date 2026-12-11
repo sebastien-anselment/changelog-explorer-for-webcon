@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.3.107",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    174
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0004-2_2",
+  "title": "The following components have been updated: - expo@55.0.12, - react-native@0.83.3, - react-native-blob-util@0.19.6, at the same time, the dependencies were updated to secure…",
+  "plainTextOriginal": "• The following components have been updated: - expo@55.0.12, - react-native@0.83.3, - react-native-blob-util@0.19.6, at the same time, the dependencies were updated to secure versions: - brace-expansion2.0.3, - minimatch: 9.0.9,\ndue to the vulnerability patches: - [High Severity][https://security.snyk.io/vuln/SNYK-JS-BRACEEXPANSION- 15789759] in brace-expansion@1.1.12, - [High Severity][https://security.snyk.io/vuln/SNYK-JS-MINIMATCH-15353387] in minimatch@9.0.3.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f9da0d1a6898913b11f42fb7ee9895cbb778a3adb70a314153663d2d478b22ef",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/393?q=38628a1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

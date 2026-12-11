@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    254
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0284-6_4",
+  "title": "Fixed a bug concerning incorrect value substitution for a variable in a Single line of text form field within a Word template. This bug occurred when the form field's name…",
+  "plainTextOriginal": "• Fixed a bug concerning incorrect value substitution for a variable in a Single line of text form field within a Word template. This bug occurred when the form field's name translation exceeded 234 characters.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fd7a8f93c565468c73320bfef171f6a572d337a0e1e75685ce5f9b73fd35c77c",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    57
+  ]
+}

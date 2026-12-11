@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    239
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0121-6_1",
+  "title": "Added the ability for users with Read-only privileges to download the Access activation code on the client card in the license activation service. Previously, only users with…",
+  "plainTextOriginal": "• Added the ability for users with Read-only privileges to download the Access activation code on the client card in the license activation service. Previously, only users with administrative privileges were able to download the code.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "18e6542a62b77cccca518a50e3ca43fb3f09a89876e4b3972e23630af6f13609",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42
+  ]
+}

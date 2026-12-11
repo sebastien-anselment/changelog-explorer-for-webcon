@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    154
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0025-6_2",
+  "title": "Improved the Application supervisor widget behavior. Now, the user's profile photo within the widget dynamically resizes with the widget's width changes.",
+  "plainTextOriginal": "• Improved the Application supervisor widget behavior. Now, the user's profile photo within the widget dynamically resizes with the widget's width changes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3e659ca84bb43e9158ef70571af508291487668a29e0306a49e05d47a7a7fee8",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

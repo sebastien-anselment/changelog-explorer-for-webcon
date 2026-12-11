@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.5.164",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.5",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    151
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0032-6_5",
+  "title": "Resolved issue with Form rules on shared items, to which the user had no direct access.",
+  "plainTextOriginal": "• Resolved issue with Form rules on shared items, to which the user had no direct access.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5fe3a4037d9f94441a0095af865580d0a48b1749ace9d74dbd9c8adfdb9e8490",
+  "releaseDate": "2026-03-12",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/415?q=2449282",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

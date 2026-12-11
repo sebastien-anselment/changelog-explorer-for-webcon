@@ -1,0 +1,31 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 28,
+  "pages": [
+    106,
+    107
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0249-6_4",
+  "title": "Fixed the import history logging mechanism. In specific scenarios, after importing a package, the HistoryImportEntities table stored the source table number instead",
+  "plainTextOriginal": "• Fixed the import history logging mechanism. In specific scenarios, after importing a package, the HistoryImportEntities table stored the source table number instead\nof its name. Now, the import history shows the correct table name, making completed operations easier to analyze.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "358c31f2d9419a1b5a80cf7f6108632e6d4e0deefcb4ff0c1962532906cf4e7a",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    36,
+    37
+  ]
+}

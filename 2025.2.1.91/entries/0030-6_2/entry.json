@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    154
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0030-6_2",
+  "title": "Fixed the behavior of the report filters. Previously, switching between the Starts and Contains filtering modes did not refresh the search results. After the fix, changing the…",
+  "plainTextOriginal": "• Fixed the behavior of the report filters. Previously, switching between the Starts and Contains filtering modes did not refresh the search results. After the fix, changing the mode now refreshes the result list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "90d15fcface665e5365afbaa52da0761b78a99fe844c9f17ee5fa2e0d5984b0e",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

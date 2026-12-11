@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "5.10",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    122
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.10",
+  "entryKey": "0051-5_10",
+  "title": "Blocked validation of API applications (created in Integrations > API) as valid users when adding members to groups in the Admin panel. Previously, API applications appeared in…",
+  "plainTextOriginal": "• Blocked validation of API applications (created in Integrations > API) as valid users when adding members to groups in the Admin panel. Previously, API applications appeared in the user search, but saving a group including them resulted in an error.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7d13e4089eb949fdee12918ae13d4635ef32c4a099716d649ccc79786310f9f1",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=5b93a30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

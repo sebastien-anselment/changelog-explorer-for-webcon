@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    201
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0007-1_1",
+  "title": "The WEBCON BPS 2026 R1 version does not support WEBCON BPS SharePoint Modern installations. For this type of installation, please contact the WEBCON Support Department.",
+  "plainTextOriginal": "• The WEBCON BPS 2026 R1 version does not support WEBCON BPS SharePoint Modern installations. For this type of installation, please contact the WEBCON Support Department.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "70632e65af9d8484f72bb301d8bfd89b3ae9b803387a701e9ddf4ae28a781ec3",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

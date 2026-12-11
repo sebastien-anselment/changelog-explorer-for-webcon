@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 28,
+  "pages": [
+    211
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0190-6_4",
+  "title": "In this release, the <Global Cc Template> system message template has been removed. For newly created processes, if the user selects the \"Use another Cc task template\" option…",
+  "plainTextOriginal": "• In this release, the <Global Cc Template> system message template has been removed. For newly created processes, if the user selects the \"Use another Cc task template\" option, the <Global Template> template will now be suggested by default. For processes that previously used the <Global Cc Template> template being removed, the system automatically creates a copy of this template. This template will behave like templates created by users on the Notifications node. Additionally, a bug has been fixed in which a standard email was not sent to the Cc person in the implementation mode if the sending of a standard email to the person with a direct task was unchecked on the workflow path.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "79b253edfb7b444d441de28a6f10a13cea004c95340bc67337829d3f26554c16",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

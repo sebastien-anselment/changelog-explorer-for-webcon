@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Desk",
+  "section": "4.12",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    215
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.12",
+  "entryKey": "0081-4_12",
+  "title": "Added a tooltip for application tiles in Designer Desk that displays the name and description of the application prototype. The tooltip appears only when the name or description…",
+  "plainTextOriginal": "• Added a tooltip for application tiles in Designer Desk that displays the name and description of the application prototype. The tooltip appears only when the name or description text is too long and is truncated with an ellipsis.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d4f57ee3491c3d19f5d71a8018644a3307a9a5d09c5be2dfce38819305c86531",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    18
+  ]
+}

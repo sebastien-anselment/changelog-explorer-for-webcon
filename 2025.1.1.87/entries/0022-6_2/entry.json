@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    247
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0022-6_2",
+  "title": "Fixed a bug where the dropdown list opened by clicking the Add new filter (Searching structures › Archive) did not contain any selectable options.",
+  "plainTextOriginal": "• Fixed a bug where the dropdown list opened by clicking the Add new filter (Searching structures › Archive) did not contain any selectable options.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2553973bf16d93298dd065f80d379a0aa6518e698f31d86367f5c9996e337a35",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=f4a9f30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

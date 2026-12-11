@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    109
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0272-6_6",
+  "title": "Fixed an issue with the evaluation of a business rule caused by the transmission of an incorrect Correlation ID (a unique request identifier) in rule invocations triggered from…",
+  "plainTextOriginal": "• Fixed an issue with the evaluation of a business rule caused by the transmission of an incorrect Correlation ID (a unique request identifier) in rule invocations triggered from HTML elements.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9b4f965371c731bac7a72a60e37be668c4012462be6ebda377de42883fdc658e",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    39
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.217",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.1",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    63
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0005-4_1",
+  "title": "Optimized form loading by skipping the query that retrieves tasks for a user's subordinates when unnecessary.",
+  "plainTextOriginal": "• Optimized form loading by skipping the query that retrieves tasks for a user's subordinates when unnecessary.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "be6a16631a37ce04c06b5b212ae3ed2938d3b2918408abf3b3658d1fc5103242",
+  "releaseDate": "2025-02-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/323?q=54ddb54",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    206
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0137-6_3",
+  "title": "Fixed a bug that prevented path transitions using the Move workflow (SQL). The bug occurred when the moved workflow contained a form field with a visibility restriction rule that…",
+  "plainTextOriginal": "• Fixed a bug that prevented path transitions using the Move workflow (SQL). The bug occurred when the moved workflow contained a form field with a visibility restriction rule that included the Current user is one of function.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6053548bc21568807bfd3cb541787859e3fd7efe21cdf4012d4c131aae196cf0",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43
+  ]
+}

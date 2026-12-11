@@ -1,0 +1,64 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Workflow phases and actors in reports and rules",
+  "section": "5.15",
+  "sectionTitle": "Workflow phases and actors in reports and rules",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    194,
+    195,
+    196
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.15",
+  "entryKey": "0056-5_15",
+  "title": "The system now includes some additional references to Workflow phases and Workflow actors.",
+  "plainTextOriginal": "The system now includes some additional references to Workflow phases and Workflow actors.\nReports\nA new column, Workflow phase, has been added to the system columns available in the report configuration. When selected as one of the report columns, it will contain the names of the workflow phases for the instances displayed in the report, determined by\nthe step in which the instance is located. The column is available for reports with both SearchIndex and SQL sources and can be used to configure Calculated columns, default filters, row coloring, dashboard value filtering, etc.\nBusiness rules and Form rules\nWorkflow phase and Workflow actor variables are now also available in the dictionary of the Expression editor displayed when creating Business rules and Form rules in WEBCON BPS Designer Studio. They can be found in the Values tab under System fields, as long as the functionalities are enabled in the workflow configuration. The variables return a value of a given phase or actor that is valid for the step in which the instance is located.\nWorkflow phases and Workflow actors are also available in the Objects tab for both types of rules, including Form rules in JavaScript mode.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 195,
+      "bbox": [
+        112.57499694824219,
+        134.38800048828125,
+        527.4137573242188,
+        382.6379699707031
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 196,
+      "bbox": [
+        223.1999969482422,
+        76.75,
+        417.449951171875,
+        375.10784912109375
+      ]
+    },
+    {
+      "file": "images/image-003.png",
+      "page": 196,
+      "bbox": [
+        104.89999389648438,
+        432.342041015625,
+        511.22613525390625,
+        706.8865966796875
+      ]
+    }
+  ],
+  "imageCount": 3,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ef40cd701fdb014c1705b087332afb2ac3bc1e3915fc21988c0fbaa80c426e08",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    31,
+    32,
+    33
+  ]
+}

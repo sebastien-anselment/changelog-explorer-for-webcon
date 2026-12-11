@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Service",
+  "section": "4.11",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    281
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.11",
+  "entryKey": "0057-4_11",
+  "title": "Changed the message content in the event log that appears when an unsupported Abbyy FineReader version is detected. Currently, the system displays the version of the software the…",
+  "plainTextOriginal": "• Changed the message content in the event log that appears when an unsupported Abbyy FineReader version is detected. Currently, the system displays the version of the software the user is utilizing and the version supported by WEBCON BPS.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e16a22bf3a15ae9c503d61bb3bb253ca3339df27540d99d22a3bf731eb9e3b73",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    16
+  ]
+}

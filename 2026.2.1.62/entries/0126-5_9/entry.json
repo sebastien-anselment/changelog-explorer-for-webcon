@@ -1,0 +1,31 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.9",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    95,
+    96
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0126-5_9",
+  "title": "Added new tools for the General MCP Server:",
+  "plainTextOriginal": "• Added new tools for the General MCP Server:\n• GetApplications – Returns a list of user-available applications.\n• GetAppMenu – Provides an Application's Navigation Menu structure (start buttons, reports, views, dashboards).\n• GetFavorites – Returns links to user-marked favorite items.\n• GetFrequentlyUsed – Returns automatically sorted links to the user's most frequently visited Portal locations.\n• GetSearchInNavigation – Returns navigation elements based on keywords.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bd43877811bed401549cb803919b2adda5c4db58057802c224857b3dba04aa46",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    25,
+    26
+  ]
+}

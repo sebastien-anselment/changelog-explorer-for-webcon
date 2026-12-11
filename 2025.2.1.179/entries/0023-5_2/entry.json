@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    131
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0023-5_2",
+  "title": "Fixed the issue preventing the export of process packages containing translations. This problem occurred when a dashboard-embedded Report tile lacked a configured header or footer.",
+  "plainTextOriginal": "• Fixed the issue preventing the export of process packages containing translations. This problem occurred when a dashboard-embedded Report tile lacked a configured header or footer.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "df39d5503c0a937dc8eebc8a168785c9bfd3e612c13da1b933662f92ca3017cb",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=92af1e9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

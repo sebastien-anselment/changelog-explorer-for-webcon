@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    266
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.12",
+  "entryKey": "0409-6_12",
+  "title": "Resolved an issue that occurred when calling the \"SqlExecutionHelper.ExecSqlCommandNonQueryOutsideTransactionAs ync\" SDK method within the BPS transaction.",
+  "plainTextOriginal": "• Resolved an issue that occurred when calling the \"SqlExecutionHelper.ExecSqlCommandNonQueryOutsideTransactionAs ync\" SDK method within the BPS transaction.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "719c3b2c5b8e1a1ae484aaceeb0ee556aabe9325f9ff0eab8a9e282bc874cbcd",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    69
+  ]
+}

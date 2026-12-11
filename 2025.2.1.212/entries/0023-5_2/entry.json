@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    119
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0023-5_2",
+  "title": "Fixed a bug that prevented page buttons from being available in the Searching structures report. The bug also caused all instances not to be displayed on a single report page.",
+  "plainTextOriginal": "• Fixed a bug that prevented page buttons from being available in the Searching structures report. The bug also caused all instances not to be displayed on a single report page.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f128c71c31116f852a38115af2f5038657bc5324e27ed5a88d10275d019ec24e",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=5b93a30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

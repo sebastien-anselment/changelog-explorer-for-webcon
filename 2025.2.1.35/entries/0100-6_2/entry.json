@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 26,
+  "pages": [
+    203
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0100-6_2",
+  "title": "Fixed a bug where value of a business rule created for a process was calculated more than once when it was inserted in the Default value section of a form field.",
+  "plainTextOriginal": "• Fixed a bug where value of a business rule created for a process was calculated more than once when it was inserted in the Default value section of a form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0652a132e14428be5db6431b26cdd3110cb6ba3ce75fba13078c17d559489faa",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

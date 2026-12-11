@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.4.125",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    164
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0026-5_2",
+  "title": "New license types can now be assigned via the Admin panel, both via the Report and Excel. Further information regarding changes to licensing can be found in the following…",
+  "plainTextOriginal": "• New license types can now be assigned via the Admin panel, both via the Report and Excel. Further information regarding changes to licensing can be found in the following article: https://community.webcon.com/posts/post/licenses-2026/598/3",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d08dd861950191a1e68f1d4f0cf5a2bc015902b11e606090c714f451a477523d",
+  "releaseDate": "2026-02-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/403?q=6552e49",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

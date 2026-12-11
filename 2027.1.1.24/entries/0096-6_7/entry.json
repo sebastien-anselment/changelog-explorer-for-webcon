@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    24
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0096-6_7",
+  "title": "Fixed an issue when changing a form field’s data source if the selected source used a non-working connection. The data source is now changed correctly, while the column list…",
+  "plainTextOriginal": "• Fixed an issue when changing a form field’s data source if the selected source used a non-working connection. The data source is now changed correctly, while the column list remains empty.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3c4790eb7219e3710a5c81fcd5b3b2b7139f43e790052ea333bf296be5433422",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    24
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    6
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0007-2_2",
+  "title": "The tmp component has been updated to version 0.2.6 due to the vulnerability patch: CVE-2024-38095, CWE-20 - https://security.snyk.io/vuln/SNYK-DOTNET-SYSTEMFORMATSASN1- 7443633.",
+  "plainTextOriginal": "• The tmp component has been updated to version 0.2.6 due to the vulnerability patch: CVE-2024-38095, CWE-20 - https://security.snyk.io/vuln/SNYK-DOTNET-SYSTEMFORMATSASN1- 7443633.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f642ce2d187597927c6e0c2819a2e0d81ef0ef43ce2ce0107e1a3e51b5049941",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

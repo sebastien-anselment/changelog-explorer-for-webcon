@@ -1,0 +1,48 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Numeric form fields with thousands separator",
+  "section": "5.2",
+  "sectionTitle": "Numeric form fields with thousands separator",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    204,
+    205
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0038-5_2",
+  "title": "Integer number",
+  "plainTextOriginal": "Integer number\nThe advanced configuration of the Integer number form field has been introduced. When it is selected, users can decide whether the form field values will be displayed with a thousands separator. For newly created form fields, the option Set thousands separator is checked by default.\nWith the default configuration, Integer numbers will now be displayed with a thousands separator in Chart report views and in form fields that can show data from other form fields (Data table, Data row, Chart) and from the BPS internal view data source. Similar formatting of form field values will be possible for the cells of tabular report views, in the summary row of the Item list, in the Filter panel, on drop-down lists from which the values of a Choice field are selected, on task tiles, Dashboards, as well as in Email notifications and files generated via selected action.\nFloating-point number\nThe option Set thousands separator is now also available in the advanced configuration of the Floating-point number form field, replacing the previous Show as amount parameter. For the newly created form field, this option is checked, and the automatic Display format is selected by default.\nThe option to display Floating-point numbers with grouping to every third digit will now also be available in the Filter panel and in the list displayed when selecting the value of a Choice field. However, whether the thousands separator will be visible is ultimately determined by the Floating-point number configuration.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 204,
+      "bbox": [
+        195.82000732421875,
+        205.80999755859375,
+        444.82000732421875,
+        325.05999755859375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 205,
+      "bbox": [
+        111.06999969482422,
+        76.79998779296875,
+        529.5299682617188,
+        388.8499755859375
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "663fc9229c4b8c265ee7f918470aaa5c6b9ee300885a1b697de914946facbf6a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "4.7",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    57
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0037-4_7",
+  "title": "Fixed an error that occurred after creating a report and then saving the entire application prototype in WEBCON BPS Designer Desk.",
+  "plainTextOriginal": "• Fixed an error that occurred after creating a report and then saving the entire application prototype in WEBCON BPS Designer Desk.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "340c2897e9c7143dd23d433507f2a6dc79c86a1b1c4cf2922be0d25455ee3683",
+  "releaseDate": "2025-04-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/327?q=c31dc82",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

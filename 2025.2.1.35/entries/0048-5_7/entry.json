@@ -1,0 +1,52 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "New form field type: Report",
+  "section": "5.7",
+  "sectionTitle": "New form field type: Report",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    186,
+    187
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0048-5_7",
+  "title": "The Data presentation form field group has been expanded to include a new form field, Report, which allows users to create independent reports and display them as a table, chart…",
+  "plainTextOriginal": "The Data presentation form field group has been expanded to include a new form field, Report, which allows users to create independent reports and display them as a table, chart, or calendar on the form.\nThe report created through the form field offers most of the functionalities available in the application report. As a result, users can not only manage the displayed data (e.g., filter, sort, and search data, or hide columns), but also change the report view and export the report to an Excel file. The form field enables previewing instances listed in the report through a side panel that expands from the right-hand side.\nThe Report field presents data sourced exclusively from a BPS internal view data source, with the option to create a new source or connect an existing one. Within the form field configuration window (specifically the Filter field), users can define an additional filter that narrows the report data based on values entered into form fields. The report is configured directly in Designer Studio (under Advanced configuration), in a window that – apart from the Data source section – generally mirrors the dashboard report configuration window (note that the report cannot be configured at the form level). Changes made within the report configuration are saved in the process's History of changes.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 187,
+      "bbox": [
+        104.89999389648438,
+        76.75,
+        515.2984619140625,
+        269.108154296875
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 187,
+      "bbox": [
+        104.89999389648438,
+        447.0030212402344,
+        513.758544921875,
+        740.2530517578125
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "361578977e52bedbcbba311b16ddc2f7b99d12c499db2a75481e0e54bde6ceec",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    23,
+    24
+  ]
+}

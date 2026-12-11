@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 24,
+  "pages": [
+    226
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0160-6_4",
+  "title": "Fixed an error stating that the elements of a report View used on the Dashboard were not translated when the View had already been deleted. The error message appeared when trying…",
+  "plainTextOriginal": "• Fixed an error stating that the elements of a report View used on the Dashboard were not translated when the View had already been deleted. The error message appeared when trying to export a related application.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "42d8aaf906de94042932589ee9e309a5aa12a6a0fbae3f09daeda25e5a952f49",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

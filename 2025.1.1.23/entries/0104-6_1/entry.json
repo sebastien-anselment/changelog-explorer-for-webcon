@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    305
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0104-6_1",
+  "title": "Fixed an issue with the /health endpoint. Added the ability to define a timeout for SQL server connection in the healthCheck mechanism (5 seconds by default).",
+  "plainTextOriginal": "• Fixed an issue with the /health endpoint. Added the ability to define a timeout for SQL server connection in the healthCheck mechanism (5 seconds by default).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7b5694043e5711f02af1642dbe65287becdb19b394314e32706a097be0100b53",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

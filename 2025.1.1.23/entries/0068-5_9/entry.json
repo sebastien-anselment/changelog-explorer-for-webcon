@@ -1,0 +1,40 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Deactivating automations or parts of them",
+  "section": "5.9",
+  "sectionTitle": "Deactivating automations or parts of them",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    294
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0068-5_9",
+  "title": "It is now possible to deactivate an entire automation using the dedicated Activate checkbox. The option is available for automations configured from the Workflow Designer and the…",
+  "plainTextOriginal": "It is now possible to deactivate an entire automation using the dedicated Activate checkbox. The option is available for automations configured from the Workflow Designer and the automation can be deactivated by unchecking it.\nAt the same time, the context menu (Deactivate option) now allows users to deactivate not only individual actions, but also entire groups of them configured under operators: SWITCH, For each, and Condition.\nDeactivated automations or parts of them are grayed out and do not appear in the instance History in Portal after execution.\nUsers can also preview deactivated automations in the Workflow designer accessible from the Process design in Portal.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 294,
+      "bbox": [
+        147.77499389648438,
+        397.8259582519531,
+        492.8999938964844,
+        653.575927734375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "60295e709f66dd5dc837179230836729e9e9eee401372a54fccf08d8959acf4f",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    29
+  ]
+}

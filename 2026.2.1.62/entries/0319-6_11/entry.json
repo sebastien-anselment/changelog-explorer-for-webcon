@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.11",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    113
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0319-6_11",
+  "title": "Improved handling of large SDK package uploads up to 300 MB to Designer Studio.",
+  "plainTextOriginal": "• Improved handling of large SDK package uploads up to 300 MB to Designer Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5d45523d242e872e327e277637ed16fddd159995eea75aa5344584399dd94913",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43
+  ]
+}

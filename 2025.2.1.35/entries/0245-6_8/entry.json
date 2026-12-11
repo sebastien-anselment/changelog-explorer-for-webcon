@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "6.8",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    216
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0245-6_8",
+  "title": "Fixed an issue with adding tables (Item list, Data table) to documents via the Word Modern add-in.",
+  "plainTextOriginal": "• Fixed an issue with adding tables (Item list, Data table) to documents via the Word Modern add-in.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7d50a6faab46ce6c7cb71486dd43e9e3f2882c638e7aac9b61ca3bca35e070b8",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

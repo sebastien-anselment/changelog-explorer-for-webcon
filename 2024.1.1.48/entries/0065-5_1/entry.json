@@ -1,0 +1,40 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Widget",
+  "section": "5.1",
+  "sectionTitle": "Widget",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    131
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0065-5_1",
+  "title": "Expanded the list of form fields available in the Data presentation group by adding the Widget form field. It allows users to attractively visualize selected numerical data on…",
+  "plainTextOriginal": "Expanded the list of form fields available in the Data presentation group by adding the Widget form field. It allows users to attractively visualize selected numerical data on the form and optionally present it against other values.\nDepending on the configuration, the form field can be displayed in one of the available forms: Numeric value, Progress bar, Circular progress bar, and Gauge. It is also possible to change the color scheme of the Widget, including by implementing Additional coloring conditions.\nUsers can either enter the numeric value to be visualized directly, or provide it through a business rule, an SQL query, or global/process constant (the Displayed value field in the Advanced configuration window). Additionally, the aforementioned value can be presented against Expected value, Minimum value, or Maximum value.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 131,
+      "bbox": [
+        104.9000015258789,
+        274.55999755859375,
+        472.8800048828125,
+        488.5899658203125
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "198f1309cb42de30f24e38e3f8cf0815bbe9a8a2452ed8d314e75c8ef17d3ba2",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    18
+  ]
+}

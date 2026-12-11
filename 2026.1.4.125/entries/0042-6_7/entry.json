@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.4.125",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.7",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    166
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0042-6_7",
+  "title": "Fixed a bug that caused increased CPU usage for TCP/IP connections between the Portal and the Service. The issue occurred during Portal status checks (when sending requests to…",
+  "plainTextOriginal": "• Fixed a bug that caused increased CPU usage for TCP/IP connections between the Portal and the Service. The issue occurred during Portal status checks (when sending requests to the /health endpoint).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bb4e9fe39d49f3dba5fe35345812e8e307b4af15403ec32e8546a1dea4592246",
+  "releaseDate": "2026-02-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/403?q=6552e49",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

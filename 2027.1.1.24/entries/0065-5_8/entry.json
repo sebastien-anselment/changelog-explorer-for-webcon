@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.8",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    20
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0065-5_8",
+  "title": "Added the option to link access permissions for a temporary file generated using the CustomFiles mechanism in the Plugin packages module to a workflow instance ID. As a result…",
+  "plainTextOriginal": "• Added the option to link access permissions for a temporary file generated using the CustomFiles mechanism in the Plugin packages module to a workflow instance ID. As a result, the file can now be accessed by all users authorized to view the workflow instance with the specified ID. Additionally, an option to delete the temporary file has been added.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f5452d58254174648a51641d83e2b7c85c875c3d39b982a28403da0954e823ec",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    20
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 30,
+  "pages": [
+    172
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0216-6_3",
+  "title": "The Share workflow instance and Share task actions now undergo additional validation. The system checks if the same instance has already been shared to the same email address and…",
+  "plainTextOriginal": "• The Share workflow instance and Share task actions now undergo additional validation. The system checks if the same instance has already been shared to the same email address and identifies the user who shared the workflow instance / task, either the Current user or the System. Following the change, the case of email addresses is ignored when they are being compared for shares. In addition, a message indicating that the email address field must be filled in is displayed when attempting to share a link and the field is empty, instead of immediately upon entering the configuration window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6822ca4bf220f0eb547d7c645cffcd2e10c2b065847606375a88d73c64c25675",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    59
+  ]
+}

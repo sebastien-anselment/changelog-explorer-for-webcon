@@ -1,0 +1,40 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.9",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    94
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.9",
+  "entryKey": "0120-5_9",
+  "title": "Added a separate Navigation menu option in the Presentation group in the export and import wizards, allowing application configuration (e.g., privileges) to be moved without…",
+  "plainTextOriginal": "• Added a separate Navigation menu option in the Presentation group in the export and import wizards, allowing application configuration (e.g., privileges) to be moved without transferring Portal navigation. Control over exporting/importing the navigation menu has been moved from the application-level checkbox to a dedicated node under Presentation. A tri-state checkbox was also introduced for Presentation and its subnodes (Navigation menu, Starts, Reports, and Dashboards) to clearly indicate partial selection of exported instances. Selecting Navigation menu now covers adding/removing menu folders and changes to the visibility of elements such as My tasks and Analytics. The same selection rules also apply to API-based export.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 94,
+      "bbox": [
+        131.25,
+        387.657958984375,
+        471.75,
+        563.157958984375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e31d227cdb62ca45f3f63ab05f6fd4327fea68c580cb162e861dd0cbc69465e6",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    24
+  ]
+}

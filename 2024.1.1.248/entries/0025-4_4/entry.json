@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    56
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0025-4_4",
+  "title": "Improved cache refreshing in WEBCON BPS Designer Studio, so that current data is returned for all instances.",
+  "plainTextOriginal": "• Improved cache refreshing in WEBCON BPS Designer Studio, so that current data is returned for all instances.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ad2ca68f1773723bac1d1a2539a24bde8e68959f161a1366d11a38ed36259285",
+  "releaseDate": "2025-04-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/327?q=c31dc82",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

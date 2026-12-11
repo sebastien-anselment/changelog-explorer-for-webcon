@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    210
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0174-6_4",
+  "title": "Fixed a bug where step names in emails were not displayed in the recipient's language despite the corresponding configuration. The issue occurred when the context variable…",
+  "plainTextOriginal": "• Fixed a bug where step names in emails were not displayed in the recipient's language despite the corresponding configuration. The issue occurred when the context variable referring to the workflow step name was used in the email title or content.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "24ec0fc8ab11930b93bf1747470ad4de11650996b32a145a36ed4f8e58d2ce05",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    47
+  ]
+}

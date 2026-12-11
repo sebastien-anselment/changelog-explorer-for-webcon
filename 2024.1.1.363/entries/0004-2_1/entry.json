@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.363",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    4
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "The following package has been added: - Microsoft.Kiota.Http.HttpClientLibrary version 1.22.2., due to the vulnerability patch: - https://security.snyk.io/vuln/SNYK-DOTNET…",
+  "plainTextOriginal": "• The following package has been added: - Microsoft.Kiota.Http.HttpClientLibrary version 1.22.2., due to the vulnerability patch: - https://security.snyk.io/vuln/SNYK-DOTNET- MICROSOFTKIOTAHTTPHTTPCLIENTLIBRARY-16699701 v25.2.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0872ba65812fa462b9a3c4ce51768800416b675438f5f43de525d266b7c04f2c",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/439?q=c9335ea",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

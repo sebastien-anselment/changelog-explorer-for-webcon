@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 63,
+  "pages": [
+    246
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0200-6_2",
+  "title": "Restored the addition of the returnUrl parameter to the instance address when launching a new workflow instance via a fully defined Start button (with a specified process and…",
+  "plainTextOriginal": "• Restored the addition of the returnUrl parameter to the instance address when launching a new workflow instance via a fully defined Start button (with a specified process and workflow) from the navigation menu. As a result, users are now returned to the previously opened view when clicking the Back button on the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b7d0bc8e0031f9d1d390c731355a39347e5f34f5f07b4423714b53dec8f1d03a",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

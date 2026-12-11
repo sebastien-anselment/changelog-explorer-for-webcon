@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.3",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    127
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0043-4_3",
+  "title": "The configuration of the ASP.NET Core Data Protection mechanism has been expanded to permit encryption of cookies on multiple servers using an identical key. In order to activate…",
+  "plainTextOriginal": "• The configuration of the ASP.NET Core Data Protection mechanism has been expanded to permit encryption of cookies on multiple servers using an identical key. In order to activate the ASP.NET Core Data Protection on every server where WEBCON BPS Portal is installed, it is necessary to set the App__SharedAuthAppName environment variable to the key that will be used for signing. This can also be done by editing the appSettings.user.json configuration file, and setting the SharedAuthAppName parameter in the App node to the key that will be used for signing.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6a4b0267351e6780a2cc832b16b38dc2de4b06f330b1360e4dd997c4cbc600ac",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

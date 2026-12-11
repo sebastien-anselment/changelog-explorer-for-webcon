@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    222
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0106-6_3",
+  "title": "Fixed a bug due to which a rule executed for the second and consecutive time on value change in the Date and time form field did not modify the field's value.",
+  "plainTextOriginal": "• Fixed a bug due to which a rule executed for the second and consecutive time on value change in the Date and time form field did not modify the field's value.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "980609eb89556ebe5b78fa66a5c82e65346bb6f1bfb441da6c8b5b3cbb2ea918",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

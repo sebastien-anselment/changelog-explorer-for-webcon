@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "6.9",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0064-6_9",
+  "title": "Improved the display of the navigation menu in the mobile application. By default, this menu is hidden so that it does not interfere with the application elements.",
+  "plainTextOriginal": "• Improved the display of the navigation menu in the mobile application. By default, this menu is hidden so that it does not interfere with the application elements.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e070fdcad1aaa394a130dcbd1e0c4ab4cf07674096146d54cc7951360d7763a5",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=7a4ecc8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.130",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    90
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0007-4_1",
+  "title": "Fixed an issue with the installer that occurred when updating from version 2023 to 2024. Increased the size limit for Rules when saving, and removed the time limit for queries in…",
+  "plainTextOriginal": "• Fixed an issue with the installer that occurred when updating from version 2023 to 2024. Increased the size limit for Rules when saving, and removed the time limit for queries in this migration script. Error logging has also been improved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f40bd6ec6e93615e638ac3c70c6ac7e16f6b06ffc82b68f7a18e22f680199700",
+  "releaseDate": "2024-10-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/291?q=d59a353",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

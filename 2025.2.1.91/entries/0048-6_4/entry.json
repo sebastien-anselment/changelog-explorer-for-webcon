@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.91",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    156
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0048-6_4",
+  "title": "Fixed the import mechanism for the application's home page. Due to the bug, modifications in the home page structure, such as the layout of Start buttons, were not imported…",
+  "plainTextOriginal": "• Fixed the import mechanism for the application's home page. Due to the bug, modifications in the home page structure, such as the layout of Start buttons, were not imported correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6b60c9d490d1e7225348936f2c7feb5c300698ea5fef276e71d6d9f8672ddab8",
+  "releaseDate": "2025-06-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/338?q=4605121",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

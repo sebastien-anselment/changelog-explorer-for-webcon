@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 23,
+  "pages": [
+    256
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0306-6_4",
+  "title": "The Applications import report has been improved. Previously, when importing an application that included changes to the names of workflows, paths, or processes, the import…",
+  "plainTextOriginal": "• The Applications import report has been improved. Previously, when importing an application that included changes to the names of workflows, paths, or processes, the import report either lacked the relevant information or contained incorrect details.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b08b419e1fffca13b93ee6e6252960e3d6a60e6ecb4a1ec95d13f082ff717369",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    59
+  ]
+}

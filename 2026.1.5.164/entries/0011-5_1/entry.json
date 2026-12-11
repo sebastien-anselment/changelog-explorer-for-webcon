@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.5.164",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    148
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0011-5_1",
+  "title": "Implemented verification of Lite CAL licenses through a mechanism that counts and limits user operations within a billing period. NOTE: After updating to version 2026.1.5, it…",
+  "plainTextOriginal": "• Implemented verification of Lite CAL licenses through a mechanism that counts and limits user operations within a billing period. NOTE: After updating to version 2026.1.5, it will be necessary to download the licence package. Further information regarding changes to licensing can be found in the following article: https://community.webcon.com/posts/post/licenses-2026/598/3",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8f7862037896c6b751c22c67a19794a157219b2278258144d951e8adf48d1221",
+  "releaseDate": "2026-03-12",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/415?q=2449282",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

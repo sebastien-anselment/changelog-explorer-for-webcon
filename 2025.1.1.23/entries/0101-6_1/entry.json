@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    305
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0101-6_1",
+  "title": "Corrected the error message displayed when an incorrect SharePoint directory was provided. Additionally, fixed a bug related to the versions of the…",
+  "plainTextOriginal": "• Corrected the error message displayed when an incorrect SharePoint directory was provided. Additionally, fixed a bug related to the versions of the Microsoft.SharePoint.Client.dll file which occurred when attempting to connect to SharePoint on an environment where the SharePoint service was not installed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a8f32c82acbb09e5ad0dbec3df2487317ae5e334bff1c2189036993c645680ce",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Desk",
+  "section": "6.11",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    315
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0226-6_11",
+  "title": "Fixed a bug where the line symbolizing a path did not align with the cursor direction while dragging. This issue occurred when the workflow scheme field had previously been moved…",
+  "plainTextOriginal": "• Fixed a bug where the line symbolizing a path did not align with the cursor direction while dragging. This issue occurred when the workflow scheme field had previously been moved to its outermost position.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6058e4f673d2ceee15e3bd9210fbb30942d61b8e8934440f518141c7bb63396a",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}

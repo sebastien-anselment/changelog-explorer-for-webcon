@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 46,
+  "pages": [
+    177
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0279-6_4",
+  "title": "Fixed a bug that caused BPS tags to be cleared when testing queries, such as in the configuration of the Change values of multiple fields action.",
+  "plainTextOriginal": "• Fixed a bug that caused BPS tags to be cleared when testing queries, such as in the configuration of the Change values of multiple fields action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6104c46d8b9238bcfe30cd55f271b1dc669cf02e14184d7c927a75b98fb40142",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    64
+  ]
+}

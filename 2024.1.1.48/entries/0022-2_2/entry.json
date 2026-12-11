@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    122
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0022-2_2",
+  "title": "The Azure.Identity component has been updated to version 1.11.3 due to the vulnerability patches: - CVE-2024-29992, CWE-522…",
+  "plainTextOriginal": "• The Azure.Identity component has been updated to version 1.11.3 due to the vulnerability patches: - CVE-2024-29992, CWE-522 https://security.snyk.io/vuln/SNYK-DOTNET-AZUREIDENTITY-6597976.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a4c2d8922fbb9f2cd84cf616a1d071e67a8eef0ce473f1421c3de32fca8f5221",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    260
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0019-5_3",
+  "title": "Added a tooltip that displays the full name of the path in the History. The tooltip appears when hovering over a path button with a shortened path name.",
+  "plainTextOriginal": "• Added a tooltip that displays the full name of the path in the History. The tooltip appears when hovering over a path button with a shortened path name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4b711fe078696a28bde61c145d191b6962b29ce2fdaa13034c146df3f1fb3b87",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=7a4ecc8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 42,
+  "pages": [
+    244
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0179-6_2",
+  "title": "Fixed a bug where the Add to favorites button was not displayed when a large number of items had been added to the Favorites list.",
+  "plainTextOriginal": "• Fixed a bug where the Add to favorites button was not displayed when a large number of items had been added to the Favorites list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "73bb1cd33ea5ffde0bb7936f0e246c01c924cc888cd5cdea1bae9fed05c33dc5",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    47
+  ]
+}

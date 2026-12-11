@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    185
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.12",
+  "entryKey": "0373-6_12",
+  "title": "An unsupported parentID property has been removed from the PATCH API endpoint model /api/data/{ver}/db/{dbId}/elements/{id}.",
+  "plainTextOriginal": "• An unsupported parentID property has been removed from the PATCH API endpoint model /api/data/{ver}/db/{dbId}/elements/{id}.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "da1c577adacc089174a8fb0152420e938f28ac3f373fe3f5dd0c6b9212940109",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    72
+  ]
+}

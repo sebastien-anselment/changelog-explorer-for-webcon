@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    97
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0143-6_1",
+  "title": "In cloud installations (WEBCON SaaS), a fix was implemented for large table updates, specifically WFHistoryElements.",
+  "plainTextOriginal": "• In cloud installations (WEBCON SaaS), a fix was implemented for large table updates, specifically WFHistoryElements.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e48f2f6bf64a6078013c7c75d828f80f105ae60e6b9d73b1d499ee6f75870567",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    27
+  ]
+}

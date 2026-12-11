@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    105
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0228-6_4",
+  "title": "Restored the ability to navigate from the ToDo list to the configuration of an action saved on that list, which is part of the automation of the selected process in WEBCON…",
+  "plainTextOriginal": "• Restored the ability to navigate from the ToDo list to the configuration of an action saved on that list, which is part of the automation of the selected process in WEBCON Designer Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1def546636e1d1e0e96b05eefacb4b0132308f8e26992b2712eb52fd01c93bfd",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35
+  ]
+}

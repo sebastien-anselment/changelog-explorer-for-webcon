@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    172
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0036-4_4",
+  "title": "In the path configuration window (Path details), on the General tab, the Documentation field has been resized so that it always matches the size of the Path description in…",
+  "plainTextOriginal": "• In the path configuration window (Path details), on the General tab, the Documentation field has been resized so that it always matches the size of the Path description in tooltip field. Changing the size of the path configuration window now results in a corresponding change in the size of the Availability restriction on form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ba33d7543baa5d90253b0a935ebad78e8ea26ab84e2e016e15a54636751cf26d",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

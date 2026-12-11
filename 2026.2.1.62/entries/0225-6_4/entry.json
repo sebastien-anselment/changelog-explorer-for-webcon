@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    105
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0225-6_4",
+  "title": "Fixed loading of the Absence chart view configuration in Designer Studio by ensuring that absence-related data is retrieved in the context of the current environment instead of…",
+  "plainTextOriginal": "• Fixed loading of the Absence chart view configuration in Designer Studio by ensuring that absence-related data is retrieved in the context of the current environment instead of the Common connection.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "57dd88b51d7791b1f93e4e0199c58c1e35c96b6274730c903ea0a1963a385fed",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35
+  ]
+}

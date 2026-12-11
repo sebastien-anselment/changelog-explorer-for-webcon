@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    203
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0093-6_2",
+  "title": "Improved the display of the My tasks number badge in the Navigation menu. After the change, this badge is vertically aligned with the arrows of the sections below.",
+  "plainTextOriginal": "• Improved the display of the My tasks number badge in the Navigation menu. After the change, this badge is vertically aligned with the arrows of the sections below.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6cb90214179e0f4d284f59e55565cf5e7963a8622203c90df9605378b2a2bf34",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    128,
+    129
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0052-4_5",
+  "title": "Changed the sorting of nodes presented in the Usages tab within the data source configuration window. Currently, the nodes are sorted first in",
+  "plainTextOriginal": "• Changed the sorting of nodes presented in the Usages tab within the data source configuration window. Currently, the nodes are sorted first in\naccordance with their type (processes, rules, form fields, etc.), and then in accordance with their name.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "faf5dd4f33aec0a81022c4a5a2005b72a8263613966626bd96603a54b9f79ff6",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15,
+    16
+  ]
+}

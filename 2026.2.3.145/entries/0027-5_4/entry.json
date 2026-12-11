@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    55
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0027-5_4",
+  "title": "Fixed an error that occurred when importing a dictionary process with data. As a result, form fields were incorrectly validated as required even though no requiredness rules had…",
+  "plainTextOriginal": "• Fixed an error that occurred when importing a dictionary process with data. As a result, form fields were incorrectly validated as required even though no requiredness rules had been configured for them.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "613e85c61b58b22f0a93f89f7343b9cf8deba77063dd95c850807bfa5b8a3e31",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=7eb5240",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

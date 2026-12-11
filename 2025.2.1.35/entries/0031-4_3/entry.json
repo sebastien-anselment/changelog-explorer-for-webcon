@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    172
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0031-4_3",
+  "title": "Modified the system behavior when clicking a .tiff file attached to the form. Clicking such a file now initiates a download, as the preview function is not available for this…",
+  "plainTextOriginal": "• Modified the system behavior when clicking a .tiff file attached to the form. Clicking such a file now initiates a download, as the preview function is not available for this file type.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "aa989e50a685c0657c0b1ab9e525b0acc6427e65515e95336ce61178df7b01fa",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

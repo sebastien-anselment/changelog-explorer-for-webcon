@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    240
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0132-6_1",
+  "title": "Fixed an issue in the application import mechanism by securing the log list against multi-threaded access. A lock was added to prevent concurrent read and write operations, and…",
+  "plainTextOriginal": "• Fixed an issue in the application import mechanism by securing the log list against multi-threaded access. A lock was added to prevent concurrent read and write operations, and an additional safeguard was introduced to ensure that, in case of a problem, the import process switches to the standard error handling path.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "75026f255f3340c41ebea935b3b7af2344b8728241c4dd1a5f610e0b9f07a42f",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    43
+  ]
+}

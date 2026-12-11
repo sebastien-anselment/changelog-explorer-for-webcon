@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 25,
+  "pages": [
+    221
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0090-6_2",
+  "title": "If a start button does not have a defined Business entity, the user will be able to choose from entities available to them in a choice window (the same is true for Processes and…",
+  "plainTextOriginal": "• If a start button does not have a defined Business entity, the user will be able to choose from entities available to them in a choice window (the same is true for Processes and Form types).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c56d2d6d0f256c66f8745c3733076eb73c74f3c0438af9ee447588c1d4de3427",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

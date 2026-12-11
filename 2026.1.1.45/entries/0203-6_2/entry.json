@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 66,
+  "pages": [
+    246
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0203-6_2",
+  "title": "Improved the execution time logging within the diagnostic session. Previously, incorrect textual values were displayed instead of the correct time values.",
+  "plainTextOriginal": "• Improved the execution time logging within the diagnostic session. Previously, incorrect textual values were displayed instead of the correct time values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d19bd694b0b6d45c4829db0b540c639519d9133f9c97b8b629d207a9ac32c3fd",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    312
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0187-6_5",
+  "title": "Fixed a bug where the Generate/Update Word file action incorrectly referenced the SQL query, even when the SQL query option was not selected in the action configuration.",
+  "plainTextOriginal": "• Fixed a bug where the Generate/Update Word file action incorrectly referenced the SQL query, even when the SQL query option was not selected in the action configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f031ec6d476ec7d83e2f5877f32aef020ca206e16765c081167e2b43596a0446",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    47
+  ]
+}

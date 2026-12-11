@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    311
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0176-6_5",
+  "title": "Fixed a bug due to which, as a result of the Add a text layer action, the number of consumed pages available for text recognition under the FIneReader 11 license was larger than…",
+  "plainTextOriginal": "• Fixed a bug due to which, as a result of the Add a text layer action, the number of consumed pages available for text recognition under the FIneReader 11 license was larger than the actual one.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5dd6c591b437bc053b18621d623ff08dbd068ea119c486f924968ebd9213ebb0",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

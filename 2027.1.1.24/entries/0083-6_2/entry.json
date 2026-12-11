@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    23
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0083-6_2",
+  "title": "Fixed an issue with sorting WEBCON groups in the Admin panel. Previously, clicking the Display name or Group identifier column header for the third time caused an error and…",
+  "plainTextOriginal": "• Fixed an issue with sorting WEBCON groups in the Admin panel. Previously, clicking the Display name or Group identifier column header for the third time caused an error and temporarily removed all groups from the list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1b0fe06ac65ee717052fd3740c7ef745176d56b97e23d12e8134aec4271ea2e7",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    23
+  ]
+}

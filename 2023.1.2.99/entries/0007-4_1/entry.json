@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.99",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    184
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0007-4_1",
+  "title": "Fixed an issue with the configuration of start buttons on Reports. The error allowed creating buttons with incomplete configuration - the validity of buttons will now be checked.",
+  "plainTextOriginal": "• Fixed an issue with the configuration of start buttons on Reports. The error allowed creating buttons with incomplete configuration - the validity of buttons will now be checked.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8f866d4f30a6d3d03b3bdf709e5f150843f70bfc0d2b576363d17dc7089c9a77",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/215?q=4a8ab29",
+  "changelogUrlType": "original"
+}

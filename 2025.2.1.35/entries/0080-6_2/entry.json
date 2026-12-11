@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    202
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0080-6_2",
+  "title": "Improved loading of a library for entering formatted text that is used, for example, in the Multiple lines of text form field in Append mode, in the Comment field, and in…",
+  "plainTextOriginal": "• Improved loading of a library for entering formatted text that is used, for example, in the Multiple lines of text form field in Append mode, in the Comment field, and in Dashboard widgets.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "96d1d5177eef943e5da4448854a81a66a71d22c80ede86cf6d018582b5942c12",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    39
+  ]
+}

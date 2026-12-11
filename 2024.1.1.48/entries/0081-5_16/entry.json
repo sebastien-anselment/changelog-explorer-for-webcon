@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.16",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    157
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.16",
+  "entryKey": "0081-5_16",
+  "title": "To store cyclical action logs, a new table was added to the content database: WFRecurrentActionExecutions. Until now, those logs were stored in the WFActionsExecutions table. The…",
+  "plainTextOriginal": "• To store cyclical action logs, a new table was added to the content database: WFRecurrentActionExecutions. Until now, those logs were stored in the WFActionsExecutions table. The tables contain the same columns. The service will remove logs older than 12 months. Existing logs will not be moved to the new table.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ffd9a49ebda69d871f9de14d73a214d8d0c4c8a81148b11a044f43c0df7758f3",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    44
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    218
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0263-6_9",
+  "title": "Fixed an issue with resetting processing counters in SOLR queues. For records with status ProcessingError, resetting the counter did not cause the item to be reprocessed because…",
+  "plainTextOriginal": "• Fixed an issue with resetting processing counters in SOLR queues. For records with status ProcessingError, resetting the counter did not cause the item to be reprocessed because its status was not updated. Improved logic similarly to other queues – now when resetting the counter, the record status is changed to ProcessingPending, which allows it to be processed further.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4849f2368c134ba3a40dc0a0d6f9b28d149949b2d37684aa48836ae159aca261",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

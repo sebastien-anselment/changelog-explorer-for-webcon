@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.87",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    248
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0032-6_2",
+  "title": "Fixed a bug that caused the Anomalies report (the Analysis node) to display empty objects referring to already deleted or archived instances.",
+  "plainTextOriginal": "• Fixed a bug that caused the Anomalies report (the Analysis node) to display empty objects referring to already deleted or archived instances.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f165761eeae283475e29509c66860a541e6b9813511c84c89879e7e0f9c3d94f",
+  "releaseDate": "2025-02-06",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/316?q=f4a9f30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

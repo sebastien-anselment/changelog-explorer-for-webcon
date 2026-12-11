@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 16,
+  "pages": [
+    109
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0271-6_5",
+  "title": "Removed incorrect encoding of additional request header values in the Invoke REST Web service action, ensuring headers are sent unchanged. Added logging of content headers in the…",
+  "plainTextOriginal": "• Removed incorrect encoding of additional request header values in the Invoke REST Web service action, ensuring headers are sent unchanged. Added logging of content headers in the administrative execution logs of the action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c65380cd4353cb0d8df913958815921e8ffb13bb53b6f573342e6c9c72403474",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    39
+  ]
+}

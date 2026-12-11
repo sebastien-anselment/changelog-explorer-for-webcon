@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 81,
+  "pages": [
+    248
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0218-6_2",
+  "title": "Fixed incorrect task filtering in the Active list under the My tasks view. Removed an unnecessary filter that previously limited the view to tasks assigned directly to the user.…",
+  "plainTextOriginal": "• Fixed incorrect task filtering in the Active list under the My tasks view. Removed an unnecessary filter that previously limited the view to tasks assigned directly to the user. Tasks assigned to user groups are now also displayed correctly, in line with the task counter.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a1c887c968184df1c312224e1ec0dd7bf93bdeae4e9e4ddc288a6c224e820c0a",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    51
+  ]
+}

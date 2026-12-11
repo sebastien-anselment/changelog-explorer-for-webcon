@@ -1,0 +1,173 @@
+{
+  "build": "2025.2.1.289",
+  "source": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "count": 8,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "To upgrade to 2025 R2, you need to have active Software Assurance for perpetual licenses or an active subscription license. After the upgrade, you should update your license…",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        88
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2026-01-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/391?q=08bdd82",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON BPS",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        88
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-1_1/content.html",
+      "json": "entries/0002-1_1/entry.json",
+      "releaseDate": "2026-01-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/391?q=08bdd82",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "Implemented security for the business rules API endpoint. Resolved the issue allowing unauthorized rule execution and data access.",
+      "category": "Security fixes",
+      "component": "API & SDK",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        89
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2026-01-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/391?q=08bdd82",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-3_1",
+      "title": "Fixed a bug that caused the plus icon for adding hidden report columns to disappear. The issue occurred only when a user opened the report page via the button in the Navigation…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        90
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-3_1/content.html",
+      "json": "entries/0004-3_1/entry.json",
+      "releaseDate": "2026-01-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/391?q=08bdd82",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-3_2",
+      "title": "Fixed loading of the Absence chart view configuration in Designer Studio by ensuring that absence-related data is retrieved in the context of the current environment instead of…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        90
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-3_2/content.html",
+      "json": "entries/0005-3_2/entry.json",
+      "releaseDate": "2026-01-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/391?q=08bdd82",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0006-3_3",
+      "title": "Fixed an issue preventing proper SOLR update. This addresses a bug that, during update, caused the installation of a new Windows Defender version to block the WEBCON BPS Search…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        90
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-3_3/content.html",
+      "json": "entries/0006-3_3/entry.json",
+      "releaseDate": "2026-01-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/391?q=08bdd82",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0007-3_3",
+      "title": "Fixed an OCR verification error on the form, where users could click form field suggestions before the image was fully loaded. A safeguard was introduced to block interaction…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        90
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-3_3/content.html",
+      "json": "entries/0007-3_3/entry.json",
+      "releaseDate": "2026-01-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/391?q=08bdd82",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0008-3_4",
+      "title": "Corrected the generation of connection strings for Oracle data sources in the SDK by using the OracleConnectionStringProvider instead of the generic SQL Server logic, which…",
+      "category": "Bug fixes",
+      "component": "API & SDK",
+      "section": "3.4",
+      "categoryNumber": "3",
+      "sectionNumber": "3.4",
+      "categoryOrder": 3,
+      "pages": [
+        90
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-3_4/content.html",
+      "json": "entries/0008-3_4/entry.json",
+      "releaseDate": "2026-01-21",
+      "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/391?q=08bdd82",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/391?q=08bdd82",
+  "changelogUrlType": "original"
+}

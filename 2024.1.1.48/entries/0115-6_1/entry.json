@@ -1,0 +1,31 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    163,
+    164
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0115-6_1",
+  "title": "Fixed a bug that could occur during system upgrades from version 2023 R2 and below. The bug was related to a change in the location of Active tasks in the database. The fix…",
+  "plainTextOriginal": "• Fixed a bug that could occur during system upgrades from version 2023 R2 and below. The bug was related to a change in the location of Active tasks in the database. The fix changes the way the data is copied so that the\ndatabase connection does not timeout even when there is a large amount of data.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "548e0ea587969fa7662a1755586cad002fc3fb5294634d1fe228f6e1078f4a93",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50,
+    51
+  ]
+}

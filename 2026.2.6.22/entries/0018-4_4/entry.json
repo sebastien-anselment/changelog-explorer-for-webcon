@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0018-4_4",
+  "title": "Fixed an issue causing excessive SQL Server load during attachment indexing and reindexing in SOLR. The issue was caused by missing database indexes, which significantly…",
+  "plainTextOriginal": "• Fixed an issue causing excessive SQL Server load during attachment indexing and reindexing in SOLR. The issue was caused by missing database indexes, which significantly increased the time required to process the indexing queue.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "304898bc4aafec33c1aba3e17b316cb35074f20ee0b48e3cf13b80fa47b22473",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=a263f0d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

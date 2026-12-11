@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    37
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0048-6_8",
+  "title": "Fixed an issue that could prevent the WEBCON Search Service from starting in isolated environments or environments with restricted Internet access. Digital signature validation…",
+  "plainTextOriginal": "• Fixed an issue that could prevent the WEBCON Search Service from starting in isolated environments or environments with restricted Internet access. Digital signature validation could extend the service startup time beyond the default 30- second limit.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "95fc17688a9174e3592d3ca0af7f16e34b7af6967aaa7b5554b72add3269a760",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=fd0405a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

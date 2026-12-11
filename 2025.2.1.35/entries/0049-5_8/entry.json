@@ -1,0 +1,50 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Compact instance history",
+  "section": "5.8",
+  "sectionTitle": "Compact instance history",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    188
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0049-5_8",
+  "title": "Added a simplified Instance history view intended for all users.",
+  "plainTextOriginal": "Added a simplified Instance history view intended for all users.\nThe view contains a compressed instance history: it shows the steps that the instance was in, skipping Flow control steps. The history of changes in this view is also limited to changes made by the given user – they will not be able to see changes made by other users.\nUsers with access to the full history may switch views in the top right corner (1). The form preview is limited to changes made by the given user (2).\nThe full (regular) history can still be accessed by Administrators, Auditors, users with Access to all instances (on process and workflow levels), as well as users with privileges granted via actions.\nUsers with full access will see all steps and instance versions on the simplified view.\nThe Add privileges and Remove privileges action can now manage access to the instance history – however, to add privileges to the history, the user must first have privileges to the instance in question.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 188,
+      "bbox": [
+        104.89999389648438,
+        115.99798583984375,
+        527.9000244140625,
+        272.541259765625
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 188,
+      "bbox": [
+        104.89999389648438,
+        340.5790100097656,
+        527.14990234375,
+        496.8447570800781
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b075d03af4e5f251de3904df186ff41e6aa697e681a689f7780aeefce0fb98d6",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    25
+  ]
+}

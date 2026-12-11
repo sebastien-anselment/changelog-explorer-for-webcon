@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Data sources",
+  "section": "3.3",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    124
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0031-3_3",
+  "title": "Support for MSSQL Database columns has been extended to include the bigint type. If the SQL data source contains a column of this type, it is recommended to re-save the data…",
+  "plainTextOriginal": "• Support for MSSQL Database columns has been extended to include the bigint type. If the SQL data source contains a column of this type, it is recommended to re-save the data source configuration in WEBCON Designer Studio.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e4f213ecf86786424aa50d3c48a582e0dedea74e1807a4bdda4378aab017e170",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

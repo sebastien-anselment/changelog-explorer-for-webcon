@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    24
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0092-6_5",
+  "title": "Fixed an issue with the Start workflow (SQL) and Move workflow (SQL) actions when processing multiple instances in cycles with transactional execution disabled. If an error…",
+  "plainTextOriginal": "• Fixed an issue with the Start workflow (SQL) and Move workflow (SQL) actions when processing multiple instances in cycles with transactional execution disabled. If an error occurred while processing an instance, error handling could also be incorrectly triggered for previously processed instances that had completed successfully. This could result in unnecessary email notifications, among other issues.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "41aa79835ba10f26a2bd9036d56ad6132ae274e7ce145b052711a9b0be958f05",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    24
+  ]
+}

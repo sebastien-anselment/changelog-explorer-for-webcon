@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 43,
+  "pages": [
+    244
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0180-6_2",
+  "title": "Fixed a bug encountered when displaying the task counter in an embedded element. Previously, attempting to open a link within this element returned a 404 error.",
+  "plainTextOriginal": "• Fixed a bug encountered when displaying the task counter in an embedded element. Previously, attempting to open a link within this element returned a 404 error.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6d17a16cbd42b694cba8a6d849935800ee7985a05318b133eb3fd85cc6eeac1a",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    47
+  ]
+}

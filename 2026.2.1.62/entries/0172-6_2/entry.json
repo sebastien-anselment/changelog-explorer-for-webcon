@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 25,
+  "pages": [
+    100
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0172-6_2",
+  "title": "Fixed a bug preventing data from loading in Chart-type reports embedded on a dashboard. The issue occurred when the dashboard also included a Filter panel with a defined filter…",
+  "plainTextOriginal": "• Fixed a bug preventing data from loading in Chart-type reports embedded on a dashboard. The issue occurred when the dashboard also included a Filter panel with a defined filter that restricted the displayed data by form type.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4335c68703f145c534930d1c0aa27092e820d52ec1fea141c3bf1557978046c4",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    30
+  ]
+}

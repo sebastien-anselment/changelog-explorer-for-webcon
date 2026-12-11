@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.3.107",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    174
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0006-2_2",
+  "title": "The following component has been updated: - mdast-util-to-hast to 13.2.1, due to the vulnerability patch: - CVE-2025-66400, CWE-915 - https://security.snyk.io/vuln/SNYK-JS…",
+  "plainTextOriginal": "• The following component has been updated: - mdast-util-to-hast to 13.2.1, due to the vulnerability patch: - CVE-2025-66400, CWE-915 - https://security.snyk.io/vuln/SNYK-JS- MDASTUTILTOHAST-14157221.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9deb8070c918f6c01940386ea6908d492966d8766dfc1970c3758ed77031b709",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/393?q=38628a1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

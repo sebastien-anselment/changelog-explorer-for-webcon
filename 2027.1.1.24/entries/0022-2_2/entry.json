@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 19,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0022-2_2",
+  "title": "The following components have been updated: - compression to version 1.8.2, - joi to version 17.13.8, due to the vulnerability patches: - CVE-2026-87776, CWE-401, CWE-459…",
+  "plainTextOriginal": "• The following components have been updated: - compression to version 1.8.2, - joi to version 17.13.8, due to the vulnerability patches: - CVE-2026-87776, CWE-401, CWE-459 - https://security.snyk.io/vuln/SNYK-JS- COMPRESSION-19778377, - CVE-2026-90771, CWE-1321 - https://security.snyk.io/vuln/SNYK-JS-JOI- 19778379.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2548fe7db0570ab3eefa231d2e718207c589fa07f4e58eb1d3ea1d7979b9b8a5",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    76
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0013-2_5",
+  "title": "The following component has been updated: - react-router-dom to version 7.13.0, due to the vulnerability patch: - CVE-2025-68470, CWE-601- https://security.snyk.io/vuln/SNYK-JS…",
+  "plainTextOriginal": "• The following component has been updated: - react-router-dom to version 7.13.0, due to the vulnerability patch: - CVE-2025-68470, CWE-601- https://security.snyk.io/vuln/SNYK-JS- REACTROUTER-14908286, - CVE-2025-59057, CWE-79 - https://security.snyk.io/vuln/SNYK-JS- REACTROUTER-14908289, - CVE-2026-21884 - https://security.snyk.io/vuln/SNYK-JS-REACTROUTER- 14908293, - CVE-2026-22030, CWE-346, CWE-352 - https://security.snyk.io/vuln/SNYK-JS- REACTROUTER-14908429, - CVE-2026-22029 - https://security.snyk.io/vuln/SNYK-JS-REACTROUTER- 14908531.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5b7844ceb19cf9cbab9395b88afb3fa6037b8d5d4b96ebaa9d25cca2c627cc06",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "No limitation to the number of exporters in OpenTelemetry",
+  "section": "5.15",
+  "sectionTitle": "No limitation to the number of exporters in OpenTelemetry",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    155,
+    156
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.15",
+  "entryKey": "0079-5_15",
+  "title": "Added the capability to use any number of exporters through the OpenTelemetry component. Due to the expansion, the structure of the otlpsettings.json configuration file belonging…",
+  "plainTextOriginal": "Added the capability to use any number of exporters through the OpenTelemetry component. Due to the expansion, the structure of the otlpsettings.json configuration file belonging to the OpenTelemetry component has been changed. To configure subsequent exporters, it is now required to add the following blocks in the Tracing/Exporters section separated with a coma:\n\"[exporter name]\": {\n\"Enabled\": [whether enabled or not],\n\"Endpoint\": \"[address]\",\n\"Headers\": \"[headers – optional]\",\n\"Protocol\": \"[protocol – optional, by default grcp]\"\n}\nAn example of configuration:\n\"Exporters\": {\n\"Jaeger\": {\n\"Enabled\": false,\n\"Endpoint\": \"http://localhost:4317\",\n\"Protocol\": \"grpc\"\n},\n\"Otlp\": {\n\"Enabled\": true,\n\"Endpoint\": \"https://otelcol.aspecto.io:4317\",\n\"Headers\": \"Authorization=B21DCEB1-4A77-4959-8196-5964BEEB24B6\",\n\"Protocol\": \"grpc\"\n}\n}",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4f8ad43d9dc076d571b9653819b6b076571b258931cb48f3c49d3d8671958f3e",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    42,
+    43
+  ]
+}

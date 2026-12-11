@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    22
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0074-6_2",
+  "title": "Optimized the mechanism for retrieving information about the currently logged-in user. This change improves Portal performance in environments with a large number of synchronized…",
+  "plainTextOriginal": "• Optimized the mechanism for retrieving information about the currently logged-in user. This change improves Portal performance in environments with a large number of synchronized users.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cade27d9755ad98aa7495548e7ee04880e5f8852276051912da3c0d8d774a5b3",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    22
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    201
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0067-6_1",
+  "title": "Fixed an issue that caused attachment databases to update incorrectly. Unicode migration was improved. During this update, the installer will again update attachment databases in…",
+  "plainTextOriginal": "• Fixed an issue that caused attachment databases to update incorrectly. Unicode migration was improved. During this update, the installer will again update attachment databases in environments where they were updated incorrectly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5befb4e3dfc08b641e3d35c3f9def9cdf01002ea528ad6e0526b304126a74ef8",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    38
+  ]
+}

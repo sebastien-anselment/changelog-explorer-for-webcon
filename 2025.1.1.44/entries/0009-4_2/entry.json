@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0009-4_2",
+  "title": "Made minor adjustments to the appearance of the Description panel and Navigation grid. The modifications included, among other things, adding the widget name to the upper part of…",
+  "plainTextOriginal": "• Made minor adjustments to the appearance of the Description panel and Navigation grid. The modifications included, among other things, adding the widget name to the upper part of its side configuration panel, improving the image scaling mechanism within columns, and reducing the gap between the text column and the image.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7dbaf2ac8852a7aa3393e408bab6d46c941b3c168de4bb4f5d96d17ff070d294",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=7a4ecc8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

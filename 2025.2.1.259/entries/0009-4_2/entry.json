@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.259",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    102
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0009-4_2",
+  "title": "Fixed a bug that resulted in the first path transition date in the History of an instance being set for both the first and second transition. The bug occurred after archiving the…",
+  "plainTextOriginal": "• Fixed a bug that resulted in the first path transition date in the History of an instance being set for both the first and second transition. The bug occurred after archiving the instance and resulted in shifting the path transition dates throughout the History, making the actual last path transition date completely invisible.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "88926892580345eae45e01493e571407f608945a13e7666616772676a4798863",
+  "releaseDate": "2025-11-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/352?q=36c9678",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

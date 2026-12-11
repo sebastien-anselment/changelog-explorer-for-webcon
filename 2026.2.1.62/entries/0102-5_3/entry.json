@@ -1,0 +1,42 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Extended configuration of the application Navigation menu",
+  "section": "5.3",
+  "sectionTitle": "Extended configuration of the application Navigation menu",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    88,
+    89
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0102-5_3",
+  "title": "The configuration options of the application Navigation menu in Portal have been extended. A new Link element has been added, allowing users to place a reference to a specified…",
+  "plainTextOriginal": "The configuration options of the application Navigation menu in Portal have been extended. A new Link element has been added, allowing users to place a reference to a specified URL directly in the menu or inside a given Folder. After enabling Portal edit mode, a Link can be embedded directly in the Navigation menu (Add new → Link) or indirectly inside an existing Folder (Add new in folder → Link).\nThe configuration window for Folders in the Navigation menu has also been extended. By selecting the Link toggle, the user can now assign to a Folder either an internal link, redirecting to an element of the given application, or an external link. In such a case, clicking the Folder name or icon redirects the user to the specified location, while the Folder contents can be expanded using the expand button.\nAdditionally, users can embed Folders, together with all their contents, inside other Folders available in the Navigation menu, thus creating subfolders. This provides an additional hierarchy level that makes it easier to organize application elements.\nNOTE: a folder can contain a maximum of one level of subfolders. A folder that already contains subfolders cannot be embedded in another folder.\nVisibility handling for menu elements has also been extended. For dashboards, Links, Folders, and subfolders, users can define whether they should be visible to end users using the Hide in menu checkbox. Hidden elements can still be used as internal link targets. Additionally, for Folders, users can configure their default display mode by selecting or clearing the Expanded by default option.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 89,
+      "bbox": [
+        151.375,
+        76.75,
+        489.2967224121094,
+        343.74993896484375
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "116171f1dd0959631473a1981f456271644c0ff0d4eb153fd895d61370955663",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    18,
+    19
+  ]
+}

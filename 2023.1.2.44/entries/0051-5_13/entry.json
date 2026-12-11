@@ -1,0 +1,37 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Actions",
+  "section": "5.13",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    217
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.13",
+  "entryKey": "0051-5_13",
+  "title": "Added the Cancel performance indicator action. It is used to cancel calculating Performance indicators.",
+  "plainTextOriginal": "• Added the Cancel performance indicator action. It is used to cancel calculating Performance indicators.\nCanceling can happen in two ways:\n• Cancel last start execution – restores the indicator to the value it had when it was last stopped. If the indicator has only been stopped once, the action deletes all data related to the calculation of the performance indicator. Multiple activations of this action will not undo earlier calculations;\n• Cancel all executions – deletes all performance indicator data as if the indicator had never been started.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 217,
+      "bbox": [
+        131.25,
+        346.90997314453125,
+        506.25,
+        460.15997314453125
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "672053cdbd87c1c7996800515a814632ef1b20c4b68fbe171ceb68c28015f6c6",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

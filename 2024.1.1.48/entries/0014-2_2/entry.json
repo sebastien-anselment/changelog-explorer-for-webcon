@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    120
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0014-2_2",
+  "title": "The System.IdentityModel.Tokens.Jwt component has been updated to version 6.35.0 due to the vulnerability patch: CVSS – https://security.snyk.io/vuln/SNYK-DOTNET…",
+  "plainTextOriginal": "• The System.IdentityModel.Tokens.Jwt component has been updated to version 6.35.0 due to the vulnerability patch: CVSS – https://security.snyk.io/vuln/SNYK-DOTNET- SYSTEMIDENTITYMODELTOKENSJWT-6148655.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b92d14622c3f725e37d75aace1fe54cf29058fe02e09648489340488ac0a413d",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

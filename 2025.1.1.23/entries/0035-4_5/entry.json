@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.5",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    278
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0035-4_5",
+  "title": "When running WEBCON BPS Portal via the CMD console, the returned logs will now contain a date and time stamp at the beginning of each line.",
+  "plainTextOriginal": "• When running WEBCON BPS Portal via the CMD console, the returned logs will now contain a date and time stamp at the beginning of each line.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "309650db842c2ff447fb1d2512ea335a1bb067f563ee034b8a8c4b6b24761e46",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

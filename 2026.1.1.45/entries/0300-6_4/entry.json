@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    255
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0300-6_4",
+  "title": "Modified the title and content of the final item in the Comprehensive training program (Additional courses) section on the Designer Studio homepage. The item is now titled Expert…",
+  "plainTextOriginal": "• Modified the title and content of the final item in the Comprehensive training program (Additional courses) section on the Designer Studio homepage. The item is now titled Expert courses and includes details about specialized trainings.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "41468b4f99895c77b417842e7092ae64ca74853d998fefcadf07b35a3bc63c59",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    58
+  ]
+}

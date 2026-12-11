@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    227
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0170-6_5",
+  "title": "Fixed a bug in the Change value of a single field action. Choice fields set using this action will correctly update related fields set in their configuration. The bug occurred…",
+  "plainTextOriginal": "• Fixed a bug in the Change value of a single field action. Choice fields set using this action will correctly update related fields set in their configuration. The bug occurred when the choice field had been set using a value in the BPS format (ID#Name).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3ebc4302577f7897f777b2127eec1b02f78e5599b48228266738955337094455",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

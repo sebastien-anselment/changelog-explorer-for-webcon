@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    55
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0018-4_2",
+  "title": "Improved loading of a library for entering formatted text that is used, for example, in the Multiple lines of text form field in Append mode, in the Comment field, and in…",
+  "plainTextOriginal": "• Improved loading of a library for entering formatted text that is used, for example, in the Multiple lines of text form field in Append mode, in the Comment field, and in Dashboard widgets.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "96d1d5177eef943e5da4448854a81a66a71d22c80ede86cf6d018582b5942c12",
+  "releaseDate": "2025-04-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/327?q=c31dc82",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

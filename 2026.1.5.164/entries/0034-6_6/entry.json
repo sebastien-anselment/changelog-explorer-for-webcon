@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.5.164",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.6",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    151
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0034-6_6",
+  "title": "Fixed filtering for REST data sources so that narrowed results preserve the original order returned by the source.",
+  "plainTextOriginal": "• Fixed filtering for REST data sources so that narrowed results preserve the original order returned by the source.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "37e4bc7eab70487562346281bdadff45b11cfb3b33b1aa3c6ac008e6b250ae80",
+  "releaseDate": "2026-03-12",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/415?q=2449282",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

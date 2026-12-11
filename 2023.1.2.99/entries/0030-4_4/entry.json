@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.99",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    186
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0030-4_4",
+  "title": "Fixed a bug in the Add a text layer action where the value specified in the Number of initial pages field was ignored and a text layer was created for the entire document.",
+  "plainTextOriginal": "• Fixed a bug in the Add a text layer action where the value specified in the Number of initial pages field was ignored and a text layer was created for the entire document.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "72430696e4b34690826e51b3b0965f0d68f081a7a9aab85c51b22420525b0755",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/215?q=4a8ab29",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    25
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0101-6_9",
+  "title": "Fixed an issue with the failover mechanism of a service assigned the License Service role that, under certain conditions, prevented the secondary service from taking over the…",
+  "plainTextOriginal": "• Fixed an issue with the failover mechanism of a service assigned the License Service role that, under certain conditions, prevented the secondary service from taking over the License service role after the primary service was stopped.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cf4cd26c7beb6d2ab08a6cc52cb63057f4e43b6432400909e9ca2162a18e558a",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    25
+  ]
+}

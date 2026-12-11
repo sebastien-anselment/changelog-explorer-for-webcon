@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    306
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0119-6_2",
+  "title": "Corrected the alignment of numerical values to the right side of the column in a tabular report. The bug occurred when the user selected a checkbox in the Action menu within the…",
+  "plainTextOriginal": "• Corrected the alignment of numerical values to the right side of the column in a tabular report. The bug occurred when the user selected a checkbox in the Action menu within the Views tab of the report configuration for the column containing numerical values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b2d28a95a43c1ef6caed7923dc8c92cf87e7f06907ac2fdf066282ed24614270",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    41
+  ]
+}

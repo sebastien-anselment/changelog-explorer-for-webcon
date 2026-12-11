@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 13,
+  "pages": [
+    77
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0022-2_5",
+  "title": "The following components have been updated - OpenTelemetry.Instrumentation.Wcf to version 1.15.1-beta.2; - OpenTelemetry.Exporter.OpenTelemetryProtocol to version 1.15.3…",
+  "plainTextOriginal": "• The following components have been updated - OpenTelemetry.Instrumentation.Wcf to version 1.15.1-beta.2; - OpenTelemetry.Exporter.OpenTelemetryProtocol to version 1.15.3; - OpenTelemetry.AutoInstrumentation to version 1.15.0. due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-DOTNET-OPENTELEMETRYAPI-16189068.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "53e458415670b8d458011789f929b941cfa57e087e39720069ea663150df0b13",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.259",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    102
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0012-4_3",
+  "title": "Fixed a bug where links to subworkflows with long instance numbers were not fully displayed in the Info panel. Such links are now properly wrapped. Additionally, spacing between…",
+  "plainTextOriginal": "• Fixed a bug where links to subworkflows with long instance numbers were not fully displayed in the Info panel. Such links are now properly wrapped. Additionally, spacing between multiple subworkflow links has been improved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9be470bda3226d10e6e9159326349b8d674e4ff356e0b62c6adc0651b6e9bdcd",
+  "releaseDate": "2025-11-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/352?q=36c9678",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

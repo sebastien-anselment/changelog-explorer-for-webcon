@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 18,
+  "pages": [
+    255
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0301-6_4",
+  "title": "Removed an incorrect translation of the German version of the user interface for Microsoft Entra ID authentication providers. Previously, the fields \"Application ID\" and \"Tenant…",
+  "plainTextOriginal": "• Removed an incorrect translation of the German version of the user interface for Microsoft Entra ID authentication providers. Previously, the fields \"Application ID\" and \"Tenant ID\" were incorrectly translated as \"Kunden ID\" and \"Client Secret,\" respectively. They will now use the original English proper names consistent with Microsoft Graph – \"Application ID\" and \"Tenant ID\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "4fff4ee1e1553418cca2e3b429aa3f138dd999df71971ea9657723d61b70c252",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    58
+  ]
+}

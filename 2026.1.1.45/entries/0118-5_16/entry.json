@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "API & SDK",
+  "section": "5.16",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    237
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.16",
+  "entryKey": "0118-5_16",
+  "title": "Improved the OpenAPI documentation generation for the API Definitions (UDA) module by adding parameter descriptions, streamlining the system integration process.",
+  "plainTextOriginal": "• Improved the OpenAPI documentation generation for the API Definitions (UDA) module by adding parameter descriptions, streamlining the system integration process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a923bff5755f5473bea8c6e7a64910c97e06f7b50ddffb493aba2710b24fa43f",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    40
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Actions",
+  "section": "5.25",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    304
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.25",
+  "entryKey": "0095-5_25",
+  "title": "In the Add attachment action configuration, a button was added next to the category selection used to refresh and load categories defined in the Attachment details node of a…",
+  "plainTextOriginal": "• In the Add attachment action configuration, a button was added next to the category selection used to refresh and load categories defined in the Attachment details node of a process.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "678cc14d7681a755e2e9222e83386c7539121c66412423145b5a36bd9556a894",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    39
+  ]
+}

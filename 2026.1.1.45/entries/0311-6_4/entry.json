@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 28,
+  "pages": [
+    257
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0311-6_4",
+  "title": "A BPS application administrator can now generate OpenAPI documentation for the Actions on a workflow instance mode including the [System] Comment and [System] Attachments fields.",
+  "plainTextOriginal": "• A BPS application administrator can now generate OpenAPI documentation for the Actions on a workflow instance mode including the [System] Comment and [System] Attachments fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "82d489dbb1e26fff0d1faf2fe376db0090f8f63ee3330d6c6d2692550668a273",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    60
+  ]
+}

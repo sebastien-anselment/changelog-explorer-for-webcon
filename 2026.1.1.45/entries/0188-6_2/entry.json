@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 51,
+  "pages": [
+    245
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0188-6_2",
+  "title": "Fixed the \"Cannot read properties of undefined (reading 'original')\" error that occurred after deleting the last button in the Description panel widget on the application…",
+  "plainTextOriginal": "• Fixed the \"Cannot read properties of undefined (reading 'original')\" error that occurred after deleting the last button in the Description panel widget on the application dashboard.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "606874f636a45e8c7e7ca2ecbc4d4b4b5595ad4d529508d7e9733bd2cd75f666",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

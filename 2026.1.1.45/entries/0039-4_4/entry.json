@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.4",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 9,
+  "pages": [
+    209
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0039-4_4",
+  "title": "Adjusted the size of the application supervisor's photo to match the widget dimensions. The photo (or placeholder) now dynamically fills the available space, making better use of…",
+  "plainTextOriginal": "• Adjusted the size of the application supervisor's photo to match the widget dimensions. The photo (or placeholder) now dynamically fills the available space, making better use of free space in multi-column layouts (> 3 columns).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d1d5348badf0199fa8535840e98654e17646e84f10d8db54ab197212d122b473",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

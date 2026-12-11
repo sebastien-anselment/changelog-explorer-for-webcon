@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Before upgrading WEBCON BPS",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    117
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0002-1_1",
+  "title": "The .NET 6.0 framework has been updated to .NET 8.0. As a result, starting with the 2024 R1 release, it is necessary to have the .NET 8.0 platform and the appropriate hosting…",
+  "plainTextOriginal": "• The .NET 6.0 framework has been updated to .NET 8.0. As a result, starting with the 2024 R1 release, it is necessary to have the .NET 8.0 platform and the appropriate hosting bundle for the successful installation of WEBCON BPS.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "cb87e0a88859ced68634ba8402cf56c3032daafcc497c555ff98cf5005e09a56",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

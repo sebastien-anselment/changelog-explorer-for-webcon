@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    258
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0325-6_5",
+  "title": "Added Polish translation for the configuration error message in the Move workflow (SQL) action, which appears when the Finish tasks in admin mode checkbox is selected, but the…",
+  "plainTextOriginal": "• Added Polish translation for the configuration error message in the Move workflow (SQL) action, which appears when the Finish tasks in admin mode checkbox is selected, but the user holds no administrator privileges.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "bf00e6fc24cc6b61e846e66a4898c6d42eaa44e1260de79e1593c0d6f2913abc",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    61
+  ]
+}

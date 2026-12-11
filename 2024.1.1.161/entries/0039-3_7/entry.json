@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.161",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "3.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    83
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.7",
+  "entryKey": "0039-3_7",
+  "title": "Improved filtering of Data source values based on a condition, so that the configuration of the Data source itself (e.g., limiting the value to a selected process) is also taken…",
+  "plainTextOriginal": "• Improved filtering of Data source values based on a condition, so that the configuration of the Data source itself (e.g., limiting the value to a selected process) is also taken into account.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d52ae4015d2e5374158cfef754b38fbdf6db7dca21c4836dce298100c15f4972",
+  "releaseDate": "2024-12-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/305?q=c2722ab",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    174
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0238-6_4",
+  "title": "Fixed a bug that caused a parameter value specified in one business rule to propagate into the same parameter in the remaining rules. This issue occurred when the same universal…",
+  "plainTextOriginal": "• Fixed a bug that caused a parameter value specified in one business rule to propagate into the same parameter in the remaining rules. This issue occurred when the same universal business rule was inserted at least twice in the HTML form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0d20ea8fc51f632e4b21f25015f5cf9074302af1d5fb85f52be1379386504e74",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    61
+  ]
+}

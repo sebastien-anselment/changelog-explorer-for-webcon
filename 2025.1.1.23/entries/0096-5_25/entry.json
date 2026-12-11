@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Actions",
+  "section": "5.25",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    304
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.25",
+  "entryKey": "0096-5_25",
+  "title": "Full information logging has been introduced for each request sent by WEBCON BPS to OneDrive. The solution will streamline diagnostic operations in case of an error in the…",
+  "plainTextOriginal": "• Full information logging has been introduced for each request sent by WEBCON BPS to OneDrive. The solution will streamline diagnostic operations in case of an error in the execution of related actions.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "46910b2cf9c7e4c9b5748a723ab2e0558bf0f34e4a8b152fa3fdbff2ce32057a",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    39
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.3",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    137
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.3",
+  "entryKey": "0006-2_3",
+  "title": "Improved security by eliminating a text spoofing vulnerability identified in an external audit, which allowed crafted text to be displayed in certain system views. The…",
+  "plainTextOriginal": "• Improved security by eliminating a text spoofing vulnerability identified in an external audit, which allowed crafted text to be displayed in certain system views. The parameterName and userLogin URL parameters are no longer accepted.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "05dba203a5628f87484579440697f391f702a87b32fb4ceac300fdd5f907b9d2",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=5f85ca5",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

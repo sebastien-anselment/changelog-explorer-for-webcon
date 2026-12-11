@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.9",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    217
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.9",
+  "entryKey": "0260-6_9",
+  "title": "Fixed a bug that occurred after updating the platform to the 2024 R1 version. The bug prevented further processing of an instance within the workflow after executing OCR AI…",
+  "plainTextOriginal": "• Fixed a bug that occurred after updating the platform to the 2024 R1 version. The bug prevented further processing of an instance within the workflow after executing OCR AI recognition. Consequently, the mechanism responsible for instance path transitions through the WebCon WorkFlow Service – from Wait for a text layer, Wait for OCR AI scan, and Wait for OCR AI to learn steps – has been improved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8cbde9ee6f7432ce4ef5dfd59bdc4abbeb7dab5884ca6d9ef5cfe07b09d673d2",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    54
+  ]
+}

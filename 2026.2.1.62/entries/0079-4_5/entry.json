@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    84
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0079-4_5",
+  "title": "Disabled unused filtering option in the API tab in the advanced configuration of the Custom control (External) form field. Clicking the filter icon caused an error.",
+  "plainTextOriginal": "• Disabled unused filtering option in the API tab in the advanced configuration of the Custom control (External) form field. Clicking the filter icon caused an error.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "27fe2d40943b9fbeb35e7f291e2e13a65b0c3b4bcf11b8ba9f6c5ab605fa2c66",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

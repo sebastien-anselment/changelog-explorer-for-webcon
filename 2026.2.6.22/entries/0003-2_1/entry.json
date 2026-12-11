@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "General",
+  "section": "2.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    4
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "Improved the security of generating keys and tokens used in instance-sharing links, the access token refresh mechanism, OIDC authentication, and attachment editing locks. These…",
+  "plainTextOriginal": "• Improved the security of generating keys and tokens used in instance-sharing links, the access token refresh mechanism, OIDC authentication, and attachment editing locks. These values are now generated using a random number generator that meets the latest standards. This change does not affect existing instance- sharing links.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "83284a507f5c4ceb34fb37bc128529ea163b18c2315312af04ccf13e41bd6d7f",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=a263f0d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

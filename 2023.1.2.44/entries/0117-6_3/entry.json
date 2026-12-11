@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 14,
+  "pages": [
+    223
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0117-6_3",
+  "title": "Fixed the issue with incorrect tooltip display for a value field in a report column filter. After the modification, the tooltips now include a link to the corresponding instance…",
+  "plainTextOriginal": "• Fixed the issue with incorrect tooltip display for a value field in a report column filter. After the modification, the tooltips now include a link to the corresponding instance and are no longer displayed for the Empty and Not empty items.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "47fe357e6205306e6f9238adee32a90a7f0e538f410d8d6c3c361ef4a09a4c65",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

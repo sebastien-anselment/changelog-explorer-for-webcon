@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    55
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0013-4_2",
+  "title": "Fixed a bug that prevented changing the view of a report embedded in the dashboard. The issue occurred after updating the platform from version 2023 R3 to 2025 R1. As a result…",
+  "plainTextOriginal": "• Fixed a bug that prevented changing the view of a report embedded in the dashboard. The issue occurred after updating the platform from version 2023 R3 to 2025 R1. As a result, the defined report configuration was ignored after saving the dashboard, and the view set before the update was restored.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ceb011798da082d0f336d6cc6044339a849e78e773b91c97ca2a19cd0ec85e77",
+  "releaseDate": "2025-04-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/327?q=c31dc82",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

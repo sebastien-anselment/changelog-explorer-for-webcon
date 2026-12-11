@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "4.2",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    126
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0039-4_2",
+  "title": "How the system loads the current SQL server time to save the data in the database has been modified. This change does not impact the system's current functions – it makes it…",
+  "plainTextOriginal": "• How the system loads the current SQL server time to save the data in the database has been modified. This change does not impact the system's current functions – it makes it possible to move databases between servers operating in different time zones.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "881df0a6b5192408a7937a9ce1c78dda34302a56b7aa55214657c507d1f18336",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

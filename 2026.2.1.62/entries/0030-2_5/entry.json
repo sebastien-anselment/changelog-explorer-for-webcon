@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 21,
+  "pages": [
+    78
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0030-2_5",
+  "title": "The following component in the MS Word add-in has been updated: node-forge: 1.4.0, due to the vulnerability patches: – [High…",
+  "plainTextOriginal": "• The following component in the MS Word add-in has been updated: node-forge: 1.4.0, due to the vulnerability patches: – [High Severity][https://security.snyk.io/vuln/SNYK-JS-NODEFORGE-15789767] in node-forge@1.3.2, – [High Severity][https://security.snyk.io/vuln/SNYK-JS-NODEFORGE-15789769] in node-forge@1.3.2, – [Critical Severity][https://security.snyk.io/vuln/SNYK-JS-NODEFORGE- 15789771] in node-forge@1.3.2, – [High Severity][https://security.snyk.io/vuln/SNYK-JS-NODEFORGE-15789773] in node-forge@1.3.2.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9dadb2288a2824fd975692c6f46e46464c49402a1f3e0a7dbc80c949206f8e18",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

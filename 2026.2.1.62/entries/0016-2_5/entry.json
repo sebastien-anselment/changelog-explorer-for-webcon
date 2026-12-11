@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    76
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0016-2_5",
+  "title": "The following components have been updated: lodash to version: 4.17.23, react-router-dom to version: 6.30.2, @remix-run/router to version: 1.23.2, due to the vulnerability patch…",
+  "plainTextOriginal": "• The following components have been updated: lodash to version: 4.17.23, react-router-dom to version: 6.30.2, @remix-run/router to version: 1.23.2, due to the vulnerability patch: [https://security.snyk.io/vuln/SNYK-JS-LODASH-15053838] in lodash@4.17.21 (Prototype Pollution, medium), [https://security.snyk.io/vuln/SNYK-JS-REACTROUTER-14908286] in react- router@6.22.0 (Open Redirect, high), [https://security.snyk.io/vuln/SNYK-JS-REMIXRUNROUTER-14908287] in @remix-run/router@1.15.0 (Open Redirect, high), [https://security.snyk.io/vuln/SNYK-JS-REMIXRUNROUTER-14908530] in @remix-run/router@1.15.0 (XSS, high).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f9a37c740e006e6b34effe29e3c0d96c449472b04e2e158680ed1fed35f92fe7",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

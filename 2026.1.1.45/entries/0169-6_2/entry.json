@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 32,
+  "pages": [
+    243
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0169-6_2",
+  "title": "Fixed a bug that occurred when opening Reports and entering \"##\" or a phrase containing \"##\" into the Search everywhere… field.",
+  "plainTextOriginal": "• Fixed a bug that occurred when opening Reports and entering \"##\" or a phrase containing \"##\" into the Search everywhere… field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b7083b90bcd37fdb6761e54eb6be44a6cf882c182372a980b3c1cef82480e130",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

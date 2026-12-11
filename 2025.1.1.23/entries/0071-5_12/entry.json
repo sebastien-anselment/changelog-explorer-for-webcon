@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "The Merge attachments into a Word/PDF file action",
+  "section": "5.12",
+  "sectionTitle": "The Merge attachments into a Word/PDF file action",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    295
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.12",
+  "entryKey": "0071-5_12",
+  "title": "Added a new action, Merge attachments into a Word/PDF file, which combines files uploaded as form attachments. As a result, a single file is created in the format specified by…",
+  "plainTextOriginal": "Added a new action, Merge attachments into a Word/PDF file, which combines files uploaded as form attachments. As a result, a single file is created in the format specified by the user (DOCX, PDF, or PDF/A), composed of the attachments merged in the defined sequence. The action allows merging files of different formats.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0a3c3bfca74f08192a0a092f5e912f43acb4aeac18b79fa1f8913b2c0b29ace1",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    30
+  ]
+}

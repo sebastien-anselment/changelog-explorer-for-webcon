@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    67
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0013-5_1",
+  "title": "Fixed an issue with the MCP SearchInNavigation tool that could cause navigation search to fail when combined filters, such as element type and application, were used.",
+  "plainTextOriginal": "• Fixed an issue with the MCP SearchInNavigation tool that could cause navigation search to fail when combined filters, such as element type and application, were used.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ea79f5309d3404caa16240240bd15b0e8aa77e0e5e2075967b4651fdc571a329",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=dfa2969",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

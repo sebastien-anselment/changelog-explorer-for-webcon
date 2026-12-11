@@ -1,0 +1,31 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Information",
+  "componentOriginal": "API & SDK",
+  "section": "3.4",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    272,
+    273
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.4",
+  "entryKey": "0027-3_4",
+  "title": "API v4.0 has been removed, while version 5.0 has been marked as deprecated. The api/login endpoint used for authentication has been removed and replaced",
+  "plainTextOriginal": "• API v4.0 has been removed, while version 5.0 has been marked as deprecated. The api/login endpoint used for authentication has been removed and replaced\nwith the /api/oauth2/token endpoint. Therefore, if a REST Web Service connection is configured in Designer Studio and WEBCON BPS is specified as the authentication type, the connection will be automatically updated to Application (oAuth). Additionally: - if the connection to WEBCON BPS versions 2022 and higher is established by an application (Connect as -> Application), no further action is required, - if the connection to older versions of WEBCON BPS is established by an application, the settings must be changed to Connect as -> Application (obsolete), - if the connection to WEBCON BPS 2025 is established by a user (Connect as - > User), it is necessary to reconfigure the connection to use the oAuth2 User -> API authentication type, or connect as Application (oAuth).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "86334bb420db13236a1b616d0f9a94b0d73ab408f29af5763d5d56983bdc937d",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7,
+    8
+  ]
+}

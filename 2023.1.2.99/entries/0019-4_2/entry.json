@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.99",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    185
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0019-4_2",
+  "title": "Standardized the way the Choice field target values are set on the form in OCR verification mode. Previously, when that form field was configured to allow multiple values to be…",
+  "plainTextOriginal": "• Standardized the way the Choice field target values are set on the form in OCR verification mode. Previously, when that form field was configured to allow multiple values to be selected, the new value was added to the previous one – now it overwrites it.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "229fafd48a511e9dd248c96093b376e7c7a4755fd9729475a5cc981178a9f278",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/215?q=4a8ab29",
+  "changelogUrlType": "original"
+}

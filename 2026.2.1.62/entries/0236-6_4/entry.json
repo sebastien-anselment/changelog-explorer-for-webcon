@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 15,
+  "pages": [
+    105
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0236-6_4",
+  "title": "Fixed a bug that allowed a negative value to be configured in the Offset field for a Timer triggered based on the Step entry date. Negative values can now be entered in this…",
+  "plainTextOriginal": "• Fixed a bug that allowed a negative value to be configured in the Offset field for a Timer triggered based on the Step entry date. Negative values can now be entered in this field only when the Timer is triggered based on a date specified in a Date and time form field.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3e3fe76f834aec14bbe2e5f6938ce6fd2d989b9b5e9af8e915ebd6360a541485",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35
+  ]
+}

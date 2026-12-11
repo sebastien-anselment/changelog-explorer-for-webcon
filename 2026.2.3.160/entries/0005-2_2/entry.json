@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.160",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "2.2",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    46
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0005-2_2",
+  "title": "Corrected barcode recognition on Android mobile devices.",
+  "plainTextOriginal": "• Corrected barcode recognition on Android mobile devices.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ee404ee75e5061c0ef5d032819c1b940407ab260b0e4722a4741608933b106c6",
+  "releaseDate": "2026-08-26",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/459?q=0bf7e2d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

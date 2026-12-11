@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.4",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    128
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0045-4_4",
+  "title": "The Download all attachments button will be visible regardless of whether the Add and delete option is enabled in the Attachment panel. The button appears in the top right corner…",
+  "plainTextOriginal": "• The Download all attachments button will be visible regardless of whether the Add and delete option is enabled in the Attachment panel. The button appears in the top right corner of the Attachments panel when more than one attachment is added.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6a7c63d45c07c4d591fed5b3ea83b7bdf373528c9cc8e53642cd616dfff51015",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    15
+  ]
+}

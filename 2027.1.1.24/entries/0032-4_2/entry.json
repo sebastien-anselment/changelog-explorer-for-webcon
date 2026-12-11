@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    12
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0032-4_2",
+  "title": "Refreshed the AI Concierge user interface to provide a more intuitive experience. Added the ability to copy the conversation to the clipboard, export it to a file, and open the…",
+  "plainTextOriginal": "• Refreshed the AI Concierge user interface to provide a more intuitive experience. Added the ability to copy the conversation to the clipboard, export it to a file, and open the AI Concierge documentation directly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "41350b53b596d7c9005e9c6d075a8e3215a4b112f9808cbb32311cb9a865c828",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

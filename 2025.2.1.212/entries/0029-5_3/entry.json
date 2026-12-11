@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    120
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0029-5_3",
+  "title": "Improved the display of the Data Row column on the Item List. Previously, the text in this column was displayed incorrectly, occupying only a portion of the available space.",
+  "plainTextOriginal": "• Improved the display of the Data Row column on the Item List. Previously, the text in this column was displayed incorrectly, occupying only a portion of the available space.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "285c5e00bf9a803be29a09f4fbad99c309c54262b88324c9347b7e3893a0fd64",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=5b93a30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

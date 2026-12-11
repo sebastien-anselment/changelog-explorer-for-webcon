@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0025-4_5",
+  "title": "Fixed an issue that prevented Run an SDK action from executing in automations within API Definitions. The issue was caused by incorrect identification of the action execution…",
+  "plainTextOriginal": "• Fixed an issue that prevented Run an SDK action from executing in automations within API Definitions. The issue was caused by incorrect identification of the action execution context, which made the system attempt to access a workflow instance that was not available in that context.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "44adf0d8a07da95e25d12a1f6bb9992d5d535574cee16cb53c16f101c94bd884",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=a263f0d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

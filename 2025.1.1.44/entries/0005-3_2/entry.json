@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Information",
+  "componentOriginal": "Updated components",
+  "section": "3.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    256
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0005-3_2",
+  "title": "Updated the SOLR Search Server component to version 9.6. The Installer will verify that Java 11 or newer is installed.",
+  "plainTextOriginal": "• Updated the SOLR Search Server component to version 9.6. The Installer will verify that Java 11 or newer is installed.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "af92b6fc4e8ed06948bfe47f478498ac597c372bcc04e638fd02131fa851b920",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=7a4ecc8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.17",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    198,
+    199
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.17",
+  "entryKey": "0061-5_17",
+  "title": "The AI Token settlements view was added to the Admin panel. The AI settlements view can be used to track the usage of AI Tokens per-user and per-",
+  "plainTextOriginal": "• The AI Token settlements view was added to the Admin panel. The AI settlements view can be used to track the usage of AI Tokens per-user and per-\nyear.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 199,
+      "bbox": [
+        131.25,
+        105.84197998046875,
+        504.0,
+        335.34197998046875
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d6cdc6f6d98bc73005f67f943315bf19cddcc14eec2038640dfb9c5bd4c06681",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35,
+    36
+  ]
+}

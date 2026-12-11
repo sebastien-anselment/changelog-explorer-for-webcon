@@ -1,0 +1,40 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Form",
+  "section": "5.13",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    236
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.13",
+  "entryKey": "0110-5_13",
+  "title": "For the Custom control (External) form field, a new mode has been added that allows hosting the control locally within Portal. This serves as an alternative to the original…",
+  "plainTextOriginal": "• For the Custom control (External) form field, a new mode has been added that allows hosting the control locally within Portal. This serves as an alternative to the original behavior, where the control was hosted externally and displayed the content of a provided URL inside an iframe element.\nThe purpose of this form field is to enable the storage of data from external controls in the BPS database — and now, hosting of the control itself can also be performed within BPS.\nThe content must be uploaded as a .zip file, with a single entry point file named index.html. Files can be placed in subfolders, and the link to the associated file should be in the following format: “folder_name/file_name” or “./folder_name/file_name”. The following file types are not allowed: .bat, .com, .dll, .exe, .msc, .msi, .msp, .mst, .ps1, .reg, .regs. Additionally, to enable integration with User Defined API (API Definitions), an API tab has been added to the field’s configuration. This allows the control to communicate with endpoints defined in the API Definition through JS API. The list of available API definitions is limited to those that are active, have OAuth authentication enabled, and those that have been explicitly selected beforehand.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 236,
+      "bbox": [
+        131.5500030517578,
+        267.3599853515625,
+        516.2999877929688,
+        511.8599853515625
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a9fdddcd1687432646a25f9076ced9c25ee308530fc6ab91a35413b862161909",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    39
+  ]
+}

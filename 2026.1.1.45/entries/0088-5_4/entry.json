@@ -1,0 +1,52 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "New features",
+  "componentOriginal": "AI Proxy – local Installation at the Client Site",
+  "section": "5.4",
+  "sectionTitle": "AI Proxy – local Installation at the Client Site",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    224,
+    225
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0088-5_4",
+  "title": "Added the support for the new WEBCON BPS AI Proxy Self-hosted license, which will, in the future, enable the use of a locally hosted AI Proxy based on the client’s own AI…",
+  "plainTextOriginal": "Added the support for the new WEBCON BPS AI Proxy Self-hosted license, which will, in the future, enable the use of a locally hosted AI Proxy based on the client’s own AI infrastructure.\nWhen the self-hosted option is selected, the interface for providing the AI Proxy network address and certificate becomes available. The system verifies the provided certificate before establishing a connection to the AI Proxy. Currently, three providers are available: Google Vertex, Azure Foundry, and OpenAI.\nThe licensing service now supports the activation and retrieval of license packages containing this new license type and reports the number of purchased and used licenses. In Studio, under System settings → Global parameters, a new AI Engine Choice field has been introduced with three available options:\n• AI blocked in the entire system — any attempt to use AI-based functionality will result in a license error, even if the license package contains AI Token or AI Proxy Self-hosted license. • WEBCON AI Proxy — enables the use of all AI-based functionalities in the system using AI Token license and the AI engine hosted within WEBCON infrastructure. All data storage and processing take place within the EEA, and the data is not used for training WEBCON’s third-party AI models. • Self-hosted AI — will enable the use of AI through the client’s own infrastructure. This option requires the installation and configuration of the WEBCON AI Proxy application, as well as the presence of an AI Proxy Self- hosted license within the license package.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 224,
+      "bbox": [
+        189.82000732421875,
+        370.9239807128906,
+        450.67999267578125,
+        464.6099853515625
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 224,
+      "bbox": [
+        193.35000610351562,
+        556.1959838867188,
+        447.29998779296875,
+        762.1759643554688
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "48f53f2696898daec73acb929c006d2baedb89bd59f0f69c0ef19ea99b7bf2ed",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    27,
+    28
+  ]
+}

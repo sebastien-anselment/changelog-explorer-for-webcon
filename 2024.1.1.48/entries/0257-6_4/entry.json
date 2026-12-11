@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 24,
+  "pages": [
+    176
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0257-6_4",
+  "title": "Fixed a bug that prevented setting a default value for a Choice field (in Autocomplete mode) based on a BPS source if that data source returned only one boolean-type row.",
+  "plainTextOriginal": "• Fixed a bug that prevented setting a default value for a Choice field (in Autocomplete mode) based on a BPS source if that data source returned only one boolean-type row.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d68f0cd0b3ecf0f1dfb90dd835c0abff74a8d1eaa696196bcebf458e3ff528c4",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    63
+  ]
+}

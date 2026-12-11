@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    105
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0231-6_4",
+  "title": "Fixed a bug that caused the Business entity, Process, Form type, and Workflow fields to be disabled in the Start button configuration window. The issue occurred only when…",
+  "plainTextOriginal": "• Fixed a bug that caused the Business entity, Process, Form type, and Workflow fields to be disabled in the Start button configuration window. The issue occurred only when configuring the Start button from the Advanced configuration window of a Report-type form field (Views tab).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2aab9df73b79d061be893d1f469306e91ea1c27d1faa36614e00cc1b6441a305",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    35
+  ]
+}

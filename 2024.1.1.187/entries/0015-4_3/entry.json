@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.187",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    74
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0015-4_3",
+  "title": "Improved cache loading of TinyMCE plugins. This fixed a bug in the Multiple lines of text form field that prevented it from being edited (and adding images to it).",
+  "plainTextOriginal": "• Improved cache loading of TinyMCE plugins. This fixed a bug in the Multiple lines of text form field that prevented it from being edited (and adding images to it).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e3fd4ae574ec74bf8a7fe8be621a5608d0fd0b569df791ceb51751623562bc0a",
+  "releaseDate": "2025-01-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/312?q=37c1011",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

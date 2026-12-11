@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Mobile app",
+  "section": "5.6",
+  "sectionTitle": "Mobile app",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    69
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0045-5_6",
+  "title": "Improved barcode scanning in the mobile app. The change increases scanning reliability on Android devices, especially for longer barcodes.",
+  "plainTextOriginal": "• Improved barcode scanning in the mobile app. The change increases scanning reliability on Android devices, especially for longer barcodes.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "3414bbb9c4aa4f9f5337be8634e023e3aae462438907bd86c6e04241f88ae1a0",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=dfa2969",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

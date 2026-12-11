@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.2.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    192
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0024-5_3",
+  "title": "Fixed a bug that occurred when attempting to import instances belonging to the Document template process or the Dictionary process. The issue was caused by a conflict of instance…",
+  "plainTextOriginal": "• Fixed a bug that occurred when attempting to import instances belonging to the Document template process or the Dictionary process. The issue was caused by a conflict of instance numbers that lacked a GUID identifier in their definition.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e78beeb8e7d1f8bb09a833ea5b234c939a33861cd3c3f5a2a91b081b0ea0a06e",
+  "releaseDate": "2025-12-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/389?q=9f506a9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

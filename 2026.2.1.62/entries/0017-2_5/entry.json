@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    77
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0017-2_5",
+  "title": "The component expr-eval has been replaced with the expr-eval-fork component due to the vulnerability patch: - CVE-2025-12735, CWE-1321, CWE-94…",
+  "plainTextOriginal": "• The component expr-eval has been replaced with the expr-eval-fork component due to the vulnerability patch: - CVE-2025-12735, CWE-1321, CWE-94 - https://security.snyk.io/vuln/SNYK-JS- EXPREVAL-13833679.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b41cc14d4db21d032340da6fd1932e64c8419fae1278feed8a7174f339078a75",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

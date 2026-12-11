@@ -1,0 +1,40 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "The Send a PUSH notification action",
+  "section": "5.15",
+  "sectionTitle": "The Send a PUSH notification action",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    296
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.15",
+  "entryKey": "0074-5_15",
+  "title": "The Notifications group in the action selection menu now includes a new action named Send a PUSH notification. The action allows users to send a PUSH notification to user’s…",
+  "plainTextOriginal": "The Notifications group in the action selection menu now includes a new action named Send a PUSH notification. The action allows users to send a PUSH notification to user’s mobile device which has been registered in the system. The delivered notifications may relate to operations executed within the system, such as task assignment within an application, or workflow instance registration or modification.\nThe notification within the action can be sent to at least one recipient or group; however, it will not be delivered if a user blocked receiving PUSH notifications for the application from which the notification had been sent (User profile → Notifications in the mobile application (PUSH)). Both the notification header and body can be modified and contain context variables. A notification can be sent to individuals substituting the recipient if the latter is absent (the Send to substitutes checkbox).\nTogether with the new action, a new parameter Send standard PUSH notification in mobile application (path configuration window → the Task creation tab) has been added. Its selection results in sending a PUSH notification after receiving a task in the BPS system when a user transits a path.\nIn addition, the previous name of the E-mail notifications node has been changed to Notifications (System settings → selection tree).\nNOTE: to ensure correct operation, please update the mobile application to the latest version available on the Google Play or App Store platforms.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 296,
+      "bbox": [
+        120.72499084472656,
+        211.27398681640625,
+        519.962646484375,
+        488.02398681640625
+      ]
+    }
+  ],
+  "imageCount": 1,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0e12c173ec222483845b140baec0ad1d394f55280baf9b2c0abf0daff9cd40d0",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    31
+  ]
+}

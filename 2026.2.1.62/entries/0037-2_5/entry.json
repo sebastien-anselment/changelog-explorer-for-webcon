@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.5",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 28,
+  "pages": [
+    79
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.5",
+  "entryKey": "0037-2_5",
+  "title": "Updated the OpenTelemetry.Instrumentation.AWS componet to version 1.15.0, along with its dependencies: - Microsoft.Extensions.DependencyInjection.Abstractions to version 10.0.3…",
+  "plainTextOriginal": "• Updated the OpenTelemetry.Instrumentation.AWS componet to version 1.15.0, along with its dependencies: - Microsoft.Extensions.DependencyInjection.Abstractions to version 10.0.3, - System.Memory to version 4.6.3, - System.Numerics.Vectors to version 4.6.1, - System.Threading.Tasks.Extensions to version 4.6.3, - System.ValueTuple to version 4.6.2, due to the vulnerability patch: https://security.snyk.io/vuln/SNYK-DOTNET- AWSSDKCORE-14908870.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "52bf78717df080c83ee9da0fe1d699434577451c58cafd9e788aa47c4dec95be",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

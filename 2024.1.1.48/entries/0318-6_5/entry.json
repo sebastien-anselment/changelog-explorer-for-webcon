@@ -1,0 +1,31 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 33,
+  "pages": [
+    180,
+    181
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0318-6_5",
+  "title": "The behavior of the Start editing a file using OneDrive action has been modified. If an attempt is made to start editing the same file using OneDrive again, an error message will…",
+  "plainTextOriginal": "• The behavior of the Start editing a file using OneDrive action has been modified. If an attempt is made to start editing the same file using OneDrive again, an error message will be displayed and the path transition will be blocked. In addition, the previous behavior of the Finish editing a file using OneDrive and Cancel editing a file using OneDrive actions has been restored. If these\nactions fail, the path transition will not be blocked. The action execution logs will show the corresponding information.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d8a9a590246f02f8a595a4529e2e39c2b3919a3d34270775b7ec4de36ab139ae",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    67,
+    68
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    314,
+    315
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0219-6_10",
+  "title": "The configuration of the WEBCON Workflow Service has been corrected, as a result of which errors could occur when running SDK plugins, including \"Could not",
+  "plainTextOriginal": "• The configuration of the WEBCON Workflow Service has been corrected, as a result of which errors could occur when running SDK plugins, including \"Could not\nload file or assembly 'System.Collections, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' or one of its dependencies. The system cannot find the file specified.”",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "f368b9c31aa2b8e856ae537a732d51a57273d4a54229854a381fe305787434f8",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    49,
+    50
+  ]
+}

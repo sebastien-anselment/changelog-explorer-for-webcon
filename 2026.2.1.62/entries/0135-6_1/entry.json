@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    97
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0135-6_1",
+  "title": "Fixed an issue related to the Wait for sub-workflows step, which could cause the parent workflow to fail if the subworkflow was still active when the instance entered that step.…",
+  "plainTextOriginal": "• Fixed an issue related to the Wait for sub-workflows step, which could cause the parent workflow to fail if the subworkflow was still active when the instance entered that step. The issue did not occur when the subworkflow had already finished earlier.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "13420ee897540b68862fecf918b24b0c6378721e4c5f2a1777e843b66b3aec8d",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    27
+  ]
+}

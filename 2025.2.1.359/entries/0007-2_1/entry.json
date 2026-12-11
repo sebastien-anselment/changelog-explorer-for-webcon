@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.359",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    50
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0007-2_1",
+  "title": "The uuid component has been updated to version 14.0.0 due to the vulnerability patch: CVE-2026-41907, CWE-1285 - https://security.snyk.io/vuln/SNYK-JS-UUID- 16133035.",
+  "plainTextOriginal": "• The uuid component has been updated to version 14.0.0 due to the vulnerability patch: CVE-2026-41907, CWE-1285 - https://security.snyk.io/vuln/SNYK-JS-UUID- 16133035.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7e7c94d8f00955180afd40d83dab2692da3086aea4133c944a42b35c2b7a1b6a",
+  "releaseDate": "2026-05-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/431?q=a76b9b7",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

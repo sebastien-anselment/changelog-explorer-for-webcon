@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.311",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Add-In",
+  "section": "2.1",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    30
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0002-2_1",
+  "title": "Updated the node-forge: 1.3.2 and min-document: 2.19.1 components used by the Word plugin due to vulnerability patches:",
+  "plainTextOriginal": "• Updated the node-forge: 1.3.2 and min-document: 2.19.1 components used by the Word plugin due to vulnerability patches:\nhttps://security.snyk.io/vuln/SNYK-JS-NODEFORGE-14114940 and https://security.snyk.io/vuln/SNYK-JS-MINDOCUMENT-13045385",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c0d83827857b550393405627602a4e78ec22443b3feb36e27c6c8fda48fc5a84",
+  "releaseDate": "2025-12-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/384?q=5bc16b9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

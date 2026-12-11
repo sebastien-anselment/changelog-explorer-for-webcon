@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    23
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0082-6_2",
+  "title": "Fixed an issue with number formatting in Portal that could cause errors when displaying forms with certain language settings, including Chinese.Currently, if the selected…",
+  "plainTextOriginal": "• Fixed an issue with number formatting in Portal that could cause errors when displaying forms with certain language settings, including Chinese.Currently, if the selected language is not directly supported, the system automatically uses the formatting of the parent language or falls back to the default English (en-US) formatting.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e8c5c8cefa10ca0e47afc3f3a7f16e2e119eea1581955256308d9b40dffe83e1",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    23
+  ]
+}

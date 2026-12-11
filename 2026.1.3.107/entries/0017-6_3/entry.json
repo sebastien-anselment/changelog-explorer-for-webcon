@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.3.107",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    179
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0017-6_3",
+  "title": "Improved error handling when downloading all attachments on a form. If the number of files or their total size is too large, an error message is displayed and the download is not…",
+  "plainTextOriginal": "• Improved error handling when downloading all attachments on a form. If the number of files or their total size is too large, an error message is displayed and the download is not initiated.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7984415f5000fc395b43d9721c5a1828d0d04369961506a72f8168370caacb96",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/393?q=38628a1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

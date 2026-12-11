@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.114",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    99
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0020-5_4",
+  "title": "Fixed a bug that occurred when importing an application from the DEV environment to the TEST environment. The bug appeared if the translation of the form field name contained…",
+  "plainTextOriginal": "• Fixed a bug that occurred when importing an application from the DEV environment to the TEST environment. The bug appeared if the translation of the form field name contained only a space character.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "8140fb0b17c3dca16bb4f9e5faa57aa3d28e51c0533aafc53fdcfc5c5a363568",
+  "releaseDate": "2024-09-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/287?q=05ebdeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

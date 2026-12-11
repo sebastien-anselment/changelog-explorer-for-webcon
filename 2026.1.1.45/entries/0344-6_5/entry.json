@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 21,
+  "pages": [
+    260
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0344-6_5",
+  "title": "Improved the Archive workflow instances. Previously, the action was retrieving incorrect instance IDs for archiving. The fix restored proper data retrieval within the transaction…",
+  "plainTextOriginal": "• Improved the Archive workflow instances. Previously, the action was retrieving incorrect instance IDs for archiving. The fix restored proper data retrieval within the transaction and the addition of items to the archiving queue.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "21093a8752fd88add3ce4bdad470014dea1ab3eb08f212e8641a79ff68149996",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    63
+  ]
+}

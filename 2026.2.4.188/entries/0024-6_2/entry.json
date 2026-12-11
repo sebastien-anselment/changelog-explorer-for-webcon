@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    35
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0024-6_2",
+  "title": "Fixed an issue in reports using a SearchIndex source where, after selecting a subordinate, the report continued to display data from the superior’s perspective.",
+  "plainTextOriginal": "• Fixed an issue in reports using a SearchIndex source where, after selecting a subordinate, the report continued to display data from the superior’s perspective.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "28545d8c2feb9a507fa1bad34fb5329335c094a36d411cf0a08f57f2b2f0e401",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=fd0405a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    10
+  ]
+}

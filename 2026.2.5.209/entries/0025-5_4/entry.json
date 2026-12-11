@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.5.209",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    21
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0025-5_4",
+  "title": "Fixed a database migration error in environments where the accounts used to run the Portal and Service had a default database schema other than dbo. The issue could cause already…",
+  "plainTextOriginal": "• Fixed a database migration error in environments where the accounts used to run the Portal and Service had a default database schema other than dbo. The issue could cause already completed migrations to be executed again and prevent the Portal or Service from starting.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "36e53ac77133d6b68a73a0df57770f258ebdc2bfa73b71fe89ab5d9b83b87a11",
+  "releaseDate": "2026-10-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/472?q=4cce72a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

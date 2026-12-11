@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "6.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    313
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.7",
+  "entryKey": "0207-6_7",
+  "title": "Fixed a bug that prevented connection to the Oracle database after updating to the 2024 system version. The fix involved removing the Windows integrated authentication checkbox…",
+  "plainTextOriginal": "• Fixed a bug that prevented connection to the Oracle database after updating to the 2024 system version. The fix involved removing the Windows integrated authentication checkbox from the Oracle database connection configuration window.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7a2fc348ff2ccad70616d0df58f3c7d4a33cc3601a554c1ab479434c31e0d14a",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    48
+  ]
+}

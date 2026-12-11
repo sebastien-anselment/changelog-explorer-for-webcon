@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0389-6_10",
+  "title": "Fixed handling of special characters in passwords during data import from SOLR. Previously, incorrect passwords caused errors; now, the application supports all characters…",
+  "plainTextOriginal": "• Fixed handling of special characters in passwords during data import from SOLR. Previously, incorrect passwords caused errors; now, the application supports all characters, including diacritics. Furthermore, a full JSON response from SOLR is now displayed on deserialization errors, which should aid in problem diagnosis.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d2e503f024fb52174d1fd595c2911822e0129e9c33a97ad8f48114989b058229",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    67
+  ]
+}

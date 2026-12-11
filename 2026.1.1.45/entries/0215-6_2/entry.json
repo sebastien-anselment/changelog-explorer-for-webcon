@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 78,
+  "pages": [
+    247
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0215-6_2",
+  "title": "Fixed incorrect display of multi-day events in Calendar reports. Previously, events starting or ending mid-day incorrectly displayed the All day row in Day or Work week views…",
+  "plainTextOriginal": "• Fixed incorrect display of multi-day events in Calendar reports. Previously, events starting or ending mid-day incorrectly displayed the All day row in Day or Work week views, showing the event as all-day even though it was shorter.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "7d3b4d8ab14d26bc86ee455ebebcc35ba788779be3ad4ce4429af272cacfaf5a",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}

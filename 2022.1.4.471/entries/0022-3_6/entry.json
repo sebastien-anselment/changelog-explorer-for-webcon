@@ -1,0 +1,29 @@
+{
+  "build": "2022.1.4.471",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "3.6",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    6
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.6",
+  "entryKey": "0022-3_6",
+  "title": "Improved the presentation and handling of the date in the parameter responsible for the initial date from which exchange rates will be loaded, thus enabling their correct…",
+  "plainTextOriginal": "• Improved the presentation and handling of the date in the parameter responsible for the initial date from which exchange rates will be loaded, thus enabling their correct synchronization.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2022.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2e76db2ad62d62c2ea7c2eb6e7ed7b3cc187a3866612da14a2d464b33eee4de6",
+  "releaseDate": "2024-08-02",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2022-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/278?q=6eb4f47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

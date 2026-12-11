@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "6.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    209
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.4",
+  "entryKey": "0168-6_4",
+  "title": "The context-sensitive help in WEBCON BPS Designer Studio regarding SQL queries has been extended to include \"7. When an IF expression is used, the data is neither grouped or…",
+  "plainTextOriginal": "• The context-sensitive help in WEBCON BPS Designer Studio regarding SQL queries has been extended to include \"7. When an IF expression is used, the data is neither grouped or filtered\".",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "870afa9a3aeb05253cefbc40a5946774ec1b3a1a3b92cafc5b9343e64bd49038",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    262
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0044-6_3",
+  "title": "Fixed the behavior of panels with many tabs on the form. An error caused the tabs to switch into dropdown mode unnecessarily, even when there was adequate space on the form.",
+  "plainTextOriginal": "• Fixed the behavior of panels with many tabs on the form. An error caused the tabs to switch into dropdown mode unnecessarily, even when there was adequate space on the form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e4a47b47ff99092be3d536200b5aea4d0e359825e501a1a81585fd081a0ec8f3",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=7a4ecc8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

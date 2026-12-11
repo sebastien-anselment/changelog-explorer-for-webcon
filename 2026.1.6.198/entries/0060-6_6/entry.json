@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.198",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    133
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0060-6_6",
+  "title": "Fixed an issue that prevented generating process documentation for business rules using the TEXT function with large inputs. The issue was caused by the mechanism used to scan…",
+  "plainTextOriginal": "• Fixed an issue that prevented generating process documentation for business rules using the TEXT function with large inputs. The issue was caused by the mechanism used to scan the contents of such rules, which could exceed the operation time limit for large text values.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "451d249ddbaf9b5b463bd83009f0a3e19c0d4a8a7bab43eafa83a4b6c42a1411",
+  "releaseDate": "2026-04-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/427?q=3217f1b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    14
+  ]
+}

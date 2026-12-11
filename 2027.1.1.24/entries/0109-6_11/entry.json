@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "6.11",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    26
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.11",
+  "entryKey": "0109-6_11",
+  "title": "Fixed an issue causing Incremental synchronization of the organizational structure with Entra ID to fail. The issue occurred when duplicated user photo entries were present. As…",
+  "plainTextOriginal": "• Fixed an issue causing Incremental synchronization of the organizational structure with Entra ID to fail. The issue occurred when duplicated user photo entries were present. As part of the update, old photo entries are removed, preventing duplicates from being created.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "65587fe9ba0dd54c078b6aee0f25a4c6c5fbbbf3030cf067e24b9d75f75f5cb4",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    26
+  ]
+}

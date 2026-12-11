@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.99",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "4.6",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    186
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.6",
+  "entryKey": "0036-4_6",
+  "title": "Improved handling of non-integer numbers (e.g. tinyint, smallint) and non-decimal floating-point numbers in data sources.",
+  "plainTextOriginal": "• Improved handling of non-integer numbers (e.g. tinyint, smallint) and non-decimal floating-point numbers in data sources.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b216fcb7de8a1a596696f032adde55a8fcb31c4a03c7614e31908fc824a24712",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/215?q=4a8ab29",
+  "changelogUrlType": "original"
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.121",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    59
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "The following component has been updated: - fast-uri do wersji 3.1.4, due to the vulnerability patch: - CVE-2026-16221, CWE-436 - https://security.snyk.io/vuln/SNYK-JS-FASTURI…",
+  "plainTextOriginal": "• The following component has been updated: - fast-uri do wersji 3.1.4, due to the vulnerability patch: - CVE-2026-16221, CWE-436 - https://security.snyk.io/vuln/SNYK-JS-FASTURI- 18021349.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "1c033bd7dfdc527fad1e1a5e0e6e9d23316caa8ed5e14be888c67087a13152cf",
+  "releaseDate": "2026-07-29",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/451?q=0dd1c96",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

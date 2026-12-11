@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    171
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0025-4_2",
+  "title": "Added a warning message to prevent users from leaving a dashboard with unsaved changes. The message is triggered when a user attempts to start a new instance from a report that…",
+  "plainTextOriginal": "• Added a warning message to prevent users from leaving a dashboard with unsaved changes. The message is triggered when a user attempts to start a new instance from a report that has been added to the dashboard but not saved. Additionally, in dashboard edit mode the links are inactive.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "66b828fa04f73eba3179ef7b2857f97455be532295420e290c48911f229dfeaa",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

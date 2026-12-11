@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "6.10",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    264
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.10",
+  "entryKey": "0065-6_10",
+  "title": "Fixed a bug where the phrases \"%BodyContent%\" and \"%Content%\" were placed in the body of the e-mail together with the form field values corresponding to these parameters in the…",
+  "plainTextOriginal": "• Fixed a bug where the phrases \"%BodyContent%\" and \"%Content%\" were placed in the body of the e-mail together with the form field values corresponding to these parameters in the HotMailBox configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "0db1cf7afffb1dbf5d0c9cd7145c7ae2a4ca6d1267dcb2f1d2f378f303a9b739",
+  "releaseDate": "2024-12-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/309?q=7a4ecc8",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

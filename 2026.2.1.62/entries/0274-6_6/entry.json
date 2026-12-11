@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.1.62",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    109
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0274-6_6",
+  "title": "Fixed an issue that prevented the execution of a business rule defined in a process related to a different application. The issue occurred only when the rule was executed in the…",
+  "plainTextOriginal": "• Fixed an issue that prevented the execution of a business rule defined in a process related to a different application. The issue occurred only when the rule was executed in the context of the application to which the process was related.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9267a9c217e01cab89fbec1e6ce00948711c74a0e81e36bef23768e3777b077e",
+  "releaseDate": "2026-06-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/444?q=a337655",
+  "changelogUrlType": "original",
+  "originalPages": [
+    39
+  ]
+}

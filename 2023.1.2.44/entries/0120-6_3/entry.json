@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    223
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0120-6_3",
+  "title": "Fixed an issue that caused the diagnostics to display incorrect times of when form fields were set using the Target field feature.",
+  "plainTextOriginal": "• Fixed an issue that caused the diagnostics to display incorrect times of when form fields were set using the Target field feature.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "12d7ac18723791f814fd5493d86f75028e2c6fe2270b3f823e2ee7a5944f68a5",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

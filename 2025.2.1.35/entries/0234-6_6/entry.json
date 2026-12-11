@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    215
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0234-6_6",
+  "title": "Fixed an error where the value of the Rating scale form field in rules was treated as a text value rather than a numeric value. After the change, the form field values can be…",
+  "plainTextOriginal": "• Fixed an error where the value of the Rating scale form field in rules was treated as a text value rather than a numeric value. After the change, the form field values can be used to create valid arithmetic operations. Improved handling of the Single line of text global field values in Form rules.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "aa25f84b518dcc8b8ef5fc4f414cc09cbd9cb24f8288cbf880c7b610577c087b",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    52
+  ]
+}

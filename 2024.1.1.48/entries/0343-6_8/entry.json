@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "6.8",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    183
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0343-6_8",
+  "title": "Fixed a bug in the WEBCON BPS Outlook Classic add-in that caused issues when loading the defined Search structure. This occurred when the Browse tab was opened from the new…",
+  "plainTextOriginal": "• Fixed a bug in the WEBCON BPS Outlook Classic add-in that caused issues when loading the defined Search structure. This occurred when the Browse tab was opened from the new message window and a system form field was selected.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9eddc50a5f56c185b5437de94d9003a389fb12f1acea944650752f4d97fcdf48",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    70
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 41,
+  "pages": [
+    252
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0266-6_3",
+  "title": "Fixed a bug where the Export button was not displayed in the upper bar of the Item list form field, even when the Allow Excel export checkbox was selected in the form field…",
+  "plainTextOriginal": "• Fixed a bug where the Export button was not displayed in the upper bar of the Item list form field, even when the Allow Excel export checkbox was selected in the form field configuration. The issue occurred when the Item list was displayed in the read-only mode.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "5c81e0852d23e8db1bfd5a2f576471cc9b93977a1c50a336d8af7320d01d5af1",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    55
+  ]
+}

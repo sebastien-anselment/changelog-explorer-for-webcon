@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.5.164",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    148
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0012-5_2",
+  "title": "Added the new Lite CAL settlements report enabling tracking of operation usage within the Lite CAL license for individual users. The report displays the number of utilized and…",
+  "plainTextOriginal": "• Added the new Lite CAL settlements report enabling tracking of operation usage within the Lite CAL license for individual users. The report displays the number of utilized and remaining operations in the current settlement period. Users with a low number of available operations (< 10%) are additionally distinguished. Additionally, it is possible to confgure email notifications informing about a low operation status and the complete depletion of the limit (it is possible to set up a percentage-based threshold for notification sending).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c5b90c222d8fbb88e5f38cd665696a552f65e7a99bd7185610cae649a320b28d",
+  "releaseDate": "2026-03-12",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/415?q=2449282",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "build": "2025.2.1.212",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Actions",
+  "section": "3.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    116,
+    117
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0009-3_5",
+  "title": "Changed the behavior of the Invoke REST Web service action with a FORM - urlencoded request payload so that variable tags {{…}} are correctly applied in the mapping of both field…",
+  "plainTextOriginal": "• Changed the behavior of the Invoke REST Web service action with a FORM - urlencoded request payload so that variable tags {{…}} are correctly applied in the mapping of both field names and their values. Previously, tags in field names were\nnot properly resolved.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "443dff04844ea56c189736de269ecae34253b3c1d1f880291fe08ae221bb9a82",
+  "releaseDate": "2025-09-19",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/346?q=5b93a30",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5,
+    6
+  ]
+}

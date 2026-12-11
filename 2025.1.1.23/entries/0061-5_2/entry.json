@@ -1,0 +1,52 @@
+{
+  "build": "2025.1.1.23",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Navigation grid",
+  "section": "5.2",
+  "sectionTitle": "Navigation grid",
+  "kind": "narrative",
+  "ordinal": 1,
+  "pages": [
+    285,
+    286
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0061-5_2",
+  "title": "Two new widgets, Description panel and Navigation grid, have been added to the Additional dashboard elements group. The new elements can be embedded within a one-column section…",
+  "plainTextOriginal": "Two new widgets, Description panel and Navigation grid, have been added to the Additional dashboard elements group. The new elements can be embedded within a one-column section of the dashboard. The widgets allow users to navigate between various application elements from the dashboard level, while the added images (from a device or via a link) enable the creation of a visually appealing start page. In both cases, users navigate using buttons that contain links to user-defined application elements, such as reports, dashboards, or Start buttons.\nThe Description panel widget allows users to embed an image, text, and up to four navigation buttons. The image can occupy up to half of the widget area, and users can specify its position by selecting one of the four available layout options.\nThe other of the two widgets, the Navigation Grid, allows users to embed tiles containing an image or icon (depending on the selected layout option), as well as text and a navigation button (one per tile). The selected tile layout option applies to all tiles embedded in the widget.",
+  "images": [
+    {
+      "file": "images/image-001.png",
+      "page": 285,
+      "bbox": [
+        112.19999694824219,
+        350.18798828125,
+        528.4500122070312,
+        537.1595458984375
+      ]
+    },
+    {
+      "file": "images/image-002.png",
+      "page": 286,
+      "bbox": [
+        113.32499694824219,
+        76.75,
+        527.324951171875,
+        245.75794982910156
+      ]
+    }
+  ],
+  "imageCount": 2,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d5bd381ab0f8dd839abd1b0642ebfda8a7bc19e3803b2ecf72776b169283bdf1",
+  "releaseDate": "2024-11-08",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/302?q=04fd097",
+  "changelogUrlType": "original",
+  "originalPages": [
+    20,
+    21
+  ]
+}

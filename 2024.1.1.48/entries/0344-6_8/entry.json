@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Add-In",
+  "section": "6.8",
+  "sectionTitle": "Add-In",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    183
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.8",
+  "entryKey": "0344-6_8",
+  "title": "Improved the display of previously invisible elements in WEBCON BPS Word Classic add-in when the dark gray Office theme is set.",
+  "plainTextOriginal": "• Improved the display of previously invisible elements in WEBCON BPS Word Classic add-in when the dark gray Office theme is set.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "969b39f5e18ff165706c0450b2a88f226be52e27e528dfd6a366a84fe5f825d5",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    70
+  ]
+}

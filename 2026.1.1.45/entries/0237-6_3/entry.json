@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 12,
+  "pages": [
+    250
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0237-6_3",
+  "title": "Fixed the bug preventing retrieval of values from the Item list column that was hidden (on the Field matrix or through visibility restrictions) and inserting them into a…",
+  "plainTextOriginal": "• Fixed the bug preventing retrieval of values from the Item list column that was hidden (on the Field matrix or through visibility restrictions) and inserting them into a different target list column. This issue occurred when attempting to retrieve such a value using the Change value of single field action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e209750ac70e77f689c3d0c3f5c9b7eb8672a6322552dcf83c168338319f70a6",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    53
+  ]
+}

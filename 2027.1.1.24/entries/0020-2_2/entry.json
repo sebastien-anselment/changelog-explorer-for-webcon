@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 17,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0020-2_2",
+  "title": "The following components have been updated: - joi to version 18.2.5, - js-yaml (via @expo/xcpretty) to version 4.3.2, - qs to version 6.16.0, - svgo to version 3.3.5…",
+  "plainTextOriginal": "• The following components have been updated: - joi to version 18.2.5, - js-yaml (via @expo/xcpretty) to version 4.3.2, - qs to version 6.16.0, - svgo to version 3.3.5, - @xmldom/xmldom to version 0.9.12. due to the vulnerability patches: - CVE-2026-84368, CWE-1321 – https://security.snyk.io/vuln/SNYK-JS-JOI- 19498543, - CVE-2026-84375, CWE-770 – https://security.snyk.io/vuln/SNYK-JS-JSYAML- 19496768, - CVE-2026-82562, CWE-770 – https://security.snyk.io/vuln/SNYK-JS-QS- 19432017, - CVE-2026-84369, CWE-79 – https://security.snyk.io/vuln/SNYK-JS-SVGO- 19498536, - CVE-2026-83606, CWE-1333 – https://security.snyk.io/vuln/SNYK-JS- XMLDOMXMLDOM-19498551.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b673f4f6df8d9bb28ff8d9d7c09748febc9b5c9b3ba216f0eb6fea56235fa8c5",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

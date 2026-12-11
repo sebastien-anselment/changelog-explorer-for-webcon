@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.6.209",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.1",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    117
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0004-2_1",
+  "title": "The component System.Security.Cryptography.Xml has been updated to version 10.0.7 due to the vulnerability patch: https://security.snyk.io/vuln/SNYK…",
+  "plainTextOriginal": "• The component System.Security.Cryptography.Xml has been updated to version 10.0.7 due to the vulnerability patch: https://security.snyk.io/vuln/SNYK- DOTNET-SYSTEMSECURITYCRYPTOGRAPHYXML-2977914.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "de890f73d83ce0b349dff14e94ea7afff9dbcc84e2c2fce5a3bd01d02f9ff135",
+  "releaseDate": "2026-05-07",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/430?q=88479f7",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

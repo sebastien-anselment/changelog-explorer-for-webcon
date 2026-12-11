@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "6.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    182
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.6",
+  "entryKey": "0330-6_6",
+  "title": "Fixed a bug that occurred when attempting to preview the Form rule used in the For each operator that iterates over collection elements, following a change in the Collection type…",
+  "plainTextOriginal": "• Fixed a bug that occurred when attempting to preview the Form rule used in the For each operator that iterates over collection elements, following a change in the Collection type for this operator.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "417c74c6ed73b785065d6ffb98471ed6f72e912a8f2eda8617f9a7885619ae93",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    69
+  ]
+}

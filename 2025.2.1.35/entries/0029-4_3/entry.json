@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.35",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    171
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0029-4_3",
+  "title": "Modified the system behavior for transferring the cursor between columns in the Item list using the TAB key. The cursor now moves to the next editable column, skipping those that…",
+  "plainTextOriginal": "• Modified the system behavior for transferring the cursor between columns in the Item list using the TAB key. The cursor now moves to the next editable column, skipping those that are read-only.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "272cd4b8262fce75369859396cd7429980bb137957df39c5f2ad2e7030d631e6",
+  "releaseDate": "2025-05-05",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/329?q=28b9d1c",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

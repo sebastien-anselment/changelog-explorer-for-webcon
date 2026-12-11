@@ -1,0 +1,29 @@
+{
+  "build": "2025.1.1.152",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "4.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    227
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0034-4_3",
+  "title": "Fixed a bug that caused incorrect value display in the Single line of text form field and column in read-only mode when the value exceeded the field or column width. In this…",
+  "plainTextOriginal": "• Fixed a bug that caused incorrect value display in the Single line of text form field and column in read-only mode when the value exceeded the field or column width. In this scenario, the system now displays a truncated fragment of the value ending with an ellipsis symbol, and the mouse cursor changes to a text cursor.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "76ec67de8c1bfd19a365eae1bea59cb3a1a5232bd24369b12433acb8b30a8d84",
+  "releaseDate": "2025-04-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/325?q=96d0389",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "5.3",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    19
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0053-5_3",
+  "title": "Added the MyRecentActivities tool into the General MCP Server tool collection, enabling the review of recent activities within a selected application, with filtering options by…",
+  "plainTextOriginal": "• Added the MyRecentActivities tool into the General MCP Server tool collection, enabling the review of recent activities within a selected application, with filtering options by processes and form types.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "9ccdc4f01ad1e1b5a2cfb21aa1823dfd2c2a071183d6e64583e78dc272b0110c",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    19
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.3.145",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 6,
+  "pages": [
+    54
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0023-5_2",
+  "title": "Fixed an issue that could cause users to be unexpectedly logged out in environments with multiple Portal instances after Portal had been running continuously for an extended…",
+  "plainTextOriginal": "• Fixed an issue that could cause users to be unexpectedly logged out in environments with multiple Portal instances after Portal had been running continuously for an extended period without being restarted.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "137fa075ba131caa178ed3fb511b5c7403c3ba4dece1c61bd22265e31bdfecce",
+  "releaseDate": "2026-08-14",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/456?q=7eb5240",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

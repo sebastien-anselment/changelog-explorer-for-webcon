@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.6.22",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "4.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.7",
+  "entryKey": "0030-4_7",
+  "title": "Fixed an issue that caused SQL database connection errors to be cached. This could result in incorrect operation of the <Users and groups> system data source and business rule…",
+  "plainTextOriginal": "• Fixed an issue that caused SQL database connection errors to be cached. This could result in incorrect operation of the <Users and groups> system data source and business rule fuctions using it, such as GROUP MEMBERS.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "968c3b7795c6a6a9d8062db461ccbcc452d3d02c6f23a1a525d4fbb372dca322",
+  "releaseDate": "2026-11-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/479?q=a263f0d",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

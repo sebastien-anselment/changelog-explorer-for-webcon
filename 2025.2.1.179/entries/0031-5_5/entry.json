@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    132
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0031-5_5",
+  "title": "Fixed a bug where a parameter-setting action returned a parameter with an – incorrect – empty value. This occurred if any internal automation was inserted before the…",
+  "plainTextOriginal": "• Fixed a bug where a parameter-setting action returned a parameter with an – incorrect – empty value. This occurred if any internal automation was inserted before the aforementioned action within an automation embedded on a transition path.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "36b5e153faa004dca228595e969aa4a56564f68039e29acfa9f7ab9eccb104e1",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=92af1e9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

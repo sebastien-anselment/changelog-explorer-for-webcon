@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.2.106",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    68
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0030-5_3",
+  "title": "Fixed an issue related to changing focus after deleting all rows from an Item list using a rule triggered through JS API. In this case, focus is currently not set.",
+  "plainTextOriginal": "• Fixed an issue related to changing focus after deleting all rows from an Item list using a rule triggered through JS API. In this case, focus is currently not set.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "ccea8fe055e7ee438d06c628428858f266421f2f839a8ecbed78170586d788b8",
+  "releaseDate": "2026-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/446?q=dfa2969",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

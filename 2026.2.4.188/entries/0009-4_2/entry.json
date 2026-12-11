@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.4.188",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    32
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0009-4_2",
+  "title": "Improved search result ranking in Portal to provide more relevant matches for the search phrase. When two identical instances are found, their order in the search results is now…",
+  "plainTextOriginal": "• Improved search result ranking in Portal to provide more relevant matches for the search phrase. When two identical instances are found, their order in the search results is now determined by their last modification dates. In addition, the All words checkbox displayed next to the search box in the search window is now cleared by default.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "595b68a10bfe5e26d736a12b6a7dfa92dbe941a47f691bb4bf1cba17602a453c",
+  "releaseDate": "2026-09-22",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/465?q=fd0405a",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.138",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    141
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0021-5_1",
+  "title": "Improved the display of the search page when selecting a filter with a global attribute. Previously, selecting such a filter would cause an error and the page would freeze. Now…",
+  "plainTextOriginal": "• Improved the display of the search page when selecting a filter with a global attribute. Previously, selecting such a filter would cause an error and the page would freeze. Now, the page works correctly, and the selected filter is correctly reflected.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "fd17ee9cf52b5292b799f40fcc1236574be69cf4849883dc1fd785c673b43235",
+  "releaseDate": "2025-07-16",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/342?q=5f85ca5",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

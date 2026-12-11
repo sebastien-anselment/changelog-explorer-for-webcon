@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    112
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0044-6_5",
+  "title": "Fixed a bug that caused incorrect retrieval of connection parameters when editing/viewing a file that was checked out in OneDrive through the Start editing a file using OneDrive…",
+  "plainTextOriginal": "• Fixed a bug that caused incorrect retrieval of connection parameters when editing/viewing a file that was checked out in OneDrive through the Start editing a file using OneDrive action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "497ae36a4c0916f3b1f8162d8d975f6417e162775e46b3c261d57a27744a353e",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

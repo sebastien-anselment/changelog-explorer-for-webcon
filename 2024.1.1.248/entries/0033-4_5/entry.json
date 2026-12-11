@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.248",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "4.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    57
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.5",
+  "entryKey": "0033-4_5",
+  "title": "When an error of division by 0 occurs in a SQL query carried out in the context of the <Current BPS database>, the automation should be interrupted correctly.",
+  "plainTextOriginal": "• When an error of division by 0 occurs in a SQL query carried out in the context of the <Current BPS database>, the automation should be interrupted correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "89ee15dbff83319650d65a29a0e366c05b30d2ee2fc628569435124f1d966a7f",
+  "releaseDate": "2025-04-18",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/327?q=c31dc82",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

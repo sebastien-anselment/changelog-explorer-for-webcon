@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.114",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Data sources",
+  "section": "5.7",
+  "sectionTitle": "Data sources",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    100
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0030-5_7",
+  "title": "Fixed a bug that occurred when attempting to save the default Users and groups data source. The bug appeared when a user profile with read-only privileges to the data base was…",
+  "plainTextOriginal": "• Fixed a bug that occurred when attempting to save the default Users and groups data source. The bug appeared when a user profile with read-only privileges to the data base was used in a given environment.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "57498f0309cb663f52a2bf85fa2cfad754a7353fef75b126e32541354ccf7e21",
+  "releaseDate": "2024-09-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/287?q=05ebdeb",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

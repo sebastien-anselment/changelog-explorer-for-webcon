@@ -1,0 +1,31 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 10,
+  "pages": [
+    7,
+    8
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0013-2_2",
+  "title": "Due to a detected security vulnerability, the following components have been updated: - @docusaurus/core to version 3.10.2, - @docusaurus/plugin-google-gtag to version 3.10.2…",
+  "plainTextOriginal": "• Due to a detected security vulnerability, the following components have been updated: - @docusaurus/core to version 3.10.2, - @docusaurus/plugin-google-gtag to version 3.10.2, - @docusaurus/preset-classic to version 3.10.2, - @easyops-cn/docusaurus-search-local to version 0.55.2, - js-cookie to version 3.0.8, - @docusaurus/module-type-aliases to version 3.10.2, - sirv to version 3.0.2, - uuid to version 14.0.0, - serialize-javascript to version 7.0.5, - brace-expansion to version 5.0.7. In addition, independently of the detected vulnerability, the following components have been updated to newer versions: - react to version 19.27,\n- react-dom to version 19.2.7, - react-cookie-consent to version 10.0.1, - @floating-ui/react to version 0.27.19, - jest to version 30.4.2.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "2b702e9e3d6b054dec918137227485e12df32c5ae43b655967c65a8871bbe321",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7,
+    8
+  ]
+}

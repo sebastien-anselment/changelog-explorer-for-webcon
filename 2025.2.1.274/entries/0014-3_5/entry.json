@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.274",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "3.5",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    96
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0014-3_5",
+  "title": "Fixed the handling of nested business rules with multiple parameter mappings. In scenarios executed outside the form (e.g., via Timer), the rules engine could not resolve the…",
+  "plainTextOriginal": "• Fixed the handling of nested business rules with multiple parameter mappings. In scenarios executed outside the form (e.g., via Timer), the rules engine could not resolve the value of a parameter originating from the outermost rule. The issue was caused by the use of an incorrect rules engine factory (BusinessRulesEngineFactoryProxy). The proxy factory has been removed and all calls have been switched to the proper rules engine factory, restoring correct parameter handling in nested rules.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "36641af71795a54120e24c4840ffdcfb0c4c3c079823982fee327d5026eb73b5",
+  "releaseDate": "2025-12-10",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/386?q=db7bc73",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

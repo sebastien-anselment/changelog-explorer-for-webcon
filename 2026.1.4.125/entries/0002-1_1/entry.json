@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.4.125",
+  "categoryOriginal": "Before upgrading WEBCON",
+  "componentOriginal": "Important information",
+  "section": "1.1",
+  "sectionTitle": "Important information",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    160
+  ],
+  "categoryNumber": "1",
+  "sectionNumber": "1.1",
+  "entryKey": "0002-1_1",
+  "title": "Version 2026.1.4 introduces support for the new licensing model. After upgrading the environment, it is necessary to download the license package again.",
+  "plainTextOriginal": "• Version 2026.1.4 introduces support for the new licensing model. After upgrading the environment, it is necessary to download the license package again.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "6b360e6ef86a9a468e68b043d31752b4bf44c5d452aa9f040d3d4eee5a6c6668",
+  "releaseDate": "2026-02-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/403?q=6552e49",
+  "changelogUrlType": "original",
+  "originalPages": [
+    3
+  ]
+}

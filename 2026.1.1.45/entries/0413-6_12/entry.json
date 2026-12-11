@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "6.12",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 11,
+  "pages": [
+    267
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.12",
+  "entryKey": "0413-6_12",
+  "title": "Fixed handling of Business rules in API Definitions in instance operation mode. Rules referring to Item list values and attachment collections now work correctly.",
+  "plainTextOriginal": "• Fixed handling of Business rules in API Definitions in instance operation mode. Rules referring to Item list values and attachment collections now work correctly.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "b3d7bff7f4396b8be41e1db3eb870acd525334ba29b800d2e92e81750ff60adc",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    70
+  ]
+}

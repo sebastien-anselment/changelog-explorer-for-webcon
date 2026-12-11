@@ -1,0 +1,26 @@
+{
+  "build": "2023.1.2.44",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "6.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 29,
+  "pages": [
+    224
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.3",
+  "entryKey": "0132-6_3",
+  "title": "Fixed a bug that occurred when trying to click again on the link to follow a path, received in an E-mail notification. After the change, the system will first validate whether…",
+  "plainTextOriginal": "• Fixed a bug that occurred when trying to click again on the link to follow a path, received in an E-mail notification. After the change, the system will first validate whether the path under the link is still available.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2023.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "d55c18d70288af65dc5aaffda374591c2ec237de6b00b3e95c32161dfda0884a",
+  "releaseDate": null,
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2023-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/202?q=dc81d4c",
+  "changelogUrlType": "original"
+}

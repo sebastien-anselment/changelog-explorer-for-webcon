@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.1.24",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "5.5",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    19
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0059-5_5",
+  "title": "The Designer Studio Academy module has been added to Designer Studio, providing interactive training on the basics of using the tool and building business applications. The…",
+  "plainTextOriginal": "• The Designer Studio Academy module has been added to Designer Studio, providing interactive training on the basics of using the tool and building business applications. The training is available from the Designer Studio home page in the Tutorials and training section and consists of five modules that guide users step by step through creating, configuring, and publishing the “Company Purchases” application. The tutorials display hints directly in the Designer Studio interface and automatically verify completed activities against the actual application configuration. If an error is detected, the user receives hints that help resolve it. Completing all modules results in a fully configured and published application. Training progress is stored on the server, allowing users to continue learning after signing in from another browser or computer. Completed modules remain completed even after their content is updated. The tutorials are available in Polish, English, and German.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "c0f52108da7f338f8e26cfde2f90cc830ebde74a57e14c2db1cd559af95e934a",
+  "releaseDate": "2026-11-25",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/507?q=dd30b47",
+  "changelogUrlType": "original",
+  "originalPages": [
+    19
+  ]
+}

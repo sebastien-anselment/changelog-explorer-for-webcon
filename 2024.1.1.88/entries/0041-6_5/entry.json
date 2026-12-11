@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.88",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "6.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    112
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.5",
+  "entryKey": "0041-6_5",
+  "title": "Fixed a bug due to which as a result of the Add a text layer action the number of consumed pages available for text recognition under the FIneReader 11 license was larger than…",
+  "plainTextOriginal": "• Fixed a bug due to which as a result of the Add a text layer action the number of consumed pages available for text recognition under the FIneReader 11 license was larger than the actual one.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "e072e10af1036adef0be33b0d399c90de68531d3f4c35f332f2a6e10f3e7a27f",
+  "releaseDate": "2024-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/283?q=9159c13",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

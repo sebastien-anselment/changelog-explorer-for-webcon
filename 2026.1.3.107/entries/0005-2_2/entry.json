@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.3.107",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    174
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0005-2_2",
+  "title": "The following component has been updated: - lodash: 4.18.1, due to the vulnerability patch: - SNYK-JS-LODASH-15869625, - SNYK-JS-LODASH-15869619.",
+  "plainTextOriginal": "• The following component has been updated: - lodash: 4.18.1, due to the vulnerability patch: - SNYK-JS-LODASH-15869625, - SNYK-JS-LODASH-15869619.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "927f85e0b20ecf4cd8adf0f93f32eb2b5416e7d6abadfe22ccd3df9eb7da93a6",
+  "releaseDate": "2026-01-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/393?q=38628a1",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

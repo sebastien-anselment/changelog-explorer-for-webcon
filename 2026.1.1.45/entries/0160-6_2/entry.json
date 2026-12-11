@@ -1,0 +1,29 @@
+{
+  "build": "2026.1.1.45",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "6.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 23,
+  "pages": [
+    243
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.2",
+  "entryKey": "0160-6_2",
+  "title": "Fixed grouping bug in tabular reports based on the SearchIndex source. The bug appeared if the report columns contained values with leading or trailing spaces. In such cases the…",
+  "plainTextOriginal": "• Fixed grouping bug in tabular reports based on the SearchIndex source. The bug appeared if the report columns contained values with leading or trailing spaces. In such cases the number of rows indicated in grouping results did not match the actual number of rows displayed after selecting a given result.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "52844f88d6cda65dc7e752fad5cbb349e35a0805efcbdb5274294278fa67586e",
+  "releaseDate": "2025-11-24",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/383?q=fb1996b",
+  "changelogUrlType": "original",
+  "originalPages": [
+    46
+  ]
+}

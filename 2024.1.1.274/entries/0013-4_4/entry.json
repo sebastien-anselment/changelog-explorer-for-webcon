@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.274",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    48
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0013-4_4",
+  "title": "Fixed subordinate structure synchronization mechanism. Previously, synchronization issues occurred when a user had inactive direct subordinates, leading to errors or incorrect…",
+  "plainTextOriginal": "• Fixed subordinate structure synchronization mechanism. Previously, synchronization issues occurred when a user had inactive direct subordinates, leading to errors or incorrect subordinate structure display. Now, the synchronization correctly ignores inactive users and does not attempt to create entries with empty data, ensuring consistent and accurate data.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "27cfa13c2e3e3a6354f2d83fc5f9ee6415d77a12580f793492bc6b6bb5b193b6",
+  "releaseDate": "2025-06-03",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/335?q=efde6f7",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

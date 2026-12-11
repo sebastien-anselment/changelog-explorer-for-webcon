@@ -1,0 +1,29 @@
+{
+  "build": "2025.2.1.179",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.8",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    132
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0037-5_8",
+  "title": "Improved attachment indexing handling. Previously, attachment indexing in SOLR encountered \"System.InvalidOperationException: Invalid SOF marker received\" errors once the timeout…",
+  "plainTextOriginal": "• Improved attachment indexing handling. Previously, attachment indexing in SOLR encountered \"System.InvalidOperationException: Invalid SOF marker received\" errors once the timeout was exceeded. Attachment indexing will now be more efficient, without blocking the indexing queue.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2025.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "39300a7e0b5de264bebcb4df9c7e50e78d2020d6b92118cbeee9f843f7fe4a2a",
+  "releaseDate": "2025-08-21",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2025-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/344?q=92af1e9",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

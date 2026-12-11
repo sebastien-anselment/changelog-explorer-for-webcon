@@ -1,0 +1,29 @@
+{
+  "build": "2024.1.1.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "6.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    163
+  ],
+  "categoryNumber": "6",
+  "sectionNumber": "6.1",
+  "entryKey": "0114-6_1",
+  "title": "The operation of the UniqueFirstTwoColumnsInPickerConfigurationPrerequisite (which checks that the columns of the form field do not refer to the same column of the data source)…",
+  "plainTextOriginal": "• The operation of the UniqueFirstTwoColumnsInPickerConfigurationPrerequisite (which checks that the columns of the form field do not refer to the same column of the data source) has been extended to the Choice tree and Choice field columns of the Item list, as well as the Choice field configured as a Dropdown.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2024.pdf",
+  "parserVersion": "46cd4ba43e58",
+  "contentHash": "a2a367be1e4c29a2c7020b62cb90c4f380fcfa3ba8b79f802b558fbcf755a8d5",
+  "releaseDate": "2024-07-09",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2024-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/273?q=e0c4843",
+  "changelogUrlType": "original",
+  "originalPages": [
+    50
+  ]
+}
