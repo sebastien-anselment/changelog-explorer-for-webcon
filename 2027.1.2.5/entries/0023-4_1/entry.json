@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0023-4_1",
+  "title": "The Designer Studio MCP server now supports advanced configuration of actions in the Barcodes group: Print a barcode label, Read a barcode and Add a barcode. Through MCP, you can…",
+  "plainTextOriginal": "• The Designer Studio MCP server now supports advanced configuration of actions in the Barcodes group: Print a barcode label, Read a barcode and Add a barcode. Through MCP, you can set options such as the printer and label template, the barcode types to read, where the read code is saved, and how barcodes are added to attachments. Validation rules and the availability of settings are the same as in Designer Studio. Limitations: MCP doesn't list automation parameters yet, so it's easier to choose them in Designer Studio. In global automations, you can't choose a form field in the Read a barcode action.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "04e1ea8b6b2a25b2e9ed0fed1cdb3a2dc1a9aa292aaba395aca9ac36f6b6d319",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

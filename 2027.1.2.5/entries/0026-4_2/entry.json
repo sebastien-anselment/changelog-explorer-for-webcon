@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.2",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0026-4_2",
+  "title": "The SDK plugin packages item has been added to the Global definitions section. The new section allows users to view the list of installed SDK plugin packages and upload new…",
+  "plainTextOriginal": "• The SDK plugin packages item has been added to the Global definitions section. The new section allows users to view the list of installed SDK plugin packages and upload new packages from a selected file.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "ec7a1b3ff9925d3a524d3200809b59d8168579680ff175ba5cab89cf30696580",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

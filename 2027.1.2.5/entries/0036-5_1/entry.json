@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    11
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0036-5_1",
+  "title": "BigIntMigrator 1.0.2 skipped some migrations that the installer runs as separate scripts. On a database migrated with this version, the installer skipped those scripts as well.…",
+  "plainTextOriginal": "• BigIntMigrator 1.0.2 skipped some migrations that the installer runs as separate scripts. On a database migrated with this version, the installer skipped those scripts as well. As a result, some columns kept the int data type, and an index was missing from the WFActionExecutions table. Saving could then fail once instance or history IDs went beyond the int range, and performance of the WFActionExecutions table could suffer. Newer versions of BigIntMigrator include these migrations. We recommend using the latest version of the tool to migrate databases.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "3cdc63e1372f77d96068ccf77fc13677d6393a230a47316a1f3508fddf19a3b6",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

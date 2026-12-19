@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0032-5_4",
+  "title": "Fixed an issue in the Generate a PDF file action that caused form field values to be omitted from the generated file when their GUIDs were written in uppercase in the HTML…",
+  "plainTextOriginal": "• Fixed an issue in the Generate a PDF file action that caused form field values to be omitted from the generated file when their GUIDs were written in uppercase in the HTML template.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "10d2c4d3ed275f8f4cd0a55c606ff09c0e04167e4fc4434545b797e8c6ecc5ac",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

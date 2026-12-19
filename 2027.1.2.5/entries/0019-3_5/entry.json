@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "API & SDK",
+  "section": "3.5",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    7
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.5",
+  "entryKey": "0019-3_5",
+  "title": "Improved the mechanism for uploading and updating SDK packages in Legacy Designer Studio. Before saving a package, information about the plugins and files to be added, modified…",
+  "plainTextOriginal": "• Improved the mechanism for uploading and updating SDK packages in Legacy Designer Studio. Before saving a package, information about the plugins and files to be added, modified, or removed is displayed, along with the permissions required by the plugins. Saving the package constitutes consent to the specified permissions, which can also be reviewed in the Manifest's content tab. Enhanced package validation and introduced more detailed error messages. Additionally, logos specified in the manifest and the bom.json file are now saved along with the package.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "7038bf080d7f31196a5a1f6abcc0678d45430175a915bc1911fd3e5ac018a196",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

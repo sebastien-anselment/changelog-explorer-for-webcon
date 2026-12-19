@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "3.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    5
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0009-3_1",
+  "title": "Added a filter to the Lite CAL Settlements report in the Admin panel to display only users currently assigned a Lite CAL license. The filter is turned off by default.",
+  "plainTextOriginal": "• Added a filter to the Lite CAL Settlements report in the Admin panel to display only users currently assigned a Lite CAL license. The filter is turned off by default.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "e7bef95be5663bc55b676f6c9368bbf871fd37e708b82258a6ab816dad8d0dc9",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

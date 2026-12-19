@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.6",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0034-5_6",
+  "title": "Fixed an issue with archive queue performance when processing a large number of records. Missing SQL indexes were added, reducing the queue processing time.",
+  "plainTextOriginal": "• Fixed an issue with archive queue performance when processing a large number of records. Missing SQL indexes were added, reducing the queue processing time.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "9ac4d1a2ae798a8a145766726b880e25dbb9ddefe69275de615925f286bfdf09",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "API & SDK",
+  "section": "5.7",
+  "sectionTitle": "API & SDK",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.7",
+  "entryKey": "0037-5_7",
+  "title": "Fixed an issue with the Print a barcode label action using an SDK add-on. When printing was configured exclusively in the add-on, the action could fail with an \"Action…",
+  "plainTextOriginal": "• Fixed an issue with the Print a barcode label action using an SDK add-on. When printing was configured exclusively in the add-on, the action could fail with an \"Action configuration error\" message, preventing labels from being printed despite correct settings.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "7a2879b80996283629e36ea73977dc9b5a1b1583cede412c54a8c09ad57291e1",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

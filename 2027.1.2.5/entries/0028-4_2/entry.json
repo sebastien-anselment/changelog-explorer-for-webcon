@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.2",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0028-4_2",
+  "title": "Added the ability to configure and test OneDrive connections (Application settings → Connections → Add connection). The functionality matches the OneDrive connection…",
+  "plainTextOriginal": "• Added the ability to configure and test OneDrive connections (Application settings → Connections → Add connection). The functionality matches the OneDrive connection configuration capabilities available in Legacy Designer Studio. Required connection configuration fields are validated, while the Test button becomes available only after all required connection parameters have been provided.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "faa4a56766368ac259e2792c68e85e5a989f918da528d0790e247930e73454b7",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 5,
+  "pages": [
+    5
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0009-2_2",
+  "title": "The following components have been updated: - react-router-dom to version 7.18.7, - react-router to version 7.18.7, due to the vulnerability patch: - CVE-2026-139996…",
+  "plainTextOriginal": "• The following components have been updated: - react-router-dom to version 7.18.7, - react-router to version 7.18.7, due to the vulnerability patch: - CVE-2026-139996 - https://snyk.io/vuln/SNYK-JS-REACTROUTER-23184458.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "1504f41a5d39552cdd96024514ac5d4b85fc2a38cc204f19068f1e4bd05fb2a5",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    5
+  ]
+}

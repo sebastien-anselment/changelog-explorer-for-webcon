@@ -1,0 +1,31 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.2",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    8,
+    9
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0025-4_2",
+  "title": "The Action history section containing the Action logging level option has been added to the process Configuration tab. This option allows users to specify how much information…",
+  "plainTextOriginal": "• The Action history section containing the Action logging level option has been added to the process Configuration tab. This option allows users to specify how much information about action and automation execution is recorded in the instance History. Three logging levels are available: Full (default), Compact (without technical\ndetails), and Errors only. Regardless of the selected level, executions that end with an error are always recorded with full technical details. Changes take effect after publishing the configuration and apply only to new entries in the instance History.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "d77988b6a6c30b0de142a69ed46c6e4f7b8ef38217f1cb97d1a6a523f8f9687b",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8,
+    9
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.6",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0035-5_6",
+  "title": "Extended the WEBCON WorkFlow Service logging mechanism to store detailed error information in the infrastructure.logs table. This change facilitates the diagnosis of errors of…",
+  "plainTextOriginal": "• Extended the WEBCON WorkFlow Service logging mechanism to store detailed error information in the infrastructure.logs table. This change facilitates the diagnosis of errors of type ODataError occurring during HotMailbox processing, as their details were previously available only in the Windows event log.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "80962f06245b1dabcadc097a5def3bd0cfdc2321bb11377c354886a026221fc4",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

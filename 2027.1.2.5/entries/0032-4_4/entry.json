@@ -1,0 +1,31 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    9,
+    10
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0032-4_4",
+  "title": "Extended validation in the Import wizard to check system version compatibility for new applications (created in Designer Studio or migrated to it) and their",
+  "plainTextOriginal": "• Extended validation in the Import wizard to check system version compatibility for new applications (created in Designer Studio or migrated to it) and their\ncomponents. If a new application or any of its components originating from a different system version is selected for import, the import will be blocked, and information about the incompatibility will appear in the validation messages. To continue the import, deselect the incompatible application and all its components in the Package content step, or use a package exported from an environment running the same system version as the target environment.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "e613391db8da1c6c79189091bacaed211b94eb5b000b71e8a7536b65805cbd5c",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9,
+    10
+  ]
+}

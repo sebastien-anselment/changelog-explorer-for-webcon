@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Rules",
+  "section": "5.6",
+  "sectionTitle": "Rules",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    13
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0055-5_6",
+  "title": "Fixed the behavior of the MARK REQUIRED form rule for HTML, Widget, and OAuth2 Authentication fields. HTML and Widget fields, which do not store values, are no longer subject to…",
+  "plainTextOriginal": "• Fixed the behavior of the MARK REQUIRED form rule for HTML, Widget, and OAuth2 Authentication fields. HTML and Widget fields, which do not store values, are no longer subject to required field validation, and the required field indicator (asterisk) is displayed next to the correct field. For OAuth2 Authentication fields, setting the field as required using a form rule now prevents path transition until the user is authenticated, consistent with the required field settings in the form field matrix.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "2e72b63e936cfc569294aeb6c692107e2586cfc69c1fa76bb5c8e5a6411b696d",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

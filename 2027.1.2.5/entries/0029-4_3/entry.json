@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Desk",
+  "section": "4.3",
+  "sectionTitle": "Designer Desk",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.3",
+  "entryKey": "0029-4_3",
+  "title": "Extended the form generation capabilities of the AI Assistant functionality to support Item lists and their columns. Item lists and their columns can now be added, updated, and…",
+  "plainTextOriginal": "• Extended the form generation capabilities of the AI Assistant functionality to support Item lists and their columns. Item lists and their columns can now be added, updated, and removed when generating a form.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "af90d27e8d2d72b79b88c59934b97ca1b677a527e272a8ca1c830ec632819532",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

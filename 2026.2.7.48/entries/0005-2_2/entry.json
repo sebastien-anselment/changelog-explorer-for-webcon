@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    4
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0005-2_2",
+  "title": "The following component has been updated: - react-router to version 7.18.7, due to the vulnerability patches: - CVE-2026-139994…",
+  "plainTextOriginal": "• The following component has been updated: - react-router to version 7.18.7, due to the vulnerability patches: - CVE-2026-139994 - https://snyk.io/vuln/SNYK-JS-REACTROUTER-23184454, - CVE-2026-139996 - https://snyk.io/vuln/SNYK-JS-REACTROUTER-23184458, - CVE-2026-139998 - https://snyk.io/vuln/SNYK-JS-REACTROUTER-23184466, - CVE-2026-139995 - https://snyk.io/vuln/SNYK-JS-REACTROUTER-23184471.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "48a88636bd3c240e25979e5eef1e372f820f4569282d75efc2383cddb8f4157b",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

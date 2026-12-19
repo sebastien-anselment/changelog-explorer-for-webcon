@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "5.8",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    13
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0060-5_8",
+  "title": "Fixed an issue with testing business rules containing SQL queries. The Test button now executes the query using the connection selected in the rule, even if the rule has not been…",
+  "plainTextOriginal": "• Fixed an issue with testing business rules containing SQL queries. The Test button now executes the query using the connection selected in the rule, even if the rule has not been saved. Previously, the query was executed against the current WEBCON database.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "ff2e80a65f42534cf3111fa0e4ca3c938e4187fe5b88188cc2e1e5aaf3e8f14c",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

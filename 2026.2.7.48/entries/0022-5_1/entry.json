@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 8,
+  "pages": [
+    7
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0022-5_1",
+  "title": "Fixed an issue with sorting WEBCON groups in the Admin panel. Previously, clicking the Display name or Group identifier column header for the third time caused an error and…",
+  "plainTextOriginal": "• Fixed an issue with sorting WEBCON groups in the Admin panel. Previously, clicking the Display name or Group identifier column header for the third time caused an error and temporarily removed all groups from the list.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "1b0fe06ac65ee717052fd3740c7ef745176d56b97e23d12e8134aec4271ea2e7",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.3",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.3",
+  "entryKey": "0026-5_3",
+  "title": "Fixed an issue that prevented additional filters by Step and Form type from being configured in Legacy Designer Studio for Report type form fields.",
+  "plainTextOriginal": "• Fixed an issue that prevented additional filters by Step and Form type from being configured in Legacy Designer Studio for Report type form fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "5383814ea17a30e3117ec4977f0dd83eb1ae0b062e02c559c09a09e5c207c392",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Designer Studio",
+  "section": "4.2",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0027-4_2",
+  "title": "Added support for exporting and importing SDK add-on packages. A new Plugin packages selection step has been added to the export wizard, allowing users to select packages used by…",
+  "plainTextOriginal": "• Added support for exporting and importing SDK add-on packages. A new Plugin packages selection step has been added to the export wizard, allowing users to select packages used by the exported processes and include them in the .bpx file. All packages are selected by default. During import, packages that do not exist in the target environment are added automatically, while existing packages can be overwritten or left unchanged. Add- on permissions accepted in the source environment are also transferred.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "5bca3c45c5d4f28e55e6430d8f89b09ebfd1ae01b80f444c1d7417f4fcb935c6",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

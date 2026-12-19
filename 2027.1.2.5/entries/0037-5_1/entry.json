@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    11
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0037-5_1",
+  "title": "Fixed an issue with data retrieval when starting a new workflow instance using an API definition in Actions on a workflow instance mode. Previously, business rules did not…",
+  "plainTextOriginal": "• Fixed an issue with data retrieval when starting a new workflow instance using an API definition in Actions on a workflow instance mode. Previously, business rules did not correctly recognized variables referring to the business entity context, which could cause errors when retrieving data.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "dc6dd0feca6cc8770f2726d58da0e2a90eb0ac27f0e738977e5fc11e7c2209c4",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.5",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    12
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.5",
+  "entryKey": "0053-5_5",
+  "title": "Fixed the Change form type action when a workflow instance returns to a form type it had before. Previously, the action could fail with the error “Workflow instance with instance…",
+  "plainTextOriginal": "• Fixed the Change form type action when a workflow instance returns to a form type it had before. Previously, the action could fail with the error “Workflow instance with instance number … already exists in system.” The workflow instance now gets its previous instance number back.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "c4bbb56e035fd953bbf075ceef56666e55fde554364a0568d59d81c425f31149",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

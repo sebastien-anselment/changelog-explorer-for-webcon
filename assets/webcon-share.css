@@ -1,0 +1,1355 @@
+/* Copy, Share and reading through search results (webcon-share.js), on the
+   search pages and the entry pages. Colours from the theme variables, so
+   every theme gets the same quiet controls. */
+
+/* Popup menu next to its button. Below the header (z-index 30, see the layer
+   rule in webcon-theme.css), above the bottom bars and their panels. */
+.share-pop {
+  position: fixed;
+  z-index: 28;
+  box-sizing: border-box;
+  min-width: 220px;
+  max-width: calc(100vw - 16px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 6px;
+  background: var(--scene-menu, var(--surface));
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+  font-size: 14px;
+  line-height: 1.35;
+}
+.share-pop > a,
+.share-pop > button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.share-pop > a:hover,
+.share-pop > button:hover,
+.share-pop > a:focus-visible,
+.share-pop > button:focus-visible {
+  background: var(--group-bg);
+  outline: none;
+}
+.share-pop b {
+  font-weight: 600;
+}
+.share-pop span {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.share-head {
+  padding: 4px 10px 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.share-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  padding: 8px 10px 4px;
+  border-top: 1px solid var(--border-soft);
+  font-size: 13px;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+.share-check input {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+.share-check:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+  border-radius: 8px;
+}
+
+/* The back-to-top button steps aside while a menu is open. */
+:root:has(.share-pop) .to-top {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* "Copied" note: fades in over the button and out again. */
+.share-toast {
+  position: fixed;
+  z-index: 29;
+  max-width: calc(100vw - 16px);
+  box-sizing: border-box;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.35;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px);
+  transition:
+    opacity 0.18s ease,
+    transform 0.18s ease;
+}
+.share-toast.show {
+  opacity: 1;
+  transform: none;
+}
+.share-toast.failed {
+  background: var(--warn-bg);
+  color: var(--warn-text);
+  border: 1px solid var(--warn-border);
+}
+@media (prefers-reduced-motion: reduce) {
+  .share-toast {
+    transition: none;
+    transform: none;
+  }
+}
+
+/* Entry page: Copy and Share at the end of the meta line, as pills like the
+   links before them (one line each, so the radius stays round). */
+h2.entry-meta .entry-actions {
+  display: inline-flex;
+  gap: 8px;
+  margin-left: auto;
+}
+h2.entry-meta button.share-btn {
+  margin: 0;
+  background: transparent;
+  color: var(--link);
+  font: inherit;
+  font-size: 14px;
+  line-height: 20px;
+  cursor: pointer;
+}
+h2.entry-meta button.share-btn:hover,
+h2.entry-meta button.share-btn[aria-expanded='true'] {
+  border-color: var(--link);
+}
+/* The entry ID after the build: a pill in the meta colour; a click copies it. */
+h2.entry-meta button.entry-id {
+  margin: 0;
+  background: transparent;
+  color: var(--entry-meta, var(--text));
+  font: inherit;
+  font-size: 14px;
+  line-height: 20px;
+  cursor: copy;
+}
+h2.entry-meta button.entry-id:hover {
+  border-color: var(--link);
+}
+/* Saved: the bookmark filled. */
+h2.entry-meta button.save-btn[aria-pressed='true'] {
+  border-color: var(--link);
+}
+h2.entry-meta button.save-btn[aria-pressed='true'] svg {
+  fill: currentColor;
+}
+/* With a note: the note icon filled lightly. */
+h2.entry-meta button.note-btn[aria-pressed='true'] {
+  border-color: var(--link);
+}
+h2.entry-meta button.note-btn[aria-pressed='true'] svg path:first-child {
+  fill: color-mix(in srgb, currentColor 22%, transparent);
+}
+
+/* The note box below the meta line. Outer radius = inner radius + padding. */
+.entry-note {
+  margin: 4px 0 18px;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+}
+.entry-note[hidden] {
+  display: none;
+}
+.entry-note .note-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 6px 2px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.entry-note .note-head b {
+  font-weight: 600;
+  color: var(--text);
+}
+.entry-note .note-status {
+  margin-left: auto;
+  font-size: 12px;
+}
+.entry-note svg,
+td .entry-cell .note-mark svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.entry-note textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 72px;
+  margin: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  background: var(--input-bg, var(--surface));
+  color: var(--text);
+  font: inherit;
+  font-size: 15px;
+  line-height: 1.45;
+  resize: vertical;
+}
+.entry-note textarea:focus {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+  border-color: transparent;
+}
+.entry-note .note-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.entry-note .note-foot span {
+  margin-right: auto;
+}
+.entry-note .note-foot button {
+  height: 28px;
+  margin: 0;
+  padding: 0 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.entry-note .note-foot button:hover {
+  border-color: var(--accent);
+}
+.entry-note .note-foot button[hidden] {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  h2.entry-meta button.share-btn,
+  h2.entry-meta button.entry-id {
+    font-size: 12px;
+  }
+}
+
+/* Entry page reading a list: a line of its own above the navigation with
+   Back to list, Select, where the list comes from and Build | Results. */
+.webcon-nav:has(.nav-hits) {
+  justify-content: center;
+  column-gap: 24px;
+}
+/* Radii: 10px outside, 3px padding + 1px border, 7px for the buttons inside. */
+.webcon-nav .nav-hits {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background-color: transparent;
+  font-size: 13px;
+  transition:
+    border-color 240ms ease,
+    background-color 240ms ease;
+}
+/* Desktop: a steady width, so the line stays put when the source folds. */
+@media (min-width: 641px) {
+  .webcon-nav .nav-hits {
+    width: min(100%, 640px);
+  }
+}
+/* Results: the line takes on the accent, Build leaves it plain. */
+.webcon-nav .nav-hits[data-mode='read'] {
+  border-color: color-mix(in srgb, var(--accent) 60%, var(--border));
+  background-color: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+.webcon-nav .nav-hits svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.webcon-nav .nav-hits .hit-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex: none;
+  height: 28px;
+  box-sizing: border-box;
+  padding: 0 10px 0 4px;
+  border: 1px solid var(--border-strong);
+  border-radius: 7px;
+  color: var(--link);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.webcon-nav .nav-hits .hit-back svg:first-child {
+  width: 14px;
+  height: 14px;
+}
+.webcon-nav .nav-hits .hit-back .hit-label {
+  margin-left: 4px;
+}
+.webcon-nav .nav-hits .hit-back:hover {
+  border-color: var(--accent);
+}
+/* Select: this entry in the selection of the list it came from. */
+.webcon-nav .nav-hits .hit-select {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  gap: 6px;
+  height: 28px;
+  margin: 0;
+  padding: 0 10px 0 8px;
+  border: 1px solid var(--border-strong);
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.webcon-nav .nav-hits .hit-select:hover,
+.webcon-nav .nav-hits .hit-select[aria-pressed='true'] {
+  border-color: var(--accent);
+}
+.webcon-nav .nav-hits .hit-select[aria-pressed='true'] svg {
+  color: var(--accent);
+}
+.webcon-nav .nav-hits .hit-select-count {
+  min-width: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+/* Where the list comes from: it takes the room in the middle and folds away
+   in Build (webcon-share.js animates it). */
+.webcon-nav .nav-hits .hit-src-wrap {
+  display: flex;
+  justify-content: center;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+}
+.webcon-nav .nav-hits .hit-src-wrap[hidden] {
+  display: none;
+}
+.webcon-nav .nav-hits .hit-src {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  max-width: 100%;
+  height: 28px;
+  margin: 0;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.webcon-nav .nav-hits .hit-src:hover,
+.webcon-nav .nav-hits .hit-src[aria-expanded='true'] {
+  border-color: var(--border-strong);
+}
+.webcon-nav .nav-hits .hit-src svg {
+  color: var(--text-muted);
+}
+.webcon-nav .nav-hits .hit-src-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.webcon-nav .nav-hits .hit-src-more {
+  flex: none;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+/* Build | Results: a radio group with a marker under the chosen mode.
+   Radii: 7px outside, 2px padding + 1px border, 4px for the marker. */
+.webcon-nav .nav-hits .hit-mode {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  margin-left: auto;
+  padding: 2px;
+  border: 1px solid var(--border-strong);
+  border-radius: 7px;
+}
+.webcon-nav .nav-hits .hit-mode-thumb {
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  left: 0;
+  width: 0;
+  border-radius: 4px;
+  background-color: var(--group-bg);
+  box-shadow: inset 0 0 0 1px var(--border-strong);
+}
+.webcon-nav .nav-hits[data-mode='read'] .hit-mode-thumb {
+  background-color: var(--accent);
+  box-shadow: none;
+}
+.webcon-nav .nav-hits.ready .hit-mode-thumb {
+  transition:
+    transform 230ms cubic-bezier(0.2, 0.8, 0.3, 1),
+    width 230ms cubic-bezier(0.2, 0.8, 0.3, 1),
+    background-color 240ms ease,
+    box-shadow 240ms ease;
+}
+.webcon-nav .nav-hits .hit-mode button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 22px;
+  margin: 0;
+  padding: 0 9px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 240ms ease;
+}
+.webcon-nav .nav-hits .hit-mode button:hover {
+  color: var(--text);
+}
+.webcon-nav .nav-hits .hit-mode button[aria-checked='true'] {
+  color: var(--text);
+  cursor: default;
+}
+.webcon-nav .nav-hits[data-mode='read'] .hit-mode button[aria-checked='true'] {
+  color: var(--on-accent);
+}
+.webcon-nav .nav-hits .hit-mode button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+/* The hint at the two modes, once. */
+.share-pop.hit-hint {
+  max-width: 280px;
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.share-pop.hit-hint p {
+  margin: 0;
+}
+.share-pop.hit-hint p + p {
+  margin-top: 4px;
+}
+/* The position while reading: all results above, the build below. */
+.webcon-nav .nav-pos.hit-pos-btn .hit-where {
+  display: grid;
+  justify-items: center;
+  line-height: 1.15;
+}
+.webcon-nav .nav-pos.hit-pos-btn small {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+/* The search, marked in the entry. */
+mark.hit-mark {
+  padding: 0 1px;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--accent) 28%, transparent);
+  color: inherit;
+}
+@media (prefers-reduced-motion: reduce) {
+  .webcon-nav .nav-hits.ready .hit-mode-thumb {
+    transition:
+      background-color 240ms ease,
+      box-shadow 240ms ease;
+  }
+}
+/* Phones: icons, the source in the middle takes the room. */
+@media (max-width: 640px) {
+  .webcon-nav .nav-hits {
+    width: 100%;
+    margin: 0 0 2px;
+  }
+  .webcon-nav .nav-hits .hit-back,
+  .webcon-nav .nav-hits .hit-select,
+  .webcon-nav .nav-hits .hit-src {
+    height: 32px;
+  }
+  .webcon-nav .nav-hits .hit-back {
+    padding: 0 8px 0 4px;
+  }
+  .webcon-nav .nav-hits .hit-mode button {
+    width: 38px;
+    height: 26px;
+    padding: 0;
+  }
+  .webcon-nav .nav-hits .hit-label,
+  .webcon-nav .nav-hits .hit-mode-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+@media (max-width: 400px) {
+  .webcon-nav .nav-hits .hit-select {
+    padding: 0 8px;
+  }
+  .webcon-nav .nav-hits .hit-select-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+
+/* Search page: a box per result to pick it, and the actions in the bottom bar. */
+.pick {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 2px 0 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+td .entry-cell {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+td .entry-cell > span {
+  min-width: 0;
+}
+th .entry-head {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding-left: 0;
+}
+th .entry-head .sort {
+  margin: 0;
+}
+th:has(.entry-head) {
+  vertical-align: middle;
+}
+nav.pager .result-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+}
+nav.pager .result-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  margin: 0;
+  padding: 0 11px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+nav.pager .result-actions button:hover,
+nav.pager .result-actions button[aria-expanded='true'] {
+  border-color: var(--accent);
+}
+nav.pager .result-actions button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+nav.pager .result-actions svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+nav.pager .result-actions .picked {
+  padding: 0 4px 0 10px;
+  border-color: var(--accent);
+  background: var(--group-bg);
+}
+nav.pager .result-actions .picked[hidden] {
+  display: none;
+}
+nav.pager .result-actions .picked svg {
+  width: 14px;
+  height: 14px;
+}
+/* Phones: icons only, the count above the list says the rest; a long link
+   on the left gives way. */
+nav.pager:has(.result-actions) > a {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (max-width: 640px) {
+  nav.pager .result-actions .label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  nav.pager .result-actions button {
+    height: 36px;
+    padding: 0 10px;
+  }
+  nav.pager .result-actions button {
+    flex: none;
+  }
+}
+
+/* Search page: the entry ID after the title, and the bookmark that saves the
+   entry to the list in this browser. */
+td .entry-id {
+  font-size: 12px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+td .entry-cell .save-toggle {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  margin: -4px -4px 0 auto;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+td .entry-cell .save-toggle:hover,
+td .entry-cell .save-toggle:focus-visible {
+  color: var(--link);
+  background: var(--group-bg);
+}
+/* The mark of an entry with a note: a link to the entry page, where it is. */
+td .entry-cell .note-mark {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  margin: -4px 0 0 auto;
+  border-radius: 6px;
+  color: var(--link);
+}
+td .entry-cell .note-mark[hidden] {
+  display: none;
+}
+td .entry-cell .note-mark:hover,
+td .entry-cell .note-mark:focus-visible {
+  background: var(--group-bg);
+}
+td .entry-cell .note-mark svg path:first-child {
+  fill: color-mix(in srgb, currentColor 22%, transparent);
+}
+td .entry-cell .note-mark:not([hidden]) + .save-toggle {
+  margin-left: 0;
+}
+td .entry-cell .save-toggle[aria-pressed='true'] {
+  color: var(--link);
+}
+.save-toggle svg,
+.report-open svg,
+.report svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.save-toggle[aria-pressed='true'] svg {
+  fill: currentColor;
+}
+
+/* The selection, right on the line of the result count (phones: own line, left): Select all (cards; the
+   table has its box in the head), then "3 selected". */
+.bar-select {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  font-size: 13px;
+}
+.bar-select .sel-info {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.bar-select .sel-info[hidden] {
+  display: none;
+}
+.list-note button,
+.empty-note button,
+.report-copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 28px;
+  margin: 0;
+  padding: 0 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.list-note button:hover,
+.empty-note button:hover,
+.report-copy:hover,
+.report-copy[aria-expanded='true'] {
+  border-color: var(--accent);
+}
+/* Update report: a button of the bar, next to Table and Cards (an action:
+   it sets a range, which then shows as a filter chip). */
+.bar-row .report-open {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: none;
+  align-self: stretch;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0 12px;
+  white-space: nowrap;
+}
+@media (max-width: 820px) {
+  .bar-row .report-open {
+    width: 36px;
+    height: 36px;
+    padding: 0;
+  }
+  .bar-row .report-open .label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+/* Mine: the counts of bookmarks and notes at the end of their lines. */
+.multi.mine .choice-count {
+  margin-left: auto;
+  padding-left: 12px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.list-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  width: 100%;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.list-note[hidden] {
+  display: none;
+}
+/* "You were reading result 37 of 485. Continue reading ×" */
+.continue-note .continue-go {
+  font-weight: 600;
+  color: var(--link);
+}
+.list-note .continue-close {
+  height: 24px;
+  padding: 0 8px;
+  border-color: transparent;
+  background: transparent;
+  font-size: 16px;
+}
+/* No results: why, and Show all entries. */
+.empty-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 12px;
+  padding: 28px 16px;
+  text-align: center;
+  color: var(--text-muted);
+}
+.empty-note[hidden] {
+  display: none;
+}
+.empty-note p {
+  margin: 0;
+}
+
+/* The update report form in its popup. */
+.report-form {
+  display: grid;
+  gap: 8px;
+  padding: 2px 4px 4px;
+  min-width: 240px;
+}
+.report-form label {
+  display: grid;
+  gap: 3px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.report-form input[type='text'] {
+  box-sizing: border-box;
+  width: 100%;
+  font: inherit;
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+  padding: 5px 8px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+}
+.report-form input[aria-invalid='true'] {
+  border-color: var(--exclude);
+  box-shadow: 0 0 0 1px var(--exclude);
+}
+/* In the popup the builds list sits in the flow, under its field: the popup
+   scrolls, the list does not hang out of it. */
+.report-form .range-suggest {
+  position: static;
+  max-height: 180px;
+  margin-top: 4px;
+  box-shadow: none;
+  font-size: 14px;
+}
+.report-form .range-suggest li {
+  padding: 5px 8px;
+}
+.report-form .report-hint {
+  margin: 0;
+  max-width: 260px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.report-form button[type='submit'] {
+  height: 34px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.report-form button[type='submit']:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* The summary above the results while a range is set. */
+.report {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border-soft, var(--border));
+}
+.report[hidden] {
+  display: none;
+}
+.report-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+}
+.report-head h2 {
+  margin: 0;
+  font-size: 17px;
+}
+.report-sub {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.report-copy {
+  align-self: center;
+  margin-left: auto;
+}
+.report-copy:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.report-cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+.report-cats button {
+  margin: 0;
+  padding: 3px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--group-bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.report-cats button b {
+  font-variant-numeric: tabular-nums;
+}
+.report-cats button:hover,
+.report-cats button[aria-pressed='true'] {
+  border-color: var(--accent);
+}
+@media (max-width: 640px) {
+  .bar-select {
+    flex-wrap: wrap;
+    width: 100%;
+    margin-left: 0;
+  }
+  .entry-note .note-foot span {
+    flex-basis: 100%;
+  }
+  .report-head h2 {
+    font-size: 15px;
+  }
+}
+/* The search page gives every button the full width; these sit in a row. */
+.list-note button,
+.empty-note button,
+.report-copy,
+.report-cats button {
+  width: auto;
+}
+.report-form label {
+  margin: 0;
+  font-weight: 400;
+}
+/* "Select all" for the cards (the table has its box in the head). */
+.bar-select .pick-all-cards {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  height: 28px;
+  margin: 0;
+  padding: 0 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--surface);
+  font-size: 13px;
+  font-weight: 400;
+  cursor: pointer;
+}
+.view-cards .bar-select .pick-all-cards {
+  display: inline-flex;
+}
+.bar-select .pick-all-cards .pick {
+  margin: 0;
+}
+/* Read 352: how many are read; phones show the book and the number. */
+nav.pager .result-actions .read-count {
+  font-variant-numeric: tabular-nums;
+}
+nav.pager .result-actions .read-count:empty {
+  display: none;
+}
+nav.pager .result-actions #saveResults[aria-pressed='true'] svg {
+  fill: currentColor;
+}
+
+/* Phones: one Actions button in the bottom bar instead of Read, Save, Copy
+   and Share; it opens a bottom sheet like the filters (webcon-search.js). */
+nav.pager .result-actions #moreResults {
+  display: none;
+}
+nav.pager .result-actions .more-count {
+  min-width: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background: var(--accent);
+  color: var(--on-accent, #fff);
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 600;
+  text-align: center;
+}
+nav.pager .result-actions .more-count[hidden] {
+  display: none;
+}
+.action-sheet {
+  display: none;
+}
+@media (max-width: 640px) {
+  nav.pager .result-actions > button:not(#moreResults):not(#readResults) {
+    display: none;
+  }
+  nav.pager .result-actions #moreResults {
+    display: inline-flex;
+  }
+  nav.pager .result-actions #moreResults svg {
+    fill: currentColor;
+    stroke: none;
+  }
+  .action-sheet.open {
+    display: grid;
+    gap: 4px;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 60;
+    max-height: 78vh;
+    overflow-y: auto;
+    padding: 14px 14px calc(14px + env(safe-area-inset-bottom));
+    background: var(--scene-menu, var(--surface));
+    color: var(--text);
+    border-top: 1px solid var(--border);
+    border-radius: 14px 14px 0 0;
+    box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.35);
+    animation: webcon-sheet-up 0.32s cubic-bezier(0.2, 0.8, 0.3, 1);
+  }
+  .action-sheet.open.closing {
+    animation: webcon-sheet-down 0.26s cubic-bezier(0.5, 0, 0.75, 0.6) forwards;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .action-sheet.open,
+    .action-sheet.open.closing {
+      animation: none;
+    }
+  }
+  .action-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    min-height: 32px;
+    margin-bottom: 4px;
+  }
+  .action-head .action-what {
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+  .action-head .sheet-close {
+    display: none;
+  }
+  .action-list {
+    display: grid;
+    gap: 2px;
+  }
+  .action-sheet .action-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    min-height: 48px;
+    margin: 0;
+    padding: 6px 10px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: var(--text);
+    font: inherit;
+    text-align: left;
+  }
+  .action-sheet .action-item:active,
+  .action-sheet .action-item:focus-visible {
+    background: var(--group-bg);
+  }
+  .action-sheet .action-item:disabled {
+    opacity: 0.5;
+  }
+  .action-sheet .action-item svg {
+    width: 20px;
+    height: 20px;
+    flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .action-sheet .action-item span {
+    display: grid;
+  }
+  .action-sheet .action-item b {
+    font-weight: 600;
+  }
+  .action-sheet .action-item small {
+    color: var(--text-muted);
+    font-size: 13px;
+  }
+  /* The notes switch: its icon filled while on. */
+  .action-sheet .action-item[aria-checked='true'] svg path:first-child {
+    fill: color-mix(in srgb, currentColor 22%, transparent);
+  }
+}
+@media (max-width: 640px) and (hover: hover) and (pointer: fine) {
+  .action-head .sheet-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 1px solid var(--border-strong);
+    border-radius: 8px;
+    background: transparent;
+    color: var(--text);
+    font-size: 18px;
+  }
+}
+
+/* Back from reading: the last entry read, marked for a moment. */
+#rows tr.hit-return {
+  animation: hit-return 1.6s ease-out;
+}
+@keyframes hit-return {
+  from {
+    background: var(--group-bg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #rows tr.hit-return {
+    animation: none;
+    outline: 2px solid var(--focus);
+    outline-offset: -2px;
+  }
+}
+
+/* The note of a result at its note mark (webcon-share.js notePop): when it
+   was edited, its text, Edit and Open entry; while editing a text box with
+   Cancel and Save. Corners: 18px outside = 8px inside + 10px padding. */
+.share-pop.note-pop {
+  width: 340px;
+  min-width: 0;
+  padding: 10px;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.note-pop .note-pop-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 2px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.note-pop .note-pop-head b {
+  color: var(--text);
+}
+.note-pop .note-pop-head span {
+  margin-left: auto;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.note-pop svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.note-pop time {
+  padding: 0 2px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.note-pop .note-pop-text {
+  min-height: 0;
+  max-height: 14em;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--group-bg);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.note-pop textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 96px;
+  max-height: 40vh;
+  margin: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--input-bg, var(--surface));
+  color: var(--input-text, var(--text));
+  font: inherit;
+  resize: vertical;
+}
+.note-pop textarea:focus {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+  border-color: transparent;
+}
+.note-pop .note-pop-text[hidden],
+.note-pop textarea[hidden],
+.note-pop .note-pop-foot > [hidden] {
+  display: none;
+}
+.note-pop .note-pop-foot {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.note-pop .note-pop-foot > button,
+.note-pop .note-pop-foot > a {
+  display: inline-flex;
+  align-items: center;
+  width: auto;
+  height: 30px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.note-pop .note-pop-foot > button:hover,
+.note-pop .note-pop-foot > a:hover {
+  border-color: var(--accent);
+}
+.note-pop .note-pop-foot > .primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+.note-pop .note-pop-foot > button:focus-visible,
+.note-pop .note-pop-foot > a:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+@media (max-width: 640px) {
+  .share-pop.note-pop {
+    width: calc(100vw - 16px);
+  }
+  .note-pop .note-pop-foot > button,
+  .note-pop .note-pop-foot > a {
+    height: 36px;
+  }
+  /* 16px keeps phones from zooming into the text box. */
+  .note-pop textarea {
+    font-size: 16px;
+  }
+}
+
+/* Reading the results: the position in the navigation links back to them. */
+.webcon-nav a.nav-pos {
+  text-decoration: none;
+}
+/* Phones: the position gives way (wide fonts such as Matrix), the arrows keep their size. */
+@media (max-width: 640px) {
+  .webcon-nav .nav-pos.hit-pos-btn {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0 6px;
+    overflow: hidden;
+  }
+  .webcon-nav .nav-pos.hit-pos-btn > svg {
+    display: none;
+  }
+  .webcon-nav .nav-pos.hit-pos-btn .hit-where {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .webcon-nav .nav-pos.hit-pos-btn small {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}

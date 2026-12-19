@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    12
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0048-5_4",
+  "title": "Fixed moving applications and global form fields to Designer Studio. Previously, some tags referring to form fields, rules and data source columns were displayed as unresolved…",
+  "plainTextOriginal": "• Fixed moving applications and global form fields to Designer Studio. Previously, some tags referring to form fields, rules and data source columns were displayed as unresolved after the move. The update also automatically fixes applications and global form fields that were moved earlier.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "29e21f90435150786cbb51ddbca91511fa07a1afe584ec72e8dc4fa02290e8c5",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

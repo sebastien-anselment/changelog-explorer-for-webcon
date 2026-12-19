@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "4.4",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.4",
+  "entryKey": "0031-4_4",
+  "title": "You can now select the Action logging level in the process settings, as well as for individual actions and action templates: Full, Compact (without technical details), or Errors…",
+  "plainTextOriginal": "• You can now select the Action logging level in the process settings, as well as for individual actions and action templates: Full, Compact (without technical details), or Errors only. Limiting the saved action execution history reduces the database load, and executions that end with an error are always saved in full. In addition, every action execution is recorded in the system log (Serilog), in the WebCon.Workflow.BusinessLogic.ActionExecutionHistory area.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "498a52fe57531df419c73e2b798b29fbf7dba7fb7f5dc041fb1ba039404dd5e8",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

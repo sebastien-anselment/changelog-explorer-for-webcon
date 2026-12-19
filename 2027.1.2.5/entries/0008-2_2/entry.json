@@ -1,0 +1,31 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    4,
+    5
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0008-2_2",
+  "title": "The following components have been updated: - @easyops-cn/docusaurus-search-local to version 0.55.3, - serialize-javascript to version 7.1.3, - sirv to version 3.0.2, - tinypool…",
+  "plainTextOriginal": "• The following components have been updated: - @easyops-cn/docusaurus-search-local to version 0.55.3, - serialize-javascript to version 7.1.3, - sirv to version 3.0.2, - tinypool to version 2.1.2, - websocket-driver to version 0.8.3, - open to version 11.0.0, due to the vulnerability patches: - CVE-2026-119025, - CVE-2026-115754,\n- CVE-2026-104848, - CVE-2026-134813.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "2ec88abc768b511fb1b66bb6d3b2df374cb7b3ecb6ea92afa69372d3b280dc84",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4,
+    5
+  ]
+}

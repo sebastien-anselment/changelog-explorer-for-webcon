@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    12
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0049-5_4",
+  "title": "The maximum attachment size set for a process now also applies to files added by HotFolders, mailboxes, actions, APIs and the Outlook add-in. Previously, the global limit was…",
+  "plainTextOriginal": "• The maximum attachment size set for a process now also applies to files added by HotFolders, mailboxes, actions, APIs and the Outlook add-in. Previously, the global limit was used in these cases, and exceeding a lower process limit caused a technical error instead of a standard message.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "0c4cc832f154556e3be9d92f938b9d60a2645ee70b85d7ab2deceb29e1fab69e",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

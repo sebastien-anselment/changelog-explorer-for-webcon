@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "General",
+  "section": "2.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    4
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.1",
+  "entryKey": "0003-2_1",
+  "title": "Enhanced the security of communication between MCP tools and the WEBCON Portal API by introducing mandatory TLS certificate validation. Before upgrading, ensure that the…",
+  "plainTextOriginal": "• Enhanced the security of communication between MCP tools and the WEBCON Portal API by introducing mandatory TLS certificate validation. Before upgrading, ensure that the certificate of the Portal server specified in the PortalBaseUrl parameter is trusted by the application server's operating system. Otherwise, connections between MCP tools and the Portal API will fail.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "2135dd75416748bc9255a6d4e39e1c880df171babac374353bf68f1da06195fe",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

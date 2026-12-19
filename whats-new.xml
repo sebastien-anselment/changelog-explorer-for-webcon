@@ -1,0 +1,191 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Changelog Explorer for WEBCON - What's new</title>
+    <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/</link>
+    <description>New features of the Changelog Explorer for WEBCON.</description>
+    <language>en</language>
+    <item>
+      <title>What's new</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-18-whats-new</link>
+      <guid isPermaLink="false">whats-new-2026-12-18-whats-new</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>This page lists what is new on the site, with its own RSS feed. A dot on the menu shows news since your last visit, and the notification bell can tell you about it as well.</description>
+    </item>
+    <item>
+      <title>Private notes</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-18-private-notes</link>
+      <guid isPermaLink="false">whats-new-2026-12-18-private-notes</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Add your own note to any entry. Notes stay in your browser, show up in the results, where you can read and edit them right away by pointing at or tapping the note icon, are found by the search, are copied along with the entry and can be exported and imported as a file.</description>
+    </item>
+    <item>
+      <title>Release notifications</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-18-release-notifications</link>
+      <guid isPermaLink="false">whats-new-2026-12-18-release-notifications</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Get a notification on your device as soon as a new WEBCON build is published, for the version years you choose. On iPhone and iPad, add the site to your Home Screen first.</description>
+    </item>
+    <item>
+      <title>Update report</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-18-update-report</link>
+      <guid isPermaLink="false">whats-new-2026-12-18-update-report</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Enter your installed build and a newer one to see everything that changed in between, with a summary you can copy.</description>
+    </item>
+    <item>
+      <title>Entry IDs and bookmarks</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-18-entry-ids-and-saved-entries</link>
+      <guid isPermaLink="false">whats-new-2026-12-18-entry-ids-and-saved-entries</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Every entry has a stable ID such as WCE-27-0042. Bookmark entries in this browser, pick several or all results at once, and share your bookmarks as a link.</description>
+    </item>
+    <item>
+      <title>Copy, share and read</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-18-copy-share-and-read</link>
+      <guid isPermaLink="false">whats-new-2026-12-18-copy-share-and-read</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Copy entries as a table for Confluence or Excel, as Markdown, text or links. Share a link to your results, read through them one after another and get back to the list with one click.</description>
+    </item>
+    <item>
+      <title>Menus on phones</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-18-menus-on-phones</link>
+      <guid isPermaLink="false">whats-new-2026-12-18-menus-on-phones</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>On phones, notifications, RSS feeds and colour themes sit behind one menu button, and Read, Bookmark, Copy and Share behind one Actions button.</description>
+    </item>
+    <item>
+      <title>Same change in other builds</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-16-same-change-in-other-builds</link>
+      <guid isPermaLink="false">whats-new-2026-12-16-same-change-in-other-builds</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <description>When an entry also appears in another build or release line, its page says so and links there. Search results show it as well.</description>
+    </item>
+    <item>
+      <title>Sharper filters</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-10-sharper-filters</link>
+      <guid isPermaLink="false">whats-new-2026-12-10-sharper-filters</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Type a build into From and To and pick from the matching builds, search within the category and component lists, and exclude categories or components you do not need.</description>
+    </item>
+    <item>
+      <title>Links keep your view</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-10-links-keep-your-view</link>
+      <guid isPermaLink="false">whats-new-2026-12-10-links-keep-your-view</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Search, filters, range, grouping, sort order and view are part of the address, so a link opens exactly the same view. Short help texts explain each control.</description>
+    </item>
+    <item>
+      <title>New theme: Matrix</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-09-new-theme-matrix</link>
+      <guid isPermaLink="false">whats-new-2026-12-09-new-theme-matrix</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A new colour theme is available in the theme menu.</description>
+    </item>
+    <item>
+      <title>New name: Changelog Explorer for WEBCON</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-09-new-name-changelog-explorer-for-webcon</link>
+      <guid isPermaLink="false">whats-new-2026-12-09-new-name-changelog-explorer-for-webcon</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The site has a new name and a new address. The old address forwards to the new one.</description>
+    </item>
+    <item>
+      <title>Shorter links with previews</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-09-shorter-links-with-previews</link>
+      <guid isPermaLink="false">whats-new-2026-12-09-shorter-links-with-previews</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Page addresses no longer end in index.html, and links shared in chats or social media show a title, a description and a preview image.</description>
+    </item>
+    <item>
+      <title>Filters on phones</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-06-filters-on-phones</link>
+      <guid isPermaLink="false">whats-new-2026-12-06-filters-on-phones</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>On phones, the filters open as a sheet from the bottom. Pull it down to close it; Reset and Show results stay at the bottom, always in reach.</description>
+    </item>
+    <item>
+      <title>Changes between two builds</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-05-changes-between-two-builds</link>
+      <guid isPermaLink="false">whats-new-2026-12-05-changes-between-two-builds</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Choose a From and a To build, also across years, to see everything that changed on the way, oldest first like an upgrade path. Entry pages keep the range while you browse.</description>
+    </item>
+    <item>
+      <title>Year and build menus on entry pages</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-05-year-and-build-menus-on-entry-pages</link>
+      <guid isPermaLink="false">whats-new-2026-12-05-year-and-build-menus-on-entry-pages</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Jump to any year or build from an entry page and go on to the next release at the end of a build. The outline finds entries by their number.</description>
+    </item>
+    <item>
+      <title>Release date column</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-05-release-date-column</link>
+      <guid isPermaLink="false">whats-new-2026-12-05-release-date-column</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Table and cards show the release date of every build, and you can sort by it.</description>
+    </item>
+    <item>
+      <title>Back to top</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-05-back-to-top</link>
+      <guid isPermaLink="false">whats-new-2026-12-05-back-to-top</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A button brings you back to the top of long lists.</description>
+    </item>
+    <item>
+      <title>Straight to the PDF page</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-05-straight-to-the-pdf-page</link>
+      <guid isPermaLink="false">whats-new-2026-12-05-straight-to-the-pdf-page</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Every entry shows the pages of the official changelog PDF it comes from, and a click opens the PDF on that page. Where WEBCON published a separate PDF with the release, it is linked as well.</description>
+    </item>
+    <item>
+      <title>Colour themes</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-04-colour-themes</link>
+      <guid isPermaLink="false">whats-new-2026-12-04-colour-themes</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Choose Light, Dark or System, which follows your device. New themes: Neon sunset, Christmas and New Year's Eve.</description>
+    </item>
+    <item>
+      <title>Table or cards</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-04-table-or-cards</link>
+      <guid isPermaLink="false">whats-new-2026-12-04-table-or-cards</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Switch between a compact table and cards, which suit phones. The site remembers your choice.</description>
+    </item>
+    <item>
+      <title>Browse a build entry by entry</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-04-browse-a-build-entry-by-entry</link>
+      <guid isPermaLink="false">whats-new-2026-12-04-browse-a-build-entry-by-entry</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>On an entry page, step to the first, previous, next or last entry of the build, or open the outline of all its entries.</description>
+    </item>
+    <item>
+      <title>Filters always in reach</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-04-filters-always-in-reach</link>
+      <guid isPermaLink="false">whats-new-2026-12-04-filters-always-in-reach</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The search and filter bar stays at the top while you scroll and shows how many entries match.</description>
+    </item>
+    <item>
+      <title>Source data issues</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-04-source-data-issues</link>
+      <guid isPermaLink="false">whats-new-2026-12-04-source-data-issues</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A page lists problems found in WEBCON's own changelog PDFs and download pages, such as missing builds or broken links.</description>
+    </item>
+    <item>
+      <title>RSS feeds for new builds</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-03-rss-feeds-for-new-builds</link>
+      <guid isPermaLink="false">whats-new-2026-12-03-rss-feeds-for-new-builds</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Subscribe to new WEBCON builds: one feed for all builds and one for each version year.</description>
+    </item>
+    <item>
+      <title>First release</title>
+      <link>https://sebastien-anselment.github.io/changelog-explorer-for-webcon/whats-new/#2026-12-03-first-release</link>
+      <guid isPermaLink="false">whats-new-2026-12-03-first-release</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Every entry of the official English WEBCON changelogs since 2021 in one place: full-text search, filters for year, build, category and component, a page for every build and every entry, release dates and links to the official changelog PDFs.</description>
+    </item>
+  </channel>
+</rss>

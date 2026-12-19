@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0021-4_1",
+  "title": "Added support for multilingual names and descriptions of SDK plugins. If the package manifest contains translations, plugin names and descriptions are displayed in the user's…",
+  "plainTextOriginal": "• Added support for multilingual names and descriptions of SDK plugins. If the package manifest contains translations, plugin names and descriptions are displayed in the user's language in both Designer Studio/Legacy Designer Studio and process documentation. Plugin names and descriptions are retrieved exclusively from the package manifest and can only be changed by uploading a new version of the package. Therefore, they cannot be edited in Designer Studio (they are displayed in read-only mode).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "789c06a4fdcb967ad6e3404171693066c32f8ffd1031f6081d72c789bdab2712",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}
