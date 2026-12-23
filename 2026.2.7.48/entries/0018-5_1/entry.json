@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    7
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0018-5_1",
+  "title": "Fixed an issue in the report search that caused one of the entered dates (From/To) to be cleared when using a date range filter. Both values are now retained and correctly…",
+  "plainTextOriginal": "• Fixed an issue in the report search that caused one of the entered dates (From/To) to be cleared when using a date range filter. Both values are now retained and correctly applied to the search results.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "5fd992d7d6bc1c4d987d03176372ec140915362b8e2b158b0007673c5a5b624f",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

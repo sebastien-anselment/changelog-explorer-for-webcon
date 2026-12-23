@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    6
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0012-3_1",
+  "title": "Introduced a new communication mechanism between WEBCON hosts, allowing requests to be forwarded to other hosts when the required module is not available locally. The system…",
+  "plainTextOriginal": "• Introduced a new communication mechanism between WEBCON hosts, allowing requests to be forwarded to other hosts when the required module is not available locally. The system automatically identifies hosts providing the required functionality and attempts to forward the request to another available host if the selected host is unreachable. New OpenTelemetry metrics, webcon.infrastructure.messaging.requests and webcon.infrastructure.messaging.requests.failovers, have also been added to monitor the number and outcomes of requests and instances of communication failover between hosts. Additionally, the webcon.infrastructure.messaging.circuits.open metric has been extended to provide information identifying hosts temporarily excluded from handling requests.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "71ad4f1bae8c5bf7be67cf1014c89c55176a0478253d60520de4957c6347c809",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

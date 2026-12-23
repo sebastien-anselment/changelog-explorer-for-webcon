@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Service",
+  "section": "5.6",
+  "sectionTitle": "Service",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.6",
+  "entryKey": "0036-5_6",
+  "title": "Fixed incorrect handling of the WEBCON Workflow Service account in environments where the account’s UPN in on-premises Active Directory differed from the login used in Entra ID…",
+  "plainTextOriginal": "• Fixed incorrect handling of the WEBCON Workflow Service account in environments where the account’s UPN in on-premises Active Directory differed from the login used in Entra ID and Entra ID was the source for user synchronization. The issue caused repeated queries for the Service account to be sent to the database during the execution of automations configured on Timers, increasing the load on the database server.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "f44572e5ccb7bfa73f610aefa7cb12dc7d630bfcaa1a212893c0c9233bb3daeb",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

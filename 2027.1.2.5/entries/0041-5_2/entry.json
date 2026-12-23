@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    11
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0041-5_2",
+  "title": "Fixed an issue in the month view of the Calendar widget where tooltips and links for multi-day events worked only on the first day of the event. They are now available for each…",
+  "plainTextOriginal": "• Fixed an issue in the month view of the Calendar widget where tooltips and links for multi-day events worked only on the first day of the event. They are now available for each day of the event.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "7be068b5752d751197b4a32bfe69925312f75be887b1a6cce9e80dc8b1edb1e3",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Portal",
+  "section": "3.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    6,
+    7
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.2",
+  "entryKey": "0016-3_2",
+  "title": "Modified the mechanism for logging back in after a user authenticated via SAML logs out. If SAML is the only active authentication provider, clicking the Go back to",
+  "plainTextOriginal": "• Modified the mechanism for logging back in after a user authenticated via SAML logs out. If SAML is the only active authentication provider, clicking the Go back to\nlogin page link on the logout screen now redirects the user directly to the identity provider. The provider selection screen is then skipped.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "314f422a1054ca1035ef60782cec629e2cf4e445eec88a1b56ac1e8f34b65880",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6,
+    7
+  ]
+}

@@ -1,0 +1,1197 @@
+{
+  "build": "2027.1.2.5",
+  "source": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "count": 59,
+  "entries": [
+    {
+      "entryKey": "0001-1_1",
+      "title": "If the changelog contains a section titled \"Changes to existing features”, please verify whether the changes will impact your implemented system in any way.",
+      "category": "Before upgrading WEBCON",
+      "component": "Important information",
+      "section": "1.1",
+      "categoryNumber": "1",
+      "sectionNumber": "1.1",
+      "categoryOrder": 1,
+      "pages": [
+        3
+      ],
+      "imageCount": 0,
+      "html": "entries/0001-1_1/content.html",
+      "json": "entries/0001-1_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0002-2_1",
+      "title": "Enhanced the security of authentication token storage in the Power BI module of WEBCON Portal.",
+      "category": "Security fixes",
+      "component": "General",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        4
+      ],
+      "imageCount": 0,
+      "html": "entries/0002-2_1/content.html",
+      "json": "entries/0002-2_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0003-2_1",
+      "title": "Enhanced the security of authentication token handling during sign-in to WEBCON Designer Studio, Office add-ins, and the WEBCON mobile application.",
+      "category": "Security fixes",
+      "component": "General",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        4
+      ],
+      "imageCount": 0,
+      "html": "entries/0003-2_1/content.html",
+      "json": "entries/0003-2_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0004-2_1",
+      "title": "Enhanced the security of communication between MCP tools and the WEBCON Portal API by introducing mandatory TLS certificate validation. Before upgrading, ensure that the…",
+      "category": "Security fixes",
+      "component": "General",
+      "section": "2.1",
+      "categoryNumber": "2",
+      "sectionNumber": "2.1",
+      "categoryOrder": 2,
+      "pages": [
+        4
+      ],
+      "imageCount": 0,
+      "html": "entries/0004-2_1/content.html",
+      "json": "entries/0004-2_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0005-2_2",
+      "title": "The following component has been updated: - es-toolkit to version 1.53.2, due to the vulnerability patch: - CVE-2026-144776 - https://security.snyk.io/vuln/SNYK-JS-ESTOOLKIT…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        4
+      ],
+      "imageCount": 0,
+      "html": "entries/0005-2_2/content.html",
+      "json": "entries/0005-2_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0006-2_2",
+      "title": "The following component has been updated: - dompurify to version 3.5.1, due to the vulnerability patches: - CVE-2026-140391 - https://snyk.io/vuln/SNYK-JS-DOMPURIFY-23401145…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        4
+      ],
+      "imageCount": 0,
+      "html": "entries/0006-2_2/content.html",
+      "json": "entries/0006-2_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0007-2_2",
+      "title": "The following component has been updated: - react-router to version 7.18.7, due to the vulnerability patches: - CVE-2026-139994…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        4
+      ],
+      "imageCount": 0,
+      "html": "entries/0007-2_2/content.html",
+      "json": "entries/0007-2_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0008-2_2",
+      "title": "The following components have been updated: - @easyops-cn/docusaurus-search-local to version 0.55.3, - serialize-javascript to version 7.1.3, - sirv to version 3.0.2, - tinypool…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        4,
+        5
+      ],
+      "imageCount": 0,
+      "html": "entries/0008-2_2/content.html",
+      "json": "entries/0008-2_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0009-2_2",
+      "title": "The following components have been updated: - react-router-dom to version 7.18.7, - react-router to version 7.18.7, due to the vulnerability patch: - CVE-2026-139996…",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        5
+      ],
+      "imageCount": 0,
+      "html": "entries/0009-2_2/content.html",
+      "json": "entries/0009-2_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0010-2_2",
+      "title": "The following components has been updated in three platform versions:",
+      "category": "Security fixes",
+      "component": "Updated components",
+      "section": "2.2",
+      "categoryNumber": "2",
+      "sectionNumber": "2.2",
+      "categoryOrder": 2,
+      "pages": [
+        5
+      ],
+      "imageCount": 0,
+      "html": "entries/0010-2_2/content.html",
+      "json": "entries/0010-2_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0012-3_1",
+      "title": "Introduced a new communication mechanism between WEBCON hosts, allowing requests to be forwarded to other hosts when the required module is not available locally. The system…",
+      "category": "Changes to existing features",
+      "component": "General",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        6
+      ],
+      "imageCount": 0,
+      "html": "entries/0012-3_1/content.html",
+      "json": "entries/0012-3_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0013-3_1",
+      "title": "Improved Microsoft Graph connection error logging in the HotMailBox and MailApproval features. Log entries now include the HTTP status code, as well as the error code and message…",
+      "category": "Changes to existing features",
+      "component": "General",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        6
+      ],
+      "imageCount": 0,
+      "html": "entries/0013-3_1/content.html",
+      "json": "entries/0013-3_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0014-3_1",
+      "title": "The OpenTelemetry configuration has been unified across Portal and WEBCON Workflow Service. The Service now uses the OpenTelemetry section in the appsettings file, while the…",
+      "category": "Changes to existing features",
+      "component": "General",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        6
+      ],
+      "imageCount": 0,
+      "html": "entries/0014-3_1/content.html",
+      "json": "entries/0014-3_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0015-3_1",
+      "title": "We are continuing to unify how the system logs events. The service and the portal no longer write directly to the Windows Event Log. All their events are now logged according to…",
+      "category": "Changes to existing features",
+      "component": "General",
+      "section": "3.1",
+      "categoryNumber": "3",
+      "sectionNumber": "3.1",
+      "categoryOrder": 3,
+      "pages": [
+        6
+      ],
+      "imageCount": 0,
+      "html": "entries/0015-3_1/content.html",
+      "json": "entries/0015-3_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0016-3_2",
+      "title": "Modified the mechanism for logging back in after a user authenticated via SAML logs out. If SAML is the only active authentication provider, clicking the Go back to",
+      "category": "Changes to existing features",
+      "component": "Portal",
+      "section": "3.2",
+      "categoryNumber": "3",
+      "sectionNumber": "3.2",
+      "categoryOrder": 3,
+      "pages": [
+        6,
+        7
+      ],
+      "imageCount": 0,
+      "html": "entries/0016-3_2/content.html",
+      "json": "entries/0016-3_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0017-3_3",
+      "title": "Changed the way values of Yes/No choice form fields are saved in the workflow instance History. Now, if a form field value has not been set, for example because the field was not…",
+      "category": "Changes to existing features",
+      "component": "Form",
+      "section": "3.3",
+      "categoryNumber": "3",
+      "sectionNumber": "3.3",
+      "categoryOrder": 3,
+      "pages": [
+        7
+      ],
+      "imageCount": 0,
+      "html": "entries/0017-3_3/content.html",
+      "json": "entries/0017-3_3/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0018-3_4",
+      "title": "Improved logging of Service module health checks. A single failed /health check that does not trigger a module restart is now logged as a warning instead of an error.",
+      "category": "Changes to existing features",
+      "component": "Service",
+      "section": "3.4",
+      "categoryNumber": "3",
+      "sectionNumber": "3.4",
+      "categoryOrder": 3,
+      "pages": [
+        7
+      ],
+      "imageCount": 0,
+      "html": "entries/0018-3_4/content.html",
+      "json": "entries/0018-3_4/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0019-3_5",
+      "title": "Improved the mechanism for uploading and updating SDK packages in Legacy Designer Studio. Before saving a package, information about the plugins and files to be added, modified…",
+      "category": "Changes to existing features",
+      "component": "API & SDK",
+      "section": "3.5",
+      "categoryNumber": "3",
+      "sectionNumber": "3.5",
+      "categoryOrder": 3,
+      "pages": [
+        7
+      ],
+      "imageCount": 0,
+      "html": "entries/0019-3_5/content.html",
+      "json": "entries/0019-3_5/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0020-3_5",
+      "title": "Changed the logging level of HTTP 404 responses returned by the Public API (for example, when reading an element that does not exist). Previously, they were logged as errors…",
+      "category": "Changes to existing features",
+      "component": "API & SDK",
+      "section": "3.5",
+      "categoryNumber": "3",
+      "sectionNumber": "3.5",
+      "categoryOrder": 3,
+      "pages": [
+        7
+      ],
+      "imageCount": 0,
+      "html": "entries/0020-3_5/content.html",
+      "json": "entries/0020-3_5/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0021-4_1",
+      "title": "Added support for multilingual names and descriptions of SDK plugins. If the package manifest contains translations, plugin names and descriptions are displayed in the user's…",
+      "category": "New features",
+      "component": "General",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        8
+      ],
+      "imageCount": 0,
+      "html": "entries/0021-4_1/content.html",
+      "json": "entries/0021-4_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0022-4_1",
+      "title": "Added the Limit of values loaded into Choice fields field to the AI Agent configuration. It allows defining the maximum number of values loaded into the context when setting…",
+      "category": "New features",
+      "component": "General",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        8
+      ],
+      "imageCount": 0,
+      "html": "entries/0022-4_1/content.html",
+      "json": "entries/0022-4_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0023-4_1",
+      "title": "The Designer Studio MCP server now supports advanced configuration of actions in the Barcodes group: Print a barcode label, Read a barcode and Add a barcode. Through MCP, you can…",
+      "category": "New features",
+      "component": "General",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        8
+      ],
+      "imageCount": 0,
+      "html": "entries/0023-4_1/content.html",
+      "json": "entries/0023-4_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0024-4_1",
+      "title": "The Designer Studio MCP server now supports advanced configuration of actions in the Notifications group. In the Send a custom email action, you can set the parameters from the…",
+      "category": "New features",
+      "component": "General",
+      "section": "4.1",
+      "categoryNumber": "4",
+      "sectionNumber": "4.1",
+      "categoryOrder": 4,
+      "pages": [
+        8
+      ],
+      "imageCount": 0,
+      "html": "entries/0024-4_1/content.html",
+      "json": "entries/0024-4_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0025-4_2",
+      "title": "The Action history section containing the Action logging level option has been added to the process Configuration tab. This option allows users to specify how much information…",
+      "category": "New features",
+      "component": "Designer Studio",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        8,
+        9
+      ],
+      "imageCount": 0,
+      "html": "entries/0025-4_2/content.html",
+      "json": "entries/0025-4_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0026-4_2",
+      "title": "The SDK plugin packages item has been added to the Global definitions section. The new section allows users to view the list of installed SDK plugin packages and upload new…",
+      "category": "New features",
+      "component": "Designer Studio",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        9
+      ],
+      "imageCount": 0,
+      "html": "entries/0026-4_2/content.html",
+      "json": "entries/0026-4_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0027-4_2",
+      "title": "Added support for exporting and importing SDK add-on packages. A new Plugin packages selection step has been added to the export wizard, allowing users to select packages used by…",
+      "category": "New features",
+      "component": "Designer Studio",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        9
+      ],
+      "imageCount": 0,
+      "html": "entries/0027-4_2/content.html",
+      "json": "entries/0027-4_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0028-4_2",
+      "title": "Added the ability to configure and test OneDrive connections (Application settings → Connections → Add connection). The functionality matches the OneDrive connection…",
+      "category": "New features",
+      "component": "Designer Studio",
+      "section": "4.2",
+      "categoryNumber": "4",
+      "sectionNumber": "4.2",
+      "categoryOrder": 4,
+      "pages": [
+        9
+      ],
+      "imageCount": 0,
+      "html": "entries/0028-4_2/content.html",
+      "json": "entries/0028-4_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0029-4_3",
+      "title": "Extended the form generation capabilities of the AI Assistant functionality to support Item lists and their columns. Item lists and their columns can now be added, updated, and…",
+      "category": "New features",
+      "component": "Designer Desk",
+      "section": "4.3",
+      "categoryNumber": "4",
+      "sectionNumber": "4.3",
+      "categoryOrder": 4,
+      "pages": [
+        9
+      ],
+      "imageCount": 0,
+      "html": "entries/0029-4_3/content.html",
+      "json": "entries/0029-4_3/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0030-4_3",
+      "title": "Extended the capabilities of AI Assistant to include creating, updating, and deleting actions on steps and paths. Based on a description or an attached file, AI Assistant can…",
+      "category": "New features",
+      "component": "Designer Desk",
+      "section": "4.3",
+      "categoryNumber": "4",
+      "sectionNumber": "4.3",
+      "categoryOrder": 4,
+      "pages": [
+        9
+      ],
+      "imageCount": 0,
+      "html": "entries/0030-4_3/content.html",
+      "json": "entries/0030-4_3/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0031-4_4",
+      "title": "You can now select the Action logging level in the process settings, as well as for individual actions and action templates: Full, Compact (without technical details), or Errors…",
+      "category": "New features",
+      "component": "Legacy Designer Studio",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        9
+      ],
+      "imageCount": 0,
+      "html": "entries/0031-4_4/content.html",
+      "json": "entries/0031-4_4/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0032-4_4",
+      "title": "Extended validation in the Import wizard to check system version compatibility for new applications (created in Designer Studio or migrated to it) and their",
+      "category": "New features",
+      "component": "Legacy Designer Studio",
+      "section": "4.4",
+      "categoryNumber": "4",
+      "sectionNumber": "4.4",
+      "categoryOrder": 4,
+      "pages": [
+        9,
+        10
+      ],
+      "imageCount": 0,
+      "html": "entries/0032-4_4/content.html",
+      "json": "entries/0032-4_4/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0033-4_5",
+      "title": "Added the ability to automatically assign and release named-user licenses in the Active users report (Admin panel). For this purpose, a Rules button has been added to the…",
+      "category": "New features",
+      "component": "Portal",
+      "section": "4.5",
+      "categoryNumber": "4",
+      "sectionNumber": "4.5",
+      "categoryOrder": 4,
+      "pages": [
+        10
+      ],
+      "imageCount": 0,
+      "html": "entries/0033-4_5/content.html",
+      "json": "entries/0033-4_5/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0034-5_1",
+      "title": "Fixed variable substitution in additional request header names for the Invoke REST Web service action and REST data sources. Variables are now replaced with their corresponding…",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "5.1",
+      "categoryNumber": "5",
+      "sectionNumber": "5.1",
+      "categoryOrder": 5,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0034-5_1/content.html",
+      "json": "entries/0034-5_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0035-5_1",
+      "title": "Fixed an issue that prevented OpenTelemetry metrics from being exported from the Portal and Service to OTLP collectors, resulting in missing data in monitoring systems.",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "5.1",
+      "categoryNumber": "5",
+      "sectionNumber": "5.1",
+      "categoryOrder": 5,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0035-5_1/content.html",
+      "json": "entries/0035-5_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0036-5_1",
+      "title": "BigIntMigrator 1.0.2 skipped some migrations that the installer runs as separate scripts. On a database migrated with this version, the installer skipped those scripts as well.…",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "5.1",
+      "categoryNumber": "5",
+      "sectionNumber": "5.1",
+      "categoryOrder": 5,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0036-5_1/content.html",
+      "json": "entries/0036-5_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0037-5_1",
+      "title": "Fixed an issue with data retrieval when starting a new workflow instance using an API definition in Actions on a workflow instance mode. Previously, business rules did not…",
+      "category": "Bug fixes",
+      "component": "General",
+      "section": "5.1",
+      "categoryNumber": "5",
+      "sectionNumber": "5.1",
+      "categoryOrder": 5,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0037-5_1/content.html",
+      "json": "entries/0037-5_1/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0038-5_2",
+      "title": "Improved the performance of the system Author column filter in reports using an SQL data source. Previously, when all Form types of a process were included in the data source…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0038-5_2/content.html",
+      "json": "entries/0038-5_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0039-5_2",
+      "title": "Fixed the display of icons in the advanced column coloring mode of reports. Starting with version 2026, the iconName attribute accepts only Fluent UI icon names (for example…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0039-5_2/content.html",
+      "json": "entries/0039-5_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0040-5_2",
+      "title": "Fixed an issue that prevented saving changes to the dashboard configuration in Portal after adding a report.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0040-5_2/content.html",
+      "json": "entries/0040-5_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0041-5_2",
+      "title": "Fixed an issue in the month view of the Calendar widget where tooltips and links for multi-day events worked only on the first day of the event. They are now available for each…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0041-5_2/content.html",
+      "json": "entries/0041-5_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0042-5_2",
+      "title": "Fixed an issue where some reports on dashboards did not load automatically when the page was opened. Reports now load correctly without requiring a manual refresh.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        11
+      ],
+      "imageCount": 0,
+      "html": "entries/0042-5_2/content.html",
+      "json": "entries/0042-5_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0043-5_2",
+      "title": "Fixed an issue in the report search that caused one of the entered dates (From/To) to be cleared when using a date range filter. Both values are now retained and correctly…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        12
+      ],
+      "imageCount": 0,
+      "html": "entries/0043-5_2/content.html",
+      "json": "entries/0043-5_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0044-5_2",
+      "title": "Fixed an issue with exporting and importing field name translations in the Filter panel on an application page, which could cause the application import to fail in another…",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        12
+      ],
+      "imageCount": 0,
+      "html": "entries/0044-5_2/content.html",
+      "json": "entries/0044-5_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0045-5_2",
+      "title": "Fixed an issue that caused error messages to appear when switching between report views in certain configurations.",
+      "category": "Bug fixes",
+      "component": "Portal",
+      "section": "5.2",
+      "categoryNumber": "5",
+      "sectionNumber": "5.2",
+      "categoryOrder": 5,
+      "pages": [
+        12
+      ],
+      "imageCount": 0,
+      "html": "entries/0045-5_2/content.html",
+      "json": "entries/0045-5_2/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0046-5_3",
+      "title": "Fixed the mechanism for displaying required field indicators on form tabs and field groups in edit mode. The asterisk is no longer displayed when only an Item list column is…",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "5.3",
+      "categoryNumber": "5",
+      "sectionNumber": "5.3",
+      "categoryOrder": 5,
+      "pages": [
+        12
+      ],
+      "imageCount": 0,
+      "html": "entries/0046-5_3/content.html",
+      "json": "entries/0046-5_3/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0047-5_3",
+      "title": "Fixed the display of object names containing the “<” and “>” characters in form error messages. Previously, these names could be missing from the message text.",
+      "category": "Bug fixes",
+      "component": "Form",
+      "section": "5.3",
+      "categoryNumber": "5",
+      "sectionNumber": "5.3",
+      "categoryOrder": 5,
+      "pages": [
+        12
+      ],
+      "imageCount": 0,
+      "html": "entries/0047-5_3/content.html",
+      "json": "entries/0047-5_3/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0048-5_4",
+      "title": "Fixed moving applications and global form fields to Designer Studio. Previously, some tags referring to form fields, rules and data source columns were displayed as unresolved…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "5.4",
+      "categoryNumber": "5",
+      "sectionNumber": "5.4",
+      "categoryOrder": 5,
+      "pages": [
+        12
+      ],
+      "imageCount": 0,
+      "html": "entries/0048-5_4/content.html",
+      "json": "entries/0048-5_4/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0049-5_4",
+      "title": "The maximum attachment size set for a process now also applies to files added by HotFolders, mailboxes, actions, APIs and the Outlook add-in. Previously, the global limit was…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "5.4",
+      "categoryNumber": "5",
+      "sectionNumber": "5.4",
+      "categoryOrder": 5,
+      "pages": [
+        12
+      ],
+      "imageCount": 0,
+      "html": "entries/0049-5_4/content.html",
+      "json": "entries/0049-5_4/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0050-5_4",
+      "title": "Fixed an issue with importing applications containing linked processes. Previously, links to processes already present in the target environment were not transferred if no…",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "5.4",
+      "categoryNumber": "5",
+      "sectionNumber": "5.4",
+      "categoryOrder": 5,
+      "pages": [
+        12
+      ],
+      "imageCount": 0,
+      "html": "entries/0050-5_4/content.html",
+      "json": "entries/0050-5_4/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0051-5_4",
+      "title": "Fixed an issue that prevented additional filters by Step and Form type from being configured in Legacy Designer Studio for Report type form fields.",
+      "category": "Bug fixes",
+      "component": "Designer Studio",
+      "section": "5.4",
+      "categoryNumber": "5",
+      "sectionNumber": "5.4",
+      "categoryOrder": 5,
+      "pages": [
+        12
+      ],
+      "imageCount": 0,
+      "html": "entries/0051-5_4/content.html",
+      "json": "entries/0051-5_4/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0052-5_5",
+      "title": "Fixed an issue with the Invoke REST Web service action that prevented proper processing of gzip-compressed responses.",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        12
+      ],
+      "imageCount": 0,
+      "html": "entries/0052-5_5/content.html",
+      "json": "entries/0052-5_5/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0053-5_5",
+      "title": "Fixed the Change form type action when a workflow instance returns to a form type it had before. Previously, the action could fail with the error “Workflow instance with instance…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        12
+      ],
+      "imageCount": 0,
+      "html": "entries/0053-5_5/content.html",
+      "json": "entries/0053-5_5/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0054-5_5",
+      "title": "The Add attachment to other workflow instance action now validates the target attachment category in the process of the target workflow instance instead of the process where the…",
+      "category": "Bug fixes",
+      "component": "Actions",
+      "section": "5.5",
+      "categoryNumber": "5",
+      "sectionNumber": "5.5",
+      "categoryOrder": 5,
+      "pages": [
+        13
+      ],
+      "imageCount": 0,
+      "html": "entries/0054-5_5/content.html",
+      "json": "entries/0054-5_5/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0055-5_6",
+      "title": "Fixed the behavior of the MARK REQUIRED form rule for HTML, Widget, and OAuth2 Authentication fields. HTML and Widget fields, which do not store values, are no longer subject to…",
+      "category": "Bug fixes",
+      "component": "Rules",
+      "section": "5.6",
+      "categoryNumber": "5",
+      "sectionNumber": "5.6",
+      "categoryOrder": 5,
+      "pages": [
+        13
+      ],
+      "imageCount": 0,
+      "html": "entries/0055-5_6/content.html",
+      "json": "entries/0055-5_6/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0056-5_7",
+      "title": "Fixed incorrect handling of the WEBCON Workflow Service account in environments where the account’s UPN in on-premises Active Directory differed from the login used in Entra ID…",
+      "category": "Bug fixes",
+      "component": "Service",
+      "section": "5.7",
+      "categoryNumber": "5",
+      "sectionNumber": "5.7",
+      "categoryOrder": 5,
+      "pages": [
+        13
+      ],
+      "imageCount": 0,
+      "html": "entries/0056-5_7/content.html",
+      "json": "entries/0056-5_7/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0057-5_8",
+      "title": "Fixed an issue with saving data source columns that could cause columns no longer present in the data source to remain in its configuration. This could result in errors when…",
+      "category": "Bug fixes",
+      "component": "Legacy Designer Studio",
+      "section": "5.8",
+      "categoryNumber": "5",
+      "sectionNumber": "5.8",
+      "categoryOrder": 5,
+      "pages": [
+        13
+      ],
+      "imageCount": 0,
+      "html": "entries/0057-5_8/content.html",
+      "json": "entries/0057-5_8/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0058-5_8",
+      "title": "Fixed an issue with copying Choice field configuration between different processes. When pasting the configuration into another process, mappings to target form fields are now…",
+      "category": "Bug fixes",
+      "component": "Legacy Designer Studio",
+      "section": "5.8",
+      "categoryNumber": "5",
+      "sectionNumber": "5.8",
+      "categoryOrder": 5,
+      "pages": [
+        13
+      ],
+      "imageCount": 0,
+      "html": "entries/0058-5_8/content.html",
+      "json": "entries/0058-5_8/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0059-5_8",
+      "title": "Fixed an issue that prevented full reindexing in SOLR.",
+      "category": "Bug fixes",
+      "component": "Legacy Designer Studio",
+      "section": "5.8",
+      "categoryNumber": "5",
+      "sectionNumber": "5.8",
+      "categoryOrder": 5,
+      "pages": [
+        13
+      ],
+      "imageCount": 0,
+      "html": "entries/0059-5_8/content.html",
+      "json": "entries/0059-5_8/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    },
+    {
+      "entryKey": "0060-5_8",
+      "title": "Fixed an issue with testing business rules containing SQL queries. The Test button now executes the query using the connection selected in the rule, even if the rule has not been…",
+      "category": "Bug fixes",
+      "component": "Legacy Designer Studio",
+      "section": "5.8",
+      "categoryNumber": "5",
+      "sectionNumber": "5.8",
+      "categoryOrder": 5,
+      "pages": [
+        13
+      ],
+      "imageCount": 0,
+      "html": "entries/0060-5_8/content.html",
+      "json": "entries/0060-5_8/entry.json",
+      "releaseDate": "2026-12-17",
+      "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+      "changelogUrl": "https://community.webcon.com/download/changelog/513",
+      "changelogUrlType": "original"
+    }
+  ],
+  "warnings": [],
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original"
+}

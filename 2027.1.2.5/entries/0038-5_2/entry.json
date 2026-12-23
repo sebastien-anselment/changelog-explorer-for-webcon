@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    11
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0038-5_2",
+  "title": "Improved the performance of the system Author column filter in reports using an SQL data source. Previously, when all Form types of a process were included in the data source…",
+  "plainTextOriginal": "• Improved the performance of the system Author column filter in reports using an SQL data source. Previously, when all Form types of a process were included in the data source settings, a report with this filter could take a very long time to load or time out on large databases.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "d421a4595180847368ee7cd0a7d69c9288cb08d0baf8464d3d89c3887063e2bb",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

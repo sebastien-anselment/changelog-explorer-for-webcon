@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    11
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0035-5_1",
+  "title": "Fixed an issue that prevented OpenTelemetry metrics from being exported from the Portal and Service to OTLP collectors, resulting in missing data in monitoring systems.",
+  "plainTextOriginal": "• Fixed an issue that prevented OpenTelemetry metrics from being exported from the Portal and Service to OTLP collectors, resulting in missing data in monitoring systems.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "62d11f02d69f8e05573de4bfe76b96194088d04aae8766c14eedd5d655e2e0d2",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Actions",
+  "section": "5.4",
+  "sectionTitle": "Actions",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0029-5_4",
+  "title": "Fixed an issue where one of two configured filters was cleared when saving the Start workflow (SQL) and Move workflow (SQL) actions for the first time.",
+  "plainTextOriginal": "• Fixed an issue where one of two configured filters was cleared when saving the Start workflow (SQL) and Move workflow (SQL) actions for the first time.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "865c937714808cde496cf0e2d38d393b2d288a59a4dcd365415ff5d736c9c162",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

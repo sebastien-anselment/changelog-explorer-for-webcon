@@ -1,0 +1,31 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Form",
+  "section": "5.2",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    7,
+    8
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.2",
+  "entryKey": "0024-5_2",
+  "title": "Fixed a validation error affecting Choice fields with the Allow adding values not in data source option enabled. If the entered value does not match any value in the data source…",
+  "plainTextOriginal": "• Fixed a validation error affecting Choice fields with the Allow adding values not in data source option enabled. If the entered value does not match any value in the data source, workflow path transitions performed by the WEBCON WorkFlow Service, e.g. via the HotFolder and HotMailbox modules, are no longer blocked. Additionally, during form validation, the control automatically switches to the mode for entering values outside the data source.\nThis change does not affect the Public API, where the TypedInValue parameter must still be used.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "5a41b57201f3a3c2b8e02c12a1daa3b474976ae3ce6272e693ce5aa6ff221f7c",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7,
+    8
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Designer Studio",
+  "section": "5.4",
+  "sectionTitle": "Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    12
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.4",
+  "entryKey": "0050-5_4",
+  "title": "Fixed an issue with importing applications containing linked processes. Previously, links to processes already present in the target environment were not transferred if no…",
+  "plainTextOriginal": "• Fixed an issue with importing applications containing linked processes. Previously, links to processes already present in the target environment were not transferred if no changes were detected in their configuration. The links are now imported regardless of whether the linked processes have been modified.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "eb852566f9366297c08e27e9a82ef98b63bc89d3c058f9b2f5b6d0fcb5c956d4",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    12
+  ]
+}

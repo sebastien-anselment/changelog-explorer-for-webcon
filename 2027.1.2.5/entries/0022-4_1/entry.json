@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 2,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0022-4_1",
+  "title": "Added the Limit of values loaded into Choice fields field to the AI Agent configuration. It allows defining the maximum number of values loaded into the context when setting…",
+  "plainTextOriginal": "• Added the Limit of values loaded into Choice fields field to the AI Agent configuration. It allows defining the maximum number of values loaded into the context when setting Choice fields. The limit applies to Choice fields on the form and Item list columns and is applied after filtering the data source. The default value is 100 and is also applied automatically to existing AI Agents.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "d4673adba80d6ae4270dd8566cfd37f8d14d8039fe2abdf2df8a78c0baacffe0",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "Form",
+  "section": "3.3",
+  "sectionTitle": "Form",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    7
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.3",
+  "entryKey": "0017-3_3",
+  "title": "Changed the way values of Yes/No choice form fields are saved in the workflow instance History. Now, if a form field value has not been set, for example because the field was not…",
+  "plainTextOriginal": "• Changed the way values of Yes/No choice form fields are saved in the workflow instance History. Now, if a form field value has not been set, for example because the field was not visible on the form or the workflow instance was started via the API without providing a value, NULL is retained in the history instead of 0 (FALSE). This ensures consistency between the workflow instance History and the data stored in the WFElements table.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "8a1c8289b18986741e9f8165f7e5ddf1310d8fd87951d45f552f48281b38fa1a",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

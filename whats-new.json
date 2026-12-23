@@ -1,0 +1,184 @@
+{
+ "items": [
+  {
+   "id": "2026-12-22-select-and-read",
+   "date": "2026-12-22",
+   "title": "Select and read",
+   "text": "Read exactly the entries you need, one after another and across builds."
+  },
+  {
+   "id": "2026-12-22-three-ways-to-choose-builds",
+   "date": "2026-12-22",
+   "title": "Three ways to choose builds",
+   "text": "Pick single builds, a range or an update report, in the build filter and on every entry page."
+  },
+  {
+   "id": "2026-12-22-nothing-gets-lost",
+   "date": "2026-12-22",
+   "title": "Nothing gets lost",
+   "text": "The site asks before you lose a selection, and lets you undo and continue reading."
+  },
+  {
+   "id": "2026-12-22-reading-order",
+   "date": "2026-12-22",
+   "title": "Reading order",
+   "text": "Read the builds from the newest to the oldest or the other way round."
+  },
+  {
+   "id": "2026-12-22-the-way-back",
+   "date": "2026-12-22",
+   "title": "The way back",
+   "text": "The back button always leads to the list that fits the page and the mode."
+  },
+  {
+   "id": "2026-12-18-whats-new",
+   "date": "2026-12-18",
+   "title": "What's new",
+   "text": "This page lists what is new on the site, with its own RSS feed. A dot on the menu shows news since your last visit, and the notification bell can tell you about it as well."
+  },
+  {
+   "id": "2026-12-18-private-notes",
+   "date": "2026-12-18",
+   "title": "Private notes",
+   "text": "Add your own note to any entry. Notes stay in your browser, show up in the results, where you can read and edit them right away by pointing at or tapping the note icon, are found by the search, are copied along with the entry and can be exported and imported as a file."
+  },
+  {
+   "id": "2026-12-18-release-notifications",
+   "date": "2026-12-18",
+   "title": "Release notifications",
+   "text": "Get a notification on your device as soon as a new WEBCON build is published, for the version years you choose. On iPhone and iPad, add the site to your Home Screen first."
+  },
+  {
+   "id": "2026-12-18-update-report",
+   "date": "2026-12-18",
+   "title": "Update report",
+   "text": "Enter your installed build and a newer one to see everything that changed in between, with a summary you can copy."
+  },
+  {
+   "id": "2026-12-18-entry-ids-and-saved-entries",
+   "date": "2026-12-18",
+   "title": "Entry IDs and bookmarks",
+   "text": "Every entry has a stable ID such as WCE-27-0042. Bookmark entries in this browser, pick several or all results at once, and share your bookmarks as a link."
+  },
+  {
+   "id": "2026-12-18-copy-share-and-read",
+   "date": "2026-12-18",
+   "title": "Copy, share and read",
+   "text": "Copy entries as a table for Confluence or Excel, as Markdown, text or links. Share a link to your results, read through them one after another and get back to the list with one click."
+  },
+  {
+   "id": "2026-12-18-menus-on-phones",
+   "date": "2026-12-18",
+   "title": "Menus on phones",
+   "text": "On phones, notifications, RSS feeds and colour themes sit behind one menu button, and Read, Bookmark, Copy and Share behind one Actions button."
+  },
+  {
+   "id": "2026-12-16-same-change-in-other-builds",
+   "date": "2026-12-16",
+   "title": "Same change in other builds",
+   "text": "When an entry also appears in another build or release line, its page says so and links there. Search results show it as well."
+  },
+  {
+   "id": "2026-12-10-sharper-filters",
+   "date": "2026-12-10",
+   "title": "Sharper filters",
+   "text": "Type a build into From and To and pick from the matching builds, search within the category and component lists, and exclude categories or components you do not need."
+  },
+  {
+   "id": "2026-12-10-links-keep-your-view",
+   "date": "2026-12-10",
+   "title": "Links keep your view",
+   "text": "Search, filters, range, grouping, sort order and view are part of the address, so a link opens exactly the same view. Short help texts explain each control."
+  },
+  {
+   "id": "2026-12-09-new-theme-matrix",
+   "date": "2026-12-09",
+   "title": "New theme: Matrix",
+   "text": "A new colour theme is available in the theme menu."
+  },
+  {
+   "id": "2026-12-09-new-name-changelog-explorer-for-webcon",
+   "date": "2026-12-09",
+   "title": "New name: Changelog Explorer for WEBCON",
+   "text": "The site has a new name and a new address. The old address forwards to the new one."
+  },
+  {
+   "id": "2026-12-09-shorter-links-with-previews",
+   "date": "2026-12-09",
+   "title": "Shorter links with previews",
+   "text": "Page addresses no longer end in index.html, and links shared in chats or social media show a title, a description and a preview image."
+  },
+  {
+   "id": "2026-12-06-filters-on-phones",
+   "date": "2026-12-06",
+   "title": "Filters on phones",
+   "text": "On phones, the filters open as a sheet from the bottom. Pull it down to close it; Reset and Show results stay at the bottom, always in reach."
+  },
+  {
+   "id": "2026-12-05-changes-between-two-builds",
+   "date": "2026-12-05",
+   "title": "Changes between two builds",
+   "text": "Choose a From and a To build, also across years, to see everything that changed on the way, oldest first like an upgrade path. Entry pages keep the range while you browse."
+  },
+  {
+   "id": "2026-12-05-year-and-build-menus-on-entry-pages",
+   "date": "2026-12-05",
+   "title": "Year and build menus on entry pages",
+   "text": "Jump to any year or build from an entry page and go on to the next release at the end of a build. The outline finds entries by their number."
+  },
+  {
+   "id": "2026-12-05-release-date-column",
+   "date": "2026-12-05",
+   "title": "Release date column",
+   "text": "Table and cards show the release date of every build, and you can sort by it."
+  },
+  {
+   "id": "2026-12-05-back-to-top",
+   "date": "2026-12-05",
+   "title": "Back to top",
+   "text": "A button brings you back to the top of long lists."
+  },
+  {
+   "id": "2026-12-05-straight-to-the-pdf-page",
+   "date": "2026-12-05",
+   "title": "Straight to the PDF page",
+   "text": "Every entry shows the pages of the official changelog PDF it comes from, and a click opens the PDF on that page. Where WEBCON published a separate PDF with the release, it is linked as well."
+  },
+  {
+   "id": "2026-12-04-colour-themes",
+   "date": "2026-12-04",
+   "title": "Colour themes",
+   "text": "Choose Light, Dark or System, which follows your device. New themes: Neon sunset, Christmas and New Year's Eve."
+  },
+  {
+   "id": "2026-12-04-table-or-cards",
+   "date": "2026-12-04",
+   "title": "Table or cards",
+   "text": "Switch between a compact table and cards, which suit phones. The site remembers your choice."
+  },
+  {
+   "id": "2026-12-04-browse-a-build-entry-by-entry",
+   "date": "2026-12-04",
+   "title": "Browse a build entry by entry",
+   "text": "On an entry page, step to the first, previous, next or last entry of the build, or open the outline of all its entries."
+  },
+  {
+   "id": "2026-12-04-filters-always-in-reach",
+   "date": "2026-12-04",
+   "title": "Filters always in reach",
+   "text": "The search and filter bar stays at the top while you scroll and shows how many entries match."
+  },
+  {
+   "id": "2026-12-04-source-data-issues",
+   "date": "2026-12-04",
+   "title": "Source data issues",
+   "text": "A page lists problems found in WEBCON's own changelog PDFs and download pages, such as missing builds or broken links."
+  },
+  {
+   "id": "2026-12-03-rss-feeds-for-new-builds",
+   "date": "2026-12-03",
+   "title": "RSS feeds for new builds",
+   "text": "Subscribe to new WEBCON builds: one feed for all builds and one for each version year."
+  }
+ ]
+}

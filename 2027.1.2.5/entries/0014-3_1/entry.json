@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Changes to existing features",
+  "componentOriginal": "General",
+  "section": "3.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    6
+  ],
+  "categoryNumber": "3",
+  "sectionNumber": "3.1",
+  "entryKey": "0014-3_1",
+  "title": "The OpenTelemetry configuration has been unified across Portal and WEBCON Workflow Service. The Service now uses the OpenTelemetry section in the appsettings file, while the…",
+  "plainTextOriginal": "• The OpenTelemetry configuration has been unified across Portal and WEBCON Workflow Service. The Service now uses the OpenTelemetry section in the appsettings file, while the previous Service.Otlp settings (including Prometheus.Uri) and ApplicationInsights have been removed. Prometheus metrics are now exposed through the application endpoint configured under OpenTelemetry:Metrics:Prometheus, requiring an update to the metrics collection endpoint in monitoring systems. OpenTelemetry diagnostic data has been extended to include information about lock acquisition, loading user permissions, writing action execution history, and REST API token cache usage. Additionally, the security of exported data has been enhanced by masking sensitive information, such as JWT tokens, passwords in connection strings, and text and binary SQL query parameters. The incorrectly functioning webcon.auth.cache.token metric has also been removed. Furthermore, REST API token handling has been optimized. Once verified, tokens are cached until they expire or remain unused for 10 minutes. Using the Global logout option invalidates them across all Portal hosts.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "3bf39ee3ff055f2fd48fae77da82f82bc06e2918fb85c67582297a072d4d2313",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

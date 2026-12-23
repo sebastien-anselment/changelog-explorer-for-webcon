@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Security fixes",
+  "componentOriginal": "Updated components",
+  "section": "2.2",
+  "sectionTitle": "Updated components",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    4
+  ],
+  "categoryNumber": "2",
+  "sectionNumber": "2.2",
+  "entryKey": "0005-2_2",
+  "title": "The following component has been updated: - es-toolkit to version 1.53.2, due to the vulnerability patch: - CVE-2026-144776 - https://security.snyk.io/vuln/SNYK-JS-ESTOOLKIT…",
+  "plainTextOriginal": "• The following component has been updated: - es-toolkit to version 1.53.2, due to the vulnerability patch: - CVE-2026-144776 - https://security.snyk.io/vuln/SNYK-JS-ESTOOLKIT- 23775762.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "a4fb50fcbcf4759eea70835b3d992398ee7d876e8ef15fa159ae2b2c93a8f07f",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    4
+  ]
+}

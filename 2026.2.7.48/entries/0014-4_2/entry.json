@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "New features",
+  "componentOriginal": "Portal",
+  "section": "4.2",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    6
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.2",
+  "entryKey": "0014-4_2",
+  "title": "Added the ability to automatically assign and release named-user licenses in the Active users report (Admin panel). For this purpose, a Rules button has been added to the…",
+  "plainTextOriginal": "• Added the ability to automatically assign and release named-user licenses in the Active users report (Admin panel). For this purpose, a Rules button has been added to the report's top menu, allowing administrators to configure two independent rules: - Automatic license assignment – allows a license of the selected type to be automatically assigned when a user attempts to perform an operation requiring it, provided that the user has appropriate application permissions and a license is available in the pool. - Automatic license release after a period of inactivity – allows automatically assigned licenses to be released after a specified number of days of user inactivity. This period is configurable, with a minimum value of 7 days. Both rules are disabled by default, and enabling them does not restrict manual license management. Additionally, a Last activity date column and filter have been added to the Active users report, allowing administrators to check when a user last performed operations on workflow instances (the date is displayed only for users active after the version upgrade – for earlier activities the column remains empty).",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "e2c5eb50fed2b805a3a197d53e00b2eb3736ee8de52e61bf1935ded814725d5c",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    6
+  ]
+}

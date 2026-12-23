@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Portal",
+  "section": "5.1",
+  "sectionTitle": "Portal",
+  "kind": "bullet",
+  "ordinal": 7,
+  "pages": [
+    7
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0021-5_1",
+  "title": "Fixed an issue with number formatting in Portal that could cause errors when displaying forms with certain language settings, including Chinese.Currently, if the selected…",
+  "plainTextOriginal": "• Fixed an issue with number formatting in Portal that could cause errors when displaying forms with certain language settings, including Chinese.Currently, if the selected language is not directly supported, the system automatically uses the formatting of the parent language or falls back to the default English (en-US) formatting.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "e8c5c8cefa10ca0e47afc3f3a7f16e2e119eea1581955256308d9b40dffe83e1",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    7
+  ]
+}

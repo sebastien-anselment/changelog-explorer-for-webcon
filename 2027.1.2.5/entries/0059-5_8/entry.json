@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "5.8",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    13
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0059-5_8",
+  "title": "Fixed an issue that prevented full reindexing in SOLR.",
+  "plainTextOriginal": "• Fixed an issue that prevented full reindexing in SOLR.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "1c20f02307d818a8a7384fde3aa615cd6236a2da1ef09cdddc08fc706a8e95f7",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    13
+  ]
+}

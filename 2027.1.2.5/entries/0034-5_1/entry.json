@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "General",
+  "section": "5.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 1,
+  "pages": [
+    11
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.1",
+  "entryKey": "0034-5_1",
+  "title": "Fixed variable substitution in additional request header names for the Invoke REST Web service action and REST data sources. Variables are now replaced with their corresponding…",
+  "plainTextOriginal": "• Fixed variable substitution in additional request header names for the Invoke REST Web service action and REST data sources. Variables are now replaced with their corresponding values before the request is sent.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "2f40ff071ecade22855f21616d57f4f3cc1fb3b7a136a14b8ce5a818eda6619b",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    11
+  ]
+}

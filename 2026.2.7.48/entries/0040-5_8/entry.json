@@ -1,0 +1,29 @@
+{
+  "build": "2026.2.7.48",
+  "categoryOriginal": "Bug fixes",
+  "componentOriginal": "Legacy Designer Studio",
+  "section": "5.8",
+  "sectionTitle": "Legacy Designer Studio",
+  "kind": "bullet",
+  "ordinal": 3,
+  "pages": [
+    9
+  ],
+  "categoryNumber": "5",
+  "sectionNumber": "5.8",
+  "entryKey": "0040-5_8",
+  "title": "Fixed an issue with saving data source columns that could cause columns no longer present in the data source to remain in its configuration. This could result in errors when…",
+  "plainTextOriginal": "• Fixed an issue with saving data source columns that could cause columns no longer present in the data source to remain in its configuration. This could result in errors when saving the configuration of Choice fields.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2026.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "9c2c5883769c3c306d306f659d3a6eee904bf733637844b777760fc9d1a8877a",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-bps-2026-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/512",
+  "changelogUrlType": "original",
+  "originalPages": [
+    9
+  ]
+}

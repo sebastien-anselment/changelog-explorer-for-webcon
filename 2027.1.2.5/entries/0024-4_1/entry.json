@@ -1,0 +1,29 @@
+{
+  "build": "2027.1.2.5",
+  "categoryOriginal": "New features",
+  "componentOriginal": "General",
+  "section": "4.1",
+  "sectionTitle": "General",
+  "kind": "bullet",
+  "ordinal": 4,
+  "pages": [
+    8
+  ],
+  "categoryNumber": "4",
+  "sectionNumber": "4.1",
+  "entryKey": "0024-4_1",
+  "title": "The Designer Studio MCP server now supports advanced configuration of actions in the Notifications group. In the Send a custom email action, you can set the parameters from the…",
+  "plainTextOriginal": "• The Designer Studio MCP server now supports advanced configuration of actions in the Notifications group. In the Send a custom email action, you can set the parameters from the Advanced tab through MCP, the same way as in Designer Studio. These include the template, subject, sender, body, recipients (Recipients, CC Recipients, BCC Recipients, including from a form field or SQL query) and attachments. Validation rules and the availability of settings are the same as in the graphical interface. Limitations: you still need Designer Studio to select specific people, or the data source for a recipient query. The Send a standard email action has no advanced configuration.",
+  "images": [],
+  "imageCount": 0,
+  "sourcePdf": "2027.pdf",
+  "parserVersion": "5bf9360080ce",
+  "contentHash": "e813a04a7fc9cb0012a6c2d1319cc50b22817971f3e283f7072c7437721b5a98",
+  "releaseDate": "2026-12-17",
+  "downloadPageUrl": "https://community.webcon.com/webcon-2027-downloads",
+  "changelogUrl": "https://community.webcon.com/download/changelog/513",
+  "changelogUrlType": "original",
+  "originalPages": [
+    8
+  ]
+}
